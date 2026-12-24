@@ -1,0 +1,2873 @@
+{
+  "metadata": {
+    "file_name": "mech_part1_sets1_5-v2.json",
+    "version": "v2",
+    "subject_en": "Mechanics",
+    "subject_hi": "यांत्रिकी",
+    "batch": "Part 1 (Sets 1-5, 50 PYQs)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "11-36",
+    "pages_extracted_in_this_batch": "12-22 (Page 11 is the Mechanics syllabus & analysis chart)",
+    "full_chapter_actual_count": "112 printed questions (Q1-Q112, verified on PDF p.10 Pie/Bar Chart, p.11 Analysis Chart, and p.36 end of chapter; Q57 on p.24 is a repeat of Q37 on p.20 -> 111 unique questions).",
+    "chapter_set_plan": {
+      "total_sets_actual": 11,
+      "sets_1_to_4": "Basic (40 questions — included in this v2 file)",
+      "sets_5_to_8": "Medium (40 questions — Set 5 is in this v2 file; Sets 6-8 planned in Part 2)",
+      "sets_9_to_11": "Advanced (32 printed questions with Set 11 = 12 Qs, or 31 unique questions with Set 11 = 11 Qs if Q57 duplicate is merged into Q37)",
+      "note_on_user_120_count": "Mechanics chapter in the uploaded PDF ends at Q112 (p.36), not 120 questions (p.37 starts Strength of Materials). Hence 11 sets fit the actual PDF instead of 12 sets."
+    },
+    "v2_fixes_applied": [
+      "Fixed all 3 LaTeX control-character tokens (7 occurrences total): U+000B+ec -> \\vec (MECH-P1-S03-Q05, 4x), U+0007+lpha -> \\alpha (MECH-P1-S04-Q09, 1x), U+0008+eta -> \\beta (MECH-P1-S05-Q03, 2x).",
+      "Recalibrated difficulty tags for Sets 1-5 to match the full 11-set chapter progression: Sets 1-4 = Basic (40 Qs), Set 5 = Medium (10 Qs), Advanced = 0 in Part 1.",
+      "Cleaned minor formatting defects: removed Markdown bold stars and backticks in MECH-P1-S05-Q10 explanation_hi; wrapped 10^-19 J in LaTeX (S01-Q01); standardized uppercase Sigma command to \\sum; corrected option text typos 'equilibriant' -> 'equilibrant' (S03-Q01) and 'unprfedictable' -> 'unpredictable' (S05-Q09) while preserving raw PDF text in issue_note; moved inline '[PDF prints ...]' tags out of S04-Q10 quiz options into issue_note.",
+      "Separated coverage_summary into strictly non-verified flagged_questions (13) and minor_notes_on_verified (30) for clean app verification."
+    ],
+    "note_on_exam_stage": "'Pre' is assigned per the p.7 Analysis Chart, where Paper-II Mains papers are explicitly tagged '(Mains)' (06.11.2024 and 04.12.2023). None of Q1-Q50 are from those two Mains papers."
+  },
+  "sets": [
+    {
+      "set_number": 1,
+      "set_name": "Set 1 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "MECH-P1-S01-Q01",
+          "pdf_q_no": 2,
+          "subject": "Mechanics",
+          "chapter_en": "Introduction",
+          "chapter_hi": "परिचय",
+          "topic_en": "Units of Energy",
+          "topic_hi": "ऊर्जा के मात्रक",
+          "question_en": "Which of the following is the unit of energy?",
+          "question_hi": "निम्नलिखित में से कौन ऊर्जा की इकाई है?",
+          "options": {
+            "A": {
+              "en": "Joule",
+              "hi": "जूल"
+            },
+            "B": {
+              "en": "N-m",
+              "hi": "न्यूटन-मीटर"
+            },
+            "C": {
+              "en": "Electron volt",
+              "hi": "इलेक्ट्रॉन वोल्ट"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Energy is defined as the capacity to do work, so it has the same units as work.\nStep 2: Work = Force × Displacement, giving the SI unit N-m, which is defined as 1 Joule (J).\nStep 3: Electron volt (eV) is also a unit of energy commonly used in atomic/particle physics ($1\\,\\text{eV} \\approx 1.602 \\times 10^{-19}\\,\\text{J}$).\nStep 4: Since Joule, N-m, and Electron volt are all valid units of energy, option (D) 'All of these' is correct.",
+          "explanation_hi": "Step 1: किसी वस्तु की कार्य करने की क्षमता को energy (ऊर्जा) कहते हैं, इसलिए ऊर्जा और कार्य के मात्रक समान होते हैं।\nStep 2: कार्य = बल × विस्थापन, इसलिए SI मात्रक N-m होता है और 1 N-m = 1 Joule (जूल) होता है।\nStep 3: Electron volt (eV) भी ऊर्जा का एक मान्य मात्रक है ($1\\,\\text{eV} \\approx 1.602 \\times 10^{-19}\\,\\text{J}$)।\nStep 4: इसलिए Joule, N-m और Electron volt तीनों ही ऊर्जा की इकाइयाँ हैं, अतः सही उत्तर (D) है।",
+          "formula_used": "$\\text{Energy} = \\text{Work} = F \\times d \\; (1\\,\\text{N}\\cdot\\text{m} = 1\\,\\text{J};\\; 1\\,\\text{eV} \\approx 1.602\\times 10^{-19}\\,\\text{J})$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "2.45 pm",
+          "extra_tags": [
+            "Online Exam",
+            "PDF Shift-II (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "12"
+        },
+        {
+          "id": "MECH-P1-S01-Q02",
+          "pdf_q_no": 3,
+          "subject": "Mechanics",
+          "chapter_en": "Introduction",
+          "chapter_hi": "परिचय",
+          "topic_en": "Types of Mechanical Energy",
+          "topic_hi": "यांत्रिक ऊर्जा के प्रकार",
+          "question_en": "When the spring of a watch is wound it possess ___",
+          "question_hi": "जब घड़ी की स्प्रिंग कुंडलित होती है, तो इसमें ___ होती है।",
+          "options": {
+            "A": {
+              "en": "heat energy",
+              "hi": "ऊष्मीय ऊर्जा"
+            },
+            "B": {
+              "en": "kinetic energy",
+              "hi": "गतिज ऊर्जा"
+            },
+            "C": {
+              "en": "potential energy",
+              "hi": "स्थितिज ऊर्जा"
+            },
+            "D": {
+              "en": "wound energy",
+              "hi": "बंधित (वौण्ड) ऊर्जा"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Winding the spring of a watch deforms it elastically and stores work done on it due to its changed configuration.\nStep 2: Energy stored in a body due to its position or elastic configuration is called potential energy (specifically elastic potential/strain energy).\nStep 3: As the spring unwinds slowly, this stored potential energy converts into kinetic energy to drive the watch gears.\nStep 4: Therefore, option (C) 'potential energy' is correct.",
+          "explanation_hi": "Step 1: जब घड़ी की spring को चाबी भरकर कुंडलित (wound) किया जाता है, तो उसकी स्थिति/आकार (configuration) में elastic परिवर्तन होता है और किया गया कार्य उसमें जमा हो जाता है।\nStep 2: किसी वस्तु की स्थिति या अवस्था के कारण संचित ऊर्जा को potential energy (स्थितिज ऊर्जा — यहाँ elastic potential/strain energy) कहते हैं।\nStep 3: जब spring धीरे-धीरे खुलती है, तो यही संचित ऊर्जा kinetic energy में बदलकर घड़ी को चलाती है।\nStep 4: अतः सही उत्तर (C) 'potential energy' है।",
+          "formula_used": "$U = \\frac{1}{2} k x^2 \\text{ (or } \\frac{1}{2} k_{\\theta}\\theta^2 \\text{ for torsional spring)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "2.45 pm",
+          "extra_tags": [
+            "Online Exam",
+            "PDF Shift-II (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Minor English grammar typo in PDF: 'it possess' instead of 'it possesses'. PDF solution writes P.E. = mgh (gravitational PE), whereas wound spring specifically stores elastic PE (1/2 kθ²).",
+          "source_page": "12"
+        },
+        {
+          "id": "MECH-P1-S01-Q03",
+          "pdf_q_no": 1,
+          "subject": "Mechanics",
+          "chapter_en": "Introduction",
+          "chapter_hi": "परिचय",
+          "topic_en": "Free-Body Diagram (FBD)",
+          "topic_hi": "स्वतंत्र पिण्ड आरेख (FBD)",
+          "question_en": "Define free-body diagram",
+          "question_hi": "स्वतंत्र पिण्ड आरेख को परिभाषित करें–",
+          "options": {
+            "A": {
+              "en": "A figure that represent external forces acting on a body.",
+              "hi": "एक चित्र जो पिण्ड पर लगने वाले बाहरी बलों को व्यक्त करता हो"
+            },
+            "B": {
+              "en": "A diagram that represents internal forces acting on a body.",
+              "hi": "एक आरेख, जो कि पिण्ड पर लगने वाले आंतरिक बलों को व्यक्त करता हो"
+            },
+            "C": {
+              "en": "A free-hand sketch representing a body.",
+              "hi": "पिण्ड के एक स्वतः हस्त आरेख को व्यक्त करता हो"
+            },
+            "D": {
+              "en": "A diagram that only represents moments acting on a body.",
+              "hi": "एक आरेख, जो कि पिण्ड पर कार्यरत आघूर्ण को केवल व्यक्त करता हो"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: A free-body diagram (FBD) isolates a body from its surroundings/supports.\nStep 2: On this isolated body, all external forces (applied loads, weight, support reactions, friction) and external moments acting on it are shown.\nStep 3: Internal forces between parts within the isolated body are not shown on the FBD of the whole body.\nStep 4: Therefore, option (A) is the correct definition.",
+          "explanation_hi": "Step 1: Free-Body Diagram (FBD) में किसी पिंड (body) को उसके आसपास के supports और संपर्क वाली वस्तुओं से अलग करके दिखाया जाता है।\nStep 2: इस अलग किए गए पिंड पर लगने वाले सभी बाहरी बलों (external forces जैसे weight, applied load, reactions, friction) और बाहरी आघूर्णों को दर्शाया जाता है।\nStep 3: पिंड के अंदर के internal forces इसमें नहीं दिखाए जाते।\nStep 4: इसलिए सही विकल्प (A) है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "FBD Basics"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (only the PDF explanation includes an illustrative inclined-plane FBD).",
+          "verification_status": "verified",
+          "issue_note": "Minor English typo in option (A): 'represent' instead of 'represents'.",
+          "source_page": "12"
+        },
+        {
+          "id": "MECH-P1-S01-Q04",
+          "pdf_q_no": 11,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Load vs Stress vs Strain",
+          "topic_hi": "भार, प्रतिबल एवं विकृति",
+          "question_en": "What term is used for the combined effect of all the forces on a body?",
+          "question_hi": "एक पिण्ड पर सभी बलों के संयुक्त प्रभाव के लिए किस शब्द का प्रयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Load",
+              "hi": "भार"
+            },
+            "B": {
+              "en": "Stress",
+              "hi": "प्रतिबल"
+            },
+            "C": {
+              "en": "Strain",
+              "hi": "विकृति"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Stress is internal resisting force per unit area, and strain is deformation per unit original dimension.\nStep 2: In engineering mechanics, 'Load' refers to the combined effect of external forces/moments applied to a body or structure (e.g., dead load, live load, inertia load).\nStep 3: Hence, option (A) 'Load' is correct.",
+          "explanation_hi": "Step 1: Stress प्रति इकाई क्षेत्रफल आंतरिक प्रतिरोधी बल होता है और strain प्रति इकाई लंबाई विरूपण (deformation) होता है।\nStep 2: Engineering Mechanics में किसी पिंड या structure पर लगने वाले सभी बाहरी बलों के संयुक्त प्रभाव को Load (भार) कहा जाता है (जैसे dead load, live load, inertia load)।\nStep 3: अतः सही उत्तर (A) 'Load' है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "14"
+        },
+        {
+          "id": "MECH-P1-S01-Q05",
+          "pdf_q_no": 12,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Dimensions of Force",
+          "topic_hi": "बल का विमीय सूत्र",
+          "question_en": "The dimensional formula of the force is ___",
+          "question_hi": "बल का विमीय सूत्र ___ है",
+          "options": {
+            "A": {
+              "en": "$\\mathrm{MLT^2}$",
+              "hi": "$\\mathrm{MLT^2}$"
+            },
+            "B": {
+              "en": "$\\mathrm{MLT^{-2}}$",
+              "hi": "$\\mathrm{MLT^{-2}}$"
+            },
+            "C": {
+              "en": "$\\mathrm{MLT^{-1}}$",
+              "hi": "$\\mathrm{MLT^{-1}}$"
+            },
+            "D": {
+              "en": "$\\mathrm{ML^{-1}T^{-1}}$",
+              "hi": "$\\mathrm{ML^{-1}T^{-1}}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: From Newton's second law, Force = mass × acceleration ($F = ma$).\nStep 2: Dimension of mass = $[\\mathrm{M}]$.\nStep 3: Acceleration = velocity / time = length / time², so dimension = $[\\mathrm{LT^{-2}}]$.\nStep 4: Therefore, $[F] = [\\mathrm{M}] \\times [\\mathrm{LT^{-2}}] = [\\mathrm{MLT^{-2}}]$.",
+          "explanation_hi": "Step 1: न्यूटन के द्वितीय नियम के अनुसार बल = द्रव्यमान × त्वरण ($F = ma$)।\nStep 2: द्रव्यमान (mass) की विमा = $[\\mathrm{M}]$।\nStep 3: त्वरण (acceleration) = दूरी / समय² की विमा = $[\\mathrm{LT^{-2}}]$।\nStep 4: अतः बल की विमा $[F] = [\\mathrm{M}] \\times [\\mathrm{LT^{-2}}] = [\\mathrm{MLT^{-2}}]$ होगी। सही उत्तर (B) है।",
+          "formula_used": "$F = ma \\implies [F] = [\\mathrm{MLT^{-2}}]$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Units & Dimensions",
+            "PDF Shift-I (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "14"
+        },
+        {
+          "id": "MECH-P1-S01-Q06",
+          "pdf_q_no": 20,
+          "subject": "Mechanics",
+          "chapter_en": "Moment",
+          "chapter_hi": "घूर्ण",
+          "topic_en": "Definition of Moment of a Force",
+          "topic_hi": "बल के आघूर्ण की परिभाषा",
+          "question_en": "The moment of a force about any point is the ___ of force and perpendicular distance between the point and line of action of force.",
+          "question_hi": "किसी बिन्दु के सापेक्ष बल का आघूर्ण, बल तथा बल के क्रिया रेखा एवं बिन्दु की लम्बवत् दूरी का ___ होता है।",
+          "options": {
+            "A": {
+              "en": "Product",
+              "hi": "गुणनफल"
+            },
+            "B": {
+              "en": "Division",
+              "hi": "भाग"
+            },
+            "C": {
+              "en": "Sum",
+              "hi": "योग"
+            },
+            "D": {
+              "en": "Subtraction",
+              "hi": "घटाव"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Moment of a force measures the turning effect of the force about a point or axis.\nStep 2: Mathematically, $M = F \\times d_{\\perp}$, where $F$ is the magnitude of the force and $d_{\\perp}$ is the perpendicular distance from the reference point to the line of action of the force.\nStep 3: Thus, moment is the product of force and perpendicular distance, making option (A) correct.",
+          "explanation_hi": "Step 1: किसी बिंदु के सापेक्ष बल का आघूर्ण (moment) उस बल के घुमाने वाले प्रभाव (turning effect) को मापता है।\nStep 2: सूत्र के अनुसार $M = F \\times d_{\\perp}$, जहाँ $F$ बल का परिमाण और $d_{\\perp}$ उस बिंदु से बल की क्रिया-रेखा (line of action) की लंबवत दूरी है।\nStep 3: इसलिए आघूर्ण बल और लंबवत दूरी का गुणनफल (product) होता है। सही उत्तर (A) है।",
+          "formula_used": "$M = F \\times d_{\\perp}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Basic Formula Definition"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (an explanatory sketch is given in the PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "16"
+        },
+        {
+          "id": "MECH-P1-S01-Q07",
+          "pdf_q_no": 7,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Parallel Force System",
+          "topic_hi": "समानांतर बल प्रणाली",
+          "question_en": "Parallel forces have their lines of action:",
+          "question_hi": "समानांतर बलों की क्रिया रेखाएँ ___",
+          "options": {
+            "A": {
+              "en": "tangential to each other",
+              "hi": "एक-दूसरे से स्पर्श-रेखीय होती हैं"
+            },
+            "B": {
+              "en": "transverse to each other",
+              "hi": "एक-दूसरे पर अनुप्रस्थ होती हैं"
+            },
+            "C": {
+              "en": "parallel to each other",
+              "hi": "एक-दूसरे के समांतर होती हैं"
+            },
+            "D": {
+              "en": "perpendicular to each other",
+              "hi": "एक-दूसरे के लंबवत होती हैं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: By definition, a system of forces whose lines of action remain parallel to one another (never intersecting) is called a parallel force system.\nStep 2: They can be like parallel forces (acting in the same direction) or unlike parallel forces (acting in opposite directions, e.g., a couple).\nStep 3: Therefore, option (C) is correct.",
+          "explanation_hi": "Step 1: जिन बलों की क्रिया-रेखाएँ (lines of action) एक-दूसरे के समानांतर होती हैं और आपस में कहीं नहीं मिलतीं, उन्हें parallel forces (समानांतर बल) कहते हैं।\nStep 2: ये समान दिशा में (like parallel) या विपरीत दिशा में (unlike parallel, जैसे couple) हो सकते हैं।\nStep 3: अतः सही उत्तर (C) है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Force Systems"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (simple sketch shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "13"
+        },
+        {
+          "id": "MECH-P1-S01-Q08",
+          "pdf_q_no": 8,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Collinear Force System",
+          "topic_hi": "संरेखीय बल प्रणाली",
+          "question_en": "In collinear force system the forces whose line of action lie on:",
+          "question_hi": "संरेखीय बल प्रणाली में, बलों की क्रियारेखाएं ___",
+          "options": {
+            "A": {
+              "en": "Meet at one point",
+              "hi": "एक बिंदु पर मिलती हैं"
+            },
+            "B": {
+              "en": "Does not meet at one point",
+              "hi": "एक बिंदु पर नहीं मिलती हैं"
+            },
+            "C": {
+              "en": "On the same plain",
+              "hi": "समान तल पर स्थित होती है"
+            },
+            "D": {
+              "en": "Same line",
+              "hi": "समान रेखा पर स्थित होती है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: 'Co-' means same and 'linear' means line. Thus, in a collinear force system, the lines of action of all forces lie along the same straight line.\nStep 2: Their resultant is simply the algebraic sum of the forces, and they produce zero net moment about any point on that line.\nStep 3: Therefore, option (D) 'Same line' is correct.",
+          "explanation_hi": "Step 1: Collinear (संरेखीय) का मतलब होता है एक ही रेखा पर स्थित। संरेखीय बल प्रणाली में सभी बलों की क्रिया-रेखाएँ (lines of action) एक ही सीधी रेखा पर होती हैं।\nStep 2: इनका परिणामी (resultant) बलों के साधारण बीजगणितीय योग के बराबर होता है।\nStep 3: इसलिए सही उत्तर (D) 'Same line' है।",
+          "formula_used": "$R = \\sum F_i$ (along the common line of action)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Force Systems",
+            "Inverse conceptual pair with Q9 (p.14)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (line diagram shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Minor English typo in option (C): 'same plain' instead of 'same plane'.",
+          "source_page": "13"
+        },
+        {
+          "id": "MECH-P1-S01-Q09",
+          "pdf_q_no": 9,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Collinear Force System",
+          "topic_hi": "संरेखीय बल प्रणाली",
+          "question_en": "The forces whose line of action lie along the same line are known as:",
+          "question_hi": "जिन बलों की क्रिया रेखाएं, उसी रेखा पर होती है, उन्हें ___ के रूप में जाना जाता है।",
+          "options": {
+            "A": {
+              "en": "collinear forces",
+              "hi": "संरेखीय बल"
+            },
+            "B": {
+              "en": "coplanar parallel forces",
+              "hi": "समतलीय समांतर बल"
+            },
+            "C": {
+              "en": "coplanar non-concurrent forces",
+              "hi": "समतलीय गैर-समवर्ती बल"
+            },
+            "D": {
+              "en": "coplanar concurrent forces",
+              "hi": "समतलीय समवर्ती बल"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Forces whose lines of action coincide along a single straight line are defined as collinear forces.\nStep 2: By contrast, coplanar parallel forces act along parallel lines in one plane, concurrent forces meet at a single point, and non-concurrent forces neither share a single point nor necessarily a single line.\nStep 3: Therefore, option (A) 'collinear forces' is correct.",
+          "explanation_hi": "Step 1: वे बल जिनकी क्रिया-रेखाएँ (lines of action) एक ही सीधी रेखा पर स्थित होती हैं, collinear forces (संरेखीय बल) कहलाते हैं।\nStep 2: बाकी विकल्प अलग प्रणालियाँ हैं: समानांतर बल अलग-अलग समानांतर रेखाओं पर, और समवर्ती (concurrent) बल एक ही बिंदु पर मिलते हैं।\nStep 3: अतः सही उत्तर (A) 'collinear forces' है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Force Systems",
+            "Inverse conceptual pair with Q8 (p.13)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (arrow diagram shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Minor typo in PDF explanation diagram label: 'F1 F2 F2 F3' instead of 'F1 F2 F3 F4'. Also PDF Hindi text uses 'गैर-समवर्ती'/'समवर्ती' for non-concurrent/concurrent (standard Hindi is 'असंगामी'/'संगामी').",
+          "source_page": "14"
+        },
+        {
+          "id": "MECH-P1-S01-Q10",
+          "pdf_q_no": 45,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Effects of Friction",
+          "topic_hi": "घर्षण के प्रभाव",
+          "question_en": "When the friction comes into action between the two running parts of a machine, it results in the production of ___",
+          "question_hi": "जब मशीन के दो भाग के बीच घर्षण की कार्रवाई होती है, तो इसका परिणाम ___ के उत्पादन में होता है।",
+          "options": {
+            "A": {
+              "en": "light",
+              "hi": "प्रकाश"
+            },
+            "B": {
+              "en": "oil",
+              "hi": "तेल"
+            },
+            "C": {
+              "en": "energy",
+              "hi": "ऊर्जा"
+            },
+            "D": {
+              "en": "heat",
+              "hi": "ऊष्मा"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: When two moving machine parts slide or rub against each other, friction opposes the relative motion.\nStep 2: Mechanical work done against this frictional force is dissipated into thermal energy, raising the temperature of the contacting parts.\nStep 3: Thus, friction results in the production of heat, so option (D) is correct.",
+          "explanation_hi": "Step 1: जब मशीन के दो चलते हुए पुर्जे आपस में रगड़ते हैं, तो friction (घर्षण) उनकी सापेक्ष गति (relative motion) का विरोध करता है।\nStep 2: इस घर्षण बल के विरुद्ध किया गया यांत्रिक कार्य ऊष्मीय ऊर्जा में बदल जाता है, जिससे पुर्जे गर्म हो जाते हैं।\nStep 3: इसलिए सही उत्तर (D) 'heat' (ऊष्मा) है।",
+          "formula_used": "$W_{\\text{friction}} = f_k \\cdot d = Q_{\\text{heat}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "21"
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "set_name": "Set 2 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "MECH-P1-S02-Q01",
+          "pdf_q_no": 47,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Lubrication",
+          "topic_hi": "स्नेहन",
+          "question_en": "The substance used in the reduction of friction between the two surfaces in the relative motion is known as ___",
+          "question_hi": "सापेक्ष गति में दो सतहों के बीच घर्षण को कम करने में प्रयुक्त पदार्थ ___ के रूप में जाना जाता है।",
+          "options": {
+            "A": {
+              "en": "refrigerants",
+              "hi": "प्रशीतक"
+            },
+            "B": {
+              "en": "solvents",
+              "hi": "विलायक"
+            },
+            "C": {
+              "en": "lubricants",
+              "hi": "स्नेहक"
+            },
+            "D": {
+              "en": "absorbent",
+              "hi": "शोषक"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Direct contact between moving metallic surfaces causes high dry friction, wear, and heat.\nStep 2: Introducing a substance with low shear resistance (oil, grease, graphite) forms a film that separates the surfaces and reduces friction.\nStep 3: Such substances are called lubricants, so option (C) is correct.",
+          "explanation_hi": "Step 1: सापेक्ष गति कर रही दो सतहों के सीधे संपर्क से अधिक घर्षण, घिसाव और ऊष्मा उत्पन्न होती है।\nStep 2: इन सतहों के बीच तेल, ग्रीस या ग्रेफाइट जैसा कम घर्षण वाला पदार्थ डाला जाता है, जिससे घर्षण कम हो जाता है।\nStep 3: ऐसे पदार्थों को lubricants (स्नेहक) कहते हैं। अतः सही उत्तर (C) है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Related to Q53 (p.23)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Minor Hindi grammar omission in PDF: 'जाना है' instead of 'जाना जाता है'.",
+          "source_page": "22"
+        },
+        {
+          "id": "MECH-P1-S02-Q02",
+          "pdf_q_no": 36,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Direction of Friction Force",
+          "topic_hi": "घर्षण बल की दिशा",
+          "question_en": "The direction of the friction force is :",
+          "question_hi": "घर्षण बल की दिशा ___ होती है।",
+          "options": {
+            "A": {
+              "en": "in the direction of motion of the body",
+              "hi": "पिंड की गति की दिशा में"
+            },
+            "B": {
+              "en": "in the inclined direction of the motion of the body",
+              "hi": "पिंड की गति की आनत दिशा में"
+            },
+            "C": {
+              "en": "in the opposite direction of motion of the body or in the opposite direction of the tendency to move",
+              "hi": "पिंड की गति की विपरीत दिशा में या गति की प्रवृत्ति के विपरीत दिशा में"
+            },
+            "D": {
+              "en": "in the perpendicular direction of the motion of the body",
+              "hi": "पिंड की गति की लंबवत दिशा में"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Friction is a tangential contact force acting along the interface between two bodies.\nStep 2: It always acts to oppose relative sliding motion (kinetic friction) or impending relative motion / tendency to move (static friction).\nStep 3: Therefore, option (C) is correct.",
+          "explanation_hi": "Step 1: घर्षण बल (friction force) दो संपर्क सतहों के स्पर्श-रेखीय (tangential) कार्य करता है।\nStep 2: यह हमेशा पिंड की सापेक्ष गति (relative motion) या गति की प्रवृत्ति (tendency to move) की विपरीत दिशा में लगता है।\nStep 3: अतः सही उत्तर (C) है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Similar concept in Q51 (p.23) — SSC JE 23.01.2018 (Evening)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Exam tag typo in PDF: prints 'SSC JE 2024-2023- 09/10/2023 (1pm-3pm)'; Analysis Chart (p.7) confirms 'SSC (JE) Shift-II | 09.10.2023'. Also minor Hindi typo in option (C): 'दिश' instead of 'दिशा'.",
+          "source_page": "19"
+        },
+        {
+          "id": "MECH-P1-S02-Q03",
+          "pdf_q_no": 37,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Limiting Friction",
+          "topic_hi": "सीमांत घर्षण",
+          "question_en": "The maximum frictional force that comes in play when a body just begins to slide over the surface of another body is called :",
+          "question_hi": "जब कोई पिंड, दूसरे पिंड की सतह पर फिसलना शुरू करता है तो लगने वाला अधिकतम घर्षण बल ___ कहलाता है।",
+          "options": {
+            "A": {
+              "en": "dynamic friction",
+              "hi": "गतिक घर्षण"
+            },
+            "B": {
+              "en": "limiting friction",
+              "hi": "सीमांत घर्षण"
+            },
+            "C": {
+              "en": "static friction",
+              "hi": "स्थैतिक घर्षण"
+            },
+            "D": {
+              "en": "kinetic friction",
+              "hi": "गतिज घर्षण"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: As applied force increases on a stationary body, static friction increases equally to maintain rest.\nStep 2: At the threshold of motion (impending motion, when the body just begins to slide), the friction force reaches its maximum possible value.\nStep 3: This maximum static friction is called limiting friction ($f_{\\text{lim}} = \\mu_s R_N$). Once sliding starts, slightly smaller kinetic/dynamic friction acts.\nStep 4: Therefore, option (B) is correct.",
+          "explanation_hi": "Step 1: स्थिर पिंड पर जब हम बाहरी बल धीरे-धीरे बढ़ाते हैं, तो static friction भी उसी के बराबर बढ़कर पिंड को रोके रखता है।\nStep 2: ठीक फिसलना शुरू करने की स्थिति (impending motion) में घर्षण बल अपने अधिकतम मान पर पहुँच जाता है।\nStep 3: इस अधिकतम स्थैतिक घर्षण बल को limiting friction (सीमांत घर्षण) कहते हैं ($f_{\\text{lim}} = \\mu_s R_N$)।\nStep 4: अतः सही उत्तर (B) है।",
+          "formula_used": "$f_{\\text{lim}} = \\mu_s R_N$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Repeated in Q57 (p.24) — SSC JE Online Exam 03.03.2017, 2.45 pm"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (friction force vs applied force graph is shown in the PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "None (minor PDF solution typo: 'f ∝ μR_N' should be 'f = μR_N'; 'f_s > f_k' specifically holds for limiting static friction f_lim > f_k).",
+          "source_page": "20"
+        },
+        {
+          "id": "MECH-P1-S02-Q04",
+          "pdf_q_no": 43,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Coefficient and Angle of Friction",
+          "topic_hi": "घर्षण गुणांक और घर्षण कोण",
+          "question_en": "The correct relationship between the coefficient of friction ($\\mu$) and the angle of friction ($\\phi$) is",
+          "question_hi": "घर्षण गुणांक ($\\mu$) और घर्षण कोण ($\\phi$) के बीच सही संबंध क्या है?",
+          "options": {
+            "A": {
+              "en": "$\\mu = \\sin\\phi$",
+              "hi": "$\\mu = \\sin\\phi$"
+            },
+            "B": {
+              "en": "$\\mu = \\cot\\phi$",
+              "hi": "$\\mu = \\cot\\phi$"
+            },
+            "C": {
+              "en": "$\\mu = \\tan\\phi$",
+              "hi": "$\\mu = \\tan\\phi$"
+            },
+            "D": {
+              "en": "$\\mu = \\cos\\phi$",
+              "hi": "$\\mu = \\cos\\phi$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: The angle of friction ($\\phi$) is the angle between the normal reaction ($N$) and the resultant ($R$) of normal reaction and limiting friction force ($F_{\\max}$).\nStep 2: From the right-angled force triangle, $\\tan\\phi = \\frac{F_{\\max}}{N}$.\nStep 3: Since coefficient of static friction $\\mu = \\frac{F_{\\max}}{N}$, we obtain $\\mu = \\tan\\phi$.\nStep 4: Therefore, option (C) is correct.",
+          "explanation_hi": "Step 1: घर्षण कोण ($\\phi$) वह कोण है जो अभिलंब प्रतिक्रिया ($N$) और परिणामी प्रतिक्रिया ($R$) (जो $N$ तथा सीमांत घर्षण $F_{\\max}$ का परिणामी है) के बीच बनता है।\nStep 2: समकोण बल त्रिभुज से $\\tan\\phi = \\frac{F_{\\max}}{N}$।\nStep 3: चूँकि घर्षण गुणांक $\\mu = \\frac{F_{\\max}}{N}$ होता है, इसलिए $\\mu = \\tan\\phi$।\nStep 4: अतः सही उत्तर (C) है।",
+          "formula_used": "$\\mu = \\tan\\phi = \\frac{F_{\\max}}{N}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Inverse form of Q50 (p.22)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Date mismatch with Analysis Chart (p.7 & p.9): PDF prints 'SSC JE-2024 (07/08/2024) (1pm-3pm)', whereas Analysis Chart (p.7) lists 'SSC (JE) Shift-II | 07.06.2024' (June, not August). Treated as YCT printing typo for 07.06.2024.",
+          "source_page": "21"
+        },
+        {
+          "id": "MECH-P1-S02-Q05",
+          "pdf_q_no": 50,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Angle of Static Friction",
+          "topic_hi": "स्थैतिक घर्षण का कोण",
+          "question_en": "Which of the given formula is CORRECT for calculating the angle of static friction $\\phi_s$?",
+          "question_hi": "नीचे दिए गए कौन सा सूत्र स्थैतिक घर्षण के कोण $\\phi_s$ की गणना के लिए सही है?",
+          "options": {
+            "A": {
+              "en": "$\\tan^{-1}\\mu_s$",
+              "hi": "$\\tan^{-1}\\mu_s$"
+            },
+            "B": {
+              "en": "$\\sin^{-1}\\mu_s$",
+              "hi": "$\\sin^{-1}\\mu_s$"
+            },
+            "C": {
+              "en": "$\\cos^{-1}\\mu_s$",
+              "hi": "$\\cos^{-1}\\mu_s$"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: From the definition of angle of static friction ($\\phi_s$), $\\tan\\phi_s = \\frac{f_{\\text{lim}}}{N} = \\mu_s$.\nStep 2: Taking the inverse tangent on both sides gives $\\phi_s = \\tan^{-1}\\mu_s$.\nStep 3: Therefore, option (A) is correct.",
+          "explanation_hi": "Step 1: स्थैतिक घर्षण कोण ($\\phi_s$) के लिए संबंध $\\tan\\phi_s = \\frac{f_{\\text{lim}}}{N} = \\mu_s$ होता है।\nStep 2: दोनों तरफ inverse tan लेने पर $\\phi_s = \\tan^{-1}\\mu_s$ प्राप्त होता है।\nStep 3: अतः सही उत्तर (A) है।",
+          "formula_used": "$\\phi_s = \\tan^{-1}(\\mu_s)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "Inverse form of Q43 (p.21)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "None (minor PDF solution wording: 'स्थैतिक घर्षण के कारण' should be 'स्थैतिक घर्षण का कोण').",
+          "source_page": "22"
+        },
+        {
+          "id": "MECH-P1-S02-Q06",
+          "pdf_q_no": 6,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Two-Force Equilibrium",
+          "topic_hi": "दो बलों का संतुलन",
+          "question_en": "When a body is subjected to two forces, the body will be in equilibrium if the two forces are:",
+          "question_hi": "जब किसी पिण्ड पर दो बल लगा हो, पिण्ड साम्यावस्था में होगा यदि दोनों बल हों–",
+          "options": {
+            "A": {
+              "en": "collinear, unequal and opposite",
+              "hi": "समरेख, असमान और विपरीत"
+            },
+            "B": {
+              "en": "collinear, equal and act in the same direction",
+              "hi": "समरेख, समान और समान दिशा में कार्यरत"
+            },
+            "C": {
+              "en": "collinear, equal and opposite",
+              "hi": "समरेख, समान और विपरीत"
+            },
+            "D": {
+              "en": "non collinear, equal and opposite",
+              "hi": "असमरेख, समान और विपरीत"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: For equilibrium, both the net force ($\\sum F = 0$) and the net moment ($\\sum M = 0$) must be zero.\nStep 2: For $\\sum F = 0$ with two forces, they must be equal in magnitude and opposite in direction.\nStep 3: For $\\sum M = 0$ (no couple formed), they must also be collinear (share the same line of action).\nStep 4: Therefore, option (C) 'collinear, equal and opposite' is correct.",
+          "explanation_hi": "Step 1: साम्यावस्था (equilibrium) के लिए कुल बल ($\\sum F = 0$) और कुल आघूर्ण ($\\sum M = 0$) दोनों शून्य होने चाहिए।\nStep 2: दो बलों से $\\sum F = 0$ तभी होगा जब दोनों परिमाण में बराबर (equal) और दिशा में विपरीत (opposite) हों।\nStep 3: $\\sum M = 0$ (कोई बलयुग्म न बने) के लिए दोनों का एक ही क्रिया-रेखा पर यानी समरेख (collinear) होना भी ज़रूरी है।\nStep 4: अतः सही उत्तर (C) है।",
+          "formula_used": "$\\sum F = 0 \\implies F_1 = -F_2; \\quad \\sum M = 0 \\implies d = 0 \\text{ (collinear)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Two-Force Member Principle"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (simple force arrow pair shown in PDF solution).",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF Hindi printing typo in option (A): 'समरेज, असमान और वितरीत' corrected to 'समरेख, असमान और विपरीत'.",
+          "source_page": "13"
+        },
+        {
+          "id": "MECH-P1-S02-Q07",
+          "pdf_q_no": 10,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Effects of Force",
+          "topic_hi": "बल के प्रभाव",
+          "question_en": "Choose the CORRECT option regarding the effect of forces acting on the body?",
+          "question_hi": "वस्तु पर लगाए गये बल के प्रभाव के विषय में कौन-सा विकल्प सही है?",
+          "options": {
+            "A": {
+              "en": "Introduces internal stress.",
+              "hi": "आंतरिक प्रतिबल का उत्पन्न होना"
+            },
+            "B": {
+              "en": "Balance the other forces acting on it.",
+              "hi": "वस्तु पर लगने वाले अन्य बलों का संतुलन"
+            },
+            "C": {
+              "en": "Retard its motion",
+              "hi": "गति को धीमा करना"
+            },
+            "D": {
+              "en": "All option are correct",
+              "hi": "सभी विकल्प सही हैं।"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: An applied force on a deformable body can change its motion (accelerate or retard it).\nStep 2: It can oppose and balance other external forces acting on the body to maintain equilibrium.\nStep 3: It also induces internal resisting forces (internal stress) and deformation (strain) within the body.\nStep 4: Since all three statements (A, B, C) are valid effects of a force, option (D) is correct.",
+          "explanation_hi": "Step 1: किसी वस्तु पर लगाया गया बल उसकी गति को बढ़ा या धीमा (retard) कर सकता है।\nStep 2: यह वस्तु पर लगने वाले अन्य बाहरी बलों को संतुलित (balance) कर सकता है।\nStep 3: इसके कारण वस्तु के भीतर आंतरिक प्रतिबल (internal stress) और विकृति भी उत्पन्न हो सकती है।\nStep 4: चूँकि तीनों विकल्प (A, B, C) सही हैं, अतः उत्तर (D) सही है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Minor English typo in option (D): 'All option are correct' instead of 'All options are correct'.",
+          "source_page": "14"
+        },
+        {
+          "id": "MECH-P1-S02-Q08",
+          "pdf_q_no": 14,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Centre of Gravity / Centroid",
+          "topic_hi": "गुरुत्व केन्द्र / केन्द्रक",
+          "question_en": "The centre of gravity of a triangle is located at the point of ___",
+          "question_hi": "त्रिभुज का गुरुत्व केन्द्र ___ के बिंदु पर स्थित होता है।",
+          "options": {
+            "A": {
+              "en": "intersection of its altitudes",
+              "hi": "शीर्ष-लंब का प्रतिच्छेदन"
+            },
+            "B": {
+              "en": "intersection of bisector of angles",
+              "hi": "कोण के द्विभाजक का प्रतिच्छेदन"
+            },
+            "C": {
+              "en": "intersection of diagonals",
+              "hi": "विकर्णों का प्रतिच्छेदन"
+            },
+            "D": {
+              "en": "concurrence of the medians",
+              "hi": "माध्यिकाओं का संवर्तन"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: For a uniform triangular lamina, the centre of gravity coincides with its centroid.\nStep 2: A median joins a vertex of a triangle to the midpoint of the opposite side.\nStep 3: All three medians intersect at a single point called the centroid (located at $h/3$ from the base), which divides each median in the ratio $2:1$.\nStep 4: Note: altitudes meet at orthocenter, angle bisectors at incenter. Therefore, option (D) is correct.",
+          "explanation_hi": "Step 1: एक समान मोटाई वाले त्रिभुज (uniform triangular lamina) का गुरुत्व केन्द्र (C.G.) उसके केन्द्रक (centroid) पर होता है।\nStep 2: त्रिभुज की तीनों माध्यिकाएँ (medians) जिस बिंदु पर आपस में काटती हैं (concurrence point), उसे centroid कहते हैं (आधार से $h/3$ ऊँचाई पर)।\nStep 3: शीर्ष-लंब का कटान बिंदु orthocenter और कोण समद्विभाजकों का कटान बिंदु incenter होता है।\nStep 4: अतः सही उत्तर (D) 'concurrence of the medians' है।",
+          "formula_used": "$\\bar{y} = \\frac{h}{3} \\text{ (from base)}; \\quad I_G = \\frac{bh^3}{36}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "Centroid"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Verified directly against PDF page 15: Hindi options match English options correctly (raw OCR text had shifted Hindi line of (D) near (B), which is not an error in the printed PDF).",
+          "source_page": "15"
+        },
+        {
+          "id": "MECH-P1-S02-Q09",
+          "pdf_q_no": 28,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Centre of Gravity of Standard Bodies",
+          "topic_hi": "मानक पिंडों का गुरुत्व केन्द्र",
+          "question_en": "The location of centre of gravity for a sphere of radius (R) from the geometrical centre is at a distance of :",
+          "question_hi": "ज्यामितीय केन्द्र से त्रिज्या (R) वाले गोले के लिए गुरुत्व केन्द्र की स्थिति ___ दूरी पर होती है।",
+          "options": {
+            "A": {
+              "en": "0.5R",
+              "hi": "0.5R"
+            },
+            "B": {
+              "en": "R",
+              "hi": "R"
+            },
+            "C": {
+              "en": "0.25R",
+              "hi": "0.25R"
+            },
+            "D": {
+              "en": "0",
+              "hi": "0"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Assuming a uniform (homogeneous) solid or hollow sphere, the mass is symmetrically distributed in all directions around its geometrical centre.\nStep 2: Therefore, its centre of gravity coincides exactly with its geometrical centre.\nStep 3: Hence, the distance between the C.G. and the geometrical centre is $0$, so option (D) is correct.",
+          "explanation_hi": "Step 1: एक समरूप (uniform/homogeneous) गोले का द्रव्यमान उसके ज्यामितीय केंद्र (geometrical centre) के चारों ओर सभी दिशाओं में समान रूप से फैला होता है।\nStep 2: इसलिए गोले का गुरुत्व केंद्र (centre of gravity) और ज्यामितीय केंद्र एक ही बिंदु पर होते हैं।\nStep 3: अतः दोनों के बीच की दूरी $0$ होती है। सही उत्तर (D) है।",
+          "formula_used": "Distance $= |r_{CG} - r_{\\text{centre}}| = 0$ (uniform sphere)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Centre of Gravity"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Uniform/homogeneous mass distribution is implicitly assumed (noted in PDF solution).",
+          "source_page": "18"
+        },
+        {
+          "id": "MECH-P1-S02-Q10",
+          "pdf_q_no": 32,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Static and Dynamic Equilibrium",
+          "topic_hi": "स्थैतिक एवं गतिक साम्यावस्था",
+          "question_en": "When the position of the body is either in rest or in uniform velocity, then the body is said to be in the ___",
+          "question_hi": "जब निकाय की स्थिति या तो विराम या समान वेग में होती है, तब शरीर को ___ में कहा जाता है",
+          "options": {
+            "A": {
+              "en": "rest",
+              "hi": "विराम"
+            },
+            "B": {
+              "en": "uniform motion",
+              "hi": "एकसमान गति"
+            },
+            "C": {
+              "en": "rotational motion",
+              "hi": "घूर्णीय गति"
+            },
+            "D": {
+              "en": "equilibrium",
+              "hi": "साम्यावस्था"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: When a body is at rest ($v = 0, a = 0$) it is in static equilibrium.\nStep 2: When a body moves with uniform velocity ($v = \\text{constant}, a = 0$) it is in dynamic equilibrium.\nStep 3: In both cases net acceleration is zero, so net force is zero, meaning the body is in equilibrium. Option (D) is correct.",
+          "explanation_hi": "Step 1: यदि कोई पिंड विराम अवस्था ($v = 0, a = 0$) में हो, तो उसे static equilibrium कहते हैं।\nStep 2: यदि पिंड एकसमान वेग (uniform velocity, $a = 0$) से चल रहा हो, तो उसे dynamic equilibrium कहते हैं।\nStep 3: दोनों ही स्थितियों में त्वरण शून्य होता है, इसलिए पिंड साम्यावस्था (equilibrium) में माना जाता है। सही उत्तर (D) है।",
+          "formula_used": "$a = 0 \\implies \\sum F = ma = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Awkward literal Hindi translation in PDF: 'शरीर' used for 'body' (standard technical term is 'पिंड').",
+          "source_page": "18"
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "set_name": "Set 3 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "MECH-P1-S03-Q01",
+          "pdf_q_no": 18,
+          "subject": "Mechanics",
+          "chapter_en": "Moment",
+          "chapter_hi": "घूर्ण",
+          "topic_en": "Couple",
+          "topic_hi": "बलयुग्म",
+          "question_en": "Two parallel forces equal in magnitude, opposite in direction and separated by a definite distance are said to form a/an:",
+          "question_hi": "परिमाण में बराबर, दिशा में विपरीत और निश्चित दूरी द्वारा पृथक्कृत दो समानांतर बल ___ का निर्माण करते हैं।",
+          "options": {
+            "A": {
+              "en": "shear force",
+              "hi": "अपरूपण बल"
+            },
+            "B": {
+              "en": "resultant",
+              "hi": "परिणामी"
+            },
+            "C": {
+              "en": "equilibrant",
+              "hi": "संतुलक"
+            },
+            "D": {
+              "en": "couple",
+              "hi": "बलयुग्म"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Two equal and opposite parallel forces whose lines of action are separated by a perpendicular distance $d$ have zero net translational force ($F - F = 0$).\nStep 2: However, they produce a pure rotational/turning effect of magnitude $M = F \\times d$.\nStep 3: This force pair is called a couple, so option (D) is correct.",
+          "explanation_hi": "Step 1: परिमाण में बराबर ($F$), दिशा में विपरीत और एक निश्चित लंबवत दूरी ($d$) पर स्थित दो समानांतर बलों का कुल रेखीय बल शून्य ($F - F = 0$) होता है।\nStep 2: लेकिन ये दोनों मिलकर शुद्ध घूर्णन प्रभाव (turning effect) पैदा करते हैं, जिसका मान $T = F \\times d$ होता है।\nStep 3: इसे couple (बलयुग्म) कहते हैं। अतः सही उत्तर (D) है।",
+          "formula_used": "$M_{\\text{couple}} = F \\times d$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Moment & Couple"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (couple illustration shown in PDF solution).",
+          "verification_status": "corrected_typo",
+          "issue_note": "Real PDF Hindi option swap verified via pypdf: PDF printed '(b) resultant/संतुलक' and '(c) equilibriant/परिणामी' (swapped Hindi meanings!). Corrected here so 'resultant'='परिणामी' and 'equilibriant'='संतुलक'. Also spelling 'equilibriant' in PDF for 'equilibrant' and 'पृथक्करण' for 'पृथक्कृत'.",
+          "source_page": "15"
+        },
+        {
+          "id": "MECH-P1-S03-Q02",
+          "pdf_q_no": 19,
+          "subject": "Mechanics",
+          "chapter_en": "Moment",
+          "chapter_hi": "घूर्ण",
+          "topic_en": "Varignon's Principle",
+          "topic_hi": "वेरिगनॉन सिद्धांत",
+          "question_en": "'The moment of a force about any point is equal to the algebraic sum of moments of its components about that point' is stated by:",
+          "question_hi": "'किसी बिन्दु के सापेक्ष बल का आघूर्ण, इसी बिन्दु के सापेक्ष इसके अवयवों के आघूर्णों के बीजगणितीय योग के बराबर होता है।' यह कथन किसके द्वारा दिया गया?",
+          "options": {
+            "A": {
+              "en": "Avogadro's principle",
+              "hi": "आवोगाद्रो सिद्धान्त"
+            },
+            "B": {
+              "en": "Henry's principle",
+              "hi": "हेनरी सिद्धांत"
+            },
+            "C": {
+              "en": "Lufkin's principle",
+              "hi": "लफकिन सिद्धांत"
+            },
+            "D": {
+              "en": "Varignon's principle",
+              "hi": "वेरिगनॉन सिद्धांत"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Varignon's theorem (principle of moments) states that the moment of a resultant force (or a force) about any point in its plane equals the algebraic sum of the moments of its component forces about the same point.\nStep 2: Avogadro's and Henry's principles belong to chemistry/physics of gases, and Lufkin's principle is a distractor.\nStep 3: Therefore, option (D) is correct.",
+          "explanation_hi": "Step 1: Varignon's theorem (आघूर्णों का सिद्धांत) के अनुसार किसी बिंदु के सापेक्ष किसी बल का आघूर्ण, उसी बिंदु के सापेक्ष उसके घटकों (components) के आघूर्णों के बीजगणितीय योग के बराबर होता है।\nStep 2: Avogadro और Henry के नियम गैसों/रसायन विज्ञान से जुड़े हैं।\nStep 3: अतः सही उत्तर (D) 'Varignon's principle' है।",
+          "formula_used": "$M_O(R) = \\sum M_O(F_i) \\quad (\\text{or } \\vec{r}\\times\\vec{R} = \\sum \\vec{r}\\times\\vec{F}_i)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Principle of Moments"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "None (minor PDF solution spelling: 'Coplaner' instead of 'Coplanar').",
+          "source_page": "16"
+        },
+        {
+          "id": "MECH-P1-S03-Q03",
+          "pdf_q_no": 34,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Lami's Theorem",
+          "topic_hi": "लामी का प्रमेय",
+          "question_en": "Which theorem is used for the equilibrium of the body applied with three concurrent coplanar forces?",
+          "question_hi": "तीन संगामी समतलीय बलों वाले पिंड के संतुलन के लिए कौन सा प्रमेय प्रयुक्त होता है–",
+          "options": {
+            "A": {
+              "en": "Pythagoras theorem",
+              "hi": "पाइथागोरस प्रमेय"
+            },
+            "B": {
+              "en": "Hamilton theorem",
+              "hi": "हैमिल्टन प्रमेय"
+            },
+            "C": {
+              "en": "Lami's theorem",
+              "hi": "लामी का प्रमेय"
+            },
+            "D": {
+              "en": "Varignon's theorem",
+              "hi": "वैरिग्नॉन प्रमेय"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: When three coplanar, concurrent forces act on a body in equilibrium, their force vectors form a closed triangle.\nStep 2: Applying the sine rule gives $\\frac{P}{\\sin\\alpha} = \\frac{Q}{\\sin\\beta} = \\frac{R}{\\sin\\gamma}$, which is Lami's theorem.\nStep 3: Therefore, option (C) 'Lami's theorem' is correct.",
+          "explanation_hi": "Step 1: जब किसी पिंड पर तीन समतलीय संगामी (coplanar, concurrent) बल संतुलन में कार्य करते हैं, तो उनका बल त्रिभुज बंद होता है।\nStep 2: Sine rule लगाने पर $\\frac{P}{\\sin\\alpha} = \\frac{Q}{\\sin\\beta} = \\frac{R}{\\sin\\gamma}$ मिलता है, यही Lami's theorem (लामी का प्रमेय) कहलाता है।\nStep 3: अतः सही उत्तर (C) है।",
+          "formula_used": "$\\frac{P}{\\sin\\alpha} = \\frac{Q}{\\sin\\beta} = \\frac{R}{\\sin\\gamma}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [
+            "Related to Q4 (p.12-13)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (force triangle/three-force diagram shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Date and shift are not printed in PDF (only 'SSC JE, 2015').",
+          "source_page": "19"
+        },
+        {
+          "id": "MECH-P1-S03-Q04",
+          "pdf_q_no": 33,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Classification of Force Systems",
+          "topic_hi": "बल प्रणालियों का वर्गीकरण",
+          "question_en": "The forces which meet at one point and have their lines of action in different planes are called ___",
+          "question_hi": "वह बल जो एक बिन्दु पर मिलते हैं और कार्य करने की दिशा दूसरे प्लेन में हो उसे कहा जाता है ___",
+          "options": {
+            "A": {
+              "en": "coplanar non-concurrent forces",
+              "hi": "समतलीय गैर संगामी बल (कोप्लेनर नॉन कॉन्करेन्ट बल)"
+            },
+            "B": {
+              "en": "non-coplanar concurrent forces",
+              "hi": "गैर समतलीय संगामी बल (नॉन कोप्लेनर कॉन्करेन्ट बल)"
+            },
+            "C": {
+              "en": "non-coplanar non-concurrent forces",
+              "hi": "गैर समतलीय गैर संगामी बल (नॉन कोप्लेनर नॉन कॉन्करेन्ट बल)"
+            },
+            "D": {
+              "en": "intersecting forces",
+              "hi": "प्रतिच्छेदन बल (इंटरसेक्टिंग बल)"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Forces whose lines of action all meet at a single common point are called 'concurrent' forces.\nStep 2: Forces whose lines of action do NOT lie in the same plane (they lie in different 3D planes) are called 'non-coplanar' forces.\nStep 3: Combining both properties gives 'non-coplanar concurrent forces' — option (B).",
+          "explanation_hi": "Step 1: वे बल जिनकी क्रिया-रेखाएँ एक ही बिंदु पर मिलती हैं, concurrent (संगामी) बल कहलाते हैं।\nStep 2: यदि उन बलों की क्रिया-रेखाएँ अलग-अलग तलों (different planes) में हों, तो उन्हें non-coplanar (गैर-समतलीय) कहते हैं।\nStep 3: दोनों को मिलाने पर सही नाम 'non-coplanar concurrent forces' बनता है। अतः उत्तर (B) सही है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "10 am",
+          "extra_tags": [
+            "Online Exam",
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "3D Force Systems"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (3D axis sketch shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": "19"
+        },
+        {
+          "id": "MECH-P1-S03-Q05",
+          "pdf_q_no": 29,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Vector Conditions of Equilibrium",
+          "topic_hi": "साम्यावस्था की सदिश शर्तें",
+          "question_en": "A body is in equilibrium when:",
+          "question_hi": "किसी पिंड को तब संतुलन में माना जाता है, जब:",
+          "options": {
+            "A": {
+              "en": "the vector sum of external forces and moments is zero",
+              "hi": "बाह्य बलों और आघूर्णों का सदिश योग शून्य हो"
+            },
+            "B": {
+              "en": "the vector sum of external forces is zero",
+              "hi": "बाह्य बलों का सदिश योग शून्य हो"
+            },
+            "C": {
+              "en": "no force or moment acts on the body",
+              "hi": "पिंड पर कोई बल या आघूर्ण कार्यरत न हो"
+            },
+            "D": {
+              "en": "the body is accelerating",
+              "hi": "पिंड त्वरित हो रहा हो"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Complete equilibrium of a rigid body requires both translational equilibrium ($\\sum \\vec{F} = 0$) and rotational equilibrium ($\\sum \\vec{M} = 0$).\nStep 2: Option (B) ignores rotational equilibrium (a couple still satisfies $\\sum F = 0$ yet rotates the body!).\nStep 3: Option (C) is overly restrictive because non-zero forces can cancel each other out.\nStep 4: Therefore, option (A) is correct.",
+          "explanation_hi": "Step 1: किसी दृढ़ पिंड (rigid body) के पूर्ण संतुलन के लिए रेखीय संतुलन ($\\sum \\vec{F} = 0$) और घूर्णन संतुलन ($\\sum \\vec{M} = 0$) दोनों आवश्यक हैं।\nStep 2: विकल्प (B) केवल बल योग शून्य होने की बात करता है, जिससे बलयुग्म (couple) की स्थिति में पिंड घूम सकता है।\nStep 3: विकल्प (C) भी ज़रूरी नहीं क्योंकि कई बल लगकर एक-दूसरे को निरस्त कर सकते हैं।\nStep 4: अतः सही उत्तर (A) है।",
+          "formula_used": "$\\sum \\vec{F} = 0, \\quad \\sum \\vec{M} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Rigid Body Equilibrium"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Minor Hindi spelling typo in PDF option (A): 'वाह्य' instead of 'बाह्य'.",
+          "source_page": "18"
+        },
+        {
+          "id": "MECH-P1-S03-Q06",
+          "pdf_q_no": 26,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Coplanar Force Equilibrium",
+          "topic_hi": "समतलीय बलों का साम्य",
+          "question_en": "The condition of equilibrium states that a stationary body that is subjected to coplanar forces will be in equilibrium if the algebraic sum of all the ___ and the algebraic sum of ___ of all the external forces about any point in their plane is zero.",
+          "question_hi": "साम्य की स्थिति में कोई स्थिर पिंड जो समतलीय बलों के अधीन है, वह साम्य में होगा यदि उनके तल में किसी भी बिंदु के परितः सभी ___ का बीजीय योगफल और सभी बाह्य बलों के ___ का बीजीय योगफल शून्य है।",
+          "options": {
+            "A": {
+              "en": "internal forces; couple",
+              "hi": "आंतरिक बलों; युग्म"
+            },
+            "B": {
+              "en": "internal forces; moment",
+              "hi": "आंतरिक बलों; आघूर्ण"
+            },
+            "C": {
+              "en": "external forces; moment",
+              "hi": "बाह्य बलों; आघूर्ण"
+            },
+            "D": {
+              "en": "external forces; couple",
+              "hi": "बाह्य बलों; युग्म"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Internal forces occur in equal and opposite action-reaction pairs within the body and always cancel out, so equilibrium conditions consider external forces only.\nStep 2: For a body under coplanar forces, we require $\\sum F_x = 0$, $\\sum F_y = 0$ (sum of external forces zero) and $\\sum M = 0$ (sum of moments of external forces about any point in the plane zero).\nStep 3: Thus the blanks are 'external forces' and 'moment', so option (C) is correct.",
+          "explanation_hi": "Step 1: आंतरिक बल (internal forces) आपस में क्रिया-प्रतिक्रिया जोड़ों के रूप में कट जाते हैं, इसलिए संतुलन समीकरण में केवल बाह्य बलों (external forces) को लिया जाता है।\nStep 2: समतलीय बलों के संतुलन के लिए सभी बाह्य बलों का योगफल ($\\sum F_x = 0, \\sum F_y = 0$) और तल में किसी भी बिंदु के परितः उनके आघूर्णों (moment) का बीजीय योगफल ($\\sum M = 0$) शून्य होना चाहिए।\nStep 3: अतः सही विकल्प (C) 'external forces; moment' है।",
+          "formula_used": "$\\sum F_x = 0, \\; \\sum F_y = 0, \\; \\sum M = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Fill-in-the-blanks"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Date mismatch with Analysis Chart (p.7 & p.9): PDF prints 'SSC JE-2024 (07/08/2024) (1pm-3pm)', whereas Analysis Chart (p.7) lists 'SSC (JE) Shift-II | 07.06.2024' (June, not August). Treated as YCT printing typo for 07.06.2024.",
+          "source_page": "17"
+        },
+        {
+          "id": "MECH-P1-S03-Q07",
+          "pdf_q_no": 5,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Conditions of Equilibrium",
+          "topic_hi": "साम्यावस्था की शर्तें",
+          "question_en": "Which of the following statements about equilibrium is correct?",
+          "question_hi": "साम्यावस्था के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Summation of all the forces in all the possible directions must be zero",
+              "hi": "सभी संभावित दिशाओं में कार्यरत सभी बलों का योग शून्य होना चाहिए।"
+            },
+            "B": {
+              "en": "Summation of all the forces acting in all the possible directions must be non-zero",
+              "hi": "सभी संभावित दिशाओं में कार्यरत सभी बलों का योग शून्येतर होना चाहिए।"
+            },
+            "C": {
+              "en": "Summation of all the forces acting in one direction must not be zero",
+              "hi": "एक दिशा में कार्य करने वाले सभी बलों का योग शून्य नहीं होना चाहिए।"
+            },
+            "D": {
+              "en": "Summation of all the forces in one direction must be zero",
+              "hi": "एक दिशा में कार्य करने वाले सभी बलों का योग शून्य होना चाहिए।"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Force equilibrium requires the net force component to vanish in every independent coordinate direction ($\\sum F_x = 0$, $\\sum F_y = 0$, $\\sum F_z = 0$ in 3D).\nStep 2: Merely setting the sum in one direction to zero (option D) does not prevent unbalanced forces in perpendicular directions.\nStep 3: Note: For rigid bodies (non-concurrent forces), net moment $\\sum M = 0$ is also required; among the given choices, (A) is the correct statement about force summation.",
+          "explanation_hi": "Step 1: बलों के संतुलन के लिए सभी संभावित अक्षीय दिशाओं ($\\sum F_x = 0, \\sum F_y = 0, \\sum F_z = 0$) में बलों का योग शून्य होना अनिवार्य है।\nStep 2: केवल एक दिशा में योग शून्य होने (विकल्प D) से दूसरी लंबवत दिशा में असंतुलित बल बना रह सकता है।\nStep 3: (पूर्ण rigid body संतुलन के लिए $\\sum M = 0$ भी चाहिए, परंतु दिए गए विकल्पों में (A) ही सही कथन है।)",
+          "formula_used": "$\\sum F_x = 0, \\; \\sum F_y = 0, \\; \\sum F_z = 0 \\; (\\text{and } \\sum M = 0)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Exam tag typo in PDF: prints 'SSC JE 2024-2023- 09/10/2023 (1pm-3pm)'; Analysis Chart (p.7) lists 'SSC (JE) Shift-II | 09.10.2023'. Also PDF explanation prints 'ΣFH' three times instead of 'ΣFH, ΣFV, ΣM' and 'बीचगणितीय' instead of 'बीजगणितीय'.",
+          "source_page": "13"
+        },
+        {
+          "id": "MECH-P1-S03-Q08",
+          "pdf_q_no": 49,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Properties of Friction",
+          "topic_hi": "घर्षण के गुण",
+          "question_en": "Choose the option which is INCORRECT about the term friction.",
+          "question_hi": "इस विकल्प को चुनें जो कि शब्द घर्षण के बारे में गलत है?",
+          "options": {
+            "A": {
+              "en": "Friction produces heat",
+              "hi": "घर्षण ऊष्मा उत्पादित करता है"
+            },
+            "B": {
+              "en": "It leads to the decrease in the velocity of object",
+              "hi": "वस्तु के वेग में कमी हो जाता है"
+            },
+            "C": {
+              "en": "It leads to the increase in the velocity of object",
+              "hi": "वस्तु के वेग में वृद्धि हो जाता है"
+            },
+            "D": {
+              "en": "It can stop the moving object",
+              "hi": "चलती वस्तु को रोक सकता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Sliding/kinetic friction acts opposite to the relative motion between contacting surfaces.\nStep 2: Because it opposes sliding motion, it dissipates kinetic energy as heat (A true), decelerates/reduces the velocity of a sliding object (B true), and can eventually bring it to rest (D true).\nStep 3: Passive dry friction opposing sliding does NOT increase the velocity of the moving object — therefore (C) is INCORRECT.",
+          "explanation_hi": "Step 1: गतिज घर्षण (kinetic friction) हमेशा संपर्क सतहों की सापेक्ष गति के विपरीत कार्य करता है।\nStep 2: इसी कारण यह ऊष्मा पैदा करता है (A सही), चलती वस्तु की गति/वेग घटाता है (B सही) और उसे रोक भी सकता है (D सही)।\nStep 3: यह फिसलती वस्तु के वेग में वृद्धि नहीं करता — अतः गलत कथन विकल्प (C) है।",
+          "formula_used": "$a = -\\mu_k g$ (for horizontal free sliding)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "Negative/Exception Question"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Minor Hindi grammar in PDF options (B) & (C): 'हो जाता है' instead of 'हो जाती है'. Note: static friction can accelerate a driven object (like car tires/walking), though in standard SSC JE context friction opposing free sliding reduces velocity.",
+          "source_page": "22"
+        },
+        {
+          "id": "MECH-P1-S03-Q09",
+          "pdf_q_no": 38,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Laws of Dry Friction",
+          "topic_hi": "शुष्क घर्षण के नियम",
+          "question_en": "Which of the following statements is NOT correct?",
+          "question_hi": "निम्नलिखित में से कौन सा कथन सही नहीं है?",
+          "options": {
+            "A": {
+              "en": "The force of friction is not depending upon the roughness of the surfaces",
+              "hi": "घर्षण बल सतहों के खुरदरेपन पर निर्भर नहीं करता है।"
+            },
+            "B": {
+              "en": "The magnitude of the force of friction is exactly equal to the force, which tends to move the body",
+              "hi": "घर्षण बल का परिमाण बल के बराबर होता है, जो बॉडी को स्थानांतरित करता है।"
+            },
+            "C": {
+              "en": "The force of friction is independent of the area of contact between the two surfaces",
+              "hi": "घर्षण बल दो सतहों के बीच संपर्क के क्षेत्र से स्वतंत्र रहता है।"
+            },
+            "D": {
+              "en": "The force of friction always acts in a direction, opposite to that in which the body tends to move, if the force of friction would have been absent",
+              "hi": "घर्षण बल हमेशा उस दिशा में कार्य करता है, जिसके विपरीत बॉडी गति करता है, यदि घर्षण बल अनुपस्थित होता।"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: According to the laws of dry (Coulomb) friction, friction depends directly on the nature and roughness of the surfaces in contact (which determines $\\mu$).\nStep 2: Statement (A) claims friction does NOT depend on surface roughness, which is clearly FALSE.\nStep 3: Statement (C) is a standard law of friction (independent of apparent area of contact), (D) describes friction opposing impending motion, and (B) holds for static friction up to limiting friction ($f_s = P \\le \\mu_s N$).\nStep 4: Therefore, option (A) is correct.",
+          "explanation_hi": "Step 1: शुष्क घर्षण (dry friction) के नियमों के अनुसार घर्षण बल संपर्क सतहों की प्रकृति और खुरदरेपन (roughness) पर निर्भर करता है (इसी से $\\mu$ तय होता है)।\nStep 2: विकल्प (A) कहता है कि घर्षण खुरदरेपन पर निर्भर नहीं करता, जो सरासर गलत है।\nStep 3: विकल्प (C) सही नियम है (संपर्क क्षेत्रफल से स्वतंत्र), (D) सही दिशा बताता है और (B) स्थैतिक घर्षण के लिए सीमांत घर्षण तक सही होता है।\nStep 4: अतः सही उत्तर (A) है।",
+          "formula_used": "$F_{\\text{lim}} = \\mu_s N \\quad (\\mu_s \\text{ depends on surface roughness/material pair})$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Laws of Friction",
+            "Negative/Exception Question"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Conceptual nuance: Option (B) omits 'up to the limiting friction value' (applies only to static friction before sliding begins), though (A) is unambiguously the intended false statement.",
+          "source_page": "20"
+        },
+        {
+          "id": "MECH-P1-S03-Q10",
+          "pdf_q_no": 39,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Angle of Repose",
+          "topic_hi": "विश्राम कोण",
+          "question_en": "The angle of repose is defined as the maximum inclination of plane at which a body remain in equilibrium over the inclined plane by the assistance of friction only. According to the definition of angle of repose the correct relation between angle of repose ($\\alpha$) and angle of friction ($\\phi$) is",
+          "question_hi": "विश्राम कोण को समतल के अधिकतम झुकाव के रूप में परिभाषित किया गया है जिस पर एक पिण्ड केवल घर्षण की सहायता से झुकाव वाले समतल पर संतुलन में रहता है। विश्राम कोण की परिभाषा के अनुसार विश्राम कोण ($\\alpha$) और घर्षण कोण ($\\phi$) के बीच सही संबंध है।",
+          "options": {
+            "A": {
+              "en": "$\\alpha < \\phi$",
+              "hi": "$\\alpha < \\phi$"
+            },
+            "B": {
+              "en": "$\\alpha \\ne \\phi$",
+              "hi": "$\\alpha \\ne \\phi$"
+            },
+            "C": {
+              "en": "$\\alpha = \\phi$",
+              "hi": "$\\alpha = \\phi$"
+            },
+            "D": {
+              "en": "$\\alpha < \\phi$",
+              "hi": "$\\alpha < \\phi$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: On an inclined plane at angle $\\alpha$, resolve weight $W$ into $W\\sin\\alpha$ (along the plane downward) and $W\\cos\\alpha$ (normal to the plane).\nStep 2: At impending motion (angle of repose $\\alpha$), equilibrium gives: $f_{\\text{lim}} = W\\sin\\alpha$ and $N = W\\cos\\alpha$.\nStep 3: Dividing the two equations gives $\\frac{f_{\\text{lim}}}{N} = \\frac{W\\sin\\alpha}{W\\cos\\alpha} = \\tan\\alpha$.\nStep 4: By definition, $\\frac{f_{\\text{lim}}}{N} = \\mu_s = \\tan\\phi$, so $\\tan\\alpha = \\tan\\phi \\implies \\alpha = \\phi$.\nStep 5: Therefore, option (C) is correct.",
+          "explanation_hi": "Step 1: $\\alpha$ झुकाव वाले तल पर रखे भार $W$ के दो घटक लें: तल के समानांतर नीचे की ओर $W\\sin\\alpha$ और तल के लंबवत $W\\cos\\alpha$।\nStep 2: विश्राम कोण ($\\alpha$) की सीमांत स्थिति में $f_{\\text{lim}} = W\\sin\\alpha$ और $N = W\\cos\\alpha$ होता है।\nStep 3: दोनों को भाग देने पर $\\frac{f_{\\text{lim}}}{N} = \\frac{W\\sin\\alpha}{W\\cos\\alpha} = \\tan\\alpha$।\nStep 4: घर्षण कोण की परिभाषा से $\\frac{f_{\\text{lim}}}{N} = \\mu_s = \\tan\\phi$ होता है, इसलिए $\\tan\\alpha = \\tan\\phi \\implies \\alpha = \\phi$।\nStep 5: अतः सही उत्तर (C) है।",
+          "formula_used": "$\\tan\\alpha = \\frac{W\\sin\\alpha}{W\\cos\\alpha} = \\frac{f_{\\text{lim}}}{N} = \\mu_s = \\tan\\phi \\implies \\alpha = \\phi$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Inclined Plane Friction"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (inclined plane FBD shown in PDF solution).",
+          "verification_status": "corrected_typo",
+          "issue_note": "Verified via pypdf: PDF literally printed duplicate 'α < φ' in both option (A) and option (D) (likely one was intended to be 'α > φ'). Also minor English grammar 'remain' instead of 'remains'. OCR symbols (φ, α) restored accurately.",
+          "source_page": "20"
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "set_name": "Set 4 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "MECH-P1-S04-Q01",
+          "pdf_q_no": 4,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Lami's Theorem",
+          "topic_hi": "लामी का प्रमेय",
+          "question_en": "Select the correct statement of Lami's theorem.",
+          "question_hi": "लॉमी की प्रमेय से संबंधित सही कथन का चयन कीजिए।",
+          "options": {
+            "A": {
+              "en": "If two forces are in equilibrium, then each force is directly proportional to sine of the angle between them",
+              "hi": "यदि दो बल संतुलन में हैं, तो प्रत्येक बल उनके बीच के कोण की ज्या के अनुक्रमानुपाती होता है।"
+            },
+            "B": {
+              "en": "If three forces are non-coplanar, then each force is directly dependent on sine of the angle between the other two forces",
+              "hi": "यदि तीन बल गैर-समतलीय हैं, तो प्रत्येक बल अन्य दो बलों के बीच के कोण की ज्या के अनुक्रमानुपाती होता है।"
+            },
+            "C": {
+              "en": "If three forces are not in equilibrium, then each force is inversely proportional to sine of the angle between the other two forces",
+              "hi": "यदि तीन बल संतुलन में नहीं हैं, तो प्रत्येक बल अन्य दो बलों के बीच के कोण की ज्या के व्युत्क्रमानुपाती होता है।"
+            },
+            "D": {
+              "en": "If three forces acting on a body are said to be in equilibrium, then each force is directly dependent on sine of the angle between the other two forces",
+              "hi": "यदि किसी पिंड पर कार्यरत तीन बलों को साम्यावस्था में कहा जाता है, तो प्रत्येक बल अन्य दो बलों के बीच के कोण की ज्या के अनुक्रमानुपाती होगा।"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Lami's theorem applies to three coplanar, concurrent forces acting on a particle/body in equilibrium.\nStep 2: It states that each force is directly proportional to the sine of the angle between the other two forces: $\\frac{P}{\\sin\\alpha} = \\frac{Q}{\\sin\\beta} = \\frac{R}{\\sin\\gamma}$.\nStep 3: Option (A) mentions only two forces, (B) says non-coplanar, and (C) says 'not in equilibrium / inversely proportional' — all false.\nStep 4: Therefore, option (D) is the correct choice.",
+          "explanation_hi": "Step 1: लामी का प्रमेय (Lami's theorem) किसी पिंड पर एक ही बिंदु और एक ही तल में कार्यरत तीन संतुलित बलों (three coplanar, concurrent forces in equilibrium) पर लागू होता है।\nStep 2: इसके अनुसार प्रत्येक बल अन्य दो बलों के बीच के कोण की ज्या (sine) के अनुक्रमानुपाती होता है: $\\frac{P}{\\sin\\alpha} = \\frac{Q}{\\sin\\beta} = \\frac{R}{\\sin\\gamma}$।\nStep 3: विकल्प (A) दो बलों, (B) गैर-समतलीय, और (C) असंतुलित/व्युत्क्रमानुपाती होने के कारण गलत हैं।\nStep 4: अतः सही उत्तर (D) है।",
+          "formula_used": "$\\frac{P}{\\sin\\alpha} = \\frac{Q}{\\sin\\beta} = \\frac{R}{\\sin\\gamma}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Related to Q34 (p.19)"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (three-force diagram shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Wording nuance in option (D): uses 'directly dependent' in English instead of 'directly proportional' (Hindi correctly uses 'अनुक्रमानुपाती') and omits 'coplanar, concurrent' explicitly, though three forces in equilibrium (not parallel) must be coplanar and concurrent.",
+          "source_page": "12-13"
+        },
+        {
+          "id": "MECH-P1-S04-Q02",
+          "pdf_q_no": 27,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Symmetry and Centre of Gravity",
+          "topic_hi": "सममिति और गुरुत्व केन्द्र",
+          "question_en": "A complex geometry is placed in the X-Y plane. If the geometry is found to be symmetrical about the Y-axis, then which of the following is correct to calculate the centre of gravity?",
+          "question_hi": "एक जटिल ज्यामिति XY तल में स्थित है। यदि ज्यामिति Y-अक्ष के सममित हो, तो गुरुत्व केन्द्र ज्ञात करने के लिए निम्नलिखित में से कौन सा समीकरण सही होगा?",
+          "options": {
+            "A": {
+              "en": "X co-ordinate is zero",
+              "hi": "X निर्देशांक शून्य है"
+            },
+            "B": {
+              "en": "Z co-ordinate is a non-zero value",
+              "hi": "Z निर्देशांक एक शून्येतर मान है"
+            },
+            "C": {
+              "en": "X co-ordinate is a non-zero value",
+              "hi": "X निर्देशांक एक शून्येतर मान है"
+            },
+            "D": {
+              "en": "Y co-ordinate is zero",
+              "hi": "Y निर्देशांक शून्य है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: The centre of gravity (centroid) always lies on any axis of symmetry of a uniform geometric figure.\nStep 2: When a 2D figure in the X-Y plane is symmetrical about the Y-axis, every mass element at $+x$ has an identical mirror element at $-x$.\nStep 3: Thus $\\bar{x} = \\frac{\\int x\\,dA}{A} = 0$, meaning the X co-ordinate of the centre of gravity is zero.\nStep 4: Therefore, option (A) is correct.",
+          "explanation_hi": "Step 1: किसी समरूप आकृति का गुरुत्व केंद्र (centre of gravity) हमेशा उसकी सममिति अक्ष (axis of symmetry) पर स्थित होता है।\nStep 2: यदि X-Y तल में कोई आकृति Y-अक्ष के दोनों ओर सममित (symmetrical) है, तो $+x$ पर स्थित हर हिस्से के बराबर एक हिस्सा $-x$ पर होता है।\nStep 3: इसलिए $\\bar{x} = \\frac{\\int x\\,dA}{A} = 0$, अर्थात गुरुत्व केंद्र का X निर्देशांक शून्य होगा।\nStep 4: अतः सही उत्तर (A) है।",
+          "formula_used": "$\\bar{x} = \\frac{\\int x\\,dA}{A} = 0$ (for symmetry about the Y-axis, $x=0$)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Centroid Symmetry"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Hindi translation typo in PDF: uses 'समतुल्य' (equivalent) instead of 'सममित' (symmetrical), and 'ज्यामिती' instead of 'ज्यामिति'. Corrected in question_hi.",
+          "source_page": "17-18"
+        },
+        {
+          "id": "MECH-P1-S04-Q03",
+          "pdf_q_no": 42,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Types of Friction",
+          "topic_hi": "घर्षण के प्रकार",
+          "question_en": "Which of the following is NOT a type of friction?",
+          "question_hi": "निम्नलिखित में से कौन-सा घर्षण का प्रकार नहीं है?",
+          "options": {
+            "A": {
+              "en": "Kinetic friction",
+              "hi": "गतिज घर्षण"
+            },
+            "B": {
+              "en": "Kinematic friction",
+              "hi": "शुद्धगतिक घर्षण"
+            },
+            "C": {
+              "en": "Static friction",
+              "hi": "स्थैतिक घर्षण"
+            },
+            "D": {
+              "en": "Dynamic friction",
+              "hi": "गतिक घर्षण"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Static friction acts when there is no relative motion; kinetic (or dynamic) friction acts during relative motion.\nStep 2: 'Kinematics' is the study of motion without considering forces causing it — therefore 'kinematic friction' is NOT a standard type of friction.\nStep 3: Option (B) 'Kinematic friction' is the correct answer.",
+          "explanation_hi": "Step 1: Static friction (स्थैतिक), kinetic friction (गतिज) और dynamic friction (गतिक) — ये सभी घर्षण के प्रचलित प्रकार हैं।\nStep 2: 'Kinematics' (शुद्धगतिकी) केवल गति के अध्ययन से संबंधित है (बिना बलों के विचार के), इसलिए 'kinematic friction' घर्षण का कोई मान्य प्रकार नहीं है।\nStep 3: अतः सही उत्तर (B) है।",
+          "formula_used": "Not applicable (conceptual)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Negative/Exception Question"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Two real PDF errors verified via pypdf: (1) Date mismatch — prints '07/08/2024' instead of Analysis Chart (p.7 & p.9) date '07.06.2024'. (2) Hindi term swap — PDF printed '(b) Kinematic friction/गतिक घर्षण' and '(d) Dynamic friction/शुद्धगतिक घर्षण' (swapped); corrected here so Kinematic='शुद्धगतिक' and Dynamic='गतिक'.",
+          "source_page": "21"
+        },
+        {
+          "id": "MECH-P1-S04-Q04",
+          "pdf_q_no": 41,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Static vs Dynamic Friction",
+          "topic_hi": "स्थैतिक बनाम गतिक घर्षण",
+          "question_en": "The friction experienced by the body when the body tends to move is known as.",
+          "question_hi": "जब पिंड गति करता है (अंग्रेजी के अनुसार: गति करने की प्रवृत्ति रखता है) तो पिंड पर लगने वाला घर्षण क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "sliding friction",
+              "hi": "सर्पी घर्षण"
+            },
+            "B": {
+              "en": "rolling friction",
+              "hi": "बेल्लन घर्षण"
+            },
+            "C": {
+              "en": "static friction",
+              "hi": "स्थैतिक घर्षण"
+            },
+            "D": {
+              "en": "dynamic friction",
+              "hi": "गतिशील घर्षण"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Look carefully at the English wording: 'when the body tends to move' (impending motion, still at rest).\nStep 2: Friction acting when a body is at rest but has a tendency to move is static friction (reaching its peak value called limiting friction just before motion starts).\nStep 3: Once the body is actually moving, dynamic/kinetic (sliding or rolling) friction acts.\nStep 4: Following the official English version, option (C) 'static friction' is correct.",
+          "explanation_hi": "Step 1: अंग्रेजी प्रश्न में 'when the body tends to move' लिखा है, जिसका अर्थ है 'जब पिंड गति करने की प्रवृत्ति रखता है (अभी रुका हुआ है)'।\nStep 2: जब पिंड स्थिर रहता है लेकिन उस पर गति करने की प्रवृत्ति होती है, तब लगने वाला घर्षण static friction (स्थैतिक घर्षण) कहलाता है।\nStep 3: (यदि हिंदी पाठ 'जब पिंड गति करता है' को सच मानें, तो उत्तर dynamic friction होता — जो कि PDF के हिंदी अनुवाद की गलती है।)\nStep 4: इसलिए आधिकारिक अंग्रेजी प्रश्न के अनुसार सही उत्तर (C) 'static friction' है।",
+          "formula_used": "$f_s \\le \\mu_s N$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Hindi-English Translation Conflict"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "needs_manual_review",
+          "issue_note": "MAJOR Hindi-English mismatch verified via pypdf: English says 'when the body tends to move' (-> static friction, option C), whereas Hindi prints 'जब पिंड गति करता है' (meaning 'when the body moves' -> dynamic friction, option D). Answer (C) follows the authoritative English text.",
+          "source_page": "21"
+        },
+        {
+          "id": "MECH-P1-S04-Q05",
+          "pdf_q_no": 48,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Principles for Solving Friction Problems",
+          "topic_hi": "घर्षण प्रश्नों को हल करने के सिद्धांत",
+          "question_en": "Choose the principle which is NOT used in the solution making of the problem related to friction.",
+          "question_hi": "घर्षण से सम्बन्धित प्रश्नों को हल करने के लिए प्रयोग नहीं किये जाने वाले सिद्धांत का चयन कीजिये।",
+          "options": {
+            "A": {
+              "en": "Principle of conservation of energy",
+              "hi": "ऊर्जा के संरक्षण का सिद्धांत"
+            },
+            "B": {
+              "en": "Principle of work and energy",
+              "hi": "कार्य और ऊर्जा का सिद्धांत"
+            },
+            "C": {
+              "en": "Principle of conservation of momentum",
+              "hi": "संवेग के संरक्षण का सिद्धांत"
+            },
+            "D": {
+              "en": "D' Alembert's principle",
+              "hi": "डी'अलैम्बर्ट सिद्धांत"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Friction is a non-conservative force that converts mechanical energy irreversibly into heat.\nStep 2: Therefore, the principle of conservation of mechanical energy ($K_1 + U_1 = K_2 + U_2$) does NOT apply directly to friction problems.\nStep 3: Instead, we use the Work-Energy principle (including negative work done by friction: $W_{\\text{net}} = \\Delta K$), Conservation of Momentum (for short-duration impacts/no net external impulse), and D'Alembert's principle (dynamic equilibrium $F - ma = 0$).\nStep 4: Therefore, option (A) is correct.",
+          "explanation_hi": "Step 1: घर्षण एक असंग्रही (non-conservative) बल है जो यांत्रिक ऊर्जा को ऊष्मा में बदलकर खर्च कर देता है।\nStep 2: इसलिए यांत्रिक ऊर्जा संरक्षण का सिद्धांत ($K_1 + U_1 = K_2 + U_2$) घर्षण वाले सवालों में सीधे लागू नहीं होता।\nStep 3: इसके बजाय कार्य-ऊर्जा सिद्धांत (work done by friction घटाकर), संवेग संरक्षण (जहाँ बाहरी impulse शून्य हो) और D'Alembert's principle प्रयोग होते हैं।\nStep 4: अतः सही उत्तर (A) है।",
+          "formula_used": "$W_{\\text{applied}} - f_k d = \\Delta KE + \\Delta PE \\text{ (Work-Energy Principle)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Negative/Exception Question"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Exam tag 'SSC JE 25.01.2018 (Evening)' verified directly under Q48 via pypdf. Note PDF typos: 'डी अलेबर्ट्स'/'डी अल्बेटर्स' for 'D'Alembert's' and 'सरंक्षण' for 'संरक्षण'. Technically 'conservation of mechanical energy' is meant, since total energy including heat is conserved.",
+          "source_page": "22"
+        },
+        {
+          "id": "MECH-P1-S04-Q06",
+          "pdf_q_no": 16,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Motion on Inclined Plane",
+          "topic_hi": "आनत तल पर गति",
+          "question_en": "When a body slides down an inclined surface, the acceleration (f) of the body is given by:",
+          "question_hi": "जब किसी झुके हुए तल में कोई वस्तु फिसलती है, तो वस्तु का त्वरण ___ द्वारा दिया जाता है।",
+          "options": {
+            "A": {
+              "en": "$f = g$",
+              "hi": "$f = g$"
+            },
+            "B": {
+              "en": "$f = g \\sin\\theta$",
+              "hi": "$f = g \\sin\\theta$"
+            },
+            "C": {
+              "en": "$f = g \\cos\\theta$",
+              "hi": "$f = g \\cos\\theta$"
+            },
+            "D": {
+              "en": "$f = g \\tan\\theta$",
+              "hi": "$f = g \\tan\\theta$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Assuming a smooth (frictionless) inclined plane at angle $\\theta$ to the horizontal, the forces along the plane reduce to the component of weight acting downward: $W\\sin\\theta = mg\\sin\\theta$.\nStep 2: Applying Newton's second law along the plane: $mf = mg\\sin\\theta$.\nStep 3: Dividing by $m$ gives $f = g\\sin\\theta$.\nStep 4: Therefore, option (B) is correct. (Note: If kinetic friction $\\mu_k$ were present, $f = g(\\sin\\theta - \\mu_k\\cos\\theta)$.)",
+          "explanation_hi": "Step 1: एक चिकने (frictionless) $\\theta$ झुकाव वाले तल पर, नीचे की ओर फिसलने का चालक बल भार का घटक $mg\\sin\\theta$ होता है।\nStep 2: न्यूटन के द्वितीय नियम से तल के समानांतर समीकरण: $mf = mg\\sin\\theta$।\nStep 3: दोनों तरफ $m$ काटने पर $f = g\\sin\\theta$ मिलता है।\nStep 4: अतः सही उत्तर (B) है। (यदि घर्षण $\\mu_k$ हो तो सूत्र $f = g(\\sin\\theta - \\mu_k\\cos\\theta)$ हो जाता है।)",
+          "formula_used": "$mf = mg\\sin\\theta \\implies f = g\\sin\\theta$ (smooth incline)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "2.45 pm",
+          "extra_tags": [
+            "Online Exam",
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Inclined Plane"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (an inclined-plane diagram is included in the PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Question implicitly assumes a smooth/frictionless incline. Note inconsistency in PDF solution diagram, which draws friction force F = μR even though its equation sets mf = mg sinθ ignoring friction.",
+          "source_page": "15"
+        },
+        {
+          "id": "MECH-P1-S04-Q07",
+          "pdf_q_no": 17,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Resultant of Two Forces",
+          "topic_hi": "दो बलों का परिणामी",
+          "question_en": "Two Tensile forces, each of magnitude F are acting at a point perpendicular to each other, then their resultant force will be :",
+          "question_hi": "F-परिमाण वाले दो तनन बल ऐसे बिंदु पर कार्य कर रहे हैं जो एक दूसरे के लंबदिश हैं, उनका परिणामी बल क्या होगा?",
+          "options": {
+            "A": {
+              "en": "$\\sqrt{F}$",
+              "hi": "$\\sqrt{F}$"
+            },
+            "B": {
+              "en": "$\\sqrt{2F}$",
+              "hi": "$\\sqrt{2F}$"
+            },
+            "C": {
+              "en": "$\\sqrt{2}F$",
+              "hi": "$\\sqrt{2}F$"
+            },
+            "D": {
+              "en": "Zero",
+              "hi": "शून्य"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Use the parallelogram law of forces: $R = \\sqrt{P^2 + Q^2 + 2PQ\\cos\\alpha}$.\nStep 2: Given $P = F$, $Q = F$, and $\\alpha = 90^{\\circ}$ (perpendicular).\nStep 3: Substitute values: $R = \\sqrt{F^2 + F^2 + 2F^2\\cos 90^{\\circ}} = \\sqrt{2F^2 + 0} = \\sqrt{2}F$.\nStep 4: Therefore, option (C) is correct.",
+          "explanation_hi": "Step 1: बलों के समांतर चतुर्भुज नियम से: $R = \\sqrt{P^2 + Q^2 + 2PQ\\cos\\alpha}$।\nStep 2: दिया है $P = F$, $Q = F$, तथा कोण $\\alpha = 90^{\\circ}$ (लंबवत)।\nStep 3: मान रखने पर: $R = \\sqrt{F^2 + F^2 + 2F^2\\cos 90^{\\circ}} = \\sqrt{2F^2} = \\sqrt{2}F$।\nStep 4: अतः सही उत्तर (C) $\\sqrt{2}F$ है।",
+          "formula_used": "$R = \\sqrt{P^2 + Q^2 + 2PQ\\cos\\alpha}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Parallelogram Law"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Exact exam date is not mentioned in PDF (only '2014 Evening').",
+          "source_page": "15"
+        },
+        {
+          "id": "MECH-P1-S04-Q08",
+          "pdf_q_no": 40,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Calculation of Coefficient of Friction",
+          "topic_hi": "घर्षण गुणांक की गणना",
+          "question_en": "A body of weight 100 N is lying on a rough horizontal surface, an the horizontal force of 50 N is applied on the body as shown in the figure, which is just enough to move the body. What will be the coefficient of friction?",
+          "question_hi": "100 N भार का एक पिंड खुरदरी क्षैतिज सतह पर पड़ा है, और पिंड पर 50 N का क्षैतिज बल लगाया जाता है जैसा कि चित्र में दिखाया गया है, जो पिंड को स्थानांतरित करने के लिए पर्याप्त है। घर्षण गुणांक क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.6",
+              "hi": "0.6"
+            },
+            "B": {
+              "en": "0.4",
+              "hi": "0.4"
+            },
+            "C": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "D": {
+              "en": "0.3",
+              "hi": "0.3"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Vertical equilibrium on a horizontal surface gives Normal reaction $R = W = 100\\,\\text{N}$.\nStep 2: Since 50 N is just enough to start moving the body, limiting friction force $f_{\\text{lim}} = F = 50\\,\\text{N}$.\nStep 3: Coefficient of friction $\\mu = \\frac{f_{\\text{lim}}}{R} = \\frac{50}{100} = 0.5$.\nStep 4: Therefore, option (C) '0.5' is correct.",
+          "explanation_hi": "Step 1: क्षैतिज सतह पर ऊर्ध्वाधर संतुलन से अभिलंब प्रतिक्रिया $R = W = 100\\,\\text{N}$।\nStep 2: चूँकि 50 N बल पिंड को ठीक चलाने के लिए पर्याप्त है, अतः सीमांत घर्षण बल $f_{\\text{lim}} = 50\\,\\text{N}$।\nStep 3: घर्षण गुणांक $\\mu = \\frac{f_{\\text{lim}}}{R} = \\frac{50}{100} = 0.5$।\nStep 4: अतः सही उत्तर (C) '0.5' है।",
+          "formula_used": "$R = W, \\quad \\mu = \\frac{F}{R}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Direct Numerical"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Block labeled 100 N resting on a hatched rough horizontal surface with a 50 N rightward horizontal arrow applied to it.",
+          "verification_status": "verified",
+          "issue_note": "Minor English typo in PDF: 'an the horizontal force' instead of 'and a horizontal force'.",
+          "source_page": "21"
+        },
+        {
+          "id": "MECH-P1-S04-Q09",
+          "pdf_q_no": 21,
+          "subject": "Mechanics",
+          "chapter_en": "Moment",
+          "chapter_hi": "घूर्ण",
+          "topic_en": "Mass Moment of Inertia",
+          "topic_hi": "द्रव्यमान जड़त्व आघूर्ण",
+          "question_en": "The rim of a bicycle wheel with mass M at a radius R rotates with angular acceleration $\\alpha$. Which statement give parameter correctly?",
+          "question_hi": "त्रिज्या R पर द्रव्यमान M वाले एक साइकिल के पहिए का रिम, कोणीय त्वरण $\\alpha$ के साथ घूमता है। इनमें से कौन सा कथन इसके पैरामीटर को सही ढंग से परिभाषित करता है?",
+          "options": {
+            "A": {
+              "en": "Mass moment of inertia is $MR^2$",
+              "hi": "द्रव्यमान जड़त्व आघूर्ण $MR^2$ है"
+            },
+            "B": {
+              "en": "Its angular momentum is $\\alpha MR^2$",
+              "hi": "इसका कोणीय संवेग $\\alpha MR^2$ होता है"
+            },
+            "C": {
+              "en": "It experiences a torque of $\\alpha M(R/2)^{0.5}$",
+              "hi": "यह $\\alpha M(R/2)^{0.5}$ का बलाघूर्ण अनुभव करता है"
+            },
+            "D": {
+              "en": "Its radius of gyration is $R^2$",
+              "hi": "इसके घूर्णन की त्रिज्या $R^2$ है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: For a thin rim/ring where all mass $M$ is concentrated at radius $R$ from the axis of rotation, Mass Moment of Inertia is $I = \\int r^2 dm = MR^2$ (A is correct).\nStep 2: Check other options: Angular momentum is $L = I\\omega = MR^2\\omega$ (not $\\alpha MR^2$, which actually equals torque $\\tau$!), so (B) is wrong.\nStep 3: Torque is $\\tau = I\\alpha = MR^2\\alpha$, not $\\alpha M(R/2)^{0.5}$, so (C) is wrong.\nStep 4: Radius of gyration is $k = \\sqrt{I/M} = R$, not $R^2$, so (D) is wrong.",
+          "explanation_hi": "Step 1: पतले रिम (thin ring) में पूरा द्रव्यमान $M$ केंद्र से $R$ दूरी पर होता है, इसलिए द्रव्यमान जड़त्व आघूर्ण (mass moment of inertia) $I = MR^2$ होता है (A सही)।\nStep 2: अन्य विकल्प जाँचें: कोणीय संवेग $L = I\\omega = MR^2\\omega$ होता है ($\\alpha MR^2$ वास्तव में torque होता है), अतः (B) गलत।\nStep 3: Torque $\\tau = I\\alpha = MR^2\\alpha$ होता है, अतः (C) गलत।\nStep 4: घूर्णन त्रिज्या (radius of gyration) $k = \\sqrt{I/M} = R$ होती है (न कि $R^2$), अतः (D) गलत।",
+          "formula_used": "$I = MR^2, \\quad \\tau = I\\alpha, \\quad L = I\\omega, \\quad k = \\sqrt{I/M}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Rotational Dynamics"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Minor English typo: 'Which statement give parameter correctly?' instead of 'gives the parameter correctly?'. Verified α symbols directly against PDF page 16 image.",
+          "source_page": "16"
+        },
+        {
+          "id": "MECH-P1-S04-Q10",
+          "pdf_q_no": 23,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Equilibrium Equations for Non-Concurrent Forces",
+          "topic_hi": "गैर-संगामी बल प्रणाली के संतुलन समीकरण",
+          "question_en": "The equations of equilibrium for non-concurrent force system are:",
+          "question_hi": "गैर-संगामी बल प्रणाली के लिए संतुलन समीकरण क्या है?",
+          "options": {
+            "A": {
+              "en": "$\\sum F_y = 0$",
+              "hi": "$\\sum F_y = 0$"
+            },
+            "B": {
+              "en": "$\\sum F_x = 0$",
+              "hi": "$\\sum F_x = 0$"
+            },
+            "C": {
+              "en": "$\\sum F_x = 0, \\; \\sum F_y = 0$",
+              "hi": "$\\sum F_x = 0, \\; \\sum F_y = 0$"
+            },
+            "D": {
+              "en": "$\\sum F_x = 0, \\; \\sum F_y = 0$ and $\\sum M = 0$",
+              "hi": "$\\sum F_x = 0, \\; \\sum F_y = 0$ और $\\sum M = 0$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: For a coplanar non-concurrent force system (forces in one plane whose lines of action do not meet at one point), forces can cause both translation (in X and Y) and rotation (moment about Z-axis).\nStep 2: Thus three independent equilibrium equations are required: $\\sum F_x = 0$, $\\sum F_y = 0$, and $\\sum M = 0$.\nStep 3: Note: In 3D (non-coplanar non-concurrent), 6 equations are required ($\\sum F_x=\\sum F_y=\\sum F_z=0$ and $\\sum M_x=\\sum M_y=\\sum M_z=0$). Option (D) represents the 2D coplanar non-concurrent condition.",
+          "explanation_hi": "Step 1: समतलीय गैर-संगामी (coplanar non-concurrent) बल प्रणाली में सभी बल एक ही बिंदु पर नहीं मिलते, इसलिए ये पिंड को X, Y दिशा में चलाने के साथ-साथ घुमा (moment) भी सकते हैं।\nStep 2: अतः पूर्ण संतुलन के लिए तीन समीकरण चाहिए: $\\sum F_x = 0$, $\\sum F_y = 0$ और $\\sum M = 0$।\nStep 3: (यदि 3D गैर-समतलीय हो तो 6 समीकरण चाहिए।) अतः सही उत्तर (D) है।",
+          "formula_used": "$\\sum F_x = 0, \\; \\sum F_y = 0, \\; \\sum M = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "2D Coplanar Non-Concurrent Equilibrium"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "corrected_typo",
+          "issue_note": "Verified via pypdf: PDF literally printed 'ΣFy = 0' twice in both option (C) ('ΣFy = 0, ΣFy = 0') and option (D) ('ΣFy = 0, ΣFy = 0 और ΣM = 0'), intending 'ΣFx = 0, ΣFy = 0'. Also note PDF solution wrongly states 3 equations for non-coplanar non-concurrent (3D requires 6 equations).",
+          "source_page": "16-17"
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "set_name": "Set 5 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "MECH-P1-S05-Q01",
+          "pdf_q_no": 13,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Centre of Percussion",
+          "topic_hi": "आघात केन्द्र",
+          "question_en": "The point of application of the resultant of all the forces which tends to cause rotation in the body about a certain axis is known as ___",
+          "question_hi": "जो एक निश्चित धुरी के चारों ओर घूर्णन का कारण बनता है उन सभी बलों के परिणामस्वरूप के प्रयोग की बिंदु को कहते ___ है।",
+          "options": {
+            "A": {
+              "en": "center of gravity",
+              "hi": "गुरुत्व केन्द्र"
+            },
+            "B": {
+              "en": "the point of metacentre",
+              "hi": "आप्लव केंद्र की बिंदु"
+            },
+            "C": {
+              "en": "point of suspension",
+              "hi": "निलंबन बिंदु"
+            },
+            "D": {
+              "en": "centre of percussion",
+              "hi": "आघात केन्द्र"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: When a rigid body is pivoted at a centre of suspension $O$ and receives an impulse/force, the 'centre of percussion' ($C$) is the specific point where the resultant force acts without producing a reactive shock force at the pivot axis $O$.\nStep 2: It always lies below the centre of gravity $G$ at distance $l = K_G^2 / h$, so the effective length $L = h + K_G^2/h$ equals the length of the equivalent simple pendulum.\nStep 3: Thus option (D) 'centre of percussion' is correct.",
+          "explanation_hi": "Step 1: जब कोई दृढ़ पिंड एक निश्चित अक्ष/निलंबन केंद्र (centre of suspension $O$) के परितः घूम सकता है, तो वह बिंदु जहाँ परिणामी बल लगने से निलंबन बिंदु $O$ पर बिना किसी आघात/प्रतिक्रिया बल के घूर्णन हो, आघात केंद्र (centre of percussion $C$) कहलाता है।\nStep 2: यह हमेशा गुरुत्व केंद्र $G$ से नीचे $l = K_G^2 / h$ दूरी पर स्थित होता है और कुल लंबाई $L = l + h$ तुल्य सरल लोलक (simple pendulum) की लंबाई होती है।\nStep 3: अतः सही उत्तर (D) 'centre of percussion' है।",
+          "formula_used": "$l = \\frac{K_G^2}{h}, \\quad L = l + h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "Compound Pendulum"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (compound pendulum sketch shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Minor Hindi typos in PDF: 'निलंबल बिंदु' instead of 'निलंबन बिंदु', 'धूरी' instead of 'धुरी', and 'आप्लव केंद्र की बिंदु' instead of 'आप्लव केंद्र बिंदु'.",
+          "source_page": "14"
+        },
+        {
+          "id": "MECH-P1-S05-Q02",
+          "pdf_q_no": 35,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "3D Concurrent Equilibrium",
+          "topic_hi": "असमतलीय संगामी बलों का संतुलन",
+          "question_en": "What are the equilibrium conditions to be satisfied for a particle applied with a system of non-coplanar, concurrent forces?",
+          "question_hi": "असमतलीय, संगामी बलों के सिस्टम के साथ प्रयुक्त कण के लिए कौन-सी साम्यावस्था स्थितियां पूरी की जाती हैं?",
+          "options": {
+            "A": {
+              "en": "$\\sum F_x = 0 \\; \\& \\; \\sum F_y = 0$",
+              "hi": "$\\sum F_x = 0 \\; \\& \\; \\sum F_y = 0$"
+            },
+            "B": {
+              "en": "$\\sum F_x = 0, \\sum F_y = 0, \\sum F_z = 0, \\sum M_x = 0, \\sum M_y = 0 \\; \\& \\; \\sum M_z = 0$",
+              "hi": "$\\sum F_x = 0, \\sum F_y = 0, \\sum F_z = 0, \\sum M_x = 0, \\sum M_y = 0 \\; \\& \\; \\sum M_z = 0$"
+            },
+            "C": {
+              "en": "$\\sum F_x = 0, \\sum F_y = 0 \\; \\& \\; \\sum M_{z\\text{-axis}} = 0$",
+              "hi": "$\\sum F_x = 0, \\sum F_y = 0 \\; \\& \\; \\sum M_{z\\text{-axis}} = 0$"
+            },
+            "D": {
+              "en": "$\\sum F_x = 0, \\sum F_y = 0 \\; \\& \\; \\sum F_z = 0$",
+              "hi": "$\\sum F_x = 0, \\sum F_y = 0 \\; \\& \\; \\sum F_z = 0$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: The forces are 'non-coplanar' (3D space), so force components exist along all three orthogonal axes: X, Y, and Z.\nStep 2: The forces are 'concurrent' and act on a single particle — meaning all lines of action pass through one point, so their moment about that point is automatically zero (no moment equations needed).\nStep 3: Therefore, the 3 necessary and sufficient equilibrium conditions are $\\sum F_x = 0$, $\\sum F_y = 0$, and $\\sum F_z = 0$, matching option (D).",
+          "explanation_hi": "Step 1: बल असमतलीय (non-coplanar, 3D) हैं, इसलिए X, Y और Z तीनों अक्षों में बल घटक मौजूद होते हैं।\nStep 2: बल संगामी (concurrent) हैं और एक ही कण (particle) पर लगते हैं, इसलिए उनकी क्रिया-रेखा एक ही बिंदु से गुज़रती है और आघूर्ण (moment) अपने-आप शून्य हो जाता है।\nStep 3: अतः केवल तीन समीकरण आवश्यक हैं: $\\sum F_x = 0, \\sum F_y = 0, \\sum F_z = 0$ — सही उत्तर (D) है।",
+          "formula_used": "$\\sum F_x = 0, \\; \\sum F_y = 0, \\; \\sum F_z = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [
+            "3D Equilibrium"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Verified directly via pypdf on PDF p.19: option (C) is 'ΣFx=0, ΣFy=0 & ΣMz-axis=0' and option (D) is 'ΣFx=0, ΣFy=0 & ΣFz=0', so Ans (D) is CORRECT (raw prompt OCR had swapped C and D!). Minor spelling typo in PDF: 'equlibrium' instead of 'equilibrium'. Date/shift not mentioned in PDF.",
+          "source_page": "19"
+        },
+        {
+          "id": "MECH-P1-S05-Q03",
+          "pdf_q_no": 44,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Blade Friction & Axial Thrust (Turbomachinery)",
+          "topic_hi": "ब्लेड घर्षण एवं अक्षीय प्रणोद",
+          "question_en": "What will be the value of the axial thrust on a wheel when there is no blade friction?",
+          "question_hi": "ब्लेड घर्षण न होने पर चक्र पर अक्षीय प्रणोद का मान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "Maximum",
+              "hi": "अधिकतम"
+            },
+            "B": {
+              "en": "Minimum",
+              "hi": "न्यूनतम"
+            },
+            "C": {
+              "en": "Equal to the tangential force on the blade",
+              "hi": "ब्लेड पर स्पर्शरेखीय बल के बराबर"
+            },
+            "D": {
+              "en": "Zero",
+              "hi": "शून्य"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Axial thrust on an impulse steam turbine wheel is $F_a = \\dot{m}(V_{f1} - V_{f2})$, where $V_{f1}$ and $V_{f2}$ are the axial (flow) velocity components at blade inlet and outlet.\nStep 2: For symmetrical (equiangular) impulse blades ($\\beta_1 = \\beta_2$) with zero blade friction ($k = 1$, i.e., $V_{r2} = V_{r1}$), we get $V_{f2} = V_{r2}\\sin\\beta_2 = V_{r1}\\sin\\beta_1 = V_{f1}$.\nStep 3: Thus $F_a = \\dot{m}(V_{f1} - V_{f1}) = 0$. Therefore, option (D) 'Zero' is correct.",
+          "explanation_hi": "Step 1: Impulse turbine के पहिए पर अक्षीय प्रणोद (axial thrust) $F_a = \\dot{m}(V_{f1} - V_{f2})$ होता है, जहाँ $V_{f1}, V_{f2}$ प्रवेश व निकास पर अक्षीय वेग घटक हैं।\nStep 2: सममित (symmetrical, $\\beta_1 = \\beta_2$) ब्लेड और शून्य घर्षण ($V_{r2} = V_{r1}$) होने पर $V_{f2} = V_{f1}$ रहता है।\nStep 3: अतः अक्षीय प्रणोद $F_a = 0$ (शून्य) हो जाता है। सही उत्तर (D) है।",
+          "formula_used": "$F_a = \\dot{m}(V_{f1} - V_{f2}) = 0 \\; (\\text{when } V_{r1}=V_{r2},\\; \\beta_1=\\beta_2)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "1pm-3pm",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Cross-subject: Steam Turbine (Power Plant)"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question.",
+          "verification_status": "verified",
+          "issue_note": "Subject categorization note: This is originally a Power Plant / Impulse Steam Turbine question placed under Mechanics -> Friction in YCT. Zero axial thrust additionally assumes symmetrical blades ($\\beta_1 = \\beta_2$). Minor Hindi typo in option (C): 'स्पर्शरखीय' instead of 'स्पर्शरेखीय'.",
+          "source_page": "21"
+        },
+        {
+          "id": "MECH-P1-S05-Q04",
+          "pdf_q_no": 15,
+          "subject": "Mechanics",
+          "chapter_en": "Force Analysis",
+          "chapter_hi": "बल विश्लेषण",
+          "topic_en": "Resultant & Direction of Two Forces",
+          "topic_hi": "दो बलों का परिणामी एवं दिशा",
+          "question_en": "Two forces act at an angle of $120^{\\circ}$. If the greater force is 50 N and their resultant is perpendicular to the smaller force, the smaller force is ___ N",
+          "question_hi": "दो बल $120^{\\circ}$ कोण पर लगते हैं। बड़ा बल 50 न्यूटन और उनका परिणामी छोटे बल के लम्बवत है तो छोटा बल ___ न्यूटन होगा–",
+          "options": {
+            "A": {
+              "en": "20",
+              "hi": "20"
+            },
+            "B": {
+              "en": "25",
+              "hi": "25"
+            },
+            "C": {
+              "en": "30",
+              "hi": "30"
+            },
+            "D": {
+              "en": "35",
+              "hi": "35"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Let smaller force be $P_{\\min}$ and greater force be $P_{\\max} = 50\\,\\text{N}$, with angle $\\theta = 120^{\\circ}$ between them.\nStep 2: Since the resultant $R$ is perpendicular to $P_{\\min}$, the sum of force components along the direction of $P_{\\min}$ is zero:\n$$P_{\\min} + P_{\\max}\\cos 120^{\\circ} = 0$$\nStep 3: Since $\\cos 120^{\\circ} = -0.5$, we get $P_{\\min} + 50(-0.5) = 0 \\implies P_{\\min} = 25\\,\\text{N}$.\nStep 4: (Check via Lami's theorem: angle opposite $P_{\\max}$ is $90^{\\circ}$, opposite $P_{\\min}$ is $120^{\\circ}-90^{\\circ}=30^{\\circ}$ in the vector triangle: $P_{\\min} = 50\\sin 30^{\\circ} = 25\\,\\text{N}$.)\nStep 5: Therefore, option (B) '25' is correct.",
+          "explanation_hi": "Step 1: माना छोटा बल $P_{\\min}$ और बड़ा बल $P_{\\max} = 50\\,\\text{N}$ है तथा दोनों के बीच कोण $\\theta = 120^{\\circ}$ है।\nStep 2: चूँकि परिणामी $R$, छोटे बल $P_{\\min}$ के लंबवत है, इसलिए $P_{\\min}$ की दिशा में परिणामी का घटक शून्य होगा:\n$$P_{\\min} + P_{\\max}\\cos 120^{\\circ} = 0$$\nStep 3: $\\cos 120^{\\circ} = -\\frac{1}{2}$ रखने पर: $P_{\\min} - 50 \\times \\frac{1}{2} = 0 \\implies P_{\\min} = 25\\,\\text{N}$।\nStep 4: (जाँच: $R = 50\\sin 60^{\\circ} = 43.30\\,\\text{N}$ और $\\sqrt{25^2 + 43.30^2} = 50\\,\\text{N}$, बिल्कुल सही।)\nStep 5: अतः सही उत्तर (B) '25' है।",
+          "formula_used": "$P_{\\min} + P_{\\max}\\cos\\theta = 0 \\quad (\\text{when } R \\perp P_{\\min})$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "2.45 pm",
+          "extra_tags": [
+            "Online Exam",
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Vector Addition"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (force triangle shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "None (minor PDF solution wording: writes 'लामी प्रमेय' when actually applying the sine rule to the closed right-angled force triangle; numerical answer 25 N is exact).",
+          "source_page": "15"
+        },
+        {
+          "id": "MECH-P1-S05-Q05",
+          "pdf_q_no": 24,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "3D Force Vector Representation",
+          "topic_hi": "त्रिविमीय बल सदिश निरूपण",
+          "question_en": "A 100 N force acts from point P (0,0,0) to a point Q (1,1,1) then the force in N is represented at:",
+          "question_hi": "एक 100 N बल बिंदु P (0, 0, 0) से बिंदु Q (1, 1, 1) तक कार्य करता है, तब N में बल को इस प्रकार दर्शाया जाता है–",
+          "options": {
+            "A": {
+              "en": "$\\left(\\frac{100}{\\sqrt{2}}\\right)(\\vec{i}+\\vec{j}+\\vec{k})$",
+              "hi": "$\\left(\\frac{100}{\\sqrt{2}}\\right)(\\vec{i}+\\vec{j}+\\vec{k})$"
+            },
+            "B": {
+              "en": "$\\left(\\frac{100}{\\sqrt{3}}\\right)(\\vec{i}+\\vec{j}+\\vec{k})$",
+              "hi": "$\\left(\\frac{100}{\\sqrt{3}}\\right)(\\vec{i}+\\vec{j}+\\vec{k})$"
+            },
+            "C": {
+              "en": "$100$",
+              "hi": "$100$"
+            },
+            "D": {
+              "en": "$100(\\vec{i}+\\vec{j}+\\vec{k})$",
+              "hi": "$100(\\vec{i}+\\vec{j}+\\vec{k})$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Find the position/displacement vector $\\overrightarrow{PQ} = (x_2-x_1)\\vec{i} + (y_2-y_1)\\vec{j} + (z_2-z_1)\\vec{k} = (1-0)\\vec{i} + (1-0)\\vec{j} + (1-0)\\vec{k} = \\vec{i}+\\vec{j}+\\vec{k}$.\nStep 2: Find its magnitude: $|\\overrightarrow{PQ}| = \\sqrt{1^2+1^2+1^2} = \\sqrt{3}$.\nStep 3: Unit vector along $\\overrightarrow{PQ}$: $\\hat{u} = \\frac{\\vec{i}+\\vec{j}+\\vec{k}}{\\sqrt{3}}$.\nStep 4: Force vector $\\vec{F} = F \\cdot \\hat{u} = \\left(\\frac{100}{\\sqrt{3}}\\right)(\\vec{i}+\\vec{j}+\\vec{k})\\,\\text{N}$.\nStep 5: Therefore, option (B) is correct.",
+          "explanation_hi": "Step 1: स्थिति सदिश (position vector) निकालें: $\\overrightarrow{PQ} = (1-0)\\vec{i} + (1-0)\\vec{j} + (1-0)\\vec{k} = \\vec{i}+\\vec{j}+\\vec{k}$।\nStep 2: इसका परिमाण (magnitude): $|\\overrightarrow{PQ}| = \\sqrt{1^2+1^2+1^2} = \\sqrt{3}$।\nStep 3: दिशा का एकांक सदिश (unit vector): $\\hat{u} = \\frac{\\vec{i}+\\vec{j}+\\vec{k}}{\\sqrt{3}}$।\nStep 4: बल सदिश: $\\vec{F} = 100 \\times \\hat{u} = \\left(\\frac{100}{\\sqrt{3}}\\right)(\\vec{i}+\\vec{j}+\\vec{k})\\,\\text{N}$।\nStep 5: अतः सही उत्तर (B) है।",
+          "formula_used": "$\\vec{F} = F \\cdot \\frac{\\overrightarrow{PQ}}{|\\overrightarrow{PQ}|}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Vector Mechanics",
+            "Unit Vector"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (3D coordinate vector sketch shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Minor English wording typo: 'represented at:' instead of 'represented as:'. Hindi punctuation typo '(1, 1, 1,)' cleaned.",
+          "source_page": "17"
+        },
+        {
+          "id": "MECH-P1-S05-Q06",
+          "pdf_q_no": 25,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Lami's Theorem Numerical",
+          "topic_hi": "लामी प्रमेय संख्यात्मक प्रश्न",
+          "question_en": "If three forces are acting on the body as shown in the below figure and the body is in equilibrium, then the magnitude of forces $F_1$ and $F_2$ will be :",
+          "question_hi": "यदि तीन बल पिंड पर कार्य कर रहे हैं जैसा कि नीचे की आकृति में दिखाया गया है और पिंड संतुलन में है, तो बल $F_1$ और $F_2$ का परिमाण होगा।",
+          "options": {
+            "A": {
+              "en": "$F_1 = 60\\,\\text{N}$ and $F_2 = 50\\,\\text{N}$",
+              "hi": "$F_1 = 60\\,\\text{N}$ और $F_2 = 50\\,\\text{N}$"
+            },
+            "B": {
+              "en": "$F_1 = 50\\,\\text{N}$ and $F_2 = 60\\,\\text{N}$",
+              "hi": "$F_1 = 50\\,\\text{N}$ और $F_2 = 60\\,\\text{N}$"
+            },
+            "C": {
+              "en": "$F_1 = 10\\,\\text{N}$ and $F_2 = 10\\,\\text{N}$",
+              "hi": "$F_1 = 10\\,\\text{N}$ और $F_2 = 10\\,\\text{N}$"
+            },
+            "D": {
+              "en": "$F_1 = 50\\,\\text{N}$ and $F_2 = 50\\,\\text{N}$",
+              "hi": "$F_1 = 50\\,\\text{N}$ और $F_2 = 50\\,\\text{N}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: From the figure and PDF solution, $F_1$ and $F_2$ act symmetrically upward-left and upward-right at $30^{\\circ}$ above the horizontal, while a $50\\,\\text{N}$ force pulls vertically downward.\nStep 2: Angles between pairs: angle between $F_1$ and $50\\,\\text{N}$ = $90^{\\circ}+30^{\\circ} = 120^{\\circ}$; angle between $F_2$ and $50\\,\\text{N}$ = $120^{\\circ}$; angle between $F_1$ and $F_2$ = $180^{\\circ}-60^{\\circ} = 120^{\\circ}$.\nStep 3: Apply Lami's theorem: $\\frac{F_1}{\\sin 120^{\\circ}} = \\frac{F_2}{\\sin 120^{\\circ}} = \\frac{50}{\\sin 120^{\\circ}}$.\nStep 4: Since all denominators are equal, $F_1 = 50\\,\\text{N}$ and $F_2 = 50\\,\\text{N}$.\nStep 5: Check vertical equilibrium: $50\\sin 30^{\\circ} + 50\\sin 30^{\\circ} = 25 + 25 = 50\\,\\text{N}$. Option (D) is correct.",
+          "explanation_hi": "Step 1: चित्र के अनुसार $F_1$ और $F_2$ क्षैतिज से $30^{\\circ}$ ऊपर की ओर (बाएँ और दाएँ) लगे हैं तथा $50\\,\\text{N}$ बल ठीक नीचे की ओर लगा है।\nStep 2: बलों के बीच के कोण: $F_1$ व $50\\,\\text{N}$ के बीच $90^{\\circ}+30^{\\circ}=120^{\\circ}$, $F_2$ व $50\\,\\text{N}$ के बीच $120^{\\circ}$, तथा $F_1$ व $F_2$ के बीच $180^{\\circ}-60^{\\circ}=120^{\\circ}$।\nStep 3: लामी प्रमेय से: $\\frac{F_1}{\\sin 120^{\\circ}} = \\frac{F_2}{\\sin 120^{\\circ}} = \\frac{50}{\\sin 120^{\\circ}}$।\nStep 4: अतः $F_1 = 50\\,\\text{N}$ और $F_2 = 50\\,\\text{N}$।\nStep 5: जाँच: $50\\sin 30^{\\circ} + 50\\sin 30^{\\circ} = 50\\,\\text{N}$। सही उत्तर (D) है।",
+          "formula_used": "$\\frac{F_1}{\\sin 120^{\\circ}} = \\frac{F_2}{\\sin 120^{\\circ}} = \\frac{50}{\\sin 120^{\\circ}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Lami's Theorem Numerical",
+            "Symmetrical Concurrent Forces"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "Three concurrent forces meeting at a point: F1 (left-upward at 30° above horizontal), F2 (right-upward at 30° above horizontal), and 50 N vertically downward.",
+          "verification_status": "verified",
+          "issue_note": "None (note: raw prompt OCR placed option (D) text above option (A), verified normal A–D order via pypdf).",
+          "source_page": "17"
+        },
+        {
+          "id": "MECH-P1-S05-Q07",
+          "pdf_q_no": 30,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Force Components & Thrust on Frame",
+          "topic_hi": "बल घटक एवं फ्रेम पर थ्रस्ट",
+          "question_en": "Calculate the value of thrust (in kN) at the point A for the figure shown below.",
+          "question_hi": "नीचे दिखाए गए आकृति के लिए बिन्दु A पर थ्रस्ट (kN में) के मूल्य की गणना करें।",
+          "options": {
+            "A": {
+              "en": "0.866",
+              "hi": "0.866"
+            },
+            "B": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "C": {
+              "en": "2",
+              "hi": "2"
+            },
+            "D": {
+              "en": "3",
+              "hi": "3"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: The L-shaped bracket frame ABC is supported at A (vertical hatched base), runs vertically up to B, then horizontally right to C.\nStep 2: At C, a $1\\,\\text{kN}$ force acts downward-right at $60^{\\circ}$ below the horizontal BC.\nStep 3: Resolve the $1\\,\\text{kN}$ force into rectangular components:\n- Vertical downward component = $1\\sin 60^{\\circ} = 1 \\times \\frac{\\sqrt{3}}{2} = 0.866\\,\\text{kN}$.\n- Horizontal rightward component = $1\\cos 60^{\\circ} = 0.5\\,\\text{kN}$.\nStep 4: The vertical axial thrust transmitted through AB to support A is $F_T = 0.866\\,\\text{kN}$. Option (A) is correct.",
+          "explanation_hi": "Step 1: चित्र में L-आकार का फ्रेम ABC बिंदु A पर स्थिर (fixed/supported) है, AB ऊर्ध्वाधर और BC क्षैतिज है।\nStep 2: बिंदु C पर $1\\,\\text{kN}$ का बल क्षैतिज BC से $60^{\\circ}$ नीचे की ओर दाईं तरफ लग रहा है।\nStep 3: $1\\,\\text{kN}$ बल के दो घटक लें:\n- ऊर्ध्वाधर घटक (नीचे की ओर) = $1\\sin 60^{\\circ} = \\frac{\\sqrt{3}}{2} = 0.866\\,\\text{kN}$।\n- क्षैतिज घटक (दाईं ओर) = $1\\cos 60^{\\circ} = 0.5\\,\\text{kN}$।\nStep 4: बिंदु A पर ऊर्ध्वाधर थ्रस्ट (vertical axial thrust) $F_T = 0.866\\,\\text{kN}$ होगा। अतः सही उत्तर (A) है।",
+          "formula_used": "$F_T = F\\sin 60^{\\circ} = 1 \\times \\frac{\\sqrt{3}}{2} = 0.866\\,\\text{kN}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "Force Resolution"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "L-shaped member ABC with fixed hatched support at base A, vertical arm AB, horizontal arm BC, and a 1 kN force at C pointing downward-right at 60° below BC.",
+          "verification_status": "verified",
+          "issue_note": "Verified diagram directly from PDF page 18 image. Note: strictly speaking, support A also resists a 0.5 kN horizontal force and a fixed-end moment, while 'thrust' here means the vertical axial force along AB (0.866 kN). Minor OCR smudge in PDF Hindi solution line ('भ्रस्ट'/'थ्रस्ट').",
+          "source_page": "18"
+        },
+        {
+          "id": "MECH-P1-S05-Q08",
+          "pdf_q_no": 46,
+          "subject": "Mechanics",
+          "chapter_en": "Friction",
+          "chapter_hi": "घर्षण",
+          "topic_en": "Friction and Deceleration",
+          "topic_hi": "घर्षण एवं अवमंदन",
+          "question_en": "The value of the coefficient of friction between the box and the surface is 0.20 which prevents the box from sliding. If the box decelerates with 'a' ($\\mathrm{m/s^2}$), then calculate the deceleration, if the force applied is 'ma'.",
+          "question_hi": "बॉक्स और सतह के बीच घर्षण के गुणांक का मान 0.20 है जो बॉक्स को फिसलने से रोकता है। यदि बॉक्स $a$ ($\\mathrm{m/s^2}$) से अवमंदित होता है और लगने वाला बल $ma$ है तो अवमंदन की गणना कीजिये।",
+          "options": {
+            "A": {
+              "en": "2",
+              "hi": "2"
+            },
+            "B": {
+              "en": "2.5",
+              "hi": "2.5"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "3.5",
+              "hi": "3.5"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: On a horizontal surface, normal reaction $R = mg$.\nStep 2: Maximum static friction preventing sliding is $F_{\\text{lim}} = \\mu R = \\mu mg$.\nStep 3: Equating the inertial/decelerating force $F = ma$ to the limiting friction force: $ma = \\mu mg$.\nStep 4: Cancel $m$: $a = \\mu g$. Taking $g = 10\\,\\mathrm{m/s^2}$ (as used in the PDF solution), $a = 0.20 \\times 10 = 2\\,\\mathrm{m/s^2}$. (With $g = 9.81\\,\\mathrm{m/s^2}$, $a = 1.962\\,\\mathrm{m/s^2} \\approx 2\\,\\mathrm{m/s^2}$.)\nStep 5: Therefore, option (A) '2' is correct.",
+          "explanation_hi": "Step 1: क्षैतिज सतह पर अभिलंब प्रतिक्रिया $R = mg$ होती है।\nStep 2: फिसलने से रोकने वाला अधिकतम घर्षण बल $F = \\mu R = \\mu mg$ है।\nStep 3: सीमांत संतुलन पर $ma = \\mu mg$ रखने पर $m$ कट जाता है और $a = \\mu g$ मिलता है।\nStep 4: $g = 10\\,\\mathrm{m/s^2}$ लेने पर $a = 0.20 \\times 10 = 2\\,\\mathrm{m/s^2}$ (यदि $g = 9.81$ लें तो $1.962 \\approx 2\\,\\mathrm{m/s^2}$)।\nStep 5: अतः सही उत्तर (A) '2' है।",
+          "formula_used": "$ma = \\mu mg \\implies a = \\mu g$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "PDF Shift-II (p.7 Analysis Chart)",
+            "D'Alembert's Principle"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (FBD with ma, R, mg, and F=μR shown in PDF solution).",
+          "verification_status": "verified",
+          "issue_note": "Question does not explicitly specify $g = 10\\,\\mathrm{m/s^2}$ (with standard $g = 9.81\\,\\mathrm{m/s^2}$, $a = 1.962\\,\\mathrm{m/s^2}$, closest option is still 2). Minor wording awkwardness ('prevents sliding' vs 'decelerates' — refers to maximum deceleration without slipping on a moving platform/vehicle).",
+          "source_page": "22"
+        },
+        {
+          "id": "MECH-P1-S05-Q09",
+          "pdf_q_no": 22,
+          "subject": "Mechanics",
+          "chapter_en": "Moment",
+          "chapter_hi": "घूर्ण",
+          "topic_en": "Roller Crusher Force",
+          "topic_hi": "संदलित्र रोलर का संदलन बल",
+          "question_en": "The figure given below shown a crusher having several cylindrical rollers of weight W. The crushing force due to each roller will be :",
+          "question_hi": "नीचे दर्शाई गई आकृति में, संदलित्र में भार W के कुछ बेलनाकार रोलर लगे हैं। प्रत्येक रोलर का संदलन बल कितना होगा?",
+          "options": {
+            "A": {
+              "en": "W",
+              "hi": "W"
+            },
+            "B": {
+              "en": "less than W",
+              "hi": "W से कम"
+            },
+            "C": {
+              "en": "more than W",
+              "hi": "W से अधिक"
+            },
+            "D": {
+              "en": "unpredictable",
+              "hi": "निर्धारित नहीं किया जा सकता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: The schematic shows a cylindrical roller of weight $W$ attached to a horizontal rotating/driving arm extending from a vertical shaft.\nStep 2: In standard textbook/SSC JE treatment (e.g., edge-runner mill / roller crusher), the crushing force exerted on the material exceeds the dead weight $W$ because dynamic effects — such as centrifugal/gyroscopic action (when revolving in a pan) or impact loading during crushing — add to the static weight $W$.\nStep 3: Therefore, option (C) 'more than W' is given as the answer.",
+          "explanation_hi": "Step 1: चित्र में एक ऊर्ध्वाधर शाफ्ट से जुड़ी क्षैतिज भुजा के सिरे पर भार $W$ का बेलनाकार रोलर दिखाया गया है।\nStep 2: मानक textbook / SSC JE के अनुसार संदलन (crushing) के दौरान केवल स्थिर भार $W$ ही नहीं, बल्कि घूर्णन के कारण centrifugal/gyroscopic बल या impact load भी लगता है, जिससे कुल crushing force, $W$ से अधिक हो जाता है।\nStep 3: अतः दिया गया उत्तर (C) 'more than W' है।",
+          "formula_used": "$F_{\\text{crushing}} = W + F_{\\text{dynamic/impact}} > W$ (qualitative)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "10 am",
+          "extra_tags": [
+            "Online Exam",
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "Textbook Ambiguity"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "Crusher schematic showing a vertical shaft on the left with a horizontal arm connected to a cylindrical roller resting on a flat base, with downward arrow labeled W on the right side.",
+          "verification_status": "needs_manual_review",
+          "issue_note": "Typos in PDF: 'shown' instead of 'shows', 'unprfedictable' instead of 'unpredictable', and Hindi says 'बेलनाकार भार' instead of 'बेलनाकार रोलर'. Diagram lacks rotational arrows, pivot dimensions, and rpm/gyroscopic context (PDF explanation cites impact load, while standard crusher mechanics also attributes >W to gyroscopic couple).",
+          "source_page": "16"
+        },
+        {
+          "id": "MECH-P1-S05-Q10",
+          "pdf_q_no": 31,
+          "subject": "Mechanics",
+          "chapter_en": "General Conditions of Equilibrium",
+          "chapter_hi": "संतुलन के सामान्य प्रतिबन्ध",
+          "topic_en": "Three-Force Equilibrium Theorem",
+          "topic_hi": "तीन बलों के संतुलन की शर्त",
+          "question_en": "What is the CORRECT option for a rigid body to be in the equilibrium when the body is under the action of three forces?",
+          "question_hi": "जब वस्तु तीन बल की कार्रवाई के अधीन है तो एक कठोर वस्तु को संतुलन में रहने के लिए सही विकल्प क्या है?",
+          "options": {
+            "A": {
+              "en": "The forces acting on the body are equal.",
+              "hi": "वस्तु पर लगने वाला बल बराबर है।"
+            },
+            "B": {
+              "en": "The line of action of these forces are parallel to each other",
+              "hi": "इन बलों की कार्रवाई की रेखा एक दूसरे के समानांतर है।"
+            },
+            "C": {
+              "en": "The line of action of these forces meet in a point",
+              "hi": "इन बलों की कार्रवाई की रेखा एक बिंदु में मिलती है।"
+            },
+            "D": {
+              "en": "The line of action of these forces are parallel to each other and the line of action of these forces meet in a point both",
+              "hi": "इन बलों की कार्रवाई की रेखा एक दूसरे के समानांतर है तथा बलों की कार्रवाई की रेखा एक बिंदु में मिलती है।"
+            }
+          },
+          "correct_option": "NONE",
+          "pdf_printed_option": "*",
+          "explanation_en": "Step 1: For a rigid body under three coplanar forces to be in equilibrium, the lines of action must EITHER be parallel to each other OR concurrent (meet at a single point) — AND their vector sum must be zero.\nStep 2: Option (A) is insufficient/unnecessary (forces need not be equal).\nStep 3: Options (B) and (C) individually omit the complementary case ('OR') and the magnitude/vector-sum condition.\nStep 4: Option (D) wrongly says 'both' (three forces cannot simultaneously be parallel and intersect at a single finite point!).\nStep 5: Therefore, the Commission marked Ans: (*) — No correct answer / question dropped.",
+          "explanation_hi": "Step 1: तीन समतलीय बलों के अधीन दृढ़ पिंड (rigid body) के संतुलन के लिए बलों की क्रिया-रेखाएँ या तो समानांतर (parallel) हों या (OR) फिर एक ही बिंदु पर मिलें (concurrent) — साथ ही बलों का सदिश योग शून्य होना ज़रूरी है।\nStep 2: विकल्प (A) गलत है क्योंकि तीनों बलों का बराबर होना आवश्यक नहीं।\nStep 3: विकल्प (B) और (C) अकेले अधूरे हैं।\nStep 4: विकल्प (D) में 'दोनों (both)' लिखा है, जो संभव ही नहीं (तीन बल एक साथ समानांतर भी हों और एक बिंदु पर भी मिलें — ऐसा नहीं हो सकता)।\nStep 5: इसलिए PDF में आयोग द्वारा उत्तर (*) (No correct answer / dropped) दिया गया है।",
+          "formula_used": "$\\sum \\vec{F} = 0, \\; \\sum \\vec{M} = 0$ (three coplanar forces must be concurrent OR parallel)",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "PDF Shift-I (p.7 Analysis Chart)",
+            "Commission Dropped"
+          ],
+          "question_type": "Statement",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "No diagram in the question (concurrent three-force illustration shown in PDF solution).",
+          "verification_status": "commission_dropped",
+          "issue_note": "Commission dropped / Ans: (*). None of the four options is fully correct because option (D) wrongly joins parallel AND concurrent with 'and ... both' instead of 'OR'.",
+          "source_page": "18"
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "pdf_question_numbers_covered": "Q1 to Q50 (all 50 unique within this batch)",
+    "chapters_covered": {
+      "Introduction (परिचय)": 3,
+      "Force Analysis (बल विश्लेषण)": 14,
+      "Moment (घूर्ण)": 5,
+      "Friction (घर्षण)": 15,
+      "General Conditions of Equilibrium (संतुलन के सामान्य प्रतिबन्ध)": 13
+    },
+    "types_covered": {
+      "Conceptual": 35,
+      "Statement": 8,
+      "Numerical": 7
+    },
+    "difficulty_breakdown": {
+      "Basic": 40,
+      "Medium": 10
+    },
+    "verification_status_breakdown": {
+      "verified": 37,
+      "corrected_typo": 10,
+      "needs_manual_review": 2,
+      "commission_dropped": 1
+    },
+    "diagram_questions": [
+      "MECH-P1-S04-Q08 (PDF Q40, p.21)",
+      "MECH-P1-S05-Q06 (PDF Q25, p.17)",
+      "MECH-P1-S05-Q07 (PDF Q30, p.18)",
+      "MECH-P1-S05-Q09 (PDF Q22, p.16)"
+    ],
+    "flagged_questions_count": 13,
+    "flagged_questions": [
+      {
+        "id": "MECH-P1-S02-Q02",
+        "pdf_q_no": 36,
+        "source_page": "19",
+        "verification_status": "corrected_typo",
+        "issue_note": "Exam tag typo in PDF: prints 'SSC JE 2024-2023- 09/10/2023 (1pm-3pm)'; Analysis Chart (p.7) confirms 'SSC (JE) Shift-II | 09.10.2023'. Also minor Hindi typo in option (C): 'दिश' instead of 'दिशा'."
+      },
+      {
+        "id": "MECH-P1-S02-Q04",
+        "pdf_q_no": 43,
+        "source_page": "21",
+        "verification_status": "corrected_typo",
+        "issue_note": "Date mismatch with Analysis Chart (p.7 & p.9): PDF prints 'SSC JE-2024 (07/08/2024) (1pm-3pm)', whereas Analysis Chart (p.7) lists 'SSC (JE) Shift-II | 07.06.2024' (June, not August). Treated as YCT printing typo for 07.06.2024."
+      },
+      {
+        "id": "MECH-P1-S02-Q06",
+        "pdf_q_no": 6,
+        "source_page": "13",
+        "verification_status": "corrected_typo",
+        "issue_note": "PDF Hindi printing typo in option (A): 'समरेज, असमान और वितरीत' corrected to 'समरेख, असमान और विपरीत'."
+      },
+      {
+        "id": "MECH-P1-S03-Q01",
+        "pdf_q_no": 18,
+        "source_page": "15",
+        "verification_status": "corrected_typo",
+        "issue_note": "Real PDF Hindi option swap verified via pypdf: PDF printed '(b) resultant/संतुलक' and '(c) equilibriant/परिणामी' (swapped Hindi meanings!). Corrected here so 'resultant'='परिणामी' and 'equilibriant'='संतुलक'. Also spelling 'equilibriant' in PDF for 'equilibrant' and 'पृथक्करण' for 'पृथक्कृत'."
+      },
+      {
+        "id": "MECH-P1-S03-Q06",
+        "pdf_q_no": 26,
+        "source_page": "17",
+        "verification_status": "corrected_typo",
+        "issue_note": "Date mismatch with Analysis Chart (p.7 & p.9): PDF prints 'SSC JE-2024 (07/08/2024) (1pm-3pm)', whereas Analysis Chart (p.7) lists 'SSC (JE) Shift-II | 07.06.2024' (June, not August). Treated as YCT printing typo for 07.06.2024."
+      },
+      {
+        "id": "MECH-P1-S03-Q07",
+        "pdf_q_no": 5,
+        "source_page": "13",
+        "verification_status": "corrected_typo",
+        "issue_note": "Exam tag typo in PDF: prints 'SSC JE 2024-2023- 09/10/2023 (1pm-3pm)'; Analysis Chart (p.7) lists 'SSC (JE) Shift-II | 09.10.2023'. Also PDF explanation prints 'ΣFH' three times instead of 'ΣFH, ΣFV, ΣM' and 'बीचगणितीय' instead of 'बीजगणितीय'."
+      },
+      {
+        "id": "MECH-P1-S03-Q10",
+        "pdf_q_no": 39,
+        "source_page": "20",
+        "verification_status": "corrected_typo",
+        "issue_note": "Verified via pypdf: PDF literally printed duplicate 'α < φ' in both option (A) and option (D) (likely one was intended to be 'α > φ'). Also minor English grammar 'remain' instead of 'remains'. OCR symbols (φ, α) restored accurately."
+      },
+      {
+        "id": "MECH-P1-S04-Q02",
+        "pdf_q_no": 27,
+        "source_page": "17-18",
+        "verification_status": "corrected_typo",
+        "issue_note": "Hindi translation typo in PDF: uses 'समतुल्य' (equivalent) instead of 'सममित' (symmetrical), and 'ज्यामिती' instead of 'ज्यामिति'. Corrected in question_hi."
+      },
+      {
+        "id": "MECH-P1-S04-Q03",
+        "pdf_q_no": 42,
+        "source_page": "21",
+        "verification_status": "corrected_typo",
+        "issue_note": "Two real PDF errors verified via pypdf: (1) Date mismatch — prints '07/08/2024' instead of Analysis Chart (p.7 & p.9) date '07.06.2024'. (2) Hindi term swap — PDF printed '(b) Kinematic friction/गतिक घर्षण' and '(d) Dynamic friction/शुद्धगतिक घर्षण' (swapped); corrected here so Kinematic='शुद्धगतिक' and Dynamic='गतिक'."
+      },
+      {
+        "id": "MECH-P1-S04-Q04",
+        "pdf_q_no": 41,
+        "source_page": "21",
+        "verification_status": "needs_manual_review",
+        "issue_note": "MAJOR Hindi-English mismatch verified via pypdf: English says 'when the body tends to move' (-> static friction, option C), whereas Hindi prints 'जब पिंड गति करता है' (meaning 'when the body moves' -> dynamic friction, option D). Answer (C) follows the authoritative English text."
+      },
+      {
+        "id": "MECH-P1-S04-Q10",
+        "pdf_q_no": 23,
+        "source_page": "16-17",
+        "verification_status": "corrected_typo",
+        "issue_note": "Verified via pypdf: PDF literally printed 'ΣFy = 0' twice in both option (C) ('ΣFy = 0, ΣFy = 0') and option (D) ('ΣFy = 0, ΣFy = 0 और ΣM = 0'), intending 'ΣFx = 0, ΣFy = 0'. Also note PDF solution wrongly states 3 equations for non-coplanar non-concurrent (3D requires 6 equations)."
+      },
+      {
+        "id": "MECH-P1-S05-Q09",
+        "pdf_q_no": 22,
+        "source_page": "16",
+        "verification_status": "needs_manual_review",
+        "issue_note": "Typos in PDF: 'shown' instead of 'shows', 'unprfedictable' instead of 'unpredictable', and Hindi says 'बेलनाकार भार' instead of 'बेलनाकार रोलर'. Diagram lacks rotational arrows, pivot dimensions, and rpm/gyroscopic context (PDF explanation cites impact load, while standard crusher mechanics also attributes >W to gyroscopic couple)."
+      },
+      {
+        "id": "MECH-P1-S05-Q10",
+        "pdf_q_no": 31,
+        "source_page": "18",
+        "verification_status": "commission_dropped",
+        "issue_note": "Commission dropped / Ans: (*). None of the four options is fully correct because option (D) wrongly joins parallel AND concurrent with 'and ... both' instead of 'OR'."
+      }
+    ],
+    "minor_notes_on_verified_count": 30,
+    "minor_notes_on_verified": [
+      {
+        "id": "MECH-P1-S01-Q02",
+        "pdf_q_no": 3,
+        "source_page": "12",
+        "issue_note": "Minor English grammar typo in PDF: 'it possess' instead of 'it possesses'. PDF solution writes P.E. = mgh (gravitational PE), whereas wound spring specifically stores elastic PE (1/2 kθ²)."
+      },
+      {
+        "id": "MECH-P1-S01-Q03",
+        "pdf_q_no": 1,
+        "source_page": "12",
+        "issue_note": "Minor English typo in option (A): 'represent' instead of 'represents'."
+      },
+      {
+        "id": "MECH-P1-S01-Q08",
+        "pdf_q_no": 8,
+        "source_page": "13",
+        "issue_note": "Minor English typo in option (C): 'same plain' instead of 'same plane'."
+      },
+      {
+        "id": "MECH-P1-S01-Q09",
+        "pdf_q_no": 9,
+        "source_page": "14",
+        "issue_note": "Minor typo in PDF explanation diagram label: 'F1 F2 F2 F3' instead of 'F1 F2 F3 F4'. Also PDF Hindi text uses 'गैर-समवर्ती'/'समवर्ती' for non-concurrent/concurrent (standard Hindi is 'असंगामी'/'संगामी')."
+      },
+      {
+        "id": "MECH-P1-S02-Q01",
+        "pdf_q_no": 47,
+        "source_page": "22",
+        "issue_note": "Minor Hindi grammar omission in PDF: 'जाना है' instead of 'जाना जाता है'."
+      },
+      {
+        "id": "MECH-P1-S02-Q03",
+        "pdf_q_no": 37,
+        "source_page": "20",
+        "issue_note": "None (minor PDF solution typo: 'f ∝ μR_N' should be 'f = μR_N'; 'f_s > f_k' specifically holds for limiting static friction f_lim > f_k)."
+      },
+      {
+        "id": "MECH-P1-S02-Q05",
+        "pdf_q_no": 50,
+        "source_page": "22",
+        "issue_note": "None (minor PDF solution wording: 'स्थैतिक घर्षण के कारण' should be 'स्थैतिक घर्षण का कोण')."
+      },
+      {
+        "id": "MECH-P1-S02-Q07",
+        "pdf_q_no": 10,
+        "source_page": "14",
+        "issue_note": "Minor English typo in option (D): 'All option are correct' instead of 'All options are correct'."
+      },
+      {
+        "id": "MECH-P1-S02-Q08",
+        "pdf_q_no": 14,
+        "source_page": "15",
+        "issue_note": "Verified directly against PDF page 15: Hindi options match English options correctly (raw OCR text had shifted Hindi line of (D) near (B), which is not an error in the printed PDF)."
+      },
+      {
+        "id": "MECH-P1-S02-Q09",
+        "pdf_q_no": 28,
+        "source_page": "18",
+        "issue_note": "Uniform/homogeneous mass distribution is implicitly assumed (noted in PDF solution)."
+      },
+      {
+        "id": "MECH-P1-S02-Q10",
+        "pdf_q_no": 32,
+        "source_page": "18",
+        "issue_note": "Awkward literal Hindi translation in PDF: 'शरीर' used for 'body' (standard technical term is 'पिंड')."
+      },
+      {
+        "id": "MECH-P1-S03-Q02",
+        "pdf_q_no": 19,
+        "source_page": "16",
+        "issue_note": "None (minor PDF solution spelling: 'Coplaner' instead of 'Coplanar')."
+      },
+      {
+        "id": "MECH-P1-S03-Q03",
+        "pdf_q_no": 34,
+        "source_page": "19",
+        "issue_note": "Date and shift are not printed in PDF (only 'SSC JE, 2015')."
+      },
+      {
+        "id": "MECH-P1-S03-Q05",
+        "pdf_q_no": 29,
+        "source_page": "18",
+        "issue_note": "Minor Hindi spelling typo in PDF option (A): 'वाह्य' instead of 'बाह्य'."
+      },
+      {
+        "id": "MECH-P1-S03-Q08",
+        "pdf_q_no": 49,
+        "source_page": "22",
+        "issue_note": "Minor Hindi grammar in PDF options (B) & (C): 'हो जाता है' instead of 'हो जाती है'. Note: static friction can accelerate a driven object (like car tires/walking), though in standard SSC JE context friction opposing free sliding reduces velocity."
+      },
+      {
+        "id": "MECH-P1-S03-Q09",
+        "pdf_q_no": 38,
+        "source_page": "20",
+        "issue_note": "Conceptual nuance: Option (B) omits 'up to the limiting friction value' (applies only to static friction before sliding begins), though (A) is unambiguously the intended false statement."
+      },
+      {
+        "id": "MECH-P1-S04-Q01",
+        "pdf_q_no": 4,
+        "source_page": "12-13",
+        "issue_note": "Wording nuance in option (D): uses 'directly dependent' in English instead of 'directly proportional' (Hindi correctly uses 'अनुक्रमानुपाती') and omits 'coplanar, concurrent' explicitly, though three forces in equilibrium (not parallel) must be coplanar and concurrent."
+      },
+      {
+        "id": "MECH-P1-S04-Q05",
+        "pdf_q_no": 48,
+        "source_page": "22",
+        "issue_note": "Exam tag 'SSC JE 25.01.2018 (Evening)' verified directly under Q48 via pypdf. Note PDF typos: 'डी अलेबर्ट्स'/'डी अल्बेटर्स' for 'D'Alembert's' and 'सरंक्षण' for 'संरक्षण'. Technically 'conservation of mechanical energy' is meant, since total energy including heat is conserved."
+      },
+      {
+        "id": "MECH-P1-S04-Q06",
+        "pdf_q_no": 16,
+        "source_page": "15",
+        "issue_note": "Question implicitly assumes a smooth/frictionless incline. Note inconsistency in PDF solution diagram, which draws friction force F = μR even though its equation sets mf = mg sinθ ignoring friction."
+      },
+      {
+        "id": "MECH-P1-S04-Q07",
+        "pdf_q_no": 17,
+        "source_page": "15",
+        "issue_note": "Exact exam date is not mentioned in PDF (only '2014 Evening')."
+      },
+      {
+        "id": "MECH-P1-S04-Q08",
+        "pdf_q_no": 40,
+        "source_page": "21",
+        "issue_note": "Minor English typo in PDF: 'an the horizontal force' instead of 'and a horizontal force'."
+      },
+      {
+        "id": "MECH-P1-S04-Q09",
+        "pdf_q_no": 21,
+        "source_page": "16",
+        "issue_note": "Minor English typo: 'Which statement give parameter correctly?' instead of 'gives the parameter correctly?'. Verified α symbols directly against PDF page 16 image."
+      },
+      {
+        "id": "MECH-P1-S05-Q01",
+        "pdf_q_no": 13,
+        "source_page": "14",
+        "issue_note": "Minor Hindi typos in PDF: 'निलंबल बिंदु' instead of 'निलंबन बिंदु', 'धूरी' instead of 'धुरी', and 'आप्लव केंद्र की बिंदु' instead of 'आप्लव केंद्र बिंदु'."
+      },
+      {
+        "id": "MECH-P1-S05-Q02",
+        "pdf_q_no": 35,
+        "source_page": "19",
+        "issue_note": "Verified directly via pypdf on PDF p.19: option (C) is 'ΣFx=0, ΣFy=0 & ΣMz-axis=0' and option (D) is 'ΣFx=0, ΣFy=0 & ΣFz=0', so Ans (D) is CORRECT (raw prompt OCR had swapped C and D!). Minor spelling typo in PDF: 'equlibrium' instead of 'equilibrium'. Date/shift not mentioned in PDF."
+      },
+      {
+        "id": "MECH-P1-S05-Q03",
+        "pdf_q_no": 44,
+        "source_page": "21",
+        "issue_note": "Subject categorization note: This is originally a Power Plant / Impulse Steam Turbine question placed under Mechanics -> Friction in YCT. Zero axial thrust additionally assumes symmetrical blades ($\\beta_1 = \\beta_2$). Minor Hindi typo in option (C): 'स्पर्शरखीय' instead of 'स्पर्शरेखीय'."
+      },
+      {
+        "id": "MECH-P1-S05-Q04",
+        "pdf_q_no": 15,
+        "source_page": "15",
+        "issue_note": "None (minor PDF solution wording: writes 'लामी प्रमेय' when actually applying the sine rule to the closed right-angled force triangle; numerical answer 25 N is exact)."
+      },
+      {
+        "id": "MECH-P1-S05-Q05",
+        "pdf_q_no": 24,
+        "source_page": "17",
+        "issue_note": "Minor English wording typo: 'represented at:' instead of 'represented as:'. Hindi punctuation typo '(1, 1, 1,)' cleaned."
+      },
+      {
+        "id": "MECH-P1-S05-Q06",
+        "pdf_q_no": 25,
+        "source_page": "17",
+        "issue_note": "None (note: raw prompt OCR placed option (D) text above option (A), verified normal A–D order via pypdf)."
+      },
+      {
+        "id": "MECH-P1-S05-Q07",
+        "pdf_q_no": 30,
+        "source_page": "18",
+        "issue_note": "Verified diagram directly from PDF page 18 image. Note: strictly speaking, support A also resists a 0.5 kN horizontal force and a fixed-end moment, while 'thrust' here means the vertical axial force along AB (0.866 kN). Minor OCR smudge in PDF Hindi solution line ('भ्रस्ट'/'थ्रस्ट')."
+      },
+      {
+        "id": "MECH-P1-S05-Q08",
+        "pdf_q_no": 46,
+        "source_page": "22",
+        "issue_note": "Question does not explicitly specify $g = 10\\,\\mathrm{m/s^2}$ (with standard $g = 9.81\\,\\mathrm{m/s^2}$, $a = 1.962\\,\\mathrm{m/s^2}$, closest option is still 2). Minor wording awkwardness ('prevents sliding' vs 'decelerates' — refers to maximum deceleration without slipping on a moving platform/vehicle)."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [
+      "Q37 (p.20) near-exact repeat of Q57 (p.24) — SSC JE Online Exam 03.03.2017, 2.45 pm",
+      "Q36 (p.19) closely related to Q51 (p.23) — SSC JE 23.01.2018 (Evening)",
+      "Q43 (p.21) and Q50 (p.22) are inverse forms of the same relation (μ = tan φ vs φs = tan⁻¹ μs)",
+      "Q8 (p.13) and Q9 (p.14) are inverse conceptual questions on collinear forces"
+    ],
+    "remaining_pages_or_q_numbers": "PDF/Book Pages 23-36: Q51 to Q112 (62 printed questions remaining across Friction [Q51-Q65], Machines [Q66-Q79], and Dynamics [Q80-Q112]; Q57 on p.24 repeats Q37 already included in Part 1 -> 61 unique questions remaining; planned as Part 2 [Sets 6-10: 50 Qs] + Part 3 [Set 11: 11 unique or 12 printed Qs])."
+  }
+}
