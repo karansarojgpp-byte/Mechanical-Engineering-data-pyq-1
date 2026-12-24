@@ -1,0 +1,2495 @@
+{
+  "metadata": {
+    "file_name": "fm_part1_sets1_5.json",
+    "version": "1.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 1 (Sets 1-5, 50 questions grouped by actual content difficulty)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "206-380",
+    "pages_extracted_in_this_batch": "207-216",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually and assigned Basic, Medium, or Advanced regardless of its original PDF question number.",
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 50 questions in Part 1 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 1,
+      "set_name": "Set 1 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q002",
+          "pdf_q_no": 2,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Gravity Dimensions",
+          "topic_hi": "विशिष्ट गुरुत्व का विमीय सूत्र",
+          "question_en": "The dimensional formula for specific gravity is given by:",
+          "question_hi": "विशिष्ट गुरुत्व का विमीय सूत्र क्या होगा?",
+          "options": {
+            "A": {
+              "en": "$M^1L^2T^0$",
+              "hi": "$M^1L^2T^0$"
+            },
+            "B": {
+              "en": "$M^0L^1T^1$",
+              "hi": "$M^0L^1T^1$"
+            },
+            "C": {
+              "en": "$M^0L^0T^0$",
+              "hi": "$M^0L^0T^0$"
+            },
+            "D": {
+              "en": "$M^1L^0T^1$",
+              "hi": "$M^1L^0T^1$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Specific gravity is the ratio of density of a fluid to density of water, so it is dimensionless: $[M^0L^0T^0]$.",
+          "explanation_hi": "विशिष्ट गुरुत्व दो घनत्वों का अनुपात है, इसलिए यह एक विमाहीन राशि है और इसका विमीय सूत्र $[M^0L^0T^0]$ होता है।",
+          "formula_used": "$S = \\frac{\\rho_{\\mathrm{fluid}}}{\\rho_{\\mathrm{water}}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate: FM_Q017"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 207
+        },
+        {
+          "id": "FM_Q003",
+          "pdf_q_no": 3,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Dimensions",
+          "topic_hi": "पृष्ठ तनाव की विमाएँ",
+          "question_en": "The dimensions of the surface tension are:",
+          "question_hi": "पृष्ठ तनाव की विमाएँ हैं:",
+          "options": {
+            "A": {
+              "en": "$[M^1L^1T^{-2}]$",
+              "hi": "$[M^1L^1T^{-2}]$"
+            },
+            "B": {
+              "en": "$[M^1L^{-1}T^{-2}]$",
+              "hi": "$[M^1L^{-1}T^{-2}]$"
+            },
+            "C": {
+              "en": "$[M^1L^0T^2]$",
+              "hi": "$[M^1L^0T^2]$"
+            },
+            "D": {
+              "en": "$[M^1L^0T^{-2}]$",
+              "hi": "$[M^1L^0T^{-2}]$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Surface tension $\\sigma = \\frac{F}{L}$. Dimensions $= \\frac{[MLT^{-2}]}{[L]} = [M^1L^0T^{-2}]$.",
+          "explanation_hi": "पृष्ठ तनाव $\\sigma = \\frac{F}{L}$। विमाएँ $= \\frac{[MLT^{-2}]}{[L]} = [M^1L^0T^{-2}]$।",
+          "formula_used": "$\\sigma = \\frac{F}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 207
+        },
+        {
+          "id": "FM_Q004",
+          "pdf_q_no": 4,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Volume & Density",
+          "topic_hi": "विशिष्ट आयतन एवं घनत्व",
+          "question_en": "The product of specific volume and density is:",
+          "question_hi": "विशिष्ट आयतन और घनत्व का गुणनफल ______ होता है।",
+          "options": {
+            "A": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "B": {
+              "en": "2.5",
+              "hi": "2.5"
+            },
+            "C": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "D": {
+              "en": "1.0",
+              "hi": "1.0"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Specific volume $v_s = \\frac{1}{\\rho}$, so $v_s \\times \\rho = 1.0$.",
+          "explanation_hi": "विशिष्ट आयतन $v_s = \\frac{1}{\\rho}$, इसलिए गुणनफल $v_s \\times \\rho = 1.0$ होता है।",
+          "formula_used": "$v_s \\cdot \\rho = 1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 207
+        },
+        {
+          "id": "FM_Q005",
+          "pdf_q_no": 5,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Mass Density Units",
+          "topic_hi": "द्रव्यमान घनत्व के मात्रक",
+          "question_en": "The CGS unit of mass density is:",
+          "question_hi": "द्रव्यमान घनत्व का CGS मात्रक क्या है?",
+          "options": {
+            "A": {
+              "en": "Kilogram per cubic centimetre",
+              "hi": "किलोग्राम प्रति घन सेंटीमीटर"
+            },
+            "B": {
+              "en": "Kilogram per cubic metre",
+              "hi": "किलोग्राम प्रति घन मीटर"
+            },
+            "C": {
+              "en": "Gram per cubic centimetre",
+              "hi": "ग्राम प्रति घन सेंटीमीटर"
+            },
+            "D": {
+              "en": "Gram per cubic metre",
+              "hi": "ग्राम प्रति घन मीटर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In the CGS system, mass is in grams and volume in cubic centimetres, so density is in $\\mathrm{g/cm^3}$.",
+          "explanation_hi": "CGS प्रणाली में द्रव्यमान ग्राम में और आयतन घन सेंटीमीटर में मापा जाता है, अतः मात्रक $\\mathrm{g/cm^3}$ होता है।",
+          "formula_used": "$\\rho = \\frac{m}{V}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 207
+        },
+        {
+          "id": "FM_Q006",
+          "pdf_q_no": 6,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Compressibility",
+          "topic_hi": "संपीड्यता",
+          "question_en": "Fluids undergo volumetric change under the action of external forces due to:",
+          "question_hi": "तरल पदार्थ बाह्य बलों की क्रिया के तहत आयतनिक परिवर्तन ______ के कारण करते हैं।",
+          "options": {
+            "A": {
+              "en": "Bulk modulus",
+              "hi": "आयतन प्रत्यास्थ मापांक"
+            },
+            "B": {
+              "en": "Compressibility",
+              "hi": "संपीड्यता (Compressibility)"
+            },
+            "C": {
+              "en": "Incompressibility",
+              "hi": "असंपीड्यता"
+            },
+            "D": {
+              "en": "Capillarity",
+              "hi": "केशिकत्व"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Compressibility is the property of a fluid to undergo a change in volume under external pressure.",
+          "explanation_hi": "संपीड्यता वह गुण है जिसके कारण बाह्य दाब लगने पर तरल के आयतन या घनत्व में परिवर्तन होता है।",
+          "formula_used": "$\\beta = \\frac{1}{K} = -\\frac{\\Delta V / V}{\\Delta P}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 207
+        },
+        {
+          "id": "FM_Q007",
+          "pdf_q_no": 7,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Volumetric Discharge Dimensions",
+          "topic_hi": "आयतनमितीय विसर्जन की विमाएँ",
+          "question_en": "The dimensional formula of Volumetric Discharge is given by:",
+          "question_hi": "आयतनमितीय विसर्जन का विमीय सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "$L^2T^{-2}$",
+              "hi": "$L^2T^{-2}$"
+            },
+            "B": {
+              "en": "$L^3T^{-2}$",
+              "hi": "$L^3T^{-2}$"
+            },
+            "C": {
+              "en": "$L^3T^{-1}$",
+              "hi": "$L^3T^{-1}$"
+            },
+            "D": {
+              "en": "$L^1T^{-2}$",
+              "hi": "$L^1T^{-2}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Discharge $Q = \\frac{\\text{Volume}}{\\text{Time}} = A v$, giving dimensions $[L^3T^{-1}]$.",
+          "explanation_hi": "विसर्जन $Q = \\frac{\\text{आयतन}}{\\text{समय}}$, अतः इसका विमीय सूत्र $[L^3T^{-1}]$ होता है।",
+          "formula_used": "$Q = \\frac{dV}{dt} = A v$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 208
+        },
+        {
+          "id": "FM_Q008",
+          "pdf_q_no": 8,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Force",
+          "topic_hi": "पृष्ठ तनाव का कारण",
+          "question_en": "The force behind the existence of surface tension is:",
+          "question_hi": "पृष्ठ तनाव की मौजूदगी के पीछे कौन-सा बल होता है?",
+          "options": {
+            "A": {
+              "en": "Compressive",
+              "hi": "संपीडन"
+            },
+            "B": {
+              "en": "Cohesion",
+              "hi": "ससंजन (Cohesion)"
+            },
+            "C": {
+              "en": "Adhesion",
+              "hi": "आसंजन"
+            },
+            "D": {
+              "en": "Tension",
+              "hi": "तनन"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Surface tension arises due to cohesive forces between like molecules of the liquid at the free surface.",
+          "explanation_hi": "पृष्ठ तनाव एक ही प्रकार के द्रव अणुओं के बीच ससंजक बल (Cohesion) के कारण उत्पन्न होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 208
+        },
+        {
+          "id": "FM_Q010",
+          "pdf_q_no": 10,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Discharge Unit Conversion",
+          "topic_hi": "विसर्जन मात्रक रूपांतरण",
+          "question_en": "The SI unit $1$ cubic metre per second is equal to:",
+          "question_hi": "SI इकाई में $1$ घन मीटर प्रति सेकंड किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "1000 litres per second",
+              "hi": "1000 लीटर प्रति सेकंड"
+            },
+            "B": {
+              "en": "10 litres per second",
+              "hi": "10 लीटर प्रति सेकंड"
+            },
+            "C": {
+              "en": "1 litre per second",
+              "hi": "1 लीटर प्रति सेकंड"
+            },
+            "D": {
+              "en": "100 litres per second",
+              "hi": "100 लीटर प्रति सेकंड"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$1\\ \\mathrm{m^3} = 1000\\ \\mathrm{L}$, so $1\\ \\mathrm{m^3/s} = 1000\\ \\mathrm{L/s}$.",
+          "explanation_hi": "चूंकि $1\\ \\mathrm{m^3} = 1000$ लीटर, अतः $1\\ \\mathrm{m^3/s} = 1000$ लीटर प्रति सेकंड होता है।",
+          "formula_used": "$1\\ \\mathrm{m^3/s} = 1000\\ \\mathrm{L/s}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 208
+        },
+        {
+          "id": "FM_Q014",
+          "pdf_q_no": 14,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pressure Head",
+          "topic_hi": "दाब शीर्ष",
+          "question_en": "Pressure head of a fluid represents:",
+          "question_hi": "किसी तरल का दाब शीर्ष किसे निरूपित करता है?",
+          "options": {
+            "A": {
+              "en": "Energy per unit mass",
+              "hi": "ऊर्जा प्रति इकाई द्रव्यमान"
+            },
+            "B": {
+              "en": "Energy per unit weight",
+              "hi": "ऊर्जा प्रति इकाई भार"
+            },
+            "C": {
+              "en": "Energy per unit length",
+              "hi": "ऊर्जा प्रति इकाई लंबाई"
+            },
+            "D": {
+              "en": "Energy per unit volume",
+              "hi": "ऊर्जा प्रति इकाई आयतन"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Pressure head $\\frac{P}{\\rho g}$ has units of metres ($\\mathrm{J/N}$), representing energy per unit weight.",
+          "explanation_hi": "दाब शीर्ष $\\frac{P}{\\rho g}$ का मात्रक मीटर ($\\mathrm{J/N}$) होता है, जो ऊर्जा प्रति इकाई भार दर्शाता है।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 209
+        },
+        {
+          "id": "FM_Q016",
+          "pdf_q_no": 16,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Compressibility & Bulk Modulus",
+          "topic_hi": "संपीड्यता और आयतन मापांक",
+          "question_en": "Which of the following statements is correct for compressibility?",
+          "question_hi": "संपीड्यता के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Compressibility is equal to bulk modulus",
+              "hi": "संपीड्यता, आयतन प्रत्यास्थता गुणांक के बराबर होती है"
+            },
+            "B": {
+              "en": "Compressibility is square root of bulk modulus",
+              "hi": "संपीड्यता, आयतन प्रत्यास्थता गुणांक का वर्गमूल होती है"
+            },
+            "C": {
+              "en": "Compressibility is reciprocal of bulk modulus",
+              "hi": "संपीड्यता, आयतन प्रत्यास्थता गुणांक का व्युत्क्रम होती है"
+            },
+            "D": {
+              "en": "Compressibility is square of bulk modulus",
+              "hi": "संपीड्यता, आयतन प्रत्यास्थता गुणांक का वर्ग होती है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Compressibility $\\beta$ is the reciprocal of bulk modulus $K$: $\\beta = \\frac{1}{K}$.",
+          "explanation_hi": "संपीड्यता $\\beta$ आयतन प्रत्यास्थता गुणांक $K$ का व्युत्क्रम ($\\beta = 1/K$) होती है।",
+          "formula_used": "$\\beta = \\frac{1}{K}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 210
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "set_name": "Set 2 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q017",
+          "pdf_q_no": 17,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Gravity Dimensions",
+          "topic_hi": "विशिष्ट गुरुत्व का विमीय सूत्र",
+          "question_en": "The dimensional formula of specific gravity is given by:",
+          "question_hi": "निम्न में से कौन-सा विशिष्ट गुरुत्व का विमीय सूत्र है?",
+          "options": {
+            "A": {
+              "en": "$M^1L^{-3}T^{-2}$",
+              "hi": "$M^1L^{-3}T^{-2}$"
+            },
+            "B": {
+              "en": "$M^2L^{-3}T^0$",
+              "hi": "$M^2L^{-3}T^0$"
+            },
+            "C": {
+              "en": "$M^0L^0T^0$",
+              "hi": "$M^0L^0T^0$"
+            },
+            "D": {
+              "en": "$M^1L^{-3}T^0$",
+              "hi": "$M^1L^{-3}T^0$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Specific gravity is dimensionless: $[M^0L^0T^0]$.",
+          "explanation_hi": "विशिष्ट गुरुत्व एक विमाहीन राशि है: $[M^0L^0T^0]$।",
+          "formula_used": "$S = \\frac{\\rho}{\\rho_w}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q002"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 210
+        },
+        {
+          "id": "FM_Q018",
+          "pdf_q_no": 18,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Unit",
+          "topic_hi": "पृष्ठ तनाव की इकाई",
+          "question_en": "What is the SI unit of surface tension?",
+          "question_hi": "पृष्ठ तनाव की SI इकाई क्या है?",
+          "options": {
+            "A": {
+              "en": "Unitless",
+              "hi": "इकाई रहित"
+            },
+            "B": {
+              "en": "N/m",
+              "hi": "N/m"
+            },
+            "C": {
+              "en": "N/m^2",
+              "hi": "N/m^2"
+            },
+            "D": {
+              "en": "N/m^3",
+              "hi": "N/m^3"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Surface tension is force per unit length ($\\sigma = F/L$), so its SI unit is $\\mathrm{N/m}$.",
+          "explanation_hi": "पृष्ठ तनाव प्रति इकाई लंबाई बल है, अतः इसका SI मात्रक $\\mathrm{N/m}$ होता है।",
+          "formula_used": "$\\sigma = \\frac{F}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate: FM_Q041"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 210
+        },
+        {
+          "id": "FM_Q019",
+          "pdf_q_no": 19,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Gravity of Mercury",
+          "topic_hi": "पारे का विशिष्ट गुरुत्व",
+          "question_en": "The value of specific gravity of mercury is:",
+          "question_hi": "पारे के विशिष्ट गुरुत्व का मान होता है:",
+          "options": {
+            "A": {
+              "en": "1.36",
+              "hi": "1.36"
+            },
+            "B": {
+              "en": "13.6",
+              "hi": "13.6"
+            },
+            "C": {
+              "en": "0.0012",
+              "hi": "0.0012"
+            },
+            "D": {
+              "en": "0.136",
+              "hi": "0.136"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Density of mercury is $\\approx 13600\\ \\mathrm{kg/m^3}$ and water is $1000\\ \\mathrm{kg/m^3}$, so $S_{\\mathrm{Hg}} = 13.6$.",
+          "explanation_hi": "पारे का घनत्व $13600\\ \\mathrm{kg/m^3}$ और जल का $1000\\ \\mathrm{kg/m^3}$ होने से विशिष्ट गुरुत्व $13.6$ होता है।",
+          "formula_used": "$S_{\\mathrm{Hg}} = \\frac{13600}{1000} = 13.6$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 210
+        },
+        {
+          "id": "FM_Q020",
+          "pdf_q_no": 20,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Gauge Pressure",
+          "topic_hi": "गेज दाब",
+          "question_en": "Which pressure indicates the difference between the atmospheric pressure and the absolute pressure?",
+          "question_hi": "कौन-सा दाब वायुमंडलीय दाब और निरपेक्ष दाब के बीच अंतर को दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "Local atmospheric pressure",
+              "hi": "स्थानीय वायुमंडलीय दाब"
+            },
+            "B": {
+              "en": "Gauge pressure",
+              "hi": "गेज दाब (Gauge pressure)"
+            },
+            "C": {
+              "en": "Vacuum pressure",
+              "hi": "निर्वात दाब"
+            },
+            "D": {
+              "en": "System pressure",
+              "hi": "सिस्टम दाब"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Gauge pressure is measured relative to atmospheric pressure: $P_{\\mathrm{gauge}} = P_{\\mathrm{abs}} - P_{\\mathrm{atm}}$.",
+          "explanation_hi": "वायुमंडलीय दाब और निरपेक्ष दाब के अंतर को गेज दाब ($P_{\\mathrm{gauge}} = P_{\\mathrm{abs}} - P_{\\mathrm{atm}}$) कहते हैं।",
+          "formula_used": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 210
+        },
+        {
+          "id": "FM_Q024",
+          "pdf_q_no": 24,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pascal's Law",
+          "topic_hi": "पास्कल का नियम",
+          "question_en": "According to ______, the intensity of pressure in a liquid at rest is constant in all directions.",
+          "question_hi": "______ के अनुसार, विरामावस्था में किसी तरल में दाब की तीव्रता सभी दिशाओं में नियत होती है।",
+          "options": {
+            "A": {
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            "B": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "C": {
+              "en": "Hydrostatic law",
+              "hi": "द्रवस्थैतिक नियम"
+            },
+            "D": {
+              "en": "Boyle's law",
+              "hi": "बॉयल का नियम"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Pascal's law states that pressure intensity at a point in a static fluid is equal in all directions.",
+          "explanation_hi": "पास्कल के नियम के अनुसार विरामावस्था में किसी बिंदु पर तरल में दाब की तीव्रता सभी दिशाओं में समान होती है।",
+          "formula_used": "$P_x = P_y = P_z$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 211
+        },
+        {
+          "id": "FM_Q026",
+          "pdf_q_no": 26,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Density of Water",
+          "topic_hi": "जल का घनत्व",
+          "question_en": "What is the value of the density of water at $4^\\circ\\mathrm{C}$?",
+          "question_hi": "$4^\\circ\\mathrm{C}$ पर जल के घनत्व का मान क्या होता है?",
+          "options": {
+            "A": {
+              "en": "1000 g/cm^3",
+              "hi": "1000 g/cm^3"
+            },
+            "B": {
+              "en": "100 g/cm^3",
+              "hi": "100 g/cm^3"
+            },
+            "C": {
+              "en": "10 g/cm^3",
+              "hi": "10 g/cm^3"
+            },
+            "D": {
+              "en": "1 g/cm^3",
+              "hi": "1 g/cm^3"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "At $4^\\circ\\mathrm{C}$, water has maximum density: $1000\\ \\mathrm{kg/m^3} = 1\\ \\mathrm{g/cm^3}$.",
+          "explanation_hi": "$4^\\circ\\mathrm{C}$ पर जल का घनत्व अधिकतम $1000\\ \\mathrm{kg/m^3} = 1\\ \\mathrm{g/cm^3}$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        },
+        {
+          "id": "FM_Q033",
+          "pdf_q_no": 33,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Properties",
+          "topic_hi": "आदर्श तरल के गुण",
+          "question_en": "Which of the following is not a property of an ideal fluid?",
+          "question_hi": "निम्नलिखित में से कौन-सा एक आदर्श तरल का गुण नहीं है?",
+          "options": {
+            "A": {
+              "en": "Flow is irrotational",
+              "hi": "प्रवाह अघूर्णीय होता है"
+            },
+            "B": {
+              "en": "It has no viscosity",
+              "hi": "कोई श्यानता नहीं होती है"
+            },
+            "C": {
+              "en": "It has viscosity",
+              "hi": "श्यानता होती है"
+            },
+            "D": {
+              "en": "It is incompressible",
+              "hi": "यह असंपीड्य होता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "An ideal fluid is incompressible, irrotational, and has zero viscosity.",
+          "explanation_hi": "आदर्श तरल असंपीड्य, अघूर्णीय और श्यानता-रहित ($\\mu = 0$) होता है।",
+          "formula_used": "$\\mu = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 213
+        },
+        {
+          "id": "FM_Q034",
+          "pdf_q_no": 34,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid Behavior",
+          "topic_hi": "न्यूटोनियन तरल व्यवहार",
+          "question_en": "Variation of stress with strain rate for a Newtonian fluid is:",
+          "question_hi": "एक न्यूटनी तरल के लिए विकृति दर के साथ प्रतिबल का परिवर्तन कैसा होता है?",
+          "options": {
+            "A": {
+              "en": "Hyperbolic",
+              "hi": "अतिपरवलयिक"
+            },
+            "B": {
+              "en": "Linear",
+              "hi": "रैखिक (Linear)"
+            },
+            "C": {
+              "en": "Elliptical",
+              "hi": "दीर्घवृत्ताकार"
+            },
+            "D": {
+              "en": "Parabolic",
+              "hi": "परवलयिक"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Newton's law of viscosity $\\tau = \\mu \\frac{du}{dy}$ gives a linear relationship between shear stress and strain rate.",
+          "explanation_hi": "न्यूटन के श्यानता नियम $\\tau = \\mu \\frac{du}{dy}$ के अनुसार प्रतिबल और विकृति दर में रैखिक संबंध होता है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 213
+        },
+        {
+          "id": "FM_Q035",
+          "pdf_q_no": 35,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Units of Viscosity",
+          "topic_hi": "श्यानता के मात्रक",
+          "question_en": "Which of the following does NOT represent a unit of viscosity?",
+          "question_hi": "निम्नलिखित में से क्या श्यानता के मात्रक को नहीं दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "Stoke",
+              "hi": "स्टोक"
+            },
+            "B": {
+              "en": "Poise",
+              "hi": "पॉइज"
+            },
+            "C": {
+              "en": "m^2/s",
+              "hi": "m^2/s"
+            },
+            "D": {
+              "en": "N-m/s",
+              "hi": "N-m/s"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Stoke, Poise, and $\\mathrm{m^2/s}$ are viscosity units; $\\mathrm{N\\cdot m/s}$ is power (Watt).",
+          "explanation_hi": "स्टोक, पॉइज और $\\mathrm{m^2/s}$ श्यानता के मात्रक हैं; $\\mathrm{N\\cdot m/s}$ शक्ति का मात्रक है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 213
+        },
+        {
+          "id": "FM_Q036",
+          "pdf_q_no": 36,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Stoke Unit",
+          "topic_hi": "स्टोक मात्रक",
+          "question_en": "Stoke is another unit of:",
+          "question_hi": "स्टोक किसका दूसरा मात्रक है?",
+          "options": {
+            "A": {
+              "en": "Kinematic viscosity",
+              "hi": "शुद्धगतिक श्यानता"
+            },
+            "B": {
+              "en": "Velocity gradient",
+              "hi": "वेग प्रवणता"
+            },
+            "C": {
+              "en": "Shear stress",
+              "hi": "अपरूपण प्रतिबल"
+            },
+            "D": {
+              "en": "Dynamic viscosity",
+              "hi": "गतिक श्यानता"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Stoke is the CGS unit of kinematic viscosity ($1\\ \\mathrm{Stoke} = 10^{-4}\\ \\mathrm{m^2/s}$).",
+          "explanation_hi": "स्टोक शुद्धगतिक श्यानता का CGS मात्रक है ($1\\ \\mathrm{m^2/s} = 10^4\\ \\mathrm{Stoke}$)।",
+          "formula_used": "$1\\ \\mathrm{Stoke} = 10^{-4}\\ \\mathrm{m^2/s}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 213
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "set_name": "Set 3 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q037",
+          "pdf_q_no": 37,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Units of Pressure",
+          "topic_hi": "दाब के मात्रक",
+          "question_en": "Which of the following is NOT a unit of pressure?",
+          "question_hi": "निम्नलिखित में से कौन-सा एक दाब की इकाई नहीं है?",
+          "options": {
+            "A": {
+              "en": "Pa",
+              "hi": "Pa"
+            },
+            "B": {
+              "en": "Bar",
+              "hi": "Bar"
+            },
+            "C": {
+              "en": "N/m^2",
+              "hi": "N/m^2"
+            },
+            "D": {
+              "en": "Joule",
+              "hi": "जूल (Joule)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Pa, Bar, and $\\mathrm{N/m^2}$ are pressure units. Joule is the SI unit of work/energy.",
+          "explanation_hi": "Pa, Bar और $\\mathrm{N/m^2}$ दाब की इकाइयाँ हैं, जबकि जूल कार्य/ऊर्जा की इकाई है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 213
+        },
+        {
+          "id": "FM_Q038",
+          "pdf_q_no": 38,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Non-Newtonian Fluid",
+          "topic_hi": "गैर-न्यूटोनियन तरल",
+          "question_en": "If the relationship between shear stress of a fluid is NOT linear to the velocity gradient, then the fluid is:",
+          "question_hi": "यदि तरल के अपरूपण प्रतिबल और वेग प्रवणता के बीच संबंध रैखिक न हो, तो तरल कहलाता है:",
+          "options": {
+            "A": {
+              "en": "A compressible fluid",
+              "hi": "एक संपीड्य तरल"
+            },
+            "B": {
+              "en": "A Newtonian fluid",
+              "hi": "एक न्यूटोनियन तरल"
+            },
+            "C": {
+              "en": "A non-Newtonian fluid",
+              "hi": "एक गैर-न्यूटोनियन तरल"
+            },
+            "D": {
+              "en": "An ideal fluid",
+              "hi": "एक आदर्श तरल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Fluids with a non-linear shear stress vs velocity gradient relationship are non-Newtonian fluids.",
+          "explanation_hi": "वे तरल जिनमें अपरूपण प्रतिबल और वेग प्रवणता के बीच रैखिक संबंध नहीं होता, गैर-न्यूटोनियन तरल कहलाते हैं।",
+          "formula_used": "$\\tau = A\\left(\\frac{du}{dy}\\right)^n + B$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 213
+        },
+        {
+          "id": "FM_Q039",
+          "pdf_q_no": 39,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Kinematic Viscosity",
+          "topic_hi": "शुद्धगतिक श्यानता",
+          "question_en": "What is kinematic viscosity?",
+          "question_hi": "शुद्धगतिक श्यानता क्या है?",
+          "options": {
+            "A": {
+              "en": "It is the rate of change of shear stress",
+              "hi": "यह कर्तन प्रतिबल के परिवर्तन की दर है"
+            },
+            "B": {
+              "en": "It is the ratio of dynamic viscosity to relative density",
+              "hi": "यह गतिक श्यानता व सापेक्ष घनत्व का अनुपात है"
+            },
+            "C": {
+              "en": "It is the ratio of dynamic viscosity to mass density",
+              "hi": "यह गतिक श्यानता व द्रव्यमान घनत्व का अनुपात है"
+            },
+            "D": {
+              "en": "It is the rate of change of shear strain",
+              "hi": "यह कर्तन विकृति के परिवर्तन की दर है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Kinematic viscosity $\\nu = \\frac{\\mu}{\\rho}$ is the ratio of dynamic viscosity to mass density.",
+          "explanation_hi": "शुद्धगतिक श्यानता $\\nu = \\frac{\\mu}{\\rho}$ गतिक श्यानता और द्रव्यमान घनत्व का अनुपात होती है।",
+          "formula_used": "$\\nu = \\frac{\\mu}{\\rho}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 214
+        },
+        {
+          "id": "FM_Q041",
+          "pdf_q_no": 41,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Unit",
+          "topic_hi": "पृष्ठ तनाव की इकाई",
+          "question_en": "What is the unit of surface tension?",
+          "question_hi": "सतह तनाव की क्या इकाई होती है?",
+          "options": {
+            "A": {
+              "en": "kg/m",
+              "hi": "kg/m"
+            },
+            "B": {
+              "en": "N/m",
+              "hi": "N/m"
+            },
+            "C": {
+              "en": "N-m",
+              "hi": "N-m"
+            },
+            "D": {
+              "en": "N",
+              "hi": "N"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Surface tension $\\sigma = F/L$ has SI unit $\\mathrm{N/m}$.",
+          "explanation_hi": "पृष्ठ तनाव $\\sigma = F/L$ का SI मात्रक $\\mathrm{N/m}$ होता है।",
+          "formula_used": "$\\sigma = \\frac{F}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q018"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 214
+        },
+        {
+          "id": "FM_Q045",
+          "pdf_q_no": 45,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Gravity of Water",
+          "topic_hi": "जल का विशिष्ट गुरुत्व",
+          "question_en": "The specific gravity of water at standard atmospheric conditions is:",
+          "question_hi": "मानक वायुमंडलीय स्थिति पर पानी का विशिष्ट गुरुत्व होता है:",
+          "options": {
+            "A": {
+              "en": "Greater than 1",
+              "hi": "1 से ज्यादा"
+            },
+            "B": {
+              "en": "Less than 0",
+              "hi": "0 से कम"
+            },
+            "C": {
+              "en": "1",
+              "hi": "1"
+            },
+            "D": {
+              "en": "0",
+              "hi": "0"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Water is the standard reference liquid for liquids, so its specific gravity at $4^\\circ\\mathrm{C}$ is $1$.",
+          "explanation_hi": "द्रवों के लिए जल मानक तरल है, इसलिए इसका विशिष्ट गुरुत्व $1$ होता है।",
+          "formula_used": "$S_w = \\frac{\\rho_w}{\\rho_w} = 1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 215
+        },
+        {
+          "id": "FM_Q048",
+          "pdf_q_no": 48,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Absolute Viscosity Unit",
+          "topic_hi": "परम श्यानता की इकाई",
+          "question_en": "What is the unit of absolute viscosity?",
+          "question_hi": "परम श्यानता (Absolute viscosity) की इकाई क्या है?",
+          "options": {
+            "A": {
+              "en": "Centipoise",
+              "hi": "सेंटीपॉइज (Centipoise)"
+            },
+            "B": {
+              "en": "Saybolt universal unit",
+              "hi": "से-बोल्ट सार्वत्रिक इकाई"
+            },
+            "C": {
+              "en": "Viscosity index",
+              "hi": "श्यानता सूचकांक"
+            },
+            "D": {
+              "en": "Centistoke",
+              "hi": "सेंटीस्टोक"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Poise and centipoise are CGS units of absolute (dynamic) viscosity. Centistoke is for kinematic viscosity.",
+          "explanation_hi": "सेंटीपॉइज परम (गतिक) श्यानता की इकाई है, जबकि सेंटीस्टोक शुद्धगतिक श्यानता की।",
+          "formula_used": "$1\\ \\mathrm{Poise} = 0.1\\ \\mathrm{N\\cdot s/m^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 215
+        },
+        {
+          "id": "FM_Q050",
+          "pdf_q_no": 50,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Definition",
+          "topic_hi": "पृष्ठ तनाव की परिभाषा",
+          "question_en": "Stretching tendency of liquid surfaces is known as:",
+          "question_hi": "तरल सतहों की तनन प्रवृत्ति को ______ के रूप में जाना जाता है।",
+          "options": {
+            "A": {
+              "en": "Adhesion",
+              "hi": "आसंजन"
+            },
+            "B": {
+              "en": "Surface tension",
+              "hi": "पृष्ठ तनाव (Surface tension)"
+            },
+            "C": {
+              "en": "Cavitation",
+              "hi": "गुहिकायन"
+            },
+            "D": {
+              "en": "Cohesion",
+              "hi": "ससंजकता"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The tendency of a liquid surface to contract and act like a stretched elastic membrane is called surface tension.",
+          "explanation_hi": "तरल सतह की सिकुड़ने और तनन झिल्ली की तरह व्यवहार करने की प्रवृत्ति पृष्ठ तनाव कहलाती है।",
+          "formula_used": "$\\sigma = \\frac{F}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 216
+        },
+        {
+          "id": "FM_Q051",
+          "pdf_q_no": 51,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Volume Dimensions",
+          "topic_hi": "विशिष्ट आयतन की विमा",
+          "question_en": "Dimension of specific volume is:",
+          "question_hi": "विशिष्ट आयतन की विमा है:",
+          "options": {
+            "A": {
+              "en": "$L^3M^{-1}T^0$",
+              "hi": "$L^3M^{-1}T^0$"
+            },
+            "B": {
+              "en": "$L^3M^1T^2$",
+              "hi": "$L^3M^1T^2$"
+            },
+            "C": {
+              "en": "$L^1M^3T^0$",
+              "hi": "$L^1M^3T^0$"
+            },
+            "D": {
+              "en": "$L^3M^1T^1$",
+              "hi": "$L^3M^1T^1$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Specific volume $v = \\frac{V}{m}$ has SI unit $\\mathrm{m^3/kg}$ and dimensions $[L^3M^{-1}T^0]$.",
+          "explanation_hi": "विशिष्ट आयतन $v = \\frac{V}{m}$ का विमीय सूत्र $[L^3M^{-1}T^0]$ होता है।",
+          "formula_used": "$v = \\frac{V}{m}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 216
+        },
+        {
+          "id": "FM_Q052",
+          "pdf_q_no": 52,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Absolute Pressure Dimensions",
+          "topic_hi": "परम दाब की विमा",
+          "question_en": "Dimension of absolute pressure is:",
+          "question_hi": "परम दाब की विमा है:",
+          "options": {
+            "A": {
+              "en": "$M^1L^{-1}T^{-2}$",
+              "hi": "$M^1L^{-1}T^{-2}$"
+            },
+            "B": {
+              "en": "$M^1L^{-1}T^2$",
+              "hi": "$M^1L^{-1}T^2$"
+            },
+            "C": {
+              "en": "$M^1L^1T^{-2}$",
+              "hi": "$M^1L^1T^{-2}$"
+            },
+            "D": {
+              "en": "$M^1L^{-1}T^{-1}$",
+              "hi": "$M^1L^{-1}T^{-1}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Pressure $P = \\frac{F}{A}$ has dimensions $\\frac{[MLT^{-2}]}{[L^2]} = [M^1L^{-1}T^{-2}]$.",
+          "explanation_hi": "दाब $P = \\frac{F}{A}$ की विमा $[M^1L^{-1}T^{-2}]$ होती है।",
+          "formula_used": "$P = \\frac{F}{A}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF prints option B identical to A ($M^1L^{-1}T^{-2}$); fixed B to $T^2$ for clean options.",
+          "source_page": 216
+        },
+        {
+          "id": "FM_Q054",
+          "pdf_q_no": 54,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid Relation",
+          "topic_hi": "न्यूटनी तरल संबंध",
+          "question_en": "Relation between shear stress and velocity gradient for Newtonian fluid is:",
+          "question_hi": "न्यूटनी तरल के लिए कर्तन प्रतिबल तथा वेग प्रवणता के बीच संबंध होता है:",
+          "options": {
+            "A": {
+              "en": "Non-linear",
+              "hi": "अरैखिक"
+            },
+            "B": {
+              "en": "Linear",
+              "hi": "रैखिक (Linear)"
+            },
+            "C": {
+              "en": "Logarithmic",
+              "hi": "लघुगणकीय"
+            },
+            "D": {
+              "en": "Exponential",
+              "hi": "चरघातांकीय"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "For a Newtonian fluid, $\\tau = \\mu \\frac{du}{dy}$ is linear.",
+          "explanation_hi": "न्यूटनी तरल के लिए $\\tau = \\mu \\frac{du}{dy}$ रैखिक संबंध है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q034"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 216
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "set_name": "Set 4 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q001",
+          "pdf_q_no": 1,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Weight Calculation",
+          "topic_hi": "विशिष्ट भार गणना",
+          "question_en": "What will be specific weight of one litre of petrol of specific gravity $0.7$? (Take $g = 9.81\\ \\mathrm{m/s^2}$)",
+          "question_hi": "एक लीटर पेट्रोल का विशिष्ट गुरुत्व $0.7$ है। इसका विशिष्ट भार क्या होगा? ($g = 9.81\\ \\mathrm{m/s^2}$ मानिए)",
+          "options": {
+            "A": {
+              "en": "7286 N/m^3",
+              "hi": "7286 N/m^3"
+            },
+            "B": {
+              "en": "6256 N/m^3",
+              "hi": "6256 N/m^3"
+            },
+            "C": {
+              "en": "5436 N/m^3",
+              "hi": "5436 N/m^3"
+            },
+            "D": {
+              "en": "6867 N/m^3",
+              "hi": "6867 N/m^3"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Density $\\rho = 0.7 \\times 1000 = 700\\ \\mathrm{kg/m^3}$. Specific weight $w = \\rho g = 700 \\times 9.81 = 6867\\ \\mathrm{N/m^3}$.",
+          "explanation_hi": "पेट्रोल का घनत्व $\\rho = 700\\ \\mathrm{kg/m^3}$। विशिष्ट भार $w = 700 \\times 9.81 = 6867\\ \\mathrm{N/m^3}$।",
+          "formula_used": "$w = \\rho g$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 207
+        },
+        {
+          "id": "FM_Q011",
+          "pdf_q_no": 11,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Volume of Air",
+          "topic_hi": "वायु का विशिष्ट आयतन",
+          "question_en": "The specific volume of air is:",
+          "question_hi": "वायु का विशिष्ट आयतन है:",
+          "options": {
+            "A": {
+              "en": "1.5 m^3/kg",
+              "hi": "1.5 m^3/kg"
+            },
+            "B": {
+              "en": "1.25 m^3/kg",
+              "hi": "1.25 m^3/kg"
+            },
+            "C": {
+              "en": "0.816 m^3/kg",
+              "hi": "0.816 m^3/kg"
+            },
+            "D": {
+              "en": "1.125 m^3/kg",
+              "hi": "1.125 m^3/kg"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Standard air density $\\rho \\approx 1.225\\ \\mathrm{kg/m^3}$, so $v_s = \\frac{1}{1.225} \\approx 0.816\\ \\mathrm{m^3/kg}$.",
+          "explanation_hi": "मानक स्थिति में वायु का घनत्व $1.225\\ \\mathrm{kg/m^3}$, अतः विशिष्ट आयतन $v_s = \\frac{1}{1.225} \\approx 0.816\\ \\mathrm{m^3/kg}$।",
+          "formula_used": "$v_s = \\frac{1}{\\rho}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 209
+        },
+        {
+          "id": "FM_Q013",
+          "pdf_q_no": 13,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Volume Calculation",
+          "topic_hi": "विशिष्ट आयतन की गणना",
+          "question_en": "If the specific weight of a fluid is $19620\\ \\mathrm{N/m^3}$, then what will be its specific volume in $\\mathrm{m^3/kg}$? (Take $g = 9.81\\ \\mathrm{m/s^2}$)",
+          "question_hi": "यदि किसी द्रव का विशिष्ट भार $19620\\ \\mathrm{N/m^3}$ है, तो $\\mathrm{m^3/kg}$ में इसका विशिष्ट आयतन क्या होगा?",
+          "options": {
+            "A": {
+              "en": "$0.5 \\times 10^{-3}$",
+              "hi": "$0.5 \\times 10^{-3}$"
+            },
+            "B": {
+              "en": "$5 \\times 10^{-3}$",
+              "hi": "$5 \\times 10^{-3}$"
+            },
+            "C": {
+              "en": "$0.5 \\times 10^{-5}$",
+              "hi": "$0.5 \\times 10^{-5}$"
+            },
+            "D": {
+              "en": "$5 \\times 10^{-5}$",
+              "hi": "$5 \\times 10^{-5}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$\\rho = \\frac{19620}{9.81} = 2000\\ \\mathrm{kg/m^3} \\implies v_s = \\frac{1}{2000} = 0.5 \\times 10^{-3}\\ \\mathrm{m^3/kg}$.",
+          "explanation_hi": "$\\rho = \\frac{19620}{9.81} = 2000\\ \\mathrm{kg/m^3} \\implies v_s = 0.5 \\times 10^{-3}\\ \\mathrm{m^3/kg}$।",
+          "formula_used": "$v_s = \\frac{g}{w}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 209
+        },
+        {
+          "id": "FM_Q015",
+          "pdf_q_no": 15,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Mass Density Calculation",
+          "topic_hi": "द्रव्यमान घनत्व गणना",
+          "question_en": "What will be the mass density of one litre of a fluid which weighs $9.81\\ \\mathrm{N}$? (Take $g = 9.81\\ \\mathrm{m/s^2}$)",
+          "question_hi": "$9.81\\ \\mathrm{N}$ भार वाले एक लीटर तरल का द्रव्यमान घनत्व क्या होगा?",
+          "options": {
+            "A": {
+              "en": "100 kg/m^3",
+              "hi": "100 kg/m^3"
+            },
+            "B": {
+              "en": "1000 g/cm^3",
+              "hi": "1000 g/cm^3"
+            },
+            "C": {
+              "en": "1000 kg/m^3",
+              "hi": "1000 kg/m^3"
+            },
+            "D": {
+              "en": "100 g/cm^3",
+              "hi": "100 g/cm^3"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$V = 1\\ \\mathrm{L} = 0.001\\ \\mathrm{m^3}$. $\\rho = \\frac{W}{V g} = \\frac{9.81}{0.001 \\times 9.81} = 1000\\ \\mathrm{kg/m^3}$.",
+          "explanation_hi": "$V = 0.001\\ \\mathrm{m^3}$। $\\rho = \\frac{9.81}{0.001 \\times 9.81} = 1000\\ \\mathrm{kg/m^3}$।",
+          "formula_used": "$\\rho = \\frac{W}{V g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 210
+        },
+        {
+          "id": "FM_Q021",
+          "pdf_q_no": 21,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid Examples",
+          "topic_hi": "न्यूटोनियन तरल उदाहरण",
+          "question_en": "For which of the following fluids is the rate of deformation proportional to the shear stress?",
+          "question_hi": "निम्नलिखित में से किस तरल के विरूपण की दर अपरूपण प्रतिबल के समानुपाती होती है?",
+          "options": {
+            "A": {
+              "en": "Milk",
+              "hi": "दूध"
+            },
+            "B": {
+              "en": "Blood",
+              "hi": "रक्त"
+            },
+            "C": {
+              "en": "Rice starch",
+              "hi": "धान मांड"
+            },
+            "D": {
+              "en": "Gasoline",
+              "hi": "गैसोलीन (Gasoline)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Gasoline is a Newtonian fluid; milk, blood, and rice starch are non-Newtonian.",
+          "explanation_hi": "गैसोलीन एक न्यूटोनियन तरल है, जबकि दूध, रक्त और धान मांड गैर-न्यूटोनियन हैं।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 211
+        },
+        {
+          "id": "FM_Q022",
+          "pdf_q_no": 22,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Barometric Pressure Calculation",
+          "topic_hi": "बैरोमीटर दाब गणना",
+          "question_en": "What will be the atmospheric pressure when the barometric reading is $750\\ \\mathrm{mm\\ Hg}$ and $g = 9.81\\ \\mathrm{m/s^2}$? Assume density of mercury is $13600\\ \\mathrm{kg/m^3}$.",
+          "question_hi": "वायुमंडलीय दाब क्या होगा जब बैरोमीटर रीडिंग $750\\ \\mathrm{mm\\ Hg}$ और $g = 9.81\\ \\mathrm{m/s^2}$ हो?",
+          "options": {
+            "A": {
+              "en": "10.006 kPa",
+              "hi": "10.006 kPa"
+            },
+            "B": {
+              "en": "100.06 Pa",
+              "hi": "100.06 Pa"
+            },
+            "C": {
+              "en": "100.06 kPa",
+              "hi": "100.06 kPa"
+            },
+            "D": {
+              "en": "1000.6 Pa",
+              "hi": "1000.6 Pa"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$P_{\\mathrm{atm}} = 13600 \\times 9.81 \\times 0.75 = 100062\\ \\mathrm{Pa} \\approx 100.06\\ \\mathrm{kPa}$.",
+          "explanation_hi": "$P_{\\mathrm{atm}} = 13600 \\times 9.81 \\times 0.75 = 100062\\ \\mathrm{Pa} \\approx 100.06\\ \\mathrm{kPa}$।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 211
+        },
+        {
+          "id": "FM_Q023",
+          "pdf_q_no": 23,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ratio of Pressure Intensities",
+          "topic_hi": "दाब तीव्रताओं का अनुपात",
+          "question_en": "What will be the ratio of pressure intensities of $0.4\\ \\mathrm{m}$ of water column to $0.2\\ \\mathrm{m}$ of oil of specific gravity $0.8$?",
+          "question_hi": "जल के $0.4\\ \\mathrm{m}$ स्तंभ और $0.8$ विशिष्ट गुरुत्व वाले तेल के $0.2\\ \\mathrm{m}$ स्तंभ की दाब तीव्रता का अनुपात क्या होगा?",
+          "options": {
+            "A": {
+              "en": "3/2",
+              "hi": "3/2"
+            },
+            "B": {
+              "en": "7/2",
+              "hi": "7/2"
+            },
+            "C": {
+              "en": "5/2",
+              "hi": "5/2"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$\\frac{P_w}{P_{\\mathrm{oil}}} = \\frac{1000 \\times 0.4}{800 \\times 0.2} = \\frac{400}{160} = \\frac{5}{2}$.",
+          "explanation_hi": "$\\frac{P_w}{P_{\\mathrm{oil}}} = \\frac{1000 \\times 0.4}{800 \\times 0.2} = \\frac{5}{2}$।",
+          "formula_used": "$\\frac{P_1}{P_2} = \\frac{S_1 h_1}{S_2 h_2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF English text prints 0.4 mm typo while Hindi and solution use 0.4 m.",
+          "source_page": 211
+        },
+        {
+          "id": "FM_Q025",
+          "pdf_q_no": 25,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pressure Head of Oil",
+          "topic_hi": "तेल का दाब शीर्ष",
+          "question_en": "If pressure intensity at a point is $2.7\\ \\mathrm{N/cm^2}$, what will be the pressure head of oil of specific gravity $0.9$? Take $g = 10\\ \\mathrm{m/s^2}$.",
+          "question_hi": "यदि दाब तीव्रता $2.7\\ \\mathrm{N/cm^2}$ है, तो विशिष्ट गुरुत्व $0.9$ वाले तेल का दाब शीर्ष क्या होगा?",
+          "options": {
+            "A": {
+              "en": "30 cm of oil",
+              "hi": "तेल का 30 cm"
+            },
+            "B": {
+              "en": "3 m of oil",
+              "hi": "तेल का 3 m"
+            },
+            "C": {
+              "en": "3 cm of oil",
+              "hi": "तेल का 3 cm"
+            },
+            "D": {
+              "en": "3 mm of oil",
+              "hi": "तेल का 3 mm"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$P = 27000\\ \\mathrm{N/m^2}$, $\\rho_{\\mathrm{oil}} = 900\\ \\mathrm{kg/m^3}$. $h = \\frac{27000}{900 \\times 10} = 3\\ \\mathrm{m}$.",
+          "explanation_hi": "$P = 27000\\ \\mathrm{N/m^2}$, $\\rho_{\\mathrm{oil}} = 900\\ \\mathrm{kg/m^3}$। $h = 3\\ \\mathrm{m}$ तेल।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 211
+        },
+        {
+          "id": "FM_Q027",
+          "pdf_q_no": 27,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Equivalent Pressure Head",
+          "topic_hi": "समतुल्य दाब शीर्ष",
+          "question_en": "What pressure head of kerosene of specific gravity $0.8$ will be equivalent to $100\\ \\mathrm{m}$ of water?",
+          "question_hi": "$0.8$ विशिष्ट गुरुत्व वाले केरोसिन का कौन-सा दाब शीर्ष जल के $100\\ \\mathrm{m}$ दाब शीर्ष के बराबर होगा?",
+          "options": {
+            "A": {
+              "en": "120 m",
+              "hi": "120 m"
+            },
+            "B": {
+              "en": "110 m",
+              "hi": "110 m"
+            },
+            "C": {
+              "en": "125 m",
+              "hi": "125 m"
+            },
+            "D": {
+              "en": "100 m",
+              "hi": "100 m"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$0.8 \\times h_{\\mathrm{ker}} = 1 \\times 100 \\implies h_{\\mathrm{ker}} = 125\\ \\mathrm{m}$.",
+          "explanation_hi": "$0.8 \\times h_{\\mathrm{ker}} = 100 \\implies h_{\\mathrm{ker}} = 125\\ \\mathrm{m}$।",
+          "formula_used": "$S_1 h_1 = S_2 h_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        },
+        {
+          "id": "FM_Q028",
+          "pdf_q_no": 28,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Weight Calculation",
+          "topic_hi": "विशिष्ट भार गणना",
+          "question_en": "If $5$ litres of a certain oil weigh $30\\ \\mathrm{N}$, what will be its specific weight?",
+          "question_hi": "यदि $5$ लीटर तेल का भार $30\\ \\mathrm{N}$ है, तो विशिष्ट भार कितना होगा?",
+          "options": {
+            "A": {
+              "en": "6000 N/m^3",
+              "hi": "6000 N/m^3"
+            },
+            "B": {
+              "en": "600 N/m^3",
+              "hi": "600 N/m^3"
+            },
+            "C": {
+              "en": "3000 N/m^3",
+              "hi": "3000 N/m^3"
+            },
+            "D": {
+              "en": "300 N/m^3",
+              "hi": "300 N/m^3"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$V = 5 \\times 10^{-3}\\ \\mathrm{m^3}$. $w = \\frac{30}{5 \\times 10^{-3}} = 6000\\ \\mathrm{N/m^3}$.",
+          "explanation_hi": "$w = \\frac{30}{5 \\times 10^{-3}} = 6000\\ \\mathrm{N/m^3}$।",
+          "formula_used": "$w = \\frac{W}{V}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "set_name": "Set 5 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q030",
+          "pdf_q_no": 30,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "No-Slip Condition",
+          "topic_hi": "असर्पण अवस्था",
+          "question_en": "'No slip condition' at a fixed surface is applicable to which type of fluids?",
+          "question_hi": "किसी नियत सतह पर 'असर्पण अवस्था' किस प्रकार के तरल पर लागू होती है?",
+          "options": {
+            "A": {
+              "en": "Only ideal fluids",
+              "hi": "केवल आदर्श तरल"
+            },
+            "B": {
+              "en": "Only Newtonian fluids",
+              "hi": "केवल न्यूटनी तरल"
+            },
+            "C": {
+              "en": "All non-Newtonian fluids",
+              "hi": "सभी गैर-न्यूटनी तरल"
+            },
+            "D": {
+              "en": "All real fluids",
+              "hi": "सभी वास्तविक तरल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Due to viscosity, all real fluids obey the no-slip condition at a stationary solid boundary.",
+          "explanation_hi": "श्यानता के कारण सभी वास्तविक तरल स्थिर सतह पर असर्पण अवस्था (No slip condition) का पालन करते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        },
+        {
+          "id": "FM_Q032",
+          "pdf_q_no": 32,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Non-Newtonian Fluid Example",
+          "topic_hi": "गैर-न्यूटोनियन तरल उदाहरण",
+          "question_en": "Which of the following is NOT an example of Newtonian fluid?",
+          "question_hi": "निम्नलिखित में से कौन-सा न्यूटोनियन द्रव का उदाहरण नहीं है?",
+          "options": {
+            "A": {
+              "en": "Air",
+              "hi": "वायु"
+            },
+            "B": {
+              "en": "Kerosene",
+              "hi": "केरोसीन"
+            },
+            "C": {
+              "en": "Water",
+              "hi": "जल"
+            },
+            "D": {
+              "en": "Printer's ink",
+              "hi": "प्रिंटर की स्याही"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Printer's ink is a thixotropic (non-Newtonian) fluid, whereas air, kerosene, and water are Newtonian.",
+          "explanation_hi": "प्रिंटर की स्याही थिक्सोट्रॉपिक (गैर-न्यूटोनियन) तरल है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        },
+        {
+          "id": "FM_Q040",
+          "pdf_q_no": 40,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Fluid at Rest",
+          "topic_hi": "विरामावस्था में तरल",
+          "question_en": "What happens when a fluid is at rest?",
+          "question_hi": "जब एक तरल विरामावस्था में हो, तो क्या होता है?",
+          "options": {
+            "A": {
+              "en": "There is no shear component",
+              "hi": "कोई कर्तन घटक नहीं होता"
+            },
+            "B": {
+              "en": "Internal deformation is considerable",
+              "hi": "आंतरिक विरूपण उपस्थित होता है"
+            },
+            "C": {
+              "en": "Fluid element will not be subjected to normal and shear component",
+              "hi": "कोई अभिलंब या कर्तन घटक नहीं होता"
+            },
+            "D": {
+              "en": "Frictional force is present",
+              "hi": "घर्षण बल उपस्थित होता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A fluid at rest cannot sustain any shear stress; only normal (hydrostatic) stresses act.",
+          "explanation_hi": "स्थिर तरल में कोई कर्तन प्रतिबल नहीं होता, केवल अभिलंब (Normal) प्रतिबल कार्य करता है।",
+          "formula_used": "$\\tau = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 214
+        },
+        {
+          "id": "FM_Q042",
+          "pdf_q_no": 42,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Definition of Fluid",
+          "topic_hi": "तरल की परिभाषा",
+          "question_en": "In the context of fluid mechanics, which of the following statements is INCORRECT?",
+          "question_hi": "तरल यांत्रिकी के संदर्भ में निम्नलिखित में से कौन-सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "Fluid continues in motion under the application of shear stress",
+              "hi": "कर्तन प्रतिबल के अधीन तरल अपनी गति को सतत बनाए रखता है"
+            },
+            "B": {
+              "en": "Fluid does not deform continuously under shear stress",
+              "hi": "कर्तन प्रतिबल के अधीन तरल सतत रूप से विरूपित नहीं होता है"
+            },
+            "C": {
+              "en": "Fluid cannot sustain any shear stress when at rest",
+              "hi": "स्थिर अवस्था में तरल कोई कर्तन प्रतिबल सहन नहीं कर सकता"
+            },
+            "D": {
+              "en": "Fluid deforms under very small shear stress",
+              "hi": "बहुत कम कर्तन प्रतिबल से ही तरल विरूपित हो जाता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A fluid continuously deforms under the action of even the smallest shear stress, so statement B is incorrect.",
+          "explanation_hi": "तरल पदार्थ बहुत कम कर्तन प्रतिबल के अंतर्गत भी लगातार विरूपित होता रहता है, इसलिए कथन B गलत है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 214
+        },
+        {
+          "id": "FM_Q044",
+          "pdf_q_no": 44,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Continuous Deformation",
+          "topic_hi": "सतत विरूपण",
+          "question_en": "Which of the following statements is relevant?",
+          "question_hi": "निम्नलिखित कथनों में कौन-सा उचित है?",
+          "options": {
+            "A": {
+              "en": "Fluid deforms continuously under the action of shear stress of even very low magnitude",
+              "hi": "बहुत कम परिमाण के कर्तन प्रतिबल के अंतर्गत भी तरल लगातार विरूपित होता है"
+            },
+            "B": {
+              "en": "Fluid deforms under constant shear stress",
+              "hi": "नियत कर्तन प्रतिबल के अधीन तरल विरूपित होता है"
+            },
+            "C": {
+              "en": "Fluid can sustain shear stress when at rest",
+              "hi": "विरामावस्था में तरल कर्तन प्रतिबल सहन कर सकता है"
+            },
+            "D": {
+              "en": "Fluid does not deform continuously under the action of shear stress",
+              "hi": "कर्तन प्रतिबल के अधीन तरल सतत विरूपित नहीं होता"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "By definition, a fluid deforms continuously when subjected to any non-zero shear stress.",
+          "explanation_hi": "परिभाषा के अनुसार, तरल पदार्थ अत्यंत कम कर्तन प्रतिबल लगने पर भी लगातार विरूपित होता रहता है।",
+          "formula_used": "$\\tau = \\mu \\frac{d\\theta}{dt}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 215
+        },
+        {
+          "id": "FM_Q053",
+          "pdf_q_no": 53,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Thixotropic Substance",
+          "topic_hi": "थिक्सोट्रॉपिक पदार्थ",
+          "question_en": "Which of the following is an example of a thixotropic substance?",
+          "question_hi": "थिक्सोट्रॉपिक पदार्थ का उदाहरण निम्न में से कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Quick sand",
+              "hi": "दलदली बालू"
+            },
+            "B": {
+              "en": "Gypsum",
+              "hi": "जिप्सम"
+            },
+            "C": {
+              "en": "Water",
+              "hi": "जल"
+            },
+            "D": {
+              "en": "Printer ink",
+              "hi": "प्रिंटर स्याही"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Printer ink is a thixotropic fluid whose viscosity decreases with time under constant shear.",
+          "explanation_hi": "प्रिंटर स्याही थिक्सोट्रॉपिक पदार्थ का उदाहरण है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q046"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 216
+        },
+        {
+          "id": "FM_Q009",
+          "pdf_q_no": 9,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Variable Flow Process",
+          "topic_hi": "परिवर्ती प्रवाह प्रक्रम",
+          "question_en": "In variable flow process:",
+          "question_hi": "परिवर्ती प्रवाह प्रक्रिया में:",
+          "options": {
+            "A": {
+              "en": "Any thermodynamic property will have a fixed value at a particular location and will change with time",
+              "hi": "किसी निश्चित स्थान पर गुण का निश्चित मान होगा और समय के साथ बदल जाएगा"
+            },
+            "B": {
+              "en": "Any thermodynamic property will have varying values at a particular location and will not change with time",
+              "hi": "किसी विशेष स्थान पर गुण के अलग मान होंगे और समय के साथ नहीं बदलेंगे"
+            },
+            "C": {
+              "en": "Any thermodynamic property will have varying values at a particular location and will also change with time",
+              "hi": "किसी विशेष स्थान पर गुण के अलग मान होंगे और समय के साथ भी बदलेंगे"
+            },
+            "D": {
+              "en": "Any thermodynamic property will have a fixed value at a particular location and will not change with time",
+              "hi": "किसी विशेष स्थान पर गुण का निश्चित मान होगा और समय के साथ नहीं बदलेगा"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In an unsteady (variable) flow process, properties at a given location change with time ($\\frac{\\partial v}{\\partial t} \\ne 0$, $\\frac{\\partial \\rho}{\\partial t} \\ne 0$).",
+          "explanation_hi": "परिवर्ती (अस्थिर) प्रवाह में किसी निश्चित स्थान पर ऊष्मागतिक गुण समय के साथ बदलते हैं।",
+          "formula_used": "$\\frac{\\partial v}{\\partial t} \\ne 0,\\ \\frac{\\partial \\rho}{\\partial t} \\ne 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 208
+        },
+        {
+          "id": "FM_Q012",
+          "pdf_q_no": 12,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Isothermal Bulk Modulus",
+          "topic_hi": "समतापीय आयतन मापांक",
+          "question_en": "A perfect gas has bulk modulus at a constant temperature equal to:",
+          "question_hi": "एक आदर्श गैस में स्थिर तापमान पर बल्क मापांक किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "$P$",
+              "hi": "$P$"
+            },
+            "B": {
+              "en": "$\\rho$",
+              "hi": "$\\rho$"
+            },
+            "C": {
+              "en": "$\\rho T$",
+              "hi": "$\\rho T$"
+            },
+            "D": {
+              "en": "$P / \\rho$",
+              "hi": "$P / \\rho$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For an isothermal process ($PV = \\mathrm{const}$), $K_T = -V\\frac{dP}{dV} = P$.",
+          "explanation_hi": "समतापीय प्रक्रम ($PV = \\mathrm{const}$) के लिए $K_T = P$ होता है।",
+          "formula_used": "$K_T = P$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 209
+        },
+        {
+          "id": "FM_Q029",
+          "pdf_q_no": 29,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Adhesion vs Cohesion",
+          "topic_hi": "आसंजन बनाम ससंजन",
+          "question_en": "What will not happen if the liquid has greater adhesion than cohesion?",
+          "question_hi": "यदि द्रव में ससंजन से अधिक आसंजन हो, तो क्या नहीं होगा?",
+          "options": {
+            "A": {
+              "en": "The angle of contact will be less than 90 degrees in a small diameter tube",
+              "hi": "छोटे व्यास की नली में संपर्क कोण 90 डिग्री से कम होगा"
+            },
+            "B": {
+              "en": "Liquid will wet a solid surface",
+              "hi": "द्रव एक ठोस सतह को गीला कर देगा"
+            },
+            "C": {
+              "en": "Liquid will tend to rise at the point of contact",
+              "hi": "संपर्क बिंदु पर द्रव ऊपर उठेगा"
+            },
+            "D": {
+              "en": "Liquid surface will be concave downwards in a small diameter tube",
+              "hi": "छोटे व्यास की नली में द्रव सतह नीचे की ओर अवतल होगी"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "When adhesion > cohesion, the liquid wets the solid, rises by capillarity, and forms a meniscus concave upwards (not concave downwards).",
+          "explanation_hi": "आसंजन अधिक होने पर द्रव ऊपर उठता है और मेनिस्कस ऊपर की ओर अवतल (Concave upwards) होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        },
+        {
+          "id": "FM_Q031",
+          "pdf_q_no": 31,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pseudoplastic Fluid",
+          "topic_hi": "छद्मप्लास्टिक तरल",
+          "question_en": "The fluid that becomes less viscous as it is sheared harder is called:",
+          "question_hi": "वह तरल जो अधिक अपरूपण होने पर कम श्यान हो जाता है, क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Dilatant fluid",
+              "hi": "विस्फारी तरल"
+            },
+            "B": {
+              "en": "Thixotropic fluid",
+              "hi": "कंपानुवर्ती तरल"
+            },
+            "C": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटनी तरल"
+            },
+            "D": {
+              "en": "Pseudo-plastic fluid",
+              "hi": "छद्मप्लास्टिक तरल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Pseudo-plastic (shear-thinning) fluids obey $\\tau = K(du/dy)^n$ with $n < 1$, so apparent viscosity drops with increasing shear rate.",
+          "explanation_hi": "छद्मप्लास्टिक तरल में $n < 1$ होने से अपरूपण बढ़ने पर श्यानता घटती है।",
+          "formula_used": "$\\tau = K\\left(\\frac{du}{dy}\\right)^n,\\ n < 1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 212
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 54,
+    "pdf_question_numbers_covered": "Q1-Q54 (50 questions; Q17, Q41, Q53, Q54 cross-referenced as duplicates)",
+    "chapters_covered": {
+      "Fluid Properties": 54
+    },
+    "types_covered": {
+      "Conceptual": 45,
+      "Numerical": 9
+    },
+    "difficulty_breakdown": {
+      "Basic": 30,
+      "Medium": 16,
+      "Advanced": 8
+    },
+    "verification_status_breakdown": {
+      "verified": 49,
+      "corrected_typo": 4,
+      "needs_manual_review": 1
+    },
+    "diagram_questions": [],
+    "flagged_questions_count": 5,
+    "flagged_questions": [
+      {
+        "id": "FM_Q018",
+        "pdf_q_no": 18,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q019",
+        "pdf_q_no": 19,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q020",
+        "pdf_q_no": 20,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q021",
+        "pdf_q_no": 21,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q049",
+        "pdf_q_no": 49,
+        "status": "needs_manual_review",
+        "issue_note": "Physically, denominator (density) represents inertia/momentum storage while numerator (dynamic viscosity) represents momentum diffusion; SSC key marked A."
+      }
+    ],
+    "minor_notes_on_verified_count": 2,
+    "minor_notes_on_verified": [
+      {
+        "id": "FM_Q052",
+        "pdf_q_no": 52,
+        "note": "PDF prints option B identical to A ($M^1L^{-1}T^{-2}$); fixed B to $T^2$ for clean options."
+      },
+      {
+        "id": "FM_Q023",
+        "pdf_q_no": 23,
+        "note": "PDF English text prints 0.4 mm typo while Hindi and solution use 0.4 m."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [
+      "FM_Q017 (dup of FM_Q002)",
+      "FM_Q041 (dup of FM_Q018)",
+      "FM_Q053 (dup of FM_Q046)",
+      "FM_Q054 (dup of FM_Q034)"
+    ],
+    "remaining_pages_or_q_numbers": "Pages 217-380 (Fluid Mechanics remaining questions)"
+  }
+}

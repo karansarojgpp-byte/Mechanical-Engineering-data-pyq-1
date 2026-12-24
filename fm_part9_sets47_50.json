@@ -1,0 +1,2091 @@
+{
+  "metadata": {
+    "file_name": "fm_part9_sets47_50.json",
+    "version": "1.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 9 (Sets 47-50, 42 questions from Energy and Momentum Equations)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "206-380",
+    "pages_extracted_in_this_batch": "314-322",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually and assigned Basic, Medium, or Advanced regardless of its original PDF question number.",
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 42 questions in Part 9 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 47,
+      "set_name": "Set 47 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q524",
+          "pdf_q_no": 524,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Pressure Head Definition",
+          "topic_hi": "दाब शीर्ष परिभाषा",
+          "question_en": "The ratio of pressure intensity at a point and specific weight of the fluid at the point is called:",
+          "question_hi": "किसी बिंदु पर दाब की तीव्रता और उस बिंदु पर द्रव के विशिष्ट भार के अनुपात को कहते हैं:",
+          "options": {
+            "A": {
+              "en": "Kinetic head",
+              "hi": "गतिज शीर्ष"
+            },
+            "B": {
+              "en": "Pressure head",
+              "hi": "दाब शीर्ष (Pressure head)"
+            },
+            "C": {
+              "en": "Potential head",
+              "hi": "विभव शीर्ष"
+            },
+            "D": {
+              "en": "Dynamic head",
+              "hi": "गतिक शीर्ष"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Pressure head $h = \\frac{p}{\\rho g} = \\frac{p}{w}$.",
+          "explanation_hi": "दाब शीर्ष $h = \\frac{p}{\\rho g} = \\frac{p}{w}$ होता है।",
+          "formula_used": "$h = \\frac{p}{w}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 314
+        },
+        {
+          "id": "FM_Q526",
+          "pdf_q_no": 526,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Discharge Velocity Measurement",
+          "topic_hi": "विसर्जन वेग मापन",
+          "question_en": "The discharge velocity in the orifice meter is measured by using which of the following?",
+          "question_hi": "निम्नलिखित में से किसका प्रयोग करते हुए, एक ओरिफिस मीटर में से विसर्जन वेग मापा जाता है?",
+          "options": {
+            "A": {
+              "en": "Rotameter",
+              "hi": "रोटामीटर"
+            },
+            "B": {
+              "en": "Venturi meter",
+              "hi": "वेंचुरीमीटर"
+            },
+            "C": {
+              "en": "Elbow meter",
+              "hi": "एल्बोमीटर"
+            },
+            "D": {
+              "en": "Pitot tube",
+              "hi": "पिटॉट ट्यूब (Pitot tube)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A Pitot tube converts kinetic head into stagnation pressure head to measure flow velocity.",
+          "explanation_hi": "पिटॉट ट्यूब गतिज शीर्ष को दाब शीर्ष में बदलकर प्रवाह वेग मापती है।",
+          "formula_used": "$v = \\sqrt{2gh}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 314
+        },
+        {
+          "id": "FM_Q528",
+          "pdf_q_no": 528,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Total Energy Line",
+          "topic_hi": "कुल ऊर्जा रेखा",
+          "question_en": "In the study of flow of fluid in pipes, total energy line is also known as:",
+          "question_hi": "पाइपों में द्रव प्रवाह के अध्ययन में कुल ऊर्जा रेखा को ______ के रूप में भी जाना जाता है।",
+          "options": {
+            "A": {
+              "en": "Energy gradient line",
+              "hi": "ऊर्जा प्रवणता रेखा (Energy gradient line)"
+            },
+            "B": {
+              "en": "Hydraulic gradient line",
+              "hi": "हाइड्रोलिक प्रवणता रेखा"
+            },
+            "C": {
+              "en": "Pressure line",
+              "hi": "दाब रेखा"
+            },
+            "D": {
+              "en": "Piezometric head line",
+              "hi": "पीजोमेट्रिक दाबोच्चता रेखा"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Total energy line (TEL) is also known as the energy gradient line (EGL).",
+          "explanation_hi": "कुल ऊर्जा रेखा को ऊर्जा प्रवणता रेखा (EGL) भी कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 314
+        },
+        {
+          "id": "FM_Q530",
+          "pdf_q_no": 530,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Dynamic Pressure Term",
+          "topic_hi": "गतिक दाब पद",
+          "question_en": "The term $\\rho V^2 / 2$ used in Bernoulli theorem is basically:",
+          "question_hi": "बरनौली प्रमेय में प्रयुक्त पद $\\rho V^2 / 2$ मूलतः ______ होता है।",
+          "options": {
+            "A": {
+              "en": "Hydrostatic pressure",
+              "hi": "द्रवस्थैतिक दाब"
+            },
+            "B": {
+              "en": "Dynamic pressure",
+              "hi": "गतिक दाब (Dynamic pressure)"
+            },
+            "C": {
+              "en": "Stagnation pressure",
+              "hi": "प्रगतिरोध दाब"
+            },
+            "D": {
+              "en": "Static pressure",
+              "hi": "स्थैतिक दाब"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$\\frac{1}{2}\\rho V^2$ represents the dynamic pressure of the flowing fluid.",
+          "explanation_hi": "$\\frac{1}{2}\\rho V^2$ प्रवाहित द्रव का गतिक दाब दर्शाता है।",
+          "formula_used": "$P_{\\mathrm{dyn}} = \\frac{\\rho V^2}{2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 315
+        },
+        {
+          "id": "FM_Q531",
+          "pdf_q_no": 531,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Equation Statement",
+          "topic_hi": "बरनौली समीकरण कथन",
+          "question_en": "Select the correct statement linked with Bernoulli's equation:",
+          "question_hi": "बरनौली के समीकरण से जुड़े सही कथन का चयन करें:",
+          "options": {
+            "A": {
+              "en": "The flow is assumed to be 2-dimensional",
+              "hi": "प्रवाह को द्वि-आयामी माना जाता है"
+            },
+            "B": {
+              "en": "The liquid is ideal and compressible",
+              "hi": "तरल आदर्श और संपीड्य है"
+            },
+            "C": {
+              "en": "The velocity is non-uniform",
+              "hi": "वेग असमान है"
+            },
+            "D": {
+              "en": "The liquid is ideal and incompressible",
+              "hi": "तरल आदर्श और असंपीड्य है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Bernoulli's equation assumes steady, inviscid (ideal), incompressible, irrotational flow along a streamline.",
+          "explanation_hi": "बरनौली समीकरण आदर्श (अश्यान) और असंपीड्य तरल प्रवाह पर लागू होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 315
+        },
+        {
+          "id": "FM_Q533",
+          "pdf_q_no": 533,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Volumetric Discharge Dimensions",
+          "topic_hi": "आयतन विसर्जन की विमाएँ",
+          "question_en": "The correct expression of the dimensional formula of volumetric discharge is:",
+          "question_hi": "तरल समीकरणों में आयतनमितीय निस्सरण का विमीय सूत्र है:",
+          "options": {
+            "A": {
+              "en": "$L^3 T^{-2}$",
+              "hi": "$L^3 T^{-2}$"
+            },
+            "B": {
+              "en": "$L^3 T^{-1}$",
+              "hi": "$L^3 T^{-1}$"
+            },
+            "C": {
+              "en": "$L^2 T^{-1}$",
+              "hi": "$L^2 T^{-1}$"
+            },
+            "D": {
+              "en": "$L^3 T^{-3}$",
+              "hi": "$L^3 T^{-3}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Discharge $Q = \\mathrm{Volume}/\\mathrm{Time} = [L^3 T^{-1}]$.",
+          "explanation_hi": "विसर्जन $= \\text{आयतन}/\\text{समय} = [L^3 T^{-1}]$।",
+          "formula_used": "$[Q] = [L^3 T^{-1}]$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 316
+        },
+        {
+          "id": "FM_Q540",
+          "pdf_q_no": 540,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "TEL and HGL Separation",
+          "topic_hi": "TEL और HGL के बीच अंतर",
+          "question_en": "Total gradient line (or total energy line) is parallel to hydraulic gradient line with a vertical distance of:",
+          "question_hi": "कुल प्रवणता रेखा (TEL) हाइड्रोलिक प्रवणता रेखा (HGL) के समानांतर होती है, जिसकी लंबवत दूरी होती है:",
+          "options": {
+            "A": {
+              "en": "$\\frac{p}{w}$",
+              "hi": "$\\frac{p}{w}$"
+            },
+            "B": {
+              "en": "$\\frac{v^2}{2g}$",
+              "hi": "$\\frac{v^2}{2g}$"
+            },
+            "C": {
+              "en": "$\\frac{p}{w} + \\frac{v^2}{2g} + z$",
+              "hi": "$\\frac{p}{w} + \\frac{v^2}{2g} + z$"
+            },
+            "D": {
+              "en": "$\\frac{p}{w} + z$",
+              "hi": "$\\frac{p}{w} + z$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$\\mathrm{TEL} - \\mathrm{HGL} = \\frac{v^2}{2g}$ (velocity head).",
+          "explanation_hi": "TEL और HGL के बीच की ऊर्ध्वाधर दूरी वेग शीर्ष ($\\frac{v^2}{2g}$) होती है।",
+          "formula_used": "$\\mathrm{TEL} - \\mathrm{HGL} = \\frac{v^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 316
+        },
+        {
+          "id": "FM_Q541",
+          "pdf_q_no": 541,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Parts",
+          "topic_hi": "वेंचुरीमीटर के भाग",
+          "question_en": "Convergent part, divergent part and throat are used to construct which of the following devices?",
+          "question_hi": "अभिसारी भाग, अपसारी भाग तथा कंठ (Throat) किस युक्ति की संरचना में प्रयुक्त होते हैं?",
+          "options": {
+            "A": {
+              "en": "Venturi meter",
+              "hi": "वेंचुरी मीटर"
+            },
+            "B": {
+              "en": "Pitot tube",
+              "hi": "पिटॉट ट्यूब"
+            },
+            "C": {
+              "en": "Rotameter",
+              "hi": "रोटामीटर"
+            },
+            "D": {
+              "en": "Orifice meter",
+              "hi": "ओरिफिस मीटर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A venturimeter consists of a convergent cone, throat, and divergent cone.",
+          "explanation_hi": "वेंचुरीमीटर में अभिसारी भाग, कंठ (Throat) और अपसारी भाग होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Schematic of venturimeter showing convergent part, throat, and divergent cone with angles.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 316
+        },
+        {
+          "id": "FM_Q543",
+          "pdf_q_no": 543,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Assumptions",
+          "topic_hi": "बरनौली मान्यताएँ",
+          "question_en": "Which of the following is NOT an assumption taken in Bernoulli's theorem?",
+          "question_hi": "निम्न में से कौन-सी बरनौली प्रमेय में ली गई धारणा नहीं है?",
+          "options": {
+            "A": {
+              "en": "The flow is steady",
+              "hi": "प्रवाह स्थिर है"
+            },
+            "B": {
+              "en": "The flow is rotational",
+              "hi": "प्रवाह घूर्णीय है"
+            },
+            "C": {
+              "en": "The flow is incompressible",
+              "hi": "प्रवाह असंपीड्य है"
+            },
+            "D": {
+              "en": "The fluid is inviscid",
+              "hi": "तरल अश्यान है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Bernoulli's theorem assumes irrotational (not rotational) flow.",
+          "explanation_hi": "बरनौली प्रमेय अघूर्णीय प्रवाह पर आधारित होती है, घूर्णीय पर नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 317
+        },
+        {
+          "id": "FM_Q544",
+          "pdf_q_no": 544,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter vs Orifice Plate",
+          "topic_hi": "वेंचुरीमीटर बनाम ओरिफिस प्लेट",
+          "question_en": "In flow measurement, a venturi meter is preferred over an orifice plate because:",
+          "question_hi": "प्रवाह मापन में वेंचुरीमीटर ओरिफिस प्लेट से ज्यादा उपयोगी होता है क्योंकि:",
+          "options": {
+            "A": {
+              "en": "Energy or head loss is less",
+              "hi": "ऊर्जा या शीर्ष हानि कम होती है"
+            },
+            "B": {
+              "en": "It is cheaper",
+              "hi": "यह सस्ता होता है"
+            },
+            "C": {
+              "en": "Pressure drop is more",
+              "hi": "दाब हानि अधिक होती है"
+            },
+            "D": {
+              "en": "Space is limited",
+              "hi": "जगह सीमित होती है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A venturimeter has a much smaller permanent head loss and higher $C_d$ than an orifice plate.",
+          "explanation_hi": "वेंचुरीमीटर में शीर्ष हानि बहुत कम होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 317
+        }
+      ]
+    },
+    {
+      "set_number": 48,
+      "set_name": "Set 48 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q545",
+          "pdf_q_no": 545,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Pitot Tube Measurement",
+          "topic_hi": "पिटॉट ट्यूब मापन",
+          "question_en": "Pitot tube measures:",
+          "question_hi": "पिटॉट ट्यूब मापता है:",
+          "options": {
+            "A": {
+              "en": "Dynamic pressure of a moving stream",
+              "hi": "गतिशील धारा का गतिक दाब"
+            },
+            "B": {
+              "en": "Gauge pressure",
+              "hi": "गेज दाब"
+            },
+            "C": {
+              "en": "Temperature of moving water",
+              "hi": "जल का तापमान"
+            },
+            "D": {
+              "en": "Pressure difference between two fluids",
+              "hi": "दो तरलों के बीच दाबांतर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A Pitot tube measures stagnation pressure to determine the dynamic pressure ($\\frac{1}{2}\\rho v^2$) and local velocity.",
+          "explanation_hi": "पिटॉट ट्यूब गतिशील धारा के गतिक दाब को मापकर वेग ज्ञात करता है।",
+          "formula_used": "$P_{\\mathrm{dyn}} = \\frac{\\rho v^2}{2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 317
+        },
+        {
+          "id": "FM_Q547",
+          "pdf_q_no": 547,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Direct Flow Rate Meter",
+          "topic_hi": "प्रत्यक्ष प्रवाह दर मीटर",
+          "question_en": "Which of the following equipment gives direct reading of fluid flow rates?",
+          "question_hi": "निम्न में से कौन-सा उपकरण तरल प्रवाह दर का प्रत्यक्ष मान देता है?",
+          "options": {
+            "A": {
+              "en": "Nutating disk flow meter",
+              "hi": "न्यूटेटिंग डिस्क प्रवाह मीटर"
+            },
+            "B": {
+              "en": "Hot wire anemometer",
+              "hi": "हॉट वायर एनीमोमीटर"
+            },
+            "C": {
+              "en": "Rotameter",
+              "hi": "रोटामीटर"
+            },
+            "D": {
+              "en": "Orifice meter",
+              "hi": "ओरिफिस मीटर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A rotameter (variable area flow meter) gives a direct visual reading of flow rate on a graduated tapered tube.",
+          "explanation_hi": "रोटामीटर एक परिवर्ती क्षेत्रफल फ्लो मीटर है जो प्रवाह दर की सीधी (Direct) रीडिंग देता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 317
+        },
+        {
+          "id": "FM_Q550",
+          "pdf_q_no": 550,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Head Loss & Turbulence",
+          "topic_hi": "शीर्ष हानि और विक्षोभ",
+          "question_en": "With respect to head loss of flowing fluid, select the most appropriate statement:",
+          "question_hi": "प्रवाहित द्रव की शीर्ष हानि के संदर्भ में सबसे उचित कथन चुनें:",
+          "options": {
+            "A": {
+              "en": "Energy loss is not caused by change in velocity",
+              "hi": "वेग परिवर्तन से ऊर्जा हानि नहीं होती"
+            },
+            "B": {
+              "en": "Increase in velocity in a flow induces large-scale turbulence",
+              "hi": "प्रवाह में वेग वृद्धि से अधिक मात्रा में विक्षोभ उत्पन्न होता है"
+            },
+            "C": {
+              "en": "Energy loss is not due to formation of eddies",
+              "hi": "भँवर बनने से ऊर्जा हानि नहीं होती"
+            },
+            "D": {
+              "en": "Portion of energy loss will not be dissipated as heat",
+              "hi": "ऊर्जा हानि ऊष्मा में नहीं बदलती"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Higher velocity increases Reynolds number and turbulence, leading to greater energy/head loss.",
+          "explanation_hi": "वेग बढ़ने से विक्षोभ और शीर्ष हानि बढ़ती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 318
+        },
+        {
+          "id": "FM_Q552",
+          "pdf_q_no": 552,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Inclined Manometer Condition",
+          "topic_hi": "नत मैनोमीटर की स्थिति",
+          "question_en": "Under what condition is an inclined manometer used?",
+          "question_hi": "किस दशा में एक नत (Inclined) मैनोमीटर का प्रयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "In small pressure changes",
+              "hi": "बहुत कम दाब परिवर्तन में"
+            },
+            "B": {
+              "en": "When surface of measurement is inclined",
+              "hi": "जब मापन सतह झुकी हो"
+            },
+            "C": {
+              "en": "In high pressure range",
+              "hi": "उच्च दाब परिवर्तन में"
+            },
+            "D": {
+              "en": "When U-tube manometer is not available",
+              "hi": "जब U-ट्यूब मैनोमीटर उपलब्ध न हो"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Inclined manometers magnify small pressure changes by a factor of $\\csc\\theta$.",
+          "explanation_hi": "बहुत कम दाब परिवर्तन को अधिक संवेदनशीलता से मापने के लिए नत मैनोमीटर का उपयोग होता है।",
+          "formula_used": "$S = \\csc\\theta$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 318
+        },
+        {
+          "id": "FM_Q553",
+          "pdf_q_no": 553,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Cone Lengths",
+          "topic_hi": "वेंचुरीमीटर शंकु लंबाइयाँ",
+          "question_en": "The condition for the length of convergent part ($L$) and divergent part ($L_1$) in a venturimeter is:",
+          "question_hi": "वेंचुरीमीटर में अभिसारी भाग ($L$) तथा अपसारी भाग ($L_1$) की लंबाई के लिए स्थिति है:",
+          "options": {
+            "A": {
+              "en": "Length of convergent part is less than length of divergent part",
+              "hi": "अभिसारी भाग की लंबाई अपसारी भाग से कम होती है"
+            },
+            "B": {
+              "en": "Length of convergent part is greater than length of divergent part",
+              "hi": "अभिसारी भाग की लंबाई अपसारी भाग से ज्यादा होती है"
+            },
+            "C": {
+              "en": "No restriction on lengths",
+              "hi": "कोई प्रतिबंध नहीं है"
+            },
+            "D": {
+              "en": "Equal lengths",
+              "hi": "दोनों बराबर होती हैं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The divergent cone is made longer ($5^\\circ$–$7^\\circ$) than the convergent cone ($20^\\circ$–$22^\\circ$) to prevent flow separation and cavitation.",
+          "explanation_hi": "प्रवाह पृथक्करण और कैविटेशन रोकने के लिए अपसारी भाग को अभिसारी भाग से लंबा रखा जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 318
+        },
+        {
+          "id": "FM_Q554",
+          "pdf_q_no": 554,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Stagnation Point",
+          "topic_hi": "गतिरोध बिंदु",
+          "question_en": "At ______ point in a flow field, the components of the velocity vector are identically zero.",
+          "question_hi": "प्रवाह क्षेत्र में ______ बिंदु पर वेग सदिश के घटक शून्य होते हैं।",
+          "options": {
+            "A": {
+              "en": "Unsteady",
+              "hi": "अस्थिर"
+            },
+            "B": {
+              "en": "Uniform",
+              "hi": "एकसमान"
+            },
+            "C": {
+              "en": "Stagnation",
+              "hi": "गतिरोध (Stagnation)"
+            },
+            "D": {
+              "en": "Steady",
+              "hi": "स्थिर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "At a stagnation point, all velocity components vanish and kinetic energy converts into pressure energy.",
+          "explanation_hi": "गतिरोध बिंदु (Stagnation point) पर वेग के सभी घटक शून्य होते हैं।",
+          "formula_used": "$u = v = w = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 319
+        },
+        {
+          "id": "FM_Q556",
+          "pdf_q_no": 556,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter",
+          "topic_hi": "वेंचुरीमीटर",
+          "question_en": "A ______ is a device used for measuring the rate of flow of a fluid flowing through a pipe.",
+          "question_hi": "______ उपकरण का प्रयोग पाइप से होकर बहने वाले द्रव की प्रवाह दर को मापने के लिए किया जाता है।",
+          "options": {
+            "A": {
+              "en": "Manometer",
+              "hi": "मैनोमीटर"
+            },
+            "B": {
+              "en": "Barometer",
+              "hi": "बैरोमीटर"
+            },
+            "C": {
+              "en": "Venturimeter",
+              "hi": "वेंचुरीमीटर"
+            },
+            "D": {
+              "en": "Hygrometer",
+              "hi": "हाइग्रोमीटर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Venturimeter measures discharge/flow rate in a pipe.",
+          "explanation_hi": "वेंचुरीमीटर पाइप में प्रवाह दर मापने का उपकरण है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 319
+        },
+        {
+          "id": "FM_Q558",
+          "pdf_q_no": 558,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Assumptions",
+          "topic_hi": "बरनौली मान्यताएँ",
+          "question_en": "Which of the following is NOT an assumption of Bernoulli's equation?",
+          "question_hi": "निम्न में से कौन-सी बरनौली समीकरण की मान्यता नहीं है?",
+          "options": {
+            "A": {
+              "en": "Flow is irrotational",
+              "hi": "प्रवाह अघूर्णीय हो"
+            },
+            "B": {
+              "en": "Flow is ideal",
+              "hi": "प्रवाह आदर्श हो"
+            },
+            "C": {
+              "en": "Flow is steady",
+              "hi": "प्रवाह स्थिर हो"
+            },
+            "D": {
+              "en": "Flow is compressible",
+              "hi": "प्रवाह संपीड्य हो"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Bernoulli's equation assumes incompressible flow, not compressible flow.",
+          "explanation_hi": "बरनौली समीकरण असंपीड्य प्रवाह मानता है, संपीड्य नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q543"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 319
+        },
+        {
+          "id": "FM_Q559",
+          "pdf_q_no": 559,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Streamline Definition",
+          "topic_hi": "धारा रेखा परिभाषा",
+          "question_en": "Streamline in a flow is:",
+          "question_hi": "किसी प्रवाह में धारा रेखा:",
+          "options": {
+            "A": {
+              "en": "Tangent to the velocity vector at any instant in time",
+              "hi": "किसी क्षण वेग सदिश के स्पर्शीय होती है"
+            },
+            "B": {
+              "en": "Actual path followed by a fluid particle",
+              "hi": "तरल कण का वास्तविक पथ"
+            },
+            "C": {
+              "en": "Tangent to the acceleration vector",
+              "hi": "त्वरण सदिश के स्पर्शीय"
+            },
+            "D": {
+              "en": "Locus of fluid particles passing through a given point",
+              "hi": "एक बिंदु से गुजरने वाले कणों का बिंदुपथ"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A streamline is always tangent to the velocity vector at every point.",
+          "explanation_hi": "धारा रेखा के किसी भी बिंदु पर स्पर्श रेखा वेग सदिश की दिशा बताती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q415"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 320
+        },
+        {
+          "id": "FM_Q560",
+          "pdf_q_no": 560,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Cd Range",
+          "topic_hi": "वेंचुरीमीटर Cd सीमा",
+          "question_en": "The range of coefficient of discharge for a venturimeter is generally:",
+          "question_hi": "वेंचुरीमीटर के लिए निस्सरण गुणांक की सीमा सामान्यतः होती है:",
+          "options": {
+            "A": {
+              "en": "0.95-0.97",
+              "hi": "0.95-0.97"
+            },
+            "B": {
+              "en": "0.7-0.8",
+              "hi": "0.7-0.8"
+            },
+            "C": {
+              "en": "0.6-0.7",
+              "hi": "0.6-0.7"
+            },
+            "D": {
+              "en": "0.5-0.6",
+              "hi": "0.5-0.6"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A venturimeter has minimal head loss, giving $C_d$ typically between $0.95$ and $0.97$ (up to $0.99$).",
+          "explanation_hi": "वेंचुरीमीटर के लिए $C_d$ का मान लगभग $0.95$ से $0.97$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 320
+        }
+      ]
+    },
+    {
+      "set_number": 49,
+      "set_name": "Set 49 (Basic / Medium)",
+      "difficulty_level": "Basic / Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q561",
+          "pdf_q_no": 561,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Local Velocity Measurement",
+          "topic_hi": "स्थानीय वेग मापन",
+          "question_en": "When fluid is flowing through a duct, the local velocity at a point can be measured by a:",
+          "question_hi": "जब तरल एक नलिका से प्रवाहित हो रहा हो, तो एक बिंदु पर स्थानीय वेग ______ द्वारा मापा जा सकता है।",
+          "options": {
+            "A": {
+              "en": "Vane anemometer",
+              "hi": "वेन एनेमोमीटर"
+            },
+            "B": {
+              "en": "Pitot-static tube",
+              "hi": "पिटॉट-स्टैटिक ट्यूब"
+            },
+            "C": {
+              "en": "Current meter",
+              "hi": "करंट मीटर"
+            },
+            "D": {
+              "en": "Flow nozzle",
+              "hi": "फ्लो नोजल"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A Pitot-static tube measures local fluid velocity at a point inside a duct or pipe.",
+          "explanation_hi": "पिटॉट-स्टैटिक ट्यूब नलिका में किसी बिंदु पर स्थानीय वेग मापने के लिए प्रयुक्त होती है।",
+          "formula_used": "$v_{\\mathrm{act}} = C_v \\sqrt{2gh}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 320
+        },
+        {
+          "id": "FM_Q563",
+          "pdf_q_no": 563,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Piston Flow Meter Type",
+          "topic_hi": "पिस्टन फ्लोमीटर प्रकार",
+          "question_en": "Cylinder and piston type flow meters are of ______ type.",
+          "question_hi": "सिलेंडर और पिस्टन टाइप फ्लो मीटर ______ प्रकार के होते हैं।",
+          "options": {
+            "A": {
+              "en": "Variable area variable head",
+              "hi": "परिवर्तनशील क्षेत्र परिवर्तनशील शीर्ष"
+            },
+            "B": {
+              "en": "Positive displacement",
+              "hi": "धनात्मक विस्थापन (Positive displacement)"
+            },
+            "C": {
+              "en": "Variable area",
+              "hi": "परिवर्तनशील क्षेत्र"
+            },
+            "D": {
+              "en": "Variable head",
+              "hi": "परिवर्तनशील शीर्ष"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Cylinder and piston meters are positive displacement flow meters.",
+          "explanation_hi": "सिलेंडर और पिस्टन टाइप फ्लो मीटर धनात्मक विस्थापन प्रकार के होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 321
+        },
+        {
+          "id": "FM_Q564",
+          "pdf_q_no": 564,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Non-Velocity Device",
+          "topic_hi": "गैर-वेग मापन उपकरण",
+          "question_en": "Which of the following devices is NOT used to measure flow rate or velocity of fluid?",
+          "question_hi": "तरल पदार्थ की प्रवाह दर या वेग को मापने के लिए किस उपकरण का उपयोग नहीं किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Wire anemometer",
+              "hi": "वायर एनेमोमीटर"
+            },
+            "B": {
+              "en": "Current and turbine meter",
+              "hi": "धारा और टर्बाइन मीटर"
+            },
+            "C": {
+              "en": "Piezometer",
+              "hi": "पीजोमीटर"
+            },
+            "D": {
+              "en": "Pitot tube",
+              "hi": "पिटॉट ट्यूब"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A piezometer measures static gauge pressure, not velocity or flow rate.",
+          "explanation_hi": "पीजोमीटर स्थैतिक गेज दाब मापता है, वेग या प्रवाह दर नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 321
+        },
+        {
+          "id": "FM_Q567",
+          "pdf_q_no": 567,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Orifice Meter vs Venturimeter Cd",
+          "topic_hi": "ओरिफिस बनाम वेंचुरी Cd",
+          "question_en": "The coefficient of discharge for an actual orifice meter is:",
+          "question_hi": "वास्तविक ओरिफिस मीटर के लिए विसर्जन गुणांक:",
+          "options": {
+            "A": {
+              "en": "Always equal to 0.61",
+              "hi": "हमेशा 0.61 के बराबर"
+            },
+            "B": {
+              "en": "Equal to 1",
+              "hi": "1 के बराबर"
+            },
+            "C": {
+              "en": "More than that of venturimeter",
+              "hi": "वेंचुरीमीटर से अधिक"
+            },
+            "D": {
+              "en": "Less than that of venturimeter for the same setup",
+              "hi": "समान सेटअप के लिए वेंचुरीमीटर से कम"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An orifice meter experiences higher head loss than a venturimeter, so its $C_d$ is always lower.",
+          "explanation_hi": "ओरिफिस मीटर में ऊर्जा हानि अधिक होने से इसका $C_d$ वेंचुरीमीटर से कम होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 321
+        },
+        {
+          "id": "FM_Q568",
+          "pdf_q_no": 568,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Derivation Equations",
+          "topic_hi": "वेंचुरीमीटर व्युत्पत्ति समीकरण",
+          "question_en": "Which relations are used in deriving the relation between flow rate and pressure difference in a lossless venturimeter?",
+          "question_hi": "वेंचुरीमीटर में प्रवाह दर और दाबांतर का संबंध ज्ञात करने हेतु कौन-से समीकरण प्रयुक्त होते हैं?",
+          "options": {
+            "A": {
+              "en": "Friction factor-Re relation and Bernoulli",
+              "hi": "घर्षण गुणांक और बरनौली"
+            },
+            "B": {
+              "en": "Ideal gas law",
+              "hi": "आदर्श गैस नियम"
+            },
+            "C": {
+              "en": "Bernoulli and continuity equations",
+              "hi": "बरनौली और सांतत्य समीकरण"
+            },
+            "D": {
+              "en": "Bernoulli equation only",
+              "hi": "केवल बरनौली समीकरण"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Both Bernoulli's equation and the continuity equation are combined to derive the venturimeter discharge formula.",
+          "explanation_hi": "वेंचुरीमीटर के प्रवाह सूत्र के लिए बरनौली और सांतत्य दोनों समीकरण प्रयुक्त होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 322
+        },
+        {
+          "id": "FM_Q570",
+          "pdf_q_no": 570,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Velocity in 1 m Radius Pipe",
+          "topic_hi": "1 m त्रिज्या पाइप में वेग",
+          "question_en": "The flow rate is $1\\ \\mathrm{m^3/s}$ in a pipe of radius $1\\ \\mathrm{m}$. The velocity of the fluid is approximately:",
+          "question_hi": "$1\\ \\mathrm{m}$ त्रिज्या वाले पाइप में प्रवाह दर $1\\ \\mathrm{m^3/s}$ है। द्रव का वेग लगभग होगा:",
+          "options": {
+            "A": {
+              "en": "$2/\\pi$ m/s",
+              "hi": "$2/\\pi$ m/s"
+            },
+            "B": {
+              "en": "$1/\\pi$ m/s",
+              "hi": "$1/\\pi$ m/s"
+            },
+            "C": {
+              "en": "1 m/s",
+              "hi": "1 m/s"
+            },
+            "D": {
+              "en": "$1/2\\pi$ m/s",
+              "hi": "$1/2\\pi$ m/s"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$A = \\pi r^2 = \\pi (1)^2 = \\pi\\ \\mathrm{m^2}$. $v = Q/A = 1/\\pi\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$A = \\pi\\ \\mathrm{m^2}$। $v = Q/A = 1/\\pi\\ \\mathrm{m/s}$।",
+          "formula_used": "$v = \\frac{Q}{\\pi r^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 322
+        },
+        {
+          "id": "FM_Q571",
+          "pdf_q_no": 571,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Equation Applicability",
+          "topic_hi": "बरनौली समीकरण की उपयोगिता",
+          "question_en": "Bernoulli's equation is used for:",
+          "question_hi": "बरनौली समीकरण का प्रयोग किसके लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Laminar viscous flows",
+              "hi": "पटलीय श्यान प्रवाह"
+            },
+            "B": {
+              "en": "Viscous flows at high speeds",
+              "hi": "उच्च गति श्यान प्रवाह"
+            },
+            "C": {
+              "en": "Turbulent flow",
+              "hi": "प्रक्षुब्ध प्रवाह"
+            },
+            "D": {
+              "en": "Incompressible fluid",
+              "hi": "असंपीड्य द्रव"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Standard Bernoulli's equation applies to steady, inviscid, incompressible flow.",
+          "explanation_hi": "बरनौली समीकरण असंपीड्य द्रव प्रवाह के लिए प्रयुक्त होता है।",
+          "formula_used": "$\\frac{P}{\\rho g} + \\frac{v^2}{2g} + z = C$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 322
+        },
+        {
+          "id": "FM_Q527",
+          "pdf_q_no": 527,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Slope of HGL vs EGL",
+          "topic_hi": "HGL और EGL की ढलान",
+          "question_en": "The slope of the hydraulic gradient line is ______ the slope of the energy gradient line if the pipe has a uniform cross section.",
+          "question_hi": "यदि पाइप का अनुप्रस्थ काट एकसमान हो, तो हाइड्रोलिक ग्रेडिएंट लाइन की ढलान ऊर्जा ग्रेडिएंट लाइन की ढलान के ______ होती है।",
+          "options": {
+            "A": {
+              "en": "Not equal to",
+              "hi": "असमान"
+            },
+            "B": {
+              "en": "Greater than",
+              "hi": "से बड़ा"
+            },
+            "C": {
+              "en": "Equal to",
+              "hi": "के बराबर"
+            },
+            "D": {
+              "en": "Less than",
+              "hi": "से कम"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For a uniform pipe, velocity $V$ is constant, so $V^2/2g$ is constant; HGL and EGL are parallel and have equal slope.",
+          "explanation_hi": "एकसमान व्यास के पाइप में वेग स्थिर रहता है, अतः HGL और EGL समानांतर होती हैं और उनकी ढलान बराबर होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 314
+        },
+        {
+          "id": "FM_Q532",
+          "pdf_q_no": 532,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Application",
+          "topic_hi": "वेंचुरीमीटर का उपयोग",
+          "question_en": "Venturimeter is used for measuring the flow rates of:",
+          "question_hi": "वेंचुरीमीटर का उपयोग प्रवाह दर को मापने के लिए किया जाता है:",
+          "options": {
+            "A": {
+              "en": "Incompressible flow",
+              "hi": "असंपीड्य प्रवाह"
+            },
+            "B": {
+              "en": "Both compressible and incompressible flows",
+              "hi": "संपीड्य और असंपीड्य दोनों प्रवाह"
+            },
+            "C": {
+              "en": "Flow having very low velocities",
+              "hi": "बहुत कम वेग वाला प्रवाह"
+            },
+            "D": {
+              "en": "Compressible flow",
+              "hi": "संपीड्य प्रवाह"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A venturimeter can measure flow rates of both compressible and incompressible fluids.",
+          "explanation_hi": "वेंचुरीमीटर से संपीड्य और असंपीड्य दोनों प्रवाहों की दर मापी जाती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "PDF misnumbered as 632 on p.315"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF misprints question number as 632 between Q531 and Q533.",
+          "source_page": 315
+        },
+        {
+          "id": "FM_Q542",
+          "pdf_q_no": 542,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Orifice Meter Cd Dependence",
+          "topic_hi": "ओरिफिस मीटर Cd की निर्भरता",
+          "question_en": "For an orifice meter of diameter $d$ fitted in a pipe of diameter $D$, the coefficient of discharge is a function of:",
+          "question_hi": "एक ओरिफिस मीटर में $d$ व्यास का ओरिफिस $D$ व्यास वाले पाइप में फिट है। विसर्जन गुणांक किसका फलन होता है?",
+          "options": {
+            "A": {
+              "en": "Reynolds' number",
+              "hi": "रेनॉल्ड्स संख्या"
+            },
+            "B": {
+              "en": "$d/D$ and Grashof number",
+              "hi": "$d/D$ और ग्राशॉफ संख्या"
+            },
+            "C": {
+              "en": "Grashof number",
+              "hi": "ग्राशॉफ संख्या"
+            },
+            "D": {
+              "en": "$d/D$ and Reynolds' number",
+              "hi": "$d/D$ और रेनॉल्ड्स संख्या"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$C_d$ of an orifice meter depends on the diameter ratio $d/D$ and the Reynolds number $Re$.",
+          "explanation_hi": "ओरिफिस मीटर का विसर्जन गुणांक ($C_d$) $d/D$ और रेनॉल्ड्स संख्या का फलन होता है।",
+          "formula_used": "$C_d = f(d/D, Re)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 316
+        }
+      ]
+    },
+    {
+      "set_number": 50,
+      "set_name": "Set 50 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 12,
+      "questions": [
+        {
+          "id": "FM_Q546",
+          "pdf_q_no": 546,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Electromagnetic Flow Meter",
+          "topic_hi": "विद्युत चुंबकीय प्रवाह मीटर",
+          "question_en": "______ is useful for measuring flow of a conducting fluid.",
+          "question_hi": "एक सुचालक तरल के प्रवाह को मापने के लिए उपयोगी होता है:",
+          "options": {
+            "A": {
+              "en": "Orifice meter",
+              "hi": "ओरिफिस मीटर"
+            },
+            "B": {
+              "en": "Rotameter",
+              "hi": "रोटामीटर"
+            },
+            "C": {
+              "en": "Vane meter",
+              "hi": "वेन मीटर"
+            },
+            "D": {
+              "en": "Electro-magnetic flow meter",
+              "hi": "विद्युत चुंबकीय प्रवाह मीटर"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An electromagnetic flow meter works on Faraday's law of induction and is used for electrically conducting fluids.",
+          "explanation_hi": "विद्युत चुंबकीय प्रवाह मीटर फैराडे के नियम पर कार्य करता है और सुचालक तरलों का प्रवाह मापता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 317
+        },
+        {
+          "id": "FM_Q548",
+          "pdf_q_no": 548,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Density-Independent Flow Meter",
+          "topic_hi": "घनत्व-स्वतंत्र प्रवाह मीटर",
+          "question_en": "The density of fluid does NOT affect the working of:",
+          "question_hi": "तरल का घनत्व किसके कार्य को प्रभावित नहीं करता है?",
+          "options": {
+            "A": {
+              "en": "An electro-magnetic flow meter",
+              "hi": "विद्युत चुंबकीय प्रवाह मीटर"
+            },
+            "B": {
+              "en": "A nozzle meter",
+              "hi": "नोजल मीटर"
+            },
+            "C": {
+              "en": "A rotameter",
+              "hi": "रोटामीटर"
+            },
+            "D": {
+              "en": "An orifice meter",
+              "hi": "ओरिफिस मीटर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "An electromagnetic flow meter measures velocity directly via induced voltage, independent of fluid density.",
+          "explanation_hi": "विद्युत चुंबकीय प्रवाह मीटर के कार्य पर तरल के घनत्व का कोई प्रभाव नहीं पड़ता।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 318
+        },
+        {
+          "id": "FM_Q549",
+          "pdf_q_no": 549,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Inferential Flow Meter",
+          "topic_hi": "अवरोधी/अनुमानित प्रवाह मीटर",
+          "question_en": "Which of the following is an inferential type of flow meter?",
+          "question_hi": "निम्न में से कौन-सा एक अनुमानित (Inferential) प्रकार का प्रवाह मीटर है?",
+          "options": {
+            "A": {
+              "en": "Purge flow regulator",
+              "hi": "पर्ज फ्लो रेगुलेटर"
+            },
+            "B": {
+              "en": "Rotameter",
+              "hi": "रोटामीटर"
+            },
+            "C": {
+              "en": "Laser doppler",
+              "hi": "लेजर डॉपलर"
+            },
+            "D": {
+              "en": "Magnetic flowmeter",
+              "hi": "मैग्नेटिक फ्लोमीटर"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A rotameter is classified as an inferential (variable area) flow meter.",
+          "explanation_hi": "रोटामीटर एक अनुमानित (Inferential) प्रकार का फ्लोमीटर है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 318
+        },
+        {
+          "id": "FM_Q551",
+          "pdf_q_no": 551,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Velocity Head Definition",
+          "topic_hi": "वेग शीर्ष परिभाषा",
+          "question_en": "In a flow-measuring device, what is velocity head?",
+          "question_hi": "प्रवाह मापन युक्ति में वेग शीर्ष क्या है?",
+          "options": {
+            "A": {
+              "en": "Free rise of liquid column in an open-ended tube",
+              "hi": "खुले सिरे की नली में मुक्त उत्थान"
+            },
+            "B": {
+              "en": "Vertical distance through which a column rises in an open-ended tube",
+              "hi": "खुली नली में ऊर्ध्वाधर दूरी"
+            },
+            "C": {
+              "en": "Free fall of liquid column to attain a given velocity freely",
+              "hi": "दिए गए वेग को स्वतंत्र रूप से प्राप्त करने हेतु द्रव स्तंभ का मुक्त पतन"
+            },
+            "D": {
+              "en": "Difference in elevation in the flow direction",
+              "hi": "ऊँचाई में अंतर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "From $v = \\sqrt{2gh}$, velocity head $h = v^2/2g$ is the vertical height of free fall needed to acquire velocity $v$.",
+          "explanation_hi": "वेग शीर्ष $v^2/2g$ वह ऊर्ध्वाधर ऊँचाई है जिससे मुक्त रूप से गिरने पर वेग $v$ प्राप्त होता है।",
+          "formula_used": "$h = \\frac{v^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 318
+        },
+        {
+          "id": "FM_Q555",
+          "pdf_q_no": 555,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Piezometric Head in Bucket",
+          "topic_hi": "बाल्टी में पीजोमेट्रिक शीर्ष",
+          "question_en": "In a bucket of water, piezometric head:",
+          "question_hi": "पानी की एक बाल्टी में पीजोमेट्रिक शीर्ष:",
+          "options": {
+            "A": {
+              "en": "Increases linearly in vertical direction",
+              "hi": "ऊर्ध्वाधर दिशा में रैखिक बढ़ता है"
+            },
+            "B": {
+              "en": "Remains constant at every point",
+              "hi": "प्रत्येक बिंदु पर नियत बना रहता है"
+            },
+            "C": {
+              "en": "Increases in horizontal direction",
+              "hi": "क्षैतिज दिशा में बढ़ता है"
+            },
+            "D": {
+              "en": "Decreases in horizontal direction",
+              "hi": "क्षैतिज दिशा में घटता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In a static liquid, $P + \\rho g z = \\mathrm{constant}$, so the piezometric head $\\frac{P}{\\rho g} + z$ is constant everywhere. (PDF prints A.)",
+          "explanation_hi": "स्थिर द्रव में पीजोमेट्रिक शीर्ष $\\frac{P}{\\rho g} + z$ हर बिंदु पर नियत रहता है। (PDF में A छपा है।)",
+          "formula_used": "$H = \\frac{P}{\\rho g} + z = \\mathrm{const}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "answer_mismatch",
+          "issue_note": "PDF marks A ('increases linearly in vertical direction'); physically piezometric head P/pg + z is constant in static water (B).",
+          "source_page": 319
+        },
+        {
+          "id": "FM_Q562",
+          "pdf_q_no": 562,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Positive Displacement Flow Meter",
+          "topic_hi": "धनात्मक विस्थापन फ्लोमीटर",
+          "question_en": "Identify the positive displacement type of flow meter from the following:",
+          "question_hi": "निम्न में से धनात्मक विस्थापन प्रकार के फ्लो मीटर की पहचान कीजिए:",
+          "options": {
+            "A": {
+              "en": "Variable area variable head",
+              "hi": "परिवर्तनशील क्षेत्र परिवर्तनशील शीर्ष"
+            },
+            "B": {
+              "en": "Constant area variable head",
+              "hi": "स्थिर क्षेत्र परिवर्तनशील शीर्ष"
+            },
+            "C": {
+              "en": "Oval gear type",
+              "hi": "ओवल गियर टाइप"
+            },
+            "D": {
+              "en": "Constant head variable area",
+              "hi": "स्थिर शीर्ष परिवर्तनशील क्षेत्र"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Oval gear meters, piston meters, and nutating disk meters are positive displacement flow meters.",
+          "explanation_hi": "ओवल गियर टाइप फ्लो मीटर एक धनात्मक विस्थापन (PD) फ्लोमीटर है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 320
+        },
+        {
+          "id": "FM_Q565",
+          "pdf_q_no": 565,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Velocity in Reduced Pipe",
+          "topic_hi": "कम व्यास पाइप में वेग",
+          "question_en": "A pipe of diameter $10\\ \\mathrm{cm}$ carrying water at $5\\ \\mathrm{m/s}$ reduces into a smaller diameter of $5\\ \\mathrm{cm}$. The velocity in the smaller section is:",
+          "question_hi": "$5\\ \\mathrm{m/s}$ के जल प्रवाह वाले $10\\ \\mathrm{cm}$ व्यास के पाइप का व्यास घटकर $5\\ \\mathrm{cm}$ हो जाता है। छोटे खंड में वेग होगा:",
+          "options": {
+            "A": {
+              "en": "20 m/s",
+              "hi": "20 m/s"
+            },
+            "B": {
+              "en": "10 m/s",
+              "hi": "10 m/s"
+            },
+            "C": {
+              "en": "2.5 m/s",
+              "hi": "2.5 m/s"
+            },
+            "D": {
+              "en": "1.25 m/s",
+              "hi": "1.25 m/s"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$d_1^2 V_1 = d_2^2 V_2 \\implies 10^2 \\times 5 = 5^2 \\times V_2 \\implies V_2 = 20\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$V_2 = 5 \\times (10/5)^2 = 20\\ \\mathrm{m/s}$।",
+          "formula_used": "$A_1 V_1 = A_2 V_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q511"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 321
+        },
+        {
+          "id": "FM_Q566",
+          "pdf_q_no": 566,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Pitot Tube Open Channel Velocity",
+          "topic_hi": "खुले चैनल में पिटॉट ट्यूब वेग",
+          "question_en": "A simple Pitot tube is placed $1\\ \\mathrm{m}$ below the water surface in an open channel. The water level in the tube is $1\\ \\mathrm{m}$ above the water surface. The water flow velocity is:",
+          "question_hi": "खुले चैनल में पानी की सतह से $1\\ \\mathrm{m}$ नीचे एक पिटॉट ट्यूब रखी गई है। ट्यूब में पानी सतह से $1\\ \\mathrm{m}$ ऊपर चढ़ता है। प्रवाह वेग है:",
+          "options": {
+            "A": {
+              "en": "3 km/hr",
+              "hi": "3 km/hr"
+            },
+            "B": {
+              "en": "$(4g)^{0.5}$ m/s",
+              "hi": "$(4g)^{0.5}$ m/s"
+            },
+            "C": {
+              "en": "$(2g)^{0.5}$ m/s",
+              "hi": "$(2g)^{0.5}$ m/s"
+            },
+            "D": {
+              "en": "2.05 m/s",
+              "hi": "2.05 m/s"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Dynamic head $h = 1\\ \\mathrm{m}$, so $v = \\sqrt{2gh} = (2g)^{0.5}\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$v = \\sqrt{2gh} = (2g)^{0.5}\\ \\mathrm{m/s}$।",
+          "formula_used": "$v = \\sqrt{2gh}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 321
+        },
+        {
+          "id": "FM_Q525",
+          "pdf_q_no": 525,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Total Energy Head of Oil",
+          "topic_hi": "तेल का कुल ऊर्जा शीर्ष",
+          "question_en": "Oil of specific gravity $0.9$ flows at $100\\ \\mathrm{L/s}$ in a $0.30\\ \\mathrm{m}$ diameter pipe. If the pressure head at point P is $3\\ \\mathrm{m}$ of oil and P is $4\\ \\mathrm{m}$ above the datum line, what is the total energy at P in metres of oil? ($g = 10\\ \\mathrm{m/s^2}$)",
+          "question_hi": "$0.30\\ \\mathrm{m}$ व्यास के पाइप में विशिष्ट गुरुत्व $0.9$ का तेल $100\\ \\mathrm{L/s}$ की दर से प्रवाहित हो रहा है। यदि बिंदु P पर दाब शीर्ष $3\\ \\mathrm{m}$ और डेटम रेखा से ऊँचाई $4\\ \\mathrm{m}$ है, तो कुल ऊर्जा शीर्ष ज्ञात कीजिए ($g = 10\\ \\mathrm{m/s^2}$)।",
+          "options": {
+            "A": {
+              "en": "7.1 m of oil",
+              "hi": "तेल की 7.1 m"
+            },
+            "B": {
+              "en": "7.4 m of oil",
+              "hi": "तेल की 7.4 m"
+            },
+            "C": {
+              "en": "8.1 m of oil",
+              "hi": "तेल की 8.1 m"
+            },
+            "D": {
+              "en": "7.8 m of oil",
+              "hi": "तेल की 7.8 m"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$Q = 0.1\\ \\mathrm{m^3/s}$, $A = \\frac{\\pi}{4}(0.3)^2 = 0.07069\\ \\mathrm{m^2}$, $v = Q/A = 1.4147\\ \\mathrm{m/s}$. Total head $H = 3 + 4 + \\frac{(1.4147)^2}{2 \\times 10} = 7.1\\ \\mathrm{m}$ of oil.",
+          "explanation_hi": "$v = \\frac{0.1}{\\pi(0.3)^2/4} = 1.4147\\ \\mathrm{m/s}$। कुल शीर्ष $H = 3 + 4 + \\frac{(1.4147)^2}{20} = 7.1\\ \\mathrm{m}$।",
+          "formula_used": "$H = \\frac{P}{\\rho g} + z + \\frac{v^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 314
+        },
+        {
+          "id": "FM_Q529",
+          "pdf_q_no": 529,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Head Loss via Bernoulli",
+          "topic_hi": "बरनौली से शीर्ष हानि",
+          "question_en": "Water flows steadily at $20\\ \\mathrm{m/s}$ through a pipe of diameter $0.2\\ \\mathrm{m}$. Pressure and elevation at X are $400\\ \\mathrm{kN/m^2}$ and $32\\ \\mathrm{m}$, and at Y are $300\\ \\mathrm{kN/m^2}$ and $34\\ \\mathrm{m}$. What is the head loss between X and Y? ($g = 10\\ \\mathrm{m/s^2}$)",
+          "question_hi": "$0.2\\ \\mathrm{m}$ व्यास के पाइप से जल $20\\ \\mathrm{m/s}$ के वेग से प्रवाहित हो रहा है। बिंदु X पर दाब $400\\ \\mathrm{kN/m^2}$, ऊँचाई $32\\ \\mathrm{m}$ तथा Y पर दाब $300\\ \\mathrm{kN/m^2}$, ऊँचाई $34\\ \\mathrm{m}$ है। शीर्ष हानि ज्ञात कीजिए ($g = 10\\ \\mathrm{m/s^2}$)।",
+          "options": {
+            "A": {
+              "en": "4 m",
+              "hi": "4 m"
+            },
+            "B": {
+              "en": "10 m",
+              "hi": "10 m"
+            },
+            "C": {
+              "en": "8 m",
+              "hi": "8 m"
+            },
+            "D": {
+              "en": "6 m",
+              "hi": "6 m"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Since velocity is constant ($20\\ \\mathrm{m/s}$), $h_f = \\frac{P_1 - P_2}{\\rho g} + (z_1 - z_2) = \\frac{400 - 300}{10} + (32 - 34) = 10 - 2 = 8\\ \\mathrm{m}$.",
+          "explanation_hi": "$h_f = \\frac{400 - 300}{10} + (32 - 34) = 10 - 2 = 8\\ \\mathrm{m}$।",
+          "formula_used": "$h_f = \\frac{P_1 - P_2}{\\rho g} + (z_1 - z_2)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF English text prints 40 kN/m^2 typo; Hindi text and solution use 400 kN/m^2.",
+          "source_page": 315
+        },
+        {
+          "id": "FM_Q557",
+          "pdf_q_no": 557,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Pressure Head Difference",
+          "topic_hi": "वेंचुरीमीटर दाब शीर्ष अंतर",
+          "question_en": "An oil of specific gravity $0.8$ flows through a venturimeter ($d_1 = 20\\ \\mathrm{cm}$, $d_2 = 10\\ \\mathrm{cm}$). The differential mercury manometer shows $25\\ \\mathrm{cm}$. Calculate the difference of pressure head ($S_{\\mathrm{Hg}} = 13.6$).",
+          "question_hi": "$20\\ \\mathrm{cm}$ इनलेट और $10\\ \\mathrm{cm}$ थ्रोट व्यास वाले वेंचुरीमीटर से $0.8$ विशिष्ट गुरुत्व का तेल बह रहा है। पारा मैनोमीटर पाठ्यांक $25\\ \\mathrm{cm}$ है। दाब शीर्ष का अंतर ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "200 cm",
+              "hi": "200 cm"
+            },
+            "B": {
+              "en": "100 cm",
+              "hi": "100 cm"
+            },
+            "C": {
+              "en": "300 cm",
+              "hi": "300 cm"
+            },
+            "D": {
+              "en": "400 cm",
+              "hi": "400 cm"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$h = x \\left(\\frac{S_m}{S_o} - 1\\right) = 25 \\left(\\frac{13.6}{0.8} - 1\\right) = 25 (17 - 1) = 400\\ \\mathrm{cm}$.",
+          "explanation_hi": "$h = 25 \\left(\\frac{13.6}{0.8} - 1\\right) = 25 \\times 16 = 400\\ \\mathrm{cm}$।",
+          "formula_used": "$h = x\\left(\\frac{S_m}{S_o} - 1\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 319
+        },
+        {
+          "id": "FM_Q569",
+          "pdf_q_no": 569,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Head Loss in Horizontal Pipe",
+          "topic_hi": "क्षैतिज पाइप में शीर्ष हानि",
+          "question_en": "A horizontal pipe carries water at $10\\ \\mathrm{m/s}$. Static pressure gauge readings at inlet and outlet are $3$ and $2.6\\ \\mathrm{kgf/cm^2}$. The head loss in the pipe is:",
+          "question_hi": "एक क्षैतिज पाइप में $10\\ \\mathrm{m/s}$ वेग से जल बह रहा है। इनलेट व आउटलेट पर गेज दाब $3$ व $2.6\\ \\mathrm{kgf/cm^2}$ हैं। हेड लॉस ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "7.7 m water",
+              "hi": "7.7 मी. जल"
+            },
+            "B": {
+              "en": "0.4 m water",
+              "hi": "0.4 मी. जल"
+            },
+            "C": {
+              "en": "4 m water",
+              "hi": "4 मी. जल"
+            },
+            "D": {
+              "en": "9 m water",
+              "hi": "9 मी. जल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$h_L = \\frac{P_1 - P_2}{\\rho g} = \\frac{(3 - 2.6) \\times 9.81 \\times 10^4}{9810} = 4\\ \\mathrm{m}$ of water.",
+          "explanation_hi": "$h_L = \\frac{0.4 \\times 9.81 \\times 10^4}{9810} = 4\\ \\mathrm{m}$ जल।",
+          "formula_used": "$h_L = \\frac{P_1 - P_2}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 322
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 4,
+    "total_questions": 42,
+    "pdf_question_numbers_covered": "Q524-Q571 (Q534-Q539 skipped in PDF numbering; Q532 misprinted as 632)",
+    "chapters_covered": {
+      "Energy and Momentum Equations": 42
+    },
+    "types_covered": {
+      "Conceptual": 35,
+      "Numerical": 7
+    },
+    "difficulty_breakdown": {
+      "Basic": 27,
+      "Medium": 11,
+      "Advanced": 4
+    },
+    "verification_status_breakdown": {
+      "verified": 39,
+      "corrected_typo": 2,
+      "answer_mismatch": 1
+    },
+    "diagram_questions": [
+      "FM_Q541"
+    ],
+    "flagged_questions_count": 3,
+    "flagged_questions": [
+      {
+        "id": "FM_Q528",
+        "pdf_q_no": 528,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q555",
+        "pdf_q_no": 555,
+        "status": "answer_mismatch",
+        "issue_note": "PDF marks A ('increases linearly in vertical direction'); physically piezometric head P/pg + z is constant in static water (B)."
+      },
+      {
+        "id": "FM_Q529",
+        "pdf_q_no": 529,
+        "status": "corrected_typo",
+        "issue_note": "PDF English text prints 40 kN/m^2 typo; Hindi text and solution use 400 kN/m^2."
+      }
+    ],
+    "minor_notes_on_verified_count": 1,
+    "minor_notes_on_verified": [
+      {
+        "id": "FM_Q532",
+        "pdf_q_no": 532,
+        "note": "PDF misprints question number as 632 between Q531 and Q533."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [
+      "FM_Q558 (dup of FM_Q543)",
+      "FM_Q559 (dup of FM_Q415)",
+      "FM_Q565 (dup of FM_Q511)"
+    ],
+    "remaining_pages_or_q_numbers": "Pages 323-380 (Q572 onwards)"
+  }
+}

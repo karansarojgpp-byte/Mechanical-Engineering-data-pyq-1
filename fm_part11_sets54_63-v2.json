@@ -1,0 +1,4869 @@
+{
+  "metadata": {
+    "file_name": "fm_part11_sets54_63-v2.json",
+    "version": "2.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 11 v2 (Sets 54-63, 100 questions sorted Basic -> Medium -> Advanced)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(1).PDF",
+    "target_pdf_pages": "335-380",
+    "pages_extracted_in_this_batch": "335-356",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually, assigned Basic, Medium, or Advanced, and sorted Basic -> Medium -> Advanced across Sets 54-63.",
+    "note_on_exam_stage": "All 100 questions in Part 11 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 54,
+      "set_name": "Set 54 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q633",
+          "pdf_q_no": 633,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Energy Grade Line Locus",
+          "topic_hi": "ऊर्जा ग्रेड लाइन बिंदुपथ",
+          "question_en": "The locus of elevations that water will rise in a series of pitot tube is called:",
+          "question_hi": "पिटोट ट्यूब की श्रेणी में जल की वृद्धि के लिए उन्नयन का बिंदुपथ (लोकस) ______ कहलाता है।",
+          "options": {
+            "A": {
+              "en": "Hydraulic grade line",
+              "hi": "हाइड्रोलिक ग्रेड लाइन"
+            },
+            "B": {
+              "en": "Pressure head",
+              "hi": "प्रेशर हेड"
+            },
+            "C": {
+              "en": "Energy grade line",
+              "hi": "ऊर्जा ग्रेड लाइन"
+            },
+            "D": {
+              "en": "Head loss",
+              "hi": "हेड लॉस"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A Pitot tube measures total head (static + dynamic), so the locus of water rises in a series of Pitot tubes is the Energy Grade Line (EGL).",
+          "explanation_hi": "पिटोट ट्यूब कुल शीर्ष मापती है, अतः उन्नयन का बिंदुपथ ऊर्जा ग्रेड लाइन कहलाता है।",
+          "formula_used": "$\\mathrm{EGL} = z + \\frac{p}{\\rho g} + \\frac{v^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 335
+        },
+        {
+          "id": "FM_Q634",
+          "pdf_q_no": 634,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Equation Rotational Flow",
+          "topic_hi": "बरनौली समीकरण घूर्णीय प्रवाह",
+          "question_en": "Bernoulli's equation cannot be applied when the flow is:",
+          "question_hi": "बहाव किस रूप में होने पर बरनौली का सूत्र लागू नहीं होता?",
+          "options": {
+            "A": {
+              "en": "Irrotational",
+              "hi": "गैर-आवर्तनशील"
+            },
+            "B": {
+              "en": "Rotational",
+              "hi": "आवर्तनशील"
+            },
+            "C": {
+              "en": "Streamlined",
+              "hi": "सुप्रवाहित"
+            },
+            "D": {
+              "en": "Non viscous",
+              "hi": "गैर चिपचिपा"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Bernoulli's equation cannot be applied to rotational flow.",
+          "explanation_hi": "बहाव आवर्तनशील (Rotational) होने पर बरनौली का सूत्र लागू नहीं होता है।",
+          "formula_used": "$H = z + \\frac{P}{\\rho g} + \\frac{V^2}{2g} = C$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 336
+        },
+        {
+          "id": "FM_Q635",
+          "pdf_q_no": 635,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Conservation Principle",
+          "topic_hi": "बरनौली संरक्षण सिद्धांत",
+          "question_en": "The Bernoulli's equation refers to conservation of:",
+          "question_hi": "बरनौली का समीकरण किसके संरक्षण से संदर्भित है?",
+          "options": {
+            "A": {
+              "en": "Mass",
+              "hi": "द्रव्यमान"
+            },
+            "B": {
+              "en": "Energy",
+              "hi": "ऊर्जा"
+            },
+            "C": {
+              "en": "Force",
+              "hi": "बल"
+            },
+            "D": {
+              "en": "Momentum",
+              "hi": "संवेग"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Bernoulli's equation is based on conservation of energy.",
+          "explanation_hi": "बरनौली समीकरण ऊर्जा संरक्षण पर आधारित है।",
+          "formula_used": "$H = Z + \\frac{p}{\\rho g} + \\frac{v^2}{2g} = C$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 336
+        },
+        {
+          "id": "FM_Q636",
+          "pdf_q_no": 636,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Rotameter Use",
+          "topic_hi": "रोटामीटर उपयोग",
+          "question_en": "What is a rotameter used to measure?",
+          "question_hi": "रोटामीटर का उपयोग क्या मापने के लिए होता है?",
+          "options": {
+            "A": {
+              "en": "Potential energy stored in a spring",
+              "hi": "स्प्रिंग में भंडारित स्थितिज ऊर्जा"
+            },
+            "B": {
+              "en": "Rotational speed of a shaft on a workshop machine",
+              "hi": "कार्यशाला मशीन की शाफ्ट की घूर्णन गति"
+            },
+            "C": {
+              "en": "Amount of torque applied",
+              "hi": "प्रयुक्त बलाघूर्ण की राशि"
+            },
+            "D": {
+              "en": "Flow rate of liquids or gases in a closed tube",
+              "hi": "बंद ट्यूब में द्रव अथवा गैस की प्रवाह दर"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A rotameter measures flow rate of liquids or gases in a closed tapered tube.",
+          "explanation_hi": "रोटामीटर का उपयोग बंद ट्यूब में द्रव अथवा गैस की प्रवाह दर मापने में किया जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 336
+        },
+        {
+          "id": "FM_Q637",
+          "pdf_q_no": 637,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Hot Wire Anemometer",
+          "topic_hi": "तप्त तार वायुवेगमापी",
+          "question_en": "The hot wire anemometer is used to measure:",
+          "question_hi": "तप्त तार वायुवेगमापी किसके मापन में प्रयुक्त होता है?",
+          "options": {
+            "A": {
+              "en": "Pressure in gases",
+              "hi": "गैसों में दाब"
+            },
+            "B": {
+              "en": "Liquid velocities",
+              "hi": "द्रव वेग"
+            },
+            "C": {
+              "en": "Gas velocities",
+              "hi": "गैस वेग"
+            },
+            "D": {
+              "en": "Discharge of gases and liquids",
+              "hi": "गैसों और द्रवों का निस्सरण"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A hot wire anemometer measures gas/air velocity.",
+          "explanation_hi": "तप्त तार वायुवेगमापी हवा और गैस का वेग मापने में प्रयुक्त होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 336
+        },
+        {
+          "id": "FM_Q638",
+          "pdf_q_no": 638,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Mach Number Formula",
+          "topic_hi": "मैक संख्या सूत्र",
+          "question_en": "For a compressible flow, Mach Number (M) is given by (v = fluid velocity, c = speed of sound in air):",
+          "question_hi": "संपीडित प्रवाह के लिए, मैक संख्या (M) किस अभिव्यक्ति द्वारा दी जा सकती है?",
+          "options": {
+            "A": {
+              "en": "$M = v / \\sqrt{c}$",
+              "hi": "$M = v / \\sqrt{c}$"
+            },
+            "B": {
+              "en": "$M = c / v$",
+              "hi": "$M = c / v$"
+            },
+            "C": {
+              "en": "$M = v / c$",
+              "hi": "$M = v / c$"
+            },
+            "D": {
+              "en": "$M = v / c^2$",
+              "hi": "$M = v / c^2$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Mach number is the ratio of fluid velocity to speed of sound: $M = v/c$.",
+          "explanation_hi": "मैक संख्या $M = v/c$ होती है।",
+          "formula_used": "$M = \\frac{v}{c}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 336
+        },
+        {
+          "id": "FM_Q639",
+          "pdf_q_no": 639,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Terms Dimension",
+          "topic_hi": "बरनौली पदों की विमा",
+          "question_en": "All the terms of energy in Bernoulli's equation have dimension of:",
+          "question_hi": "बरनौली समीकरण में ऊर्जा के सभी पदों की विमा है:",
+          "options": {
+            "A": {
+              "en": "Energy",
+              "hi": "ऊर्जा की"
+            },
+            "B": {
+              "en": "Work",
+              "hi": "कार्य की"
+            },
+            "C": {
+              "en": "Mass",
+              "hi": "द्रव्यमान की"
+            },
+            "D": {
+              "en": "Length",
+              "hi": "लम्बाई की"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "In head form, each term in Bernoulli's equation has the dimension of length (m).",
+          "explanation_hi": "शीर्ष के रूप में बरनौली समीकरण के सभी पदों की विमा लम्बाई (m) होती है।",
+          "formula_used": "$[H] = [L]$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2007,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 337
+        },
+        {
+          "id": "FM_Q640",
+          "pdf_q_no": 640,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Assumptions",
+          "topic_hi": "बरनौली मान्यताएँ",
+          "question_en": "Which of the following assumptions of Bernoulli's theorem is not correct?",
+          "question_hi": "बरनौली-सिद्धान्त की निम्नलिखित में से कौन-सी मान्यता सही नहीं है?",
+          "options": {
+            "A": {
+              "en": "Flow should not be unsteady",
+              "hi": "प्रवाह अस्थिर नहीं होना चाहिए"
+            },
+            "B": {
+              "en": "Flow should be continuous",
+              "hi": "तरल संतत होना चाहिए"
+            },
+            "C": {
+              "en": "The fluid should be compressible",
+              "hi": "तरल संपीड्य होना चाहिए"
+            },
+            "D": {
+              "en": "Flow should be frictionless",
+              "hi": "प्रवाह घर्षणरहित होना चाहिए"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Bernoulli's theorem assumes an incompressible fluid, not a compressible one.",
+          "explanation_hi": "बरनौली सिद्धान्त में तरल असंपीड्य होना चाहिए; विकल्प C गलत है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2008,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 337
+        },
+        {
+          "id": "FM_Q641",
+          "pdf_q_no": 641,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Pitot Tube Use",
+          "topic_hi": "पिटोट नलिका उपयोग",
+          "question_en": "Pitot tube is used for the measurement of:",
+          "question_hi": "पिटोट नलिका का प्रयोग क्या मापने के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Pressure",
+              "hi": "दाब"
+            },
+            "B": {
+              "en": "Flow",
+              "hi": "प्रवाह"
+            },
+            "C": {
+              "en": "Velocity",
+              "hi": "वेग"
+            },
+            "D": {
+              "en": "Discharge",
+              "hi": "विसर्जन"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A Pitot tube is used to measure flow velocity.",
+          "explanation_hi": "पिटोट नली द्रव प्रवाह की गति/वेग मापने के काम आती है।",
+          "formula_used": "$V = C_v \\sqrt{2gh}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2009,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 337
+        },
+        {
+          "id": "FM_Q643",
+          "pdf_q_no": 643,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Stagnation Point in Pitot Tube",
+          "topic_hi": "पिटोट ट्यूब में प्रगतिरोध बिंदु",
+          "question_en": "In pitot-tube the velocity of flow at a point is reduced to zero. That point is called as:",
+          "question_hi": "पिटोट-ट्यूब में जिस बिंदु पर प्रवाह का वेग घटकर शून्य हो जाता है, उस बिंदु को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Stagnation point",
+              "hi": "प्रगतिरोध बिंदु"
+            },
+            "B": {
+              "en": "Critical point",
+              "hi": "क्रांतिक बिंदु"
+            },
+            "C": {
+              "en": "Metacentre",
+              "hi": "आप्लव-केन्द्र"
+            },
+            "D": {
+              "en": "Equilibrium point",
+              "hi": "संतुलन बिंदु"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The point where flow velocity drops to zero and kinetic energy converts to pressure energy is the stagnation point.",
+          "explanation_hi": "जहाँ प्रवाह वेग शून्य हो जाता है उसे प्रगतिरोध बिंदु (Stagnation point) कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 337
+        }
+      ]
+    },
+    {
+      "set_number": 55,
+      "set_name": "Set 55 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q645",
+          "pdf_q_no": 645,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Bernoulli Term Units",
+          "topic_hi": "बरनौली पद मात्रक",
+          "question_en": "Each term of Bernoulli's equation stated in the form $\\frac{p}{w} + \\frac{V^2}{2g} + z = \\mathrm{constant}$ has unit of:",
+          "question_hi": "स्थिरांक के रूप में व्यक्त बरनौली समीकरण $\\frac{p}{w} + \\frac{V^2}{2g} + z = \\mathrm{constant}$ के हर पद में मात्रक होता है:",
+          "options": {
+            "A": {
+              "en": "N",
+              "hi": "N"
+            },
+            "B": {
+              "en": "mN/kg",
+              "hi": "mN/kg"
+            },
+            "C": {
+              "en": "m",
+              "hi": "m"
+            },
+            "D": {
+              "en": "mN/s",
+              "hi": "mN/s"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Each term represents energy per unit weight (head) and has the unit of metres (m).",
+          "explanation_hi": "इन सभी को ऊँचाई (शीर्ष) के पदों में व्यक्त किया जाता है, अतः मात्रक मीटर (m) होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2011,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 337
+        },
+        {
+          "id": "FM_Q646",
+          "pdf_q_no": 646,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Venturimeter Cone Lengths",
+          "topic_hi": "वेंचुरीमीटर शंकु लंबाइयाँ",
+          "question_en": "The length of the divergent portion of venturimeter in comparison to convergent portion is:",
+          "question_hi": "वेंटुरीमीटर में अभिसारी भाग की तुलना में अपसारी भाग की लंबाई कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "Same",
+              "hi": "समान"
+            },
+            "B": {
+              "en": "More",
+              "hi": "अधिक"
+            },
+            "C": {
+              "en": "Less",
+              "hi": "कम"
+            },
+            "D": {
+              "en": "More or less depending on capacity",
+              "hi": "क्षमता के आधार पर अधिक या कम"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The divergent portion is longer than the convergent portion to prevent flow separation and reduce head loss.",
+          "explanation_hi": "वेंटुरीमीटर में अभिसारी भाग की तुलना में अपसारी भाग की लंबाई अधिक होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [
+            "SSC JE 2015"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Schematic of venturimeter showing convergent (2.5D) and divergent (7.5D) cones.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 338
+        },
+        {
+          "id": "FM_Q647",
+          "pdf_q_no": 647,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Mouthpiece Definition",
+          "topic_hi": "मुखांग परिभाषा",
+          "question_en": "An appurtenance whose length generally does NOT exceed three times of its diameter is called:",
+          "question_hi": "एक अनुलग्न वस्तु जिसकी लम्बाई सामान्यतः इसके व्यास के तीन गुने से अधिक नहीं होती है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "A non-return valve",
+              "hi": "एक नॉन-रिटर्न वाल्व"
+            },
+            "B": {
+              "en": "A diffuser",
+              "hi": "एक डिफ्यूजर"
+            },
+            "C": {
+              "en": "An orifice",
+              "hi": "एक ऑरिफिस"
+            },
+            "D": {
+              "en": "A mouthpiece",
+              "hi": "एक मुखांग (Mouthpiece)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A short tube fitted to an orifice whose length does not exceed 2–3 times its diameter is called a mouthpiece.",
+          "explanation_hi": "ऑरिफिस पर लगी छोटी नली जिसकी लम्बाई व्यास के 2–3 गुने से अधिक न हो, मुखांग (Mouthpiece) कहलाती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 338
+        },
+        {
+          "id": "FM_Q649",
+          "pdf_q_no": 649,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Coefficient of Discharge Relation",
+          "topic_hi": "विसर्जन गुणांक संबंध",
+          "question_en": "Coefficient of discharge is equal to:",
+          "question_hi": "विसर्जन गुणांक ______ के बराबर होता है।",
+          "options": {
+            "A": {
+              "en": "Coefficient of contraction / Coefficient of acceleration",
+              "hi": "संकुचन गुणांक / त्वरण गुणांक"
+            },
+            "B": {
+              "en": "Coefficient of contraction × Coefficient of velocity",
+              "hi": "संकुचन गुणांक × वेग गुणांक"
+            },
+            "C": {
+              "en": "Coefficient of contraction / Coefficient of velocity",
+              "hi": "संकुचन गुणांक / वेग गुणांक"
+            },
+            "D": {
+              "en": "Coefficient of contraction × Coefficient of acceleration",
+              "hi": "संकुचन गुणांक × त्वरण गुणांक"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$C_d = C_c \\times C_v$.",
+          "explanation_hi": "विसर्जन गुणांक = संकुचन गुणांक × वेग गुणांक।",
+          "formula_used": "$C_d = C_c \\times C_v$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 338
+        },
+        {
+          "id": "FM_Q650",
+          "pdf_q_no": 650,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Sharp Edged Orifice Cv",
+          "topic_hi": "शार्प एज ऑरिफिस Cv",
+          "question_en": "The value of the coefficient of velocity for sharp edged orifices is:",
+          "question_hi": "शार्प एज ऑरिफिस के लिए वेग गुणांक का मान होता है:",
+          "options": {
+            "A": {
+              "en": "0.66",
+              "hi": "0.66"
+            },
+            "B": {
+              "en": "0.98",
+              "hi": "0.98"
+            },
+            "C": {
+              "en": "0.85",
+              "hi": "0.85"
+            },
+            "D": {
+              "en": "0.41",
+              "hi": "0.41"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "For sharp-edged orifices, $C_v \\approx 0.98$ (ranges from 0.95 to 0.99).",
+          "explanation_hi": "शार्प एज ऑरिफिस के लिए $C_v \\approx 0.98$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 338
+        },
+        {
+          "id": "FM_Q651",
+          "pdf_q_no": 651,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Venturimeter Cd Range",
+          "topic_hi": "वेंचुरीमीटर Cd परास",
+          "question_en": "The range of coefficient of discharge value of a Venturi meter is:",
+          "question_hi": "एक वेंचुरीमीटर के विसर्जन गुणांक के मान का परास होता है:",
+          "options": {
+            "A": {
+              "en": "0.95 to 0.99",
+              "hi": "0.95 से 0.99"
+            },
+            "B": {
+              "en": "0.6 to 0.8",
+              "hi": "0.6 से 0.8"
+            },
+            "C": {
+              "en": "0.55 to 0.75",
+              "hi": "0.55 से 0.75"
+            },
+            "D": {
+              "en": "0.25 to 0.35",
+              "hi": "0.25 से 0.35"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A venturimeter has low head loss, so $C_d$ typically ranges from 0.95 to 0.99.",
+          "explanation_hi": "वेंचुरीमीटर के विसर्जन गुणांक का मान 0.95 से 0.99 तक होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 339
+        },
+        {
+          "id": "FM_Q652",
+          "pdf_q_no": 652,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Orifice Definition",
+          "topic_hi": "ऑरिफिस परिभाषा",
+          "question_en": "A small hole in the side or base of a tank is termed as:",
+          "question_hi": "टैंक के आधार पर या किसी तरफ किया गया छोटा-सा छेद क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Notch",
+              "hi": "निशान"
+            },
+            "B": {
+              "en": "Orifice",
+              "hi": "छिद्र (Orifice)"
+            },
+            "C": {
+              "en": "Mouthpiece",
+              "hi": "माउथपीस"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A small opening/hole in the side or bottom of a tank is called an orifice.",
+          "explanation_hi": "किसी टंकी की दीवार या तली में बने छिद्र को ऑरिफिस कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 339
+        },
+        {
+          "id": "FM_Q653",
+          "pdf_q_no": 653,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Average Coefficient of Velocity",
+          "topic_hi": "औसत वेग गुणांक",
+          "question_en": "The average value of coefficient of velocity is of the order of:",
+          "question_hi": "वेग के गुणांक का औसत मान की कोटि क्या होती है?",
+          "options": {
+            "A": {
+              "en": "0.56",
+              "hi": "0.56"
+            },
+            "B": {
+              "en": "0.68",
+              "hi": "0.68"
+            },
+            "C": {
+              "en": "0.78",
+              "hi": "0.78"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The average value of $C_v$ is about 0.97, which is not listed in A, B, or C.",
+          "explanation_hi": "$C_v$ का औसत मान लगभग 0.97 होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 339
+        },
+        {
+          "id": "FM_Q655",
+          "pdf_q_no": 655,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Mouthpiece Length",
+          "topic_hi": "माउथपीस की लंबाई",
+          "question_en": "The length of mouthpiece as compared to diameter is:",
+          "question_hi": "व्यास की तुलना में माउथपीस की लंबाई होती है:",
+          "options": {
+            "A": {
+              "en": "5 to 6 times",
+              "hi": "5 से 6 गुना"
+            },
+            "B": {
+              "en": "6 to 8 times",
+              "hi": "6 से 8 गुना"
+            },
+            "C": {
+              "en": "2 to 3 times",
+              "hi": "2 से 3 गुना"
+            },
+            "D": {
+              "en": "1 to 1.5 times",
+              "hi": "1 से 1.5 गुना"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The length of a mouthpiece is generally 2 to 3 times its diameter.",
+          "explanation_hi": "व्यास की तुलना में माउथपीस की लम्बाई 2 से 3 गुना होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 339
+        },
+        {
+          "id": "FM_Q656",
+          "pdf_q_no": 656,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Orifice Opening Type",
+          "topic_hi": "ऑरिफिस छिद्र प्रकार",
+          "question_en": "Orifice is an opening:",
+          "question_hi": "छिद्र (Orifice) एक सुराख है:",
+          "options": {
+            "A": {
+              "en": "With closed perimeter and regular form through which water flows",
+              "hi": "बंद परिधि और नियमित रूप जिससे जल प्रवाह करता है"
+            },
+            "B": {
+              "en": "With prolonged sides having length 2 to 3 diameters",
+              "hi": "2 से 3 व्यास लंबाई वाले दीर्घकालीन भाग के साथ"
+            },
+            "C": {
+              "en": "With partially full flow",
+              "hi": "आंशिक रूप से पूर्ण प्रवाह के साथ"
+            },
+            "D": {
+              "en": "In hydraulic structure with regulation provision",
+              "hi": "हाइड्रॉलिक संरचना में नियंत्रण प्रावधान के साथ"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "An orifice is an opening with a closed perimeter and regular shape through which liquid flows.",
+          "explanation_hi": "ऑरिफिस एक बंद परिधि वाला नियमित छिद्र होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 340
+        }
+      ]
+    },
+    {
+      "set_number": 56,
+      "set_name": "Set 56 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q657",
+          "pdf_q_no": 657,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Cd vs Cv",
+          "topic_hi": "Cd बनाम Cv",
+          "question_en": "The value of coefficient of discharge in comparison to coefficient of velocity is:",
+          "question_hi": "वेग गुणांक की तुलना में निस्सरण गुणांक का मान है:",
+          "options": {
+            "A": {
+              "en": "More",
+              "hi": "अधिक"
+            },
+            "B": {
+              "en": "Less",
+              "hi": "कम"
+            },
+            "C": {
+              "en": "Same",
+              "hi": "समान"
+            },
+            "D": {
+              "en": "Unpredictable",
+              "hi": "अप्रत्याशित"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Since $C_c < 1$ and $C_d = C_c C_v$, $C_d$ (0.61–0.64) is always less than $C_v$ (~0.97).",
+          "explanation_hi": "वेग गुणांक (~0.97) की तुलना में निस्सरण गुणांक (0.61–0.64) कम होता है।",
+          "formula_used": "$C_d < C_v$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 340
+        },
+        {
+          "id": "FM_Q660",
+          "pdf_q_no": 660,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Actual to Theoretical Discharge Ratio",
+          "topic_hi": "वास्तविक व काल्पनिक निस्सरण अनुपात",
+          "question_en": "The ratio of actual discharge to theoretical discharge through an orifice is:",
+          "question_hi": "किसी छिद्र के माध्यम से वास्तविक निस्सरण और काल्पनिक निस्सरण का अनुपात है:",
+          "options": {
+            "A": {
+              "en": "$C_d / C_v$",
+              "hi": "$C_d / C_v$"
+            },
+            "B": {
+              "en": "$C_d / C_c$",
+              "hi": "$C_d / C_c$"
+            },
+            "C": {
+              "en": "$C_v / C_d$",
+              "hi": "$C_v / C_d$"
+            },
+            "D": {
+              "en": "$C_c \\cdot C_v$",
+              "hi": "$C_c \\cdot C_v$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$C_d = Q_{\\mathrm{act}}/Q_{\\mathrm{th}} = C_c \\cdot C_v$.",
+          "explanation_hi": "$C_d = C_c \\times C_v$।",
+          "formula_used": "$C_d = C_c C_v$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q649"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 340
+        },
+        {
+          "id": "FM_Q661",
+          "pdf_q_no": 661,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Sharp Edged Orifice Cv",
+          "topic_hi": "तेज धार छिद्र Cv",
+          "question_en": "The value of coefficient of velocity for a sharp edged orifice is of the order of:",
+          "question_hi": "एक तेज धार छिद्र के वेग के गुणांक का मान निम्न में से किस क्रम का होगा?",
+          "options": {
+            "A": {
+              "en": "0.45",
+              "hi": "0.45"
+            },
+            "B": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "C": {
+              "en": "0.62",
+              "hi": "0.62"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$C_v \\approx 0.97$–$0.98$, which is not in A, B, or C.",
+          "explanation_hi": "$C_v$ का औसत मान लगभग 0.97 होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q653"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 340
+        },
+        {
+          "id": "FM_Q664",
+          "pdf_q_no": 664,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Orifice Coefficients Relation",
+          "topic_hi": "ऑरिफिस गुणांकों का संबंध",
+          "question_en": "The coefficients of discharge, velocity and contraction $C_d$, $C_v$ and $C_c$ are related as:",
+          "question_hi": "निस्सरण गुणांक, वेग और संकुचन $C_d$, $C_v$ और $C_c$ किस प्रकार से संबंधित हैं?",
+          "options": {
+            "A": {
+              "en": "$C_d = C_v + C_c$",
+              "hi": "$C_d = C_v + C_c$"
+            },
+            "B": {
+              "en": "$C_d = C_v - C_c$",
+              "hi": "$C_d = C_v - C_c$"
+            },
+            "C": {
+              "en": "$C_d = C_c - C_v$",
+              "hi": "$C_d = C_c - C_v$"
+            },
+            "D": {
+              "en": "$C_d = C_c \\times C_v$",
+              "hi": "$C_d = C_c \\times C_v$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$C_d = C_c \\times C_v$.",
+          "explanation_hi": "$C_d = C_c \\times C_v$।",
+          "formula_used": "$C_d = C_c \\times C_v$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q649"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 341
+        },
+        {
+          "id": "FM_Q667",
+          "pdf_q_no": 667,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Jet Diameter at Vena Contracta",
+          "topic_hi": "वेना कॉन्ट्रैक्टा पर जेट व्यास",
+          "question_en": "At vena contracta, the diameter of jet is:",
+          "question_hi": "एक वेना कॉन्ट्रैक्टा पर जेट का व्यास ______ होता है।",
+          "options": {
+            "A": {
+              "en": "Maximum",
+              "hi": "अधिकतम"
+            },
+            "B": {
+              "en": "Minimum",
+              "hi": "न्यूनतम"
+            },
+            "C": {
+              "en": "Average",
+              "hi": "औसत"
+            },
+            "D": {
+              "en": "Unpredictable",
+              "hi": "अप्रत्याशित"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "At the vena contracta, jet cross-sectional area and diameter are minimum while velocity is maximum.",
+          "explanation_hi": "वेना कॉन्ट्रैक्टा पर जेट का व्यास न्यूनतम होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Orifice jet showing vena contracta at d/2.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 342
+        },
+        {
+          "id": "FM_Q672",
+          "pdf_q_no": 672,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Cv vs Cd",
+          "topic_hi": "Cv बनाम Cd",
+          "question_en": "The value of coefficient of velocity compared to coefficient of discharge:",
+          "question_hi": "निर्वहन गुणांक की तुलना में वेग गुणांक का मान कितना होता है?",
+          "options": {
+            "A": {
+              "en": "Is less",
+              "hi": "कम होता है"
+            },
+            "B": {
+              "en": "Is more",
+              "hi": "अधिक होता है"
+            },
+            "C": {
+              "en": "Has no relation",
+              "hi": "कोई संबंध नहीं है"
+            },
+            "D": {
+              "en": "Is the same",
+              "hi": "समान होता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$C_v$ (~0.97) is greater than $C_d$ (0.61–0.64).",
+          "explanation_hi": "वेग गुणांक निस्सरण गुणांक से अधिक होता है।",
+          "formula_used": "$C_v > C_d$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q657"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 343
+        },
+        {
+          "id": "FM_Q675",
+          "pdf_q_no": 675,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Orifice Parameter Measured",
+          "topic_hi": "ऑरिफिस द्वारा मापा गया प्राचल",
+          "question_en": "Which of the following parameters is measured using orifices?",
+          "question_hi": "ऑरिफिस का उपयोग निम्न में से किस प्राचल के मापन के लिए होता है?",
+          "options": {
+            "A": {
+              "en": "Velocity",
+              "hi": "वेग"
+            },
+            "B": {
+              "en": "Pressure",
+              "hi": "दाब"
+            },
+            "C": {
+              "en": "Rate of flow",
+              "hi": "प्रवाह की दर"
+            },
+            "D": {
+              "en": "Both pressure and velocity",
+              "hi": "दाब तथा वेग दोनों"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Orifices measure the rate of flow (discharge).",
+          "explanation_hi": "ऑरिफिस का उपयोग प्रवाह की दर मापने के लिए होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2011,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [
+            "SSC JE 2015"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 344
+        },
+        {
+          "id": "FM_Q676",
+          "pdf_q_no": 676,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Orifice Cd Variation",
+          "topic_hi": "ऑरिफिस Cd का विचरण",
+          "question_en": "The coefficient of discharge of an orifice varies with:",
+          "question_hi": "ऑरिफिस का विसर्जन गुणांक किससे भिन्न होता है?",
+          "options": {
+            "A": {
+              "en": "Reynolds number",
+              "hi": "रेनॉल्ड अंक"
+            },
+            "B": {
+              "en": "Weber number",
+              "hi": "वेबर अंक"
+            },
+            "C": {
+              "en": "Froude number",
+              "hi": "फ्राउड अंक"
+            },
+            "D": {
+              "en": "Mach number",
+              "hi": "मैक अंक"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The coefficient of discharge varies with Reynolds number.",
+          "explanation_hi": "ऑरिफिस का विसर्जन गुणांक रेनॉल्ड्स संख्या के साथ बदलता है।",
+          "formula_used": "$C_d = f(Re)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [
+            "SSC JE 2015",
+            "SSC JE 03.03.2017 Shift-II"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 344
+        },
+        {
+          "id": "FM_Q677",
+          "pdf_q_no": 677,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Cd Definition",
+          "topic_hi": "Cd परिभाषा",
+          "question_en": "Coefficient of discharge ($C_d$) of a flow-measuring device is defined as the:",
+          "question_hi": "प्रवाह मापने वाले उपकरण के विसर्जन गुणांक ($C_d$) को ______ के रूप में परिभाषित किया गया है।",
+          "options": {
+            "A": {
+              "en": "Ratio of theoretical discharge to actual discharge",
+              "hi": "सैद्धांतिक और वास्तविक विसर्जन का अनुपात"
+            },
+            "B": {
+              "en": "Ratio of actual discharge to theoretical discharge",
+              "hi": "वास्तविक और सैद्धांतिक विसर्जन का अनुपात"
+            },
+            "C": {
+              "en": "Product of actual and theoretical discharge",
+              "hi": "वास्तविक और सैद्धांतिक विसर्जन का गुणनफल"
+            },
+            "D": {
+              "en": "Product of cross-sectional area and velocity",
+              "hi": "क्षेत्रफल और वेग का गुणनफल"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$C_d = Q_{\\mathrm{actual}} / Q_{\\mathrm{theoretical}}$.",
+          "explanation_hi": "$C_d = Q_{\\mathrm{actual}} / Q_{\\mathrm{theoretical}}$।",
+          "formula_used": "$C_d = \\frac{Q_{\\mathrm{act}}}{Q_{\\mathrm{th}}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 344
+        },
+        {
+          "id": "FM_Q679",
+          "pdf_q_no": 679,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Weir River Flow Measurement",
+          "topic_hi": "नदी प्रवाह मापन",
+          "question_en": "Volumetric flow rate of river waters is measured directly using:",
+          "question_hi": "नदी के पानी की आयतनिक प्रवाह दर को सीधे ______ का उपयोग करके मापा जाता है।",
+          "options": {
+            "A": {
+              "en": "Weirs",
+              "hi": "वियर्स"
+            },
+            "B": {
+              "en": "Ultrasonic flow meters",
+              "hi": "अल्ट्रासोनिक फ्लो मीटर"
+            },
+            "C": {
+              "en": "Ultraviolet flow meters",
+              "hi": "अल्ट्रावॉयलेट फ्लो मीटर"
+            },
+            "D": {
+              "en": "Vane meter",
+              "hi": "वेन मीटर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Weirs are large open-channel structures used to measure river flow rate.",
+          "explanation_hi": "नदियों में पानी की प्रवाह दर मापने के लिए वियर (Weirs) का उपयोग होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 344
+        }
+      ]
+    },
+    {
+      "set_number": 57,
+      "set_name": "Set 57 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q680",
+          "pdf_q_no": 680,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Weir with End Contraction",
+          "topic_hi": "अंत संकुचन वाली वियर",
+          "question_en": "The width of the weir with end contraction is:",
+          "question_hi": "अंत संकुचन वाली वियर की चौड़ाई:",
+          "options": {
+            "A": {
+              "en": "Less than the width of channel",
+              "hi": "चैनल की चौड़ाई से कम होती है"
+            },
+            "B": {
+              "en": "More than the width of channel",
+              "hi": "चैनल की चौड़ाई से अधिक होती है"
+            },
+            "C": {
+              "en": "Equal to width of channel",
+              "hi": "चैनल की चौड़ाई के बराबर होती है"
+            },
+            "D": {
+              "en": "Half the width of channel",
+              "hi": "चैनल की चौड़ाई की आधी होती है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "When weir crest length is less than the channel width, end contractions occur.",
+          "explanation_hi": "अंत संकुचन वाली वियर की चौड़ाई चैनल की चौड़ाई से कम होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 345
+        },
+        {
+          "id": "FM_Q681",
+          "pdf_q_no": 681,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Rectangular Notch Discharge",
+          "topic_hi": "आयताकार नॉच निस्सरण",
+          "question_en": "The discharge through a rectangular-notch weir varies as:",
+          "question_hi": "आयताकार-नॉच वियर के द्वारा निस्सरण किस प्रकार परिवर्तनीय होता है?",
+          "options": {
+            "A": {
+              "en": "$H^{-1/2}$",
+              "hi": "$H^{-1/2}$"
+            },
+            "B": {
+              "en": "$H^{1/2}$",
+              "hi": "$H^{1/2}$"
+            },
+            "C": {
+              "en": "$H^{3/2}$",
+              "hi": "$H^{3/2}$"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$Q = \\frac{2}{3} C_d B \\sqrt{2g} H^{3/2} \\propto H^{3/2}$.",
+          "explanation_hi": "आयताकार नॉच का निस्सरण $H^{3/2}$ के समानुपाती होता है।",
+          "formula_used": "$Q \\propto H^{3/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 345
+        },
+        {
+          "id": "FM_Q682",
+          "pdf_q_no": 682,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "V-Notch Discharge",
+          "topic_hi": "V-नॉच निस्सरण",
+          "question_en": "The discharge over a V-notch weir is proportional to:",
+          "question_hi": "V-नॉच वियर के ऊपर निस्सरण किसके समानुपाती होता है?",
+          "options": {
+            "A": {
+              "en": "$h^{3/2}$",
+              "hi": "$h^{3/2}$"
+            },
+            "B": {
+              "en": "$h^{5/2}$",
+              "hi": "$h^{5/2}$"
+            },
+            "C": {
+              "en": "$h^{1/2}$",
+              "hi": "$h^{1/2}$"
+            },
+            "D": {
+              "en": "$h^{-3/2}$",
+              "hi": "$h^{-3/2}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$Q = \\frac{8}{15} C_d \\sqrt{2g} \\tan(\\theta/2) h^{5/2} \\propto h^{5/2}$.",
+          "explanation_hi": "V-नॉच का निस्सरण $h^{5/2}$ के समानुपाती होता है।",
+          "formula_used": "$Q \\propto h^{5/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 345
+        },
+        {
+          "id": "FM_Q683",
+          "pdf_q_no": 683,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Cipolletti Weir Cross-Section",
+          "topic_hi": "सिपोलेटी वियर अनुप्रस्थ काट",
+          "question_en": "The cross section of Cipolletti weir is:",
+          "question_hi": "सिपोलेटी वियर का क्रॉस सेक्शन होता है:",
+          "options": {
+            "A": {
+              "en": "Rectangular",
+              "hi": "आयताकार"
+            },
+            "B": {
+              "en": "Triangular",
+              "hi": "त्रिकोणीय"
+            },
+            "C": {
+              "en": "Trapezoidal",
+              "hi": "समलम्बाकार"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A Cipolletti weir is trapezoidal with side slopes of 1H:4V.",
+          "explanation_hi": "सिपोलेटी वियर का क्रॉस सेक्शन समलम्बाकार होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Trapezoidal Cipolletti weir showing H/4 side slope.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 345
+        },
+        {
+          "id": "FM_Q686",
+          "pdf_q_no": 686,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Cipolletti Side Slope",
+          "topic_hi": "सिपोलेटी भुजा ढाल",
+          "question_en": "Cipolletti notch is designed as trapezoid with its sides sloping at 1 horizontal and:",
+          "question_hi": "सिपोलेटी नॉच एक समलम्ब के रूप में बनाया गया है जिसकी भुजाएं 1 क्षैतिज और ______ ऊर्ध्वाधर पर झुकी हुई हैं:",
+          "options": {
+            "A": {
+              "en": "1 vertical",
+              "hi": "1 ऊर्ध्वाधर"
+            },
+            "B": {
+              "en": "2 vertical",
+              "hi": "2 ऊर्ध्वाधर"
+            },
+            "C": {
+              "en": "3 vertical",
+              "hi": "3 ऊर्ध्वाधर"
+            },
+            "D": {
+              "en": "4 vertical",
+              "hi": "4 ऊर्ध्वाधर"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Side slope of a Cipolletti weir is 1 horizontal to 4 vertical.",
+          "explanation_hi": "सिपोलेटी नॉच का ढाल 1 क्षैतिज : 4 ऊर्ध्वाधर होता है।",
+          "formula_used": "$\\tan\\theta = \\frac{1}{4}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 346
+        },
+        {
+          "id": "FM_Q688",
+          "pdf_q_no": 688,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Rectangular Notch Formula",
+          "topic_hi": "आयताकार नॉच सूत्र",
+          "question_en": "The discharge over a sharp-edged rectangular notch of width $w$ and depth $h$ is equal to:",
+          "question_hi": "नुकीले-छोर वाले आयताकार नॉच जिसकी चौड़ाई $w$ और गहराई $h$ है, पर निस्सरण होगा:",
+          "options": {
+            "A": {
+              "en": "$\\frac{2}{3} C_d w \\sqrt{2g} h^{5/2}$",
+              "hi": "$\\frac{2}{3} C_d w \\sqrt{2g} h^{5/2}$"
+            },
+            "B": {
+              "en": "$\\frac{2}{3} C_d w \\sqrt{2g} h$",
+              "hi": "$\\frac{2}{3} C_d w \\sqrt{2g} h$"
+            },
+            "C": {
+              "en": "$\\frac{2}{3} C_d w \\sqrt{2g} h^{3/2}$",
+              "hi": "$\\frac{2}{3} C_d w \\sqrt{2g} h^{3/2}$"
+            },
+            "D": {
+              "en": "$\\frac{8}{15} C_d w \\sqrt{2g} h^{5/2}$",
+              "hi": "$\\frac{8}{15} C_d w \\sqrt{2g} h^{5/2}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$Q = \\frac{2}{3} C_d w \\sqrt{2g} h^{3/2}$.",
+          "explanation_hi": "$Q = \\frac{2}{3} C_d w \\sqrt{2g} h^{3/2}$।",
+          "formula_used": "$Q = \\frac{2}{3} C_d w \\sqrt{2g} h^{3/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 346
+        },
+        {
+          "id": "FM_Q689",
+          "pdf_q_no": 689,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Depressed Nappe Pressure",
+          "topic_hi": "डिप्रेस्ड नेप्पे दाब",
+          "question_en": "In case of depressed nappe, the pressure of air below the nappe is:",
+          "question_hi": "डिप्रेस्ड नेप्पे के मामले में नेप्पे के नीचे हवा का दबाव:",
+          "options": {
+            "A": {
+              "en": "Less than atmospheric",
+              "hi": "वायुमंडलीय से कम"
+            },
+            "B": {
+              "en": "More than atmospheric",
+              "hi": "वायुमंडलीय से अधिक"
+            },
+            "C": {
+              "en": "Equal to atmospheric",
+              "hi": "वायुमंडलीय के बराबर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In a depressed nappe, air pressure below the nappe is sub-atmospheric.",
+          "explanation_hi": "डिप्रेस्ड नेप्पे में नेप्पे के नीचे वायु दाब वायुमंडलीय दाब से कम होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 346
+        },
+        {
+          "id": "FM_Q690",
+          "pdf_q_no": 690,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Broad Crested Weir",
+          "topic_hi": "चौड़ा शिखर वियर",
+          "question_en": "The weir with thick crest is known as:",
+          "question_hi": "मोटे शिखर वाले वियर को किस रूप में जाना जाता है?",
+          "options": {
+            "A": {
+              "en": "Drowned weir",
+              "hi": "डूबा हुआ वियर"
+            },
+            "B": {
+              "en": "Broad crested weir",
+              "hi": "चौड़ा क्रेस्टेड वियर"
+            },
+            "C": {
+              "en": "Suppressed weir",
+              "hi": "दबा हुआ वियर"
+            },
+            "D": {
+              "en": "Cipolletti weir",
+              "hi": "सिपोलेटी वियर"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A weir with a thick/broad crest ($> 0.47 H$) is called a broad crested weir.",
+          "explanation_hi": "मोटे शिखर वाले वियर को चौड़ा शिखर वियर कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 346
+        },
+        {
+          "id": "FM_Q691",
+          "pdf_q_no": 691,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Weir Opening Definition",
+          "topic_hi": "वियर परिभाषा",
+          "question_en": "Weir is an opening:",
+          "question_hi": "वियर एक छिद्र है:",
+          "options": {
+            "A": {
+              "en": "With closed perimeter and regular form",
+              "hi": "बंद परिधि और नियमित रूप वाला"
+            },
+            "B": {
+              "en": "With prolonged sides of length 2 to 3 diameters",
+              "hi": "2-3 व्यास लंबाई वाली"
+            },
+            "C": {
+              "en": "With partially full flow",
+              "hi": "जिसमें आंशिक रूप से पूर्ण प्रवाह होता है"
+            },
+            "D": {
+              "en": "In hydraulic structure with regulation provision",
+              "hi": "नियामक प्रावधान वाली संरचना"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A weir operates with a free surface (partially full flow).",
+          "explanation_hi": "वियर में आंशिक रूप से पूर्ण प्रवाह (मुक्त सतह) होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 347
+        },
+        {
+          "id": "FM_Q692",
+          "pdf_q_no": 692,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Triangular Notch Formula",
+          "topic_hi": "त्रिभुजाकार नॉच सूत्र",
+          "question_en": "The discharge over a sharp-edged triangular notch having included angle $2\\theta$ and depth $h$ is given by:",
+          "question_hi": "नुकीले-छोर वाले त्रिभुजाकार नॉच जिसका अंतर्गत कोण $2\\theta$ और गहराई $h$ है, पर निस्सरण का सूत्र है:",
+          "options": {
+            "A": {
+              "en": "$\\frac{2}{3} C_d \\sqrt{2g} \\tan\\theta h^{3/2}$",
+              "hi": "$\\frac{2}{3} C_d \\sqrt{2g} \\tan\\theta h^{3/2}$"
+            },
+            "B": {
+              "en": "$\\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{3/2}$",
+              "hi": "$\\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{3/2}$"
+            },
+            "C": {
+              "en": "$\\frac{2}{3} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$",
+              "hi": "$\\frac{2}{3} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$"
+            },
+            "D": {
+              "en": "$\\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$",
+              "hi": "$\\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$Q = \\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$.",
+          "explanation_hi": "$Q = \\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$।",
+          "formula_used": "$Q = \\frac{8}{15} C_d \\sqrt{2g} \\tan\\theta h^{5/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 347
+        }
+      ]
+    },
+    {
+      "set_number": 58,
+      "set_name": "Set 58 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q694",
+          "pdf_q_no": 694,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Rectangular Weir Formula",
+          "topic_hi": "आयताकार वियर सूत्र",
+          "question_en": "The discharge over a rectangular weir is equal to:",
+          "question_hi": "आयताकार वियर पर निर्वहन किसके बराबर है?",
+          "options": {
+            "A": {
+              "en": "$\\frac{2}{3} C_d \\sqrt{2g} L H^{3/2}$",
+              "hi": "$\\frac{2}{3} C_d \\sqrt{2g} L H^{3/2}$"
+            },
+            "B": {
+              "en": "$\\frac{3}{2} C_d \\sqrt{2g} L H^{2/3}$",
+              "hi": "$\\frac{3}{2} C_d \\sqrt{2g} L H^{2/3}$"
+            },
+            "C": {
+              "en": "$\\frac{3}{2} C_d \\sqrt{2g} L H^3$",
+              "hi": "$\\frac{3}{2} C_d \\sqrt{2g} L H^3$"
+            },
+            "D": {
+              "en": "$\\frac{2}{3} C_d \\sqrt{2g} L H^{2/3}$",
+              "hi": "$\\frac{2}{3} C_d \\sqrt{2g} L H^{2/3}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$Q = \\frac{2}{3} C_d L \\sqrt{2g} H^{3/2}$.",
+          "explanation_hi": "$Q = \\frac{2}{3} C_d L \\sqrt{2g} H^{3/2}$।",
+          "formula_used": "$Q = \\frac{2}{3} C_d L \\sqrt{2g} H^{3/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q688"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 347
+        },
+        {
+          "id": "FM_Q696",
+          "pdf_q_no": 696,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Submerged Weir",
+          "topic_hi": "जलमग्न वियर",
+          "question_en": "A weir system in which the downstream water level is higher than the crest is called:",
+          "question_hi": "एक बंधिका प्रणाली जिसमें अनुप्रवाह जल स्तर शीर्ष की तुलना में अधिक है, ______ बंधिका कहलाता है।",
+          "options": {
+            "A": {
+              "en": "Submerged",
+              "hi": "जलमग्न (Submerged)"
+            },
+            "B": {
+              "en": "Overflowing",
+              "hi": "ओवरफ्लोइंग"
+            },
+            "C": {
+              "en": "Broad-crested",
+              "hi": "विस्तृत शीर्ष"
+            },
+            "D": {
+              "en": "Cipolletti",
+              "hi": "सिपोलेटी"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "When downstream water level exceeds the crest level, it is a submerged (drowned) weir.",
+          "explanation_hi": "अनुप्रवाह जल स्तर शिखर से ऊपर होने पर इसे जलमग्न वियर कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 347
+        },
+        {
+          "id": "FM_Q697",
+          "pdf_q_no": 697,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Weir Crest / Sill",
+          "topic_hi": "वियर शृंग / देहली",
+          "question_en": "The upper surface of a weir over which water flows is known as:",
+          "question_hi": "मेड़/बांध की ऊपरी सतह जिसके ऊपर से जल बहता है, ______ कहलाता है।",
+          "options": {
+            "A": {
+              "en": "Crest",
+              "hi": "शृंग"
+            },
+            "B": {
+              "en": "Nappe",
+              "hi": "कंधरा"
+            },
+            "C": {
+              "en": "Sill",
+              "hi": "देहली/सिल"
+            },
+            "D": {
+              "en": "Weir top",
+              "hi": "मेड़ शीर्ष"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Both crest (A) and sill (C) refer to the top edge over which water flows; PDF notes the commission selected C.",
+          "explanation_hi": "शिखर या सिल दोनों कहते हैं; आयोग ने उत्तर C माना है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 348
+        },
+        {
+          "id": "FM_Q701",
+          "pdf_q_no": 701,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Major Loss in Pipes",
+          "topic_hi": "पाइप में प्रमुख हानि",
+          "question_en": "Which of the following losses fall into the category of major losses?",
+          "question_hi": "निम्नलिखित में से कौन-सा ह्रास प्रमुख ह्रास की श्रेणी में आता है?",
+          "options": {
+            "A": {
+              "en": "Head loss due to bend of pipe",
+              "hi": "पाइप में मोड़ के कारण दाबोच्चता ह्रास"
+            },
+            "B": {
+              "en": "Head loss due to friction",
+              "hi": "घर्षण के कारण दाबोच्चता ह्रास"
+            },
+            "C": {
+              "en": "Head loss due to sudden enlargement",
+              "hi": "आकस्मिक विवर्धन के कारण ह्रास"
+            },
+            "D": {
+              "en": "Head loss due to sudden contraction",
+              "hi": "आकस्मिक संकुचन के कारण ह्रास"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Friction loss is the major loss in pipe flow.",
+          "explanation_hi": "घर्षण के कारण दाबोच्चता ह्रास प्रमुख ह्रास होता है।",
+          "formula_used": "$h_f = \\frac{f L V^2}{2gD}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 349
+        },
+        {
+          "id": "FM_Q705",
+          "pdf_q_no": 705,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Kinetic Head Calculation",
+          "topic_hi": "गतिज शीर्ष गणना",
+          "question_en": "If total energy per unit weight at a cross-section is $30\\ \\mathrm{m}$ and piezometric head is $29.4\\ \\mathrm{m}$, kinetic head is:",
+          "question_hi": "यदि कुल ऊर्जा प्रति यूनिट भार $30\\ \\mathrm{m}$ और पीजोमेट्रिक शीर्ष $29.4\\ \\mathrm{m}$ है, तो गति शीर्ष क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.3 cm",
+              "hi": "0.3 cm"
+            },
+            "B": {
+              "en": "0.6 m",
+              "hi": "0.6 m"
+            },
+            "C": {
+              "en": "0.3 m",
+              "hi": "0.3 m"
+            },
+            "D": {
+              "en": "0.6 cm",
+              "hi": "0.6 cm"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Kinetic head $= \\mathrm{Total\\ head} - \\mathrm{Piezometric\\ head} = 30 - 29.4 = 0.6\\ \\mathrm{m}$.",
+          "explanation_hi": "गतिज शीर्ष $= 30 - 29.4 = 0.6\\ \\mathrm{m}$।",
+          "formula_used": "$h_v = H - H_p$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 350
+        },
+        {
+          "id": "FM_Q707",
+          "pdf_q_no": 707,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Pipe Discharge in Litres/s",
+          "topic_hi": "लीटर/सेकंड में पाइप विसर्जन",
+          "question_en": "If water flows through a circular pipe of diameter $d$ (in m) at velocity $V$ (in m/s), quantity in litres/s is:",
+          "question_hi": "व्यास $d$ (m में) पाइप से वेग $V$ (m/s में) प्रवाह पर पानी की मात्रा (लीटर/सेकंड में) है:",
+          "options": {
+            "A": {
+              "en": "$\\frac{\\pi}{4} d^2 V \\times 10$",
+              "hi": "$\\frac{\\pi}{4} d^2 V \\times 10$"
+            },
+            "B": {
+              "en": "$\\frac{\\pi}{4} d^2 V$",
+              "hi": "$\\frac{\\pi}{4} d^2 V$"
+            },
+            "C": {
+              "en": "$\\frac{\\pi}{4} d^2 V \\times 1000$",
+              "hi": "$\\frac{\\pi}{4} d^2 V \\times 1000$"
+            },
+            "D": {
+              "en": "$\\frac{\\pi}{4} d^2 V \\times 100$",
+              "hi": "$\\frac{\\pi}{4} d^2 V \\times 100$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$Q = A V = \\frac{\\pi}{4} d^2 V\\ \\mathrm{m^3/s} = \\frac{\\pi}{4} d^2 V \\times 1000\\ \\mathrm{L/s}$.",
+          "explanation_hi": "$1\\ \\mathrm{m^3} = 1000\\ \\mathrm{L}$, अतः $Q = \\frac{\\pi}{4} d^2 V \\times 1000\\ \\mathrm{L/s}$।",
+          "formula_used": "$Q = \\frac{\\pi}{4} d^2 V \\times 1000$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 350
+        },
+        {
+          "id": "FM_Q708",
+          "pdf_q_no": 708,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Stagnation Pressure Head",
+          "topic_hi": "कर्मण्यता दाब शीर्ष",
+          "question_en": "In a Pitot tube, when kinetic energy converts into pressure energy causing liquid to rise, the height is called:",
+          "question_hi": "पिटोट ट्यूब में गतिज ऊर्जा के दाब ऊर्जा में बदलने से तरल की ऊँचाई को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Stagnation pressure head",
+              "hi": "कर्मण्यता दाब शीर्ष"
+            },
+            "B": {
+              "en": "Dynamic pressure head",
+              "hi": "गतिक दाब शीर्ष"
+            },
+            "C": {
+              "en": "Normal pressure head",
+              "hi": "सामान्य दाब शीर्ष"
+            },
+            "D": {
+              "en": "Static pressure head",
+              "hi": "स्थैतिक दाब शीर्ष"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The total rise represents stagnation pressure head.",
+          "explanation_hi": "इसे स्टैग्नेशन दाब शीर्ष कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 351
+        },
+        {
+          "id": "FM_Q709",
+          "pdf_q_no": 709,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "HGL Rise or Fall",
+          "topic_hi": "HGL की वृद्धि या कमी",
+          "question_en": "Depending on ______, the Hydraulic Gradient Line could rise or fall.",
+          "question_hi": "______ के आधार पर हाइड्रोलिक ग्रेडिएंट लाइन की वृद्धि या कमी हो सकती है।",
+          "options": {
+            "A": {
+              "en": "Changes in datum",
+              "hi": "डेटम में परिवर्तन"
+            },
+            "B": {
+              "en": "Changes in velocity",
+              "hi": "वेग में परिवर्तन"
+            },
+            "C": {
+              "en": "Changes in diameter",
+              "hi": "व्यास में परिवर्तन"
+            },
+            "D": {
+              "en": "Changes in pressure",
+              "hi": "दाब में परिवर्तन"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "HGL rises or falls with changes in pressure head.",
+          "explanation_hi": "दाब में परिवर्तन होने पर HGL में वृद्धि या कमी हो सकती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 351
+        },
+        {
+          "id": "FM_Q711",
+          "pdf_q_no": 711,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Chezy's Formula Use",
+          "topic_hi": "चेजी सूत्र उपयोग",
+          "question_en": "Chezy's formula is used for:",
+          "question_hi": "चेजी के सूत्र का प्रयोग किया जाता है:",
+          "options": {
+            "A": {
+              "en": "Steady flow",
+              "hi": "निरंतर प्रवाह"
+            },
+            "B": {
+              "en": "Internal flows",
+              "hi": "आंतरिक प्रवाह"
+            },
+            "C": {
+              "en": "Unsteady flow",
+              "hi": "अस्थिर प्रवाह"
+            },
+            "D": {
+              "en": "Open channel flows",
+              "hi": "खुला चैनल प्रवाह"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Chezy's formula calculates flow velocity/discharge in open channels.",
+          "explanation_hi": "चेजी सूत्र का उपयोग खुले चैनल प्रवाह के लिए किया जाता है।",
+          "formula_used": "$V = C\\sqrt{mi}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 352
+        },
+        {
+          "id": "FM_Q713",
+          "pdf_q_no": 713,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Hydraulic Radius",
+          "topic_hi": "हाइड्रोलिक त्रिज्या",
+          "question_en": "The ratio of area of flow to the wetted perimeter is called:",
+          "question_hi": "प्रवाह के क्षेत्रफल का गीले परिमाप से अनुपात को ______ कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "Head loss",
+              "hi": "शीर्ष हानि"
+            },
+            "B": {
+              "en": "Hydraulic loss",
+              "hi": "हाइड्रोलिक हानि"
+            },
+            "C": {
+              "en": "Hydraulic radius",
+              "hi": "हाइड्रोलिक त्रिज्या"
+            },
+            "D": {
+              "en": "Radius of open channel",
+              "hi": "खुले चैनल की त्रिज्या"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Hydraulic radius (mean depth) $R_h = m = A/P$.",
+          "explanation_hi": "हाइड्रोलिक त्रिज्या $= A/P$।",
+          "formula_used": "$m = \\frac{A}{P}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 352
+        }
+      ]
+    },
+    {
+      "set_number": 59,
+      "set_name": "Set 59 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q714",
+          "pdf_q_no": 714,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Turbulent Friction Resistance",
+          "topic_hi": "विक्षुब्ध प्रवाह घर्षण प्रतिरोध",
+          "question_en": "The frictional resistance in a turbulent flow is independent of the:",
+          "question_hi": "प्रक्षुब्ध प्रवाह में घर्षण प्रतिरोध ______ से स्वतंत्र होता है।",
+          "options": {
+            "A": {
+              "en": "Density of fluid",
+              "hi": "तरल के घनत्व"
+            },
+            "B": {
+              "en": "Velocity of fluid",
+              "hi": "तरल के वेग"
+            },
+            "C": {
+              "en": "Surface roughness",
+              "hi": "पृष्ठीय रूक्षता"
+            },
+            "D": {
+              "en": "Pressure",
+              "hi": "दाब"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Frictional resistance in fluid flow is independent of pressure.",
+          "explanation_hi": "प्रक्षुब्ध प्रवाह में घर्षण प्रतिरोध दाब से स्वतंत्र होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 352
+        },
+        {
+          "id": "FM_Q715",
+          "pdf_q_no": 715,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "EGL Position vs HGL",
+          "topic_hi": "EGL की स्थिति",
+          "question_en": "The Energy Gradient Line will:",
+          "question_hi": "ऊर्जा प्रवणता रेखा (EGL) ______ होगी।",
+          "options": {
+            "A": {
+              "en": "Coincide with HGL",
+              "hi": "जलीय प्रवणता रेखा के संपाती"
+            },
+            "B": {
+              "en": "Coincide with pipe axis",
+              "hi": "पाइप के अक्ष के संपाती"
+            },
+            "C": {
+              "en": "Lie above the Hydraulic Gradient Line",
+              "hi": "जलीय प्रवणता रेखा के ऊपर स्थित"
+            },
+            "D": {
+              "en": "Lie below the HGL",
+              "hi": "जलीय प्रवणता रेखा के नीचे स्थित"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$\\mathrm{EGL} = \\mathrm{HGL} + \\frac{V^2}{2g}$, so EGL always lies above HGL.",
+          "explanation_hi": "EGL सदैव HGL के ऊपर स्थित होती है।",
+          "formula_used": "$\\mathrm{EGL} = \\mathrm{HGL} + \\frac{V^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 352
+        },
+        {
+          "id": "FM_Q717",
+          "pdf_q_no": 717,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Capillary Tube Flow",
+          "topic_hi": "केशिका नली प्रवाह",
+          "question_en": "The flow through a capillary tube is an example of ______ flow.",
+          "question_hi": "एक केशिका नली के माध्यम से प्रवाह ______ प्रवाह का एक उदाहरण है।",
+          "options": {
+            "A": {
+              "en": "Turbulent",
+              "hi": "विक्षुब्ध"
+            },
+            "B": {
+              "en": "Transition",
+              "hi": "संपीड्य"
+            },
+            "C": {
+              "en": "Compressible",
+              "hi": "संक्रमण"
+            },
+            "D": {
+              "en": "Laminar",
+              "hi": "पटलीय (Laminar)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Because of the very small diameter, flow in a capillary tube has very low $Re$ and is laminar.",
+          "explanation_hi": "केशिका नली में प्रवाह पटलीय (Laminar) होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 353
+        },
+        {
+          "id": "FM_Q718",
+          "pdf_q_no": 718,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Chezy's Equation Applicability",
+          "topic_hi": "चेजी समीकरण उपयोगिता",
+          "question_en": "Chezy's equation is applicable for:",
+          "question_hi": "चेजी का समीकरण ______ के लिए लागू होता है।",
+          "options": {
+            "A": {
+              "en": "Transient internal flow",
+              "hi": "अस्थिर आंतरिक प्रवाह"
+            },
+            "B": {
+              "en": "Steady internal flow",
+              "hi": "स्थिर आंतरिक प्रवाह"
+            },
+            "C": {
+              "en": "Transient open flow",
+              "hi": "अस्थिर विवृत प्रवाह"
+            },
+            "D": {
+              "en": "Steady open flow",
+              "hi": "स्थिर विवृत प्रवाह"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Chezy's equation applies to steady uniform open channel flow.",
+          "explanation_hi": "चेजी का समीकरण स्थिर विवृत प्रवाह के लिए लागू होता है।",
+          "formula_used": "$V = C\\sqrt{mi}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 353
+        },
+        {
+          "id": "FM_Q719",
+          "pdf_q_no": 719,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Darcy Friction Factor Facts",
+          "topic_hi": "डार्सी घर्षण गुणांक तथ्य",
+          "question_en": "Which of the following statements is INCORRECT about the friction factor of Darcy's equation?",
+          "question_hi": "डार्सी के समीकरण के घर्षण गुणांक के बारे में निम्न में से कौन-सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "Depends on Reynolds number",
+              "hi": "रेनॉल्ड्स संख्या पर निर्भर करता है"
+            },
+            "B": {
+              "en": "Depends on pipe roughness",
+              "hi": "सतह के खुरदुरेपन पर निर्भर करता है"
+            },
+            "C": {
+              "en": "Is a dimensionless quantity",
+              "hi": "आयाम रहित मात्रा है"
+            },
+            "D": {
+              "en": "Same for all flow conditions",
+              "hi": "सभी प्रवाह स्थितियों के लिए समान होता है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Friction factor varies with flow regime ($Re$) and pipe roughness.",
+          "explanation_hi": "घर्षण गुणांक सभी प्रवाह स्थितियों के लिए समान नहीं होता।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 353
+        },
+        {
+          "id": "FM_Q720",
+          "pdf_q_no": 720,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Darcy-Weisbach Equation",
+          "topic_hi": "डार्सी-वीसबैक समीकरण",
+          "question_en": "Which of the following is used to calculate major losses in pipes?",
+          "question_hi": "पाइपों में मुख्य हानियों की गणना के लिए किस समीकरण का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Continuity equation",
+              "hi": "सांतत्य समीकरण"
+            },
+            "B": {
+              "en": "Reynolds equation",
+              "hi": "रेनॉल्ड्स समीकरण"
+            },
+            "C": {
+              "en": "Darcy-Weisbach equation",
+              "hi": "डार्सी-वीसबैक समीकरण"
+            },
+            "D": {
+              "en": "Momentum equation",
+              "hi": "संवेग समीकरण"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Major (friction) losses in pipes are calculated using the Darcy-Weisbach equation.",
+          "explanation_hi": "मुख्य हानियों के लिए डार्सी-वीसबैक समीकरण प्रयुक्त होता है।",
+          "formula_used": "$h_f = \\frac{f L V^2}{2gD}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 354
+        },
+        {
+          "id": "FM_Q721",
+          "pdf_q_no": 721,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Venturimeter Components",
+          "topic_hi": "वेंचुरीमीटर के भाग",
+          "question_en": "Which of the following is not a part of venturimeter setup?",
+          "question_hi": "निम्न में से कौन-सा वेंचुरीमीटर सेटअप का भाग नहीं है?",
+          "options": {
+            "A": {
+              "en": "Diverging part",
+              "hi": "अपसारी भाग"
+            },
+            "B": {
+              "en": "Float",
+              "hi": "फ्लोट"
+            },
+            "C": {
+              "en": "Converging part",
+              "hi": "अभिसारी भाग"
+            },
+            "D": {
+              "en": "Throat",
+              "hi": "थ्रोट"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A float is part of a rotameter, not a venturimeter.",
+          "explanation_hi": "फ्लोट रोटामीटर का भाग होता है, वेंचुरीमीटर का नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 354
+        },
+        {
+          "id": "FM_Q722",
+          "pdf_q_no": 722,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Laminar Shear Stress Profile",
+          "topic_hi": "पटलीय अपरूपण प्रतिबल वितरण",
+          "question_en": "For laminar flow through circular pipes, shear stress distribution across a section is:",
+          "question_hi": "वृत्तीय पाइपों में पटलीय प्रवाह के लिए अपरूपण प्रतिबल वितरण ______ होता है।",
+          "options": {
+            "A": {
+              "en": "Cubic",
+              "hi": "घनीय"
+            },
+            "B": {
+              "en": "Logarithmic",
+              "hi": "लघुगणकीय"
+            },
+            "C": {
+              "en": "Linear",
+              "hi": "रेखीय (Linear)"
+            },
+            "D": {
+              "en": "Parabolic",
+              "hi": "परवलयिक"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Shear stress $\\tau = -\\frac{dp}{dx}\\frac{r}{2}$ varies linearly with radius $r$.",
+          "explanation_hi": "अपरूपण प्रतिबल त्रिज्या के साथ रेखीय बदलता है।",
+          "formula_used": "$\\tau \\propto r$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 354
+        },
+        {
+          "id": "FM_Q724",
+          "pdf_q_no": 724,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Laminar Flow Re Limit",
+          "topic_hi": "स्तरीय प्रवाह Re सीमा",
+          "question_en": "If the Reynolds number in a pipe is less than ______, then the flow is said to be laminar.",
+          "question_hi": "यदि पाइप में रेनॉल्ड्स संख्या ______ से कम हो, तो प्रवाह स्तरीय कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "2000",
+              "hi": "2000"
+            },
+            "B": {
+              "en": "4000",
+              "hi": "4000"
+            },
+            "C": {
+              "en": "3000",
+              "hi": "3000"
+            },
+            "D": {
+              "en": "2500",
+              "hi": "2500"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In circular pipes, $Re < 2000$ indicates laminar flow.",
+          "explanation_hi": "पाइप में $Re < 2000$ होने पर प्रवाह स्तरीय होता है।",
+          "formula_used": "$Re < 2000$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 355
+        },
+        {
+          "id": "FM_Q725",
+          "pdf_q_no": 725,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Water Hammer",
+          "topic_hi": "जल प्रघात",
+          "question_en": "When a valve is suddenly closed on a liquid flowing through a long pipe, the high intensity pressure wave generated is known as:",
+          "question_hi": "लम्बे पाइप में अचानक वाल्व बंद करने पर उत्पन्न उच्च दाब तरंग कहलाती है:",
+          "options": {
+            "A": {
+              "en": "Flow hammer",
+              "hi": "प्रवाह प्रघात"
+            },
+            "B": {
+              "en": "Water hammer",
+              "hi": "जल प्रघात (Water hammer)"
+            },
+            "C": {
+              "en": "Pressure wave",
+              "hi": "दाब प्रघात"
+            },
+            "D": {
+              "en": "Jet hammer",
+              "hi": "जेट प्रघात"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Rapid valve closure produces a pressure surge known as water hammer.",
+          "explanation_hi": "इसे जल प्रघात (Water hammer) कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 355
+        }
+      ]
+    },
+    {
+      "set_number": 60,
+      "set_name": "Set 60 (Basic / Medium)",
+      "difficulty_level": "Basic / Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q726",
+          "pdf_q_no": 726,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Kinetic Energy Correction Factor",
+          "topic_hi": "गतिज ऊर्जा सुधार गुणांक",
+          "question_en": "For laminar flow through a circular pipe, the kinetic energy correction factor is equal to:",
+          "question_hi": "वृत्ताकार पाइप में लैमिनार प्रवाह के लिए गतिज ऊर्जा सुधार गुणांक ______ के बराबर होता है।",
+          "options": {
+            "A": {
+              "en": "2",
+              "hi": "2"
+            },
+            "B": {
+              "en": "5",
+              "hi": "5"
+            },
+            "C": {
+              "en": "4",
+              "hi": "4"
+            },
+            "D": {
+              "en": "3",
+              "hi": "3"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For laminar circular pipe flow, $\\alpha = 2$.",
+          "explanation_hi": "लैमिनार पाइप प्रवाह के लिए $\\alpha = 2$ होता है।",
+          "formula_used": "$\\alpha = 2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 355
+        },
+        {
+          "id": "FM_Q727",
+          "pdf_q_no": 727,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Laminar Darcy Friction Factor",
+          "topic_hi": "लैमिनार डार्सी घर्षण कारक",
+          "question_en": "The value of laminar Darcy friction factor for viscous flow through a pipe is:",
+          "question_hi": "श्यान पाइप प्रवाह के लिए लैमिनार डार्सी घर्षण कारक होता है:",
+          "options": {
+            "A": {
+              "en": "8/Re",
+              "hi": "8/Re"
+            },
+            "B": {
+              "en": "32/Re",
+              "hi": "32/Re"
+            },
+            "C": {
+              "en": "4/Re",
+              "hi": "4/Re"
+            },
+            "D": {
+              "en": "64/Re",
+              "hi": "64/Re"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$f = \\frac{64}{Re}$.",
+          "explanation_hi": "डार्सी घर्षण कारक $f = \\frac{64}{Re}$ होता है।",
+          "formula_used": "$f = \\frac{64}{Re}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 355
+        },
+        {
+          "id": "FM_Q730",
+          "pdf_q_no": 730,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Turbulent Flow Statements",
+          "topic_hi": "विक्षुब्ध प्रवाह कथन",
+          "question_en": "For turbulent flow in a circular pipe: I. Fluid is unmixed II. Fluid is well mixed III. Re < 4000 IV. Re > 4000. True statements:",
+          "question_hi": "वृत्ताकार पाइप में विक्षुब्ध प्रवाह हेतु सही कथन हैं: I. अमिश्रित II. अच्छी तरह मिश्रित III. Re < 4000 IV. Re > 4000।",
+          "options": {
+            "A": {
+              "en": "Only I and III",
+              "hi": "केवल I और III"
+            },
+            "B": {
+              "en": "Only IV",
+              "hi": "केवल IV"
+            },
+            "C": {
+              "en": "Only I and IV",
+              "hi": "केवल I और IV"
+            },
+            "D": {
+              "en": "Only II and IV",
+              "hi": "केवल II और IV"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "In turbulent flow, fluid is well mixed and $Re > 4000$.",
+          "explanation_hi": "विक्षुब्ध प्रवाह में तरल अच्छी प्रकार मिश्रित होता है और $Re > 4000$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 356
+        },
+        {
+          "id": "FM_Q732",
+          "pdf_q_no": 732,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Incorrect Laminar Flow Statement",
+          "topic_hi": "गलत पटलीय प्रवाह कथन",
+          "question_en": "Identify the incorrect option regarding laminar flow in a pipe of diameter $D$:",
+          "question_hi": "व्यास $D$ वाले पाइप में पटलीय प्रवाह के संबंध में गलत विकल्प चुनिए:",
+          "options": {
+            "A": {
+              "en": "Higher viscosity promotes laminar flow",
+              "hi": "उच्च श्यानता पटलीय प्रवाह को बढ़ावा देती है"
+            },
+            "B": {
+              "en": "There is intermingling of fluid particles across cross-section",
+              "hi": "द्रव कण आपस में मिल जाते हैं"
+            },
+            "C": {
+              "en": "Lower fluid velocity promotes laminar flow",
+              "hi": "निम्न वेग पटलीय प्रवाह को बढ़ावा देता है"
+            },
+            "D": {
+              "en": "$Re \\le 2000$",
+              "hi": "$Re \\le 2000$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Fluid particles flow in smooth, non-mixing layers in laminar flow.",
+          "explanation_hi": "लैमिनार प्रवाह में द्रव कण आपस में नहीं मिलते, परतों में बहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 356
+        },
+        {
+          "id": "FM_Q632",
+          "pdf_q_no": 632,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Pipe Over Ridge Vaporisation",
+          "topic_hi": "रिज के ऊपर पाइपलाइन वाष्पीकरण",
+          "question_en": "To avoid vaporisation in the pipe line, the pipe line over the ridge is laid such that it is not more than:",
+          "question_hi": "पाइप लाइन में वाष्पीकरण को रोकने के लिए, रिज के ऊपर पाइप लाइन को इस प्रकार रखा जाता है कि यह ______ से अधिक न हो:",
+          "options": {
+            "A": {
+              "en": "2.4 m above the hydraulic gradient",
+              "hi": "हाइड्रोलिक प्रवणन से 2.4 मीटर ऊपर"
+            },
+            "B": {
+              "en": "6.4 m above the hydraulic gradient",
+              "hi": "हाइड्रोलिक प्रवणन से 6.4 मीटर ऊपर"
+            },
+            "C": {
+              "en": "10.0 m above the hydraulic gradient",
+              "hi": "हाइड्रोलिक प्रवणन से 10.0 मीटर ऊपर"
+            },
+            "D": {
+              "en": "5.0 m above the hydraulic gradient",
+              "hi": "हाइड्रोलिक प्रवणन से 5.0 मीटर ऊपर"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "To avoid vaporisation/separation in the siphon ridge, the pipe should not rise more than 6.4 m above the hydraulic gradient line.",
+          "explanation_hi": "वाष्पीकरण रोकने के लिए पाइप लाइन हाइड्रोलिक प्रवणन से 6.4 मीटर से अधिक ऊपर नहीं रखी जाती।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "Pipe over ridge showing 6.4 m max height above HGL.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 335
+        },
+        {
+          "id": "FM_Q644",
+          "pdf_q_no": 644,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Energy and Momentum Equations",
+          "chapter_hi": "ऊर्जा तथा संवेग समीकरण",
+          "topic_en": "Flow Between Levels",
+          "topic_hi": "स्तरों के बीच प्रवाह",
+          "question_en": "A liquid flows from low level $Z_1$, pressure $P_1$ to a higher level $Z_2$, pressure $P_2$. It can be concluded that:",
+          "question_hi": "एक द्रव निम्न स्तर $Z_1$, दाब $P_1$ से उच्च स्तर $Z_2$, दाब $P_2$ पर प्रवाहित होता है। यह निष्कर्ष निकाला जा सकता है कि:",
+          "options": {
+            "A": {
+              "en": "First law of thermodynamics has been violated",
+              "hi": "ऊष्मागतिकी के प्रथम नियम को भंग किया गया है"
+            },
+            "B": {
+              "en": "Second law of thermodynamics has been violated",
+              "hi": "ऊष्मागतिकी के द्वितीय नियम को भंग किया गया है"
+            },
+            "C": {
+              "en": "$Z_2 < Z_1$",
+              "hi": "$Z_2 < Z_1$"
+            },
+            "D": {
+              "en": "$P_2 < P_1$",
+              "hi": "$P_2 < P_1$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For flow from a lower level $Z_1$ to a higher level $Z_2$ (without a pump), pressure must drop: $P_2 < P_1$.",
+          "explanation_hi": "निम्न स्तर से उच्च स्तर की ओर प्रवाह के लिए $P_2 < P_1$ होना आवश्यक है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 337
+        },
+        {
+          "id": "FM_Q648",
+          "pdf_q_no": 648,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Orifice Head Loss Calculation",
+          "topic_hi": "ऑरिफिस शीर्ष हानि गणना",
+          "question_en": "The coefficient of velocity, $C_v$ for an orifice is $0.98$. Head loss at the orifice for discharge under a head of $200\\ \\mathrm{cm}$ is:",
+          "question_hi": "एक ऑरिफिस के लिए वेग गुणांक $C_v$, $0.98$ है। $200\\ \\mathrm{cm}$ के शीर्ष के अन्दर विसर्जन के लिए ऑरिफिस पर शीर्ष हानि है:",
+          "options": {
+            "A": {
+              "en": "80 cm",
+              "hi": "80 cm"
+            },
+            "B": {
+              "en": "2 cm",
+              "hi": "2 cm"
+            },
+            "C": {
+              "en": "8 cm",
+              "hi": "8 cm"
+            },
+            "D": {
+              "en": "0.8 cm",
+              "hi": "0.8 cm"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$C_v = \\sqrt{1 - h_l/h} \\implies 0.98^2 = 1 - h_l/2 \\implies h_l = 0.0792\\ \\mathrm{m} \\approx 8\\ \\mathrm{cm}$.",
+          "explanation_hi": "$0.98^2 = 1 - h_l/2 \\implies h_l = 0.0792\\ \\mathrm{m} \\approx 8\\ \\mathrm{cm}$।",
+          "formula_used": "$C_v = \\sqrt{1 - \\frac{h_l}{h}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 338
+        },
+        {
+          "id": "FM_Q654",
+          "pdf_q_no": 654,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "External Mouthpiece Cd",
+          "topic_hi": "बाह्य मुखांग Cd",
+          "question_en": "In an external mouthpiece, value of coefficient of discharge, if pipe is flowing full, will be:",
+          "question_hi": "अगर पाइप पूर्ण रूप से प्रवाहित हो रहा है, तो बाह्य मुँहनाल में निस्सरण गुणांक का मान होगा:",
+          "options": {
+            "A": {
+              "en": "0.602",
+              "hi": "0.602"
+            },
+            "B": {
+              "en": "0.75",
+              "hi": "0.75"
+            },
+            "C": {
+              "en": "0.86",
+              "hi": "0.86"
+            },
+            "D": {
+              "en": "1",
+              "hi": "1"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For an external cylindrical mouthpiece running full, $C_c = 1, C_v = 0.86 \\implies C_d = 0.86$.",
+          "explanation_hi": "बाह्य मुखांग पूर्ण भरकर बहने पर $C_d = 0.86$ होता है।",
+          "formula_used": "$C_d = 0.86$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "Hindi text prints 'आंतरिक' (internal) typo while English text and solution use external mouthpiece (0.86).",
+          "source_page": 339
+        },
+        {
+          "id": "FM_Q658",
+          "pdf_q_no": 658,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Cv Dependence",
+          "topic_hi": "Cv की निर्भरता",
+          "question_en": "The value of coefficient of velocity depends upon:",
+          "question_hi": "वेग के गुणक का मान निर्भर करता है:",
+          "options": {
+            "A": {
+              "en": "Slope of orifice",
+              "hi": "छिद्र का ढलान"
+            },
+            "B": {
+              "en": "Size of orifice",
+              "hi": "छिद्र का आकार"
+            },
+            "C": {
+              "en": "Head of liquid above orifice",
+              "hi": "छिद्र के ऊपर द्रव का शीर्ष"
+            },
+            "D": {
+              "en": "Friction at the orifice surface",
+              "hi": "छिद्र की सतह पर घर्षण"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Friction at the orifice edges/surface reduces actual velocity relative to theoretical velocity, governing $C_v$.",
+          "explanation_hi": "वेग गुणक का मान छिद्र की सतह पर घर्षण पर निर्भर करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 340
+        },
+        {
+          "id": "FM_Q659",
+          "pdf_q_no": 659,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Increasing Orifice Discharge",
+          "topic_hi": "ऑरिफिस निस्सरण बढ़ाना",
+          "question_en": "The discharge through an orifice fitted in a tank can be increased by:",
+          "question_hi": "टैंक में लगे छिद्र के माध्यम से निर्वहन में वृद्धि की जा सकती है:",
+          "options": {
+            "A": {
+              "en": "Fitting a short length of pipe to the outside",
+              "hi": "बाहर की तरफ एक छोटी लंबाई का पाइप जोड़ने से"
+            },
+            "B": {
+              "en": "Sharpening the edges of orifice",
+              "hi": "छिद्र की धार तेज करने से"
+            },
+            "C": {
+              "en": "Fitting a long length of pipe to the outside",
+              "hi": "बाहर की तरफ एक लंबी लंबाई का पाइप जोड़ने से"
+            },
+            "D": {
+              "en": "Fitting a long length of pipe to the inside",
+              "hi": "अंदर की तरफ एक लंबी लंबाई का पाइप जोड़ने से"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Fitting a short pipe (external mouthpiece) decreases pressure at vena contracta and increases discharge.",
+          "explanation_hi": "बाहर की तरफ छोटी नली (मुखांग) जोड़ने से निस्सरण बढ़ता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 340
+        }
+      ]
+    },
+    {
+      "set_number": 61,
+      "set_name": "Set 61 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q662",
+          "pdf_q_no": 662,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Time of Flow Between Tanks",
+          "topic_hi": "टंकियों के बीच प्रवाह समय",
+          "question_en": "Time of flow from one tank in which water level is $h_1$ to another tank having level $h_2$ will be proportional to:",
+          "question_hi": "एक टंकी जिसमें पानी स्तर $h_1$ है उससे दूसरी टंकी जिसमें पानी स्तर $h_2$ है में प्रवाह का समय किसके समानुपाती होगा?",
+          "options": {
+            "A": {
+              "en": "$h_1 - h_2$",
+              "hi": "$h_1 - h_2$"
+            },
+            "B": {
+              "en": "$\\sqrt{h_1 - h_2}$",
+              "hi": "$\\sqrt{h_1 - h_2}$"
+            },
+            "C": {
+              "en": "$\\sqrt{h_1} - \\sqrt{h_2}$",
+              "hi": "$\\sqrt{h_1} - \\sqrt{h_2}$"
+            },
+            "D": {
+              "en": "$h_1^{3/2} - h_2^{3/2}$",
+              "hi": "$h_1^{3/2} - h_2^{3/2}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$T = \\frac{2A(\\sqrt{h_1} - \\sqrt{h_2})}{C_d a \\sqrt{2g}} \\propto (\\sqrt{h_1} - \\sqrt{h_2})$.",
+          "explanation_hi": "प्रवाह का समय $(\\sqrt{h_1} - \\sqrt{h_2})$ के समानुपाती होता है।",
+          "formula_used": "$T \\propto (\\sqrt{h_1} - \\sqrt{h_2})$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 341
+        },
+        {
+          "id": "FM_Q663",
+          "pdf_q_no": 663,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Borda's Mouthpiece",
+          "topic_hi": "बोर्डा मुखांग",
+          "question_en": "Borda's mouthpiece is:",
+          "question_hi": "बोर्डा का मुंहनाल है:",
+          "options": {
+            "A": {
+              "en": "A short cylindrical tube projecting inward, having length of 1/2 diameter",
+              "hi": "एक लघु बेलनाकार ट्यूब अंदर की ओर प्रक्षेपित, जिसकी लंबाई व्यास की आधी है"
+            },
+            "B": {
+              "en": "A convergent tube having length of 2-3 diameters",
+              "hi": "अभिसारी ट्यूब जिसकी लंबाई व्यास की 2-3 गुनी है"
+            },
+            "C": {
+              "en": "Most commonly used",
+              "hi": "अधिकतर प्रयोग होने वाला"
+            },
+            "D": {
+              "en": "Rarely used",
+              "hi": "कभी-कभी प्रयोग होने वाला"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A Borda's mouthpiece is a re-entrant (inward projecting) short cylindrical tube of length about half the diameter.",
+          "explanation_hi": "बोर्डा माउथपीस अंदर की ओर प्रक्षेपित लघु बेलनाकार ट्यूब है जिसकी लंबाई व्यास की आधी होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 341
+        },
+        {
+          "id": "FM_Q665",
+          "pdf_q_no": 665,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Mouthpiece High Head Limitation",
+          "topic_hi": "उच्च शीर्ष पर मुखांग सीमा",
+          "question_en": "A mouthpiece can't be used for emptying tanks with large heads because:",
+          "question_hi": "अधिक शीर्ष वाली टंकी को खाली करने के लिए माउथपीस का उपयोग नहीं किया जा सकता क्योंकि:",
+          "options": {
+            "A": {
+              "en": "Cavitation occurs at vena contracta",
+              "hi": "वेना कॉन्ट्रैक्टा पर कैविटेशन घटित होता है"
+            },
+            "B": {
+              "en": "Vortex is created at vena contracta",
+              "hi": "वेना कॉन्ट्रैक्टा पर भँवर बनता है"
+            },
+            "C": {
+              "en": "Variation in discharge is high",
+              "hi": "निस्सरण में भिन्नता उच्च होती है"
+            },
+            "D": {
+              "en": "Flow through mouthpiece is erratic",
+              "hi": "प्रवाह अनियमित होता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "At very large heads, pressure at vena contracta falls below vapor pressure, causing cavitation.",
+          "explanation_hi": "उच्च शीर्ष पर वेना कॉन्ट्रैक्टा में दाब बहुत कम हो जाने से कैविटेशन होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 341
+        },
+        {
+          "id": "FM_Q669",
+          "pdf_q_no": 669,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Mouthpiece Cavitation",
+          "topic_hi": "माउथपीस कैविटेशन",
+          "question_en": "A mouthpiece can't be used at very large head because of:",
+          "question_hi": "माउथपीस का उपयोग बड़े शीर्ष के अंतर्गत ______ के कारण नहीं किया जा सकता है।",
+          "options": {
+            "A": {
+              "en": "Creation of vortex at vena contracta",
+              "hi": "वेना कॉन्ट्रैक्टा में भँवर"
+            },
+            "B": {
+              "en": "Cavitation problem at vena contracta",
+              "hi": "वेना कॉन्ट्रैक्टा में कैविटेशन समस्या"
+            },
+            "C": {
+              "en": "Large variation of discharge",
+              "hi": "निर्वहन में बहुत अधिक परिवर्तन"
+            },
+            "D": {
+              "en": "Erratic flow",
+              "hi": "अनिश्चित प्रवाह"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Cavitation at vena contracta.",
+          "explanation_hi": "वेना कॉन्ट्रैक्टा में कैविटेशन समस्या।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q665"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 342
+        },
+        {
+          "id": "FM_Q670",
+          "pdf_q_no": 670,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Time to Empty Tank",
+          "topic_hi": "टैंक खाली करने का समय",
+          "question_en": "Time required to empty uniform rectangular tank is proportional to its:",
+          "question_hi": "आयताकार टैंक को खाली करने में लगने वाला समय ______ के समानुपाती होता है।",
+          "options": {
+            "A": {
+              "en": "Height H",
+              "hi": "ऊँचाई H"
+            },
+            "B": {
+              "en": "$\\sqrt{H}$",
+              "hi": "$\\sqrt{H}$"
+            },
+            "C": {
+              "en": "$H^2$",
+              "hi": "$H^2$"
+            },
+            "D": {
+              "en": "$H^{3/2}$",
+              "hi": "$H^{3/2}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$T = \\frac{2A\\sqrt{H}}{C_d a \\sqrt{2g}} \\propto \\sqrt{H}$.",
+          "explanation_hi": "समय $\\sqrt{H}$ के समानुपाती होता है।",
+          "formula_used": "$T \\propto \\sqrt{H}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 342
+        },
+        {
+          "id": "FM_Q671",
+          "pdf_q_no": 671,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Submerged Orifice Discharge",
+          "topic_hi": "निमज्जित ऑरिफिस निस्सरण",
+          "question_en": "Discharge through a totally submerged orifice is directly proportional to:",
+          "question_hi": "पूर्ण रूप से डूबे छिद्र से निर्वहन प्रत्यक्षतः ______ के समानुपाती होता है।",
+          "options": {
+            "A": {
+              "en": "Difference in elevation of water surface",
+              "hi": "जल सतह के उन्नयन का अंतर"
+            },
+            "B": {
+              "en": "Square root of difference in elevation of water surface",
+              "hi": "जल सतह के उन्नयन के अंतर का वर्गमूल"
+            },
+            "C": {
+              "en": "Reciprocal of area of opening",
+              "hi": "छिद्र के क्षेत्रफल का व्युत्क्रम"
+            },
+            "D": {
+              "en": "Square root of area of opening",
+              "hi": "छिद्र के क्षेत्रफल का वर्गमूल"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$Q = C_d a \\sqrt{2g(H_1 - H_2)} \\propto \\sqrt{\\Delta H}$.",
+          "explanation_hi": "$Q = C_d a \\sqrt{2gH}$ से यह ऊँचाई के अंतर के वर्गमूल के समानुपाती है।",
+          "formula_used": "$Q \\propto \\sqrt{H_1 - H_2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 343
+        },
+        {
+          "id": "FM_Q673",
+          "pdf_q_no": 673,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Vacuum at Vena Contracta",
+          "topic_hi": "वेना कॉन्ट्रैक्टा में निर्वात",
+          "question_en": "If a mouthpiece is running full at the outlet, the vacuum at vena-contracta:",
+          "question_hi": "यदि आउटलेट पर माउथपीस पूरी क्षमता में कार्य कर रहा है, तो वेना-कॉन्ट्रैक्टा में निर्वात क्या काम करता है?",
+          "options": {
+            "A": {
+              "en": "Increases velocity of jet",
+              "hi": "जेट के वेग को बढ़ाता है"
+            },
+            "B": {
+              "en": "Decreases velocity of jet",
+              "hi": "जेट के वेग को घटाता है"
+            },
+            "C": {
+              "en": "Decreases the discharge",
+              "hi": "निर्वहन को घटाता है"
+            },
+            "D": {
+              "en": "Decreases coefficient of contraction",
+              "hi": "संकुचन गुणांक कम करता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Vacuum at vena contracta increases the effective head and hence the jet velocity and discharge.",
+          "explanation_hi": "वेना-कॉन्ट्रैक्टा में निर्वात जेट के वेग को बढ़ाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 343
+        },
+        {
+          "id": "FM_Q674",
+          "pdf_q_no": 674,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Contraction Dependence",
+          "topic_hi": "क्षेत्र संकुचन निर्भरता",
+          "question_en": "The contraction of area for flow through orifice in tank depends on: A. shape of orifice B. size of orifice C. head in tank.",
+          "question_hi": "टैंक के छिद्र से प्रवाह के लिए क्षेत्र का संकुचन निर्भर करता है: A. आकृति B. आकार C. टैंक का शीर्ष।",
+          "options": {
+            "A": {
+              "en": "Only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "Only A and B",
+              "hi": "केवल A और B"
+            },
+            "C": {
+              "en": "Only A and C",
+              "hi": "केवल A और C"
+            },
+            "D": {
+              "en": "A, B and C",
+              "hi": "A, B और C"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Contraction of the jet depends on orifice shape, size, and head of liquid.",
+          "explanation_hi": "क्षेत्र का संकुचन छिद्र की आकृति, आकार और टैंक के शीर्ष तीनों पर निर्भर करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 343
+        },
+        {
+          "id": "FM_Q678",
+          "pdf_q_no": 678,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Cipolletti Weir Discharge",
+          "topic_hi": "सिपोलेटी वियर विसर्जन",
+          "question_en": "Discharge over Cipolletti weir of length $200\\ \\mathrm{cm}$ for a head over weir of $100\\ \\mathrm{cm}$ in $\\mathrm{m^3/s}$ is:",
+          "question_hi": "$200\\ \\mathrm{cm}$ लम्बाई के सिपोलेटी वियर के ऊपर $100\\ \\mathrm{cm}$ शीर्ष पर विसर्जन $\\mathrm{m^3/s}$ में क्या है?",
+          "options": {
+            "A": {
+              "en": "36.6",
+              "hi": "36.6"
+            },
+            "B": {
+              "en": "0.00366",
+              "hi": "0.00366"
+            },
+            "C": {
+              "en": "3.66",
+              "hi": "3.66"
+            },
+            "D": {
+              "en": "0.366",
+              "hi": "0.366"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Using Francis formula $Q = 1.84 L H^{3/2} = 1.84 \\times 2 \\times 1^{3/2} = 3.68 \\approx 3.66\\ \\mathrm{m^3/s}$.",
+          "explanation_hi": "$Q = 1.84 \\times 2 \\times 1^{3/2} = 3.68 \\approx 3.66\\ \\mathrm{m^3/s}$।",
+          "formula_used": "$Q = 1.84 L H^{3/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 344
+        },
+        {
+          "id": "FM_Q684",
+          "pdf_q_no": 684,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Adhering Nappe",
+          "topic_hi": "चिपकी हुई नेप्पे",
+          "question_en": "When there is no air left below the nappe, it is known as:",
+          "question_hi": "जब नेप्पे के नीचे कोई हवा नहीं बचती है, इसे किस रूप में जाना जाता है?",
+          "options": {
+            "A": {
+              "en": "Free nappe",
+              "hi": "मुक्त नेप्पे"
+            },
+            "B": {
+              "en": "Depressed nappe",
+              "hi": "डिप्रेस्ड नेप्पे"
+            },
+            "C": {
+              "en": "Adhering nappe",
+              "hi": "चिपकी हुई नेप्पे (Adhering nappe)"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "When no air remains under the nappe, it adheres to the weir face (adhering nappe).",
+          "explanation_hi": "हवा न रहने पर नेप्पे दीवार से चिपक जाती है जिसे एडहियरिंग नेप्पे कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 345
+        }
+      ]
+    },
+    {
+      "set_number": 62,
+      "set_name": "Set 62 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q685",
+          "pdf_q_no": 685,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Sutro Weir Discharge",
+          "topic_hi": "सुट्रो वियर निस्सरण",
+          "question_en": "The discharge in a Sutro weir varies as proportional to:",
+          "question_hi": "एक सुट्रो वियर में प्रवाह इसके अनुपात में बदलता है:",
+          "options": {
+            "A": {
+              "en": "H",
+              "hi": "H"
+            },
+            "B": {
+              "en": "$H^{3/2}$",
+              "hi": "$H^{3/2}$"
+            },
+            "C": {
+              "en": "$\\sqrt{H}$",
+              "hi": "$\\sqrt{H}$"
+            },
+            "D": {
+              "en": "$H^2$",
+              "hi": "$H^2$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A Sutro (proportional) weir is shaped so discharge varies linearly with head $H$.",
+          "explanation_hi": "सुट्रो वियर में प्रवाह $H$ के समानुपाती होता है।",
+          "formula_used": "$Q \\propto H$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 345
+        },
+        {
+          "id": "FM_Q687",
+          "pdf_q_no": 687,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Semi-Circular Weir Discharge",
+          "topic_hi": "अर्धवृत्ताकार वियर निस्सरण",
+          "question_en": "The discharge through a semi-circular weir is proportional to:",
+          "question_hi": "एक अर्ध-परिपत्र वियर से निस्सरण किसके समानुपाती है?",
+          "options": {
+            "A": {
+              "en": "$H^{-1/2}$",
+              "hi": "$H^{-1/2}$"
+            },
+            "B": {
+              "en": "$H^{1/2}$",
+              "hi": "$H^{1/2}$"
+            },
+            "C": {
+              "en": "$H^{3/2}$",
+              "hi": "$H^{3/2}$"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "PDF gives $Q \\propto H^{3/2}$ for semi-circular weir.",
+          "explanation_hi": "अर्धवृत्ताकार वियर में $Q \\propto H^{3/2}$।",
+          "formula_used": "$Q \\propto H^{3/2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 346
+        },
+        {
+          "id": "FM_Q693",
+          "pdf_q_no": 693,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Syphon Spillway Discharge",
+          "topic_hi": "साइफन अधिप्लव मार्ग निस्सरण",
+          "question_en": "The discharge through a syphon spillway is equal to $C_d \\times a \\times \\sqrt{2g} \\times \\ldots$",
+          "question_hi": "साइफन अधिप्लव मार्ग के माध्यम से होने वाला निस्सरण $C_d \\times a \\times \\sqrt{2g} \\times \\ldots$ के बराबर होता है।",
+          "options": {
+            "A": {
+              "en": "$\\sqrt{H}$",
+              "hi": "$\\sqrt{H}$"
+            },
+            "B": {
+              "en": "H",
+              "hi": "H"
+            },
+            "C": {
+              "en": "$H^{3/2}$",
+              "hi": "$H^{3/2}$"
+            },
+            "D": {
+              "en": "$H^{5/2}$",
+              "hi": "$H^{5/2}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$Q = C_d a \\sqrt{2gH}$.",
+          "explanation_hi": "$Q = C_d a \\sqrt{2gH}$।",
+          "formula_used": "$Q = C_d a \\sqrt{2gH}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 347
+        },
+        {
+          "id": "FM_Q698",
+          "pdf_q_no": 698,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Cipolletti Equivalent Notch",
+          "topic_hi": "सिपोलेटी तुल्य आयताकार नॉच",
+          "question_en": "The Cipolletti weir functions as if it were a following notch without end contractions:",
+          "question_hi": "सिपोलेटी वियर में अंत सिरों में संकुचनरहित निम्नलिखित नॉच होता है:",
+          "options": {
+            "A": {
+              "en": "Triangular notch",
+              "hi": "त्रिभुजाकार नॉच"
+            },
+            "B": {
+              "en": "Trapezoidal notch",
+              "hi": "समलंब चतुर्भुजीय नॉच"
+            },
+            "C": {
+              "en": "Rectangular notch",
+              "hi": "आयताकार नॉच"
+            },
+            "D": {
+              "en": "Parallelogram notch",
+              "hi": "समानांतर चतुर्भुजीय नॉच"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The 1H:4V side slopes compensate for end contractions, so it acts like a rectangular notch without end contractions.",
+          "explanation_hi": "भुजाओं का ढाल अंत संकुचन की क्षतिपूर्ति कर देता है, अतः यह बिना अंत संकुचन वाले आयताकार नॉच जैसा कार्य करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 348
+        },
+        {
+          "id": "FM_Q699",
+          "pdf_q_no": 699,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Broad Crested Weir Max Discharge",
+          "topic_hi": "चौड़ा शिखर वियर अधिकतम विसर्जन",
+          "question_en": "For what value of depth of flow is the discharge over a broad crested weir maximum (H = available head)?",
+          "question_hi": "प्रवाह की गहराई के किस मान के लिए चौड़े शिखर वियर से विसर्जन अधिकतम होता है?",
+          "options": {
+            "A": {
+              "en": "H/3",
+              "hi": "H/3"
+            },
+            "B": {
+              "en": "H/2",
+              "hi": "H/2"
+            },
+            "C": {
+              "en": "2H/2",
+              "hi": "2H/2"
+            },
+            "D": {
+              "en": "2H/3",
+              "hi": "2H/3"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Maximizing $Q = C_d B \\sqrt{2g}(Hh^2 - h^3)^{1/2}$ yields $h = 2H/3$.",
+          "explanation_hi": "अधिकतम विसर्जन के लिए $h = 2H/3$ होता है।",
+          "formula_used": "$h = \\frac{2H}{3}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "Broad crested weir showing upstream head H and depth h.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 348
+        },
+        {
+          "id": "FM_Q700",
+          "pdf_q_no": 700,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Abrupt Enlargement Head Loss",
+          "topic_hi": "आकस्मिक विवर्धन शीर्ष हानि",
+          "question_en": "The energy loss caused by abrupt enlargement is expressed by:",
+          "question_hi": "आकस्मिक विवर्धन के कारण ऊर्जा ह्रास को किसके द्वारा व्यक्त किया जाता है?",
+          "options": {
+            "A": {
+              "en": "$\\left(\\frac{V_1 - V_2}{g}\\right)^2$",
+              "hi": "$\\left(\\frac{V_1 - V_2}{g}\\right)^2$"
+            },
+            "B": {
+              "en": "$\\left(\\frac{V_1 - V_2}{2g}\\right)^2$",
+              "hi": "$\\left(\\frac{V_1 - V_2}{2g}\\right)^2$"
+            },
+            "C": {
+              "en": "$\\left(\\frac{V_1 - V_2}{\\sqrt{2g}}\\right)^2$",
+              "hi": "$\\left(\\frac{V_1 - V_2}{\\sqrt{2g}}\\right)^2$"
+            },
+            "D": {
+              "en": "$\\left(\\frac{V_1 - V_2}{2}\\right)^2$",
+              "hi": "$\\left(\\frac{V_1 - V_2}{2}\\right)^2$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$h_e = \\frac{(V_1 - V_2)^2}{2g} = \\left(\\frac{V_1 - V_2}{\\sqrt{2g}}\\right)^2$.",
+          "explanation_hi": "$h_e = \\left(\\frac{V_1 - V_2}{\\sqrt{2g}}\\right)^2$।",
+          "formula_used": "$h_e = \\frac{(V_1 - V_2)^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 349
+        },
+        {
+          "id": "FM_Q702",
+          "pdf_q_no": 702,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Boundary Layer Definition",
+          "topic_hi": "सीमा सतह परिभाषा",
+          "question_en": "Boundary layer is defined as:",
+          "question_hi": "सीमा सतह (बाउंड्री लेयर) को किस तौर पर परिभाषित किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Thin layer where gradients of both velocity and temperature are small",
+              "hi": "पतली परत जहाँ वेग व तापमान प्रवणता दोनों छोटे हों"
+            },
+            "B": {
+              "en": "Thin layer where velocity and velocity gradients are large",
+              "hi": "पतली परत जहाँ वेग व वेग प्रवणता बड़े हों"
+            },
+            "C": {
+              "en": "Thick layer where velocity and temperature gradients are large",
+              "hi": "मोटी परत जहाँ दोनों प्रवणता बड़े हों"
+            },
+            "D": {
+              "en": "Thin layer where gradients of both velocity and temperature are large",
+              "hi": "सतह पर एक पतली परत जहाँ वेग और तापमान दोनों की प्रवणता बड़ी हो"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The boundary layer is a thin region near a solid surface with large velocity and temperature gradients normal to the surface.",
+          "explanation_hi": "सीमा सतह के लंबवत वेग और तापमान दोनों की प्रवणता बड़ी होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 349
+        },
+        {
+          "id": "FM_Q706",
+          "pdf_q_no": 706,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Zero HGL Slope Condition",
+          "topic_hi": "HGL प्रवणता शून्य स्थिति",
+          "question_en": "The Hydraulic Gradient Line will have zero change in case of:",
+          "question_hi": "किस स्थिति में द्रवचालित प्रवणता रेखा में परिवर्तन शून्य होगा?",
+          "options": {
+            "A": {
+              "en": "Uniform velocity",
+              "hi": "एकसमान वेग"
+            },
+            "B": {
+              "en": "Uniform pressure",
+              "hi": "एकसमान दाब"
+            },
+            "C": {
+              "en": "Non-uniform pressure",
+              "hi": "असमान दाब"
+            },
+            "D": {
+              "en": "Non-uniform velocity",
+              "hi": "असमान वेग"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Uniform pressure along a horizontal section yields zero change in HGL.",
+          "explanation_hi": "एकसमान दाब की स्थिति में HGL में परिवर्तन शून्य होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 350
+        },
+        {
+          "id": "FM_Q716",
+          "pdf_q_no": 716,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Shear Velocity",
+          "topic_hi": "अपरूपण वेग",
+          "question_en": "Shear velocity is:",
+          "question_hi": "अपरूपण (शियर) गति ______ है।",
+          "options": {
+            "A": {
+              "en": "A nondimensional quantity",
+              "hi": "गैर-विमा मात्रा"
+            },
+            "B": {
+              "en": "A fictitious quantity",
+              "hi": "काल्पनिक मात्रा"
+            },
+            "C": {
+              "en": "Velocity at edge of laminar sub-layer",
+              "hi": "उपस्तर के किनारे वेग"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Shear velocity $u_* = \\sqrt{\\tau_w/\\rho}$ is a fictitious velocity parameter.",
+          "explanation_hi": "अपरूपण गति एक काल्पनिक मात्रा है।",
+          "formula_used": "$u_* = \\sqrt{\\frac{\\tau_w}{\\rho}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 353
+        },
+        {
+          "id": "FM_Q723",
+          "pdf_q_no": 723,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Reynolds Transport Theorem",
+          "topic_hi": "रेनॉल्ड्स परिवहन प्रमेय",
+          "question_en": "In the context of the Reynolds transport theorem, which statement is most appropriate?",
+          "question_hi": "रेनॉल्ड के स्थानान्तरण प्रमेय के संदर्भ में कौन-सा कथन सबसे उचित है?",
+          "options": {
+            "A": {
+              "en": "Uses fixed control volume",
+              "hi": "स्थिर नियंत्रित आयतन का प्रयोग करता है"
+            },
+            "B": {
+              "en": "Links system and control volume approaches",
+              "hi": "सिस्टम तथा नियत आयतन दृष्टिकोण को जोड़ता है"
+            },
+            "C": {
+              "en": "Does not use control volume approaches",
+              "hi": "नियत आयतन दृष्टिकोण का प्रयोग नहीं करता"
+            },
+            "D": {
+              "en": "Uses deforming control volume",
+              "hi": "विरूपित नियंत्रित आयतन का प्रयोग करता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "RTT provides the mathematical link between Lagrangian (system) and Eulerian (control volume) formulations.",
+          "explanation_hi": "यह सिस्टम और कंट्रोल वॉल्यूम दृष्टिकोण को जोड़ता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 354
+        }
+      ]
+    },
+    {
+      "set_number": 63,
+      "set_name": "Set 63 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q728",
+          "pdf_q_no": 728,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Darcy Friction Factor Calculation",
+          "topic_hi": "डार्सी घर्षण कारक गणना",
+          "question_en": "For fully developed flow in a pipe of diameter $10\\ \\mathrm{cm}$, velocity $0.2\\ \\mathrm{m/s}$, $\\nu = 10^{-5}\\ \\mathrm{m^2/s}$, Darcy friction factor is:",
+          "question_hi": "$10\\ \\mathrm{cm}$ व्यास, $0.2\\ \\mathrm{m/s}$ वेग एवं $10^{-5}\\ \\mathrm{m^2/s}$ श्यानता वाले पाइप में डार्सी घर्षण कारक क्या होगा?",
+          "options": {
+            "A": {
+              "en": "6.4",
+              "hi": "6.4"
+            },
+            "B": {
+              "en": "0.032",
+              "hi": "0.032"
+            },
+            "C": {
+              "en": "0.64",
+              "hi": "0.64"
+            },
+            "D": {
+              "en": "0.064",
+              "hi": "0.064"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$Re = \\frac{0.2 \\times 0.1}{10^{-5}} = 2000$. $f = \\frac{64}{2000} = 0.032$.",
+          "explanation_hi": "$Re = 2000$, $f = 64/2000 = 0.032$।",
+          "formula_used": "$f = \\frac{64}{Re}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 355
+        },
+        {
+          "id": "FM_Q729",
+          "pdf_q_no": 729,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Inclined Plane Average Velocity",
+          "topic_hi": "नत समतल औसत वेग",
+          "question_en": "In laminar flow of a liquid down an inclined plane, surface velocity is $60\\ \\mathrm{cm/s}$. Average velocity is:",
+          "question_hi": "नत समतल के स्तरीय प्रवाह में सतह का वेग $60\\ \\mathrm{cm/s}$ है। औसत वेग है:",
+          "options": {
+            "A": {
+              "en": "120 cm/s",
+              "hi": "120 cm/s"
+            },
+            "B": {
+              "en": "15 cm/s",
+              "hi": "15 cm/s"
+            },
+            "C": {
+              "en": "40 cm/s",
+              "hi": "40 cm/s"
+            },
+            "D": {
+              "en": "30 cm/s",
+              "hi": "30 cm/s"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$V_{\\mathrm{avg}} = \\frac{2}{3} V_{\\max} = \\frac{2}{3} \\times 60 = 40\\ \\mathrm{cm/s}$.",
+          "explanation_hi": "$V_{\\mathrm{avg}} = \\frac{2}{3} \\times 60 = 40\\ \\mathrm{cm/s}$।",
+          "formula_used": "$V_{\\mathrm{avg}} = \\frac{2}{3} V_{\\max}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 355
+        },
+        {
+          "id": "FM_Q731",
+          "pdf_q_no": 731,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Turbulent Boundary Layer Thickness",
+          "topic_hi": "विक्षुब्ध परिसीमा स्तर मोटाई",
+          "question_en": "Over a flat plate, thickness of turbulent boundary layer at a distance $x$ from leading edge is proportional to:",
+          "question_hi": "समतल प्लेट पर लीडिंग कोर से $x$ दूरी पर विक्षुब्ध परिसीमा स्तर की मोटाई होती है:",
+          "options": {
+            "A": {
+              "en": "$x^{2/5}$",
+              "hi": "$x^{2/5}$"
+            },
+            "B": {
+              "en": "$x^{4/5}$",
+              "hi": "$x^{4/5}$"
+            },
+            "C": {
+              "en": "$x^{5/4}$",
+              "hi": "$x^{5/4}$"
+            },
+            "D": {
+              "en": "$x^{3/4}$",
+              "hi": "$x^{3/4}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "For turbulent boundary layer over a flat plate, $\\delta \\propto x^{4/5}$.",
+          "explanation_hi": "विक्षुब्ध परिसीमा स्तर की मोटाई $x^{4/5}$ के समानुपाती होती है।",
+          "formula_used": "$\\delta \\propto x^{4/5}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 356
+        },
+        {
+          "id": "FM_Q666",
+          "pdf_q_no": 666,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Vena Contracta Distance",
+          "topic_hi": "वेना कॉन्ट्रैक्टा की दूरी",
+          "question_en": "In a short cylindrical external mouthpiece, the vena-contracta occurs at a distance equal to:",
+          "question_hi": "एक छोटे बेलनाकार बाह्य माउथपीस में वेना-कॉन्ट्रैक्टा छिद्र के आउटलेट से कितनी दूरी पर स्थित होता है?",
+          "options": {
+            "A": {
+              "en": "Diameter of the orifice",
+              "hi": "छिद्र के व्यास के बराबर"
+            },
+            "B": {
+              "en": "One-fourth the diameter of the orifice",
+              "hi": "छिद्र के व्यास का एक-चौथाई"
+            },
+            "C": {
+              "en": "One-third the diameter of the orifice",
+              "hi": "छिद्र के व्यास का एक-तिहाई"
+            },
+            "D": {
+              "en": "Two-third the diameter of the orifice",
+              "hi": "छिद्र के व्यास का दो-तिहाई"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In a short cylindrical external mouthpiece, vena contracta occurs at roughly $d/4$ from the outlet.",
+          "explanation_hi": "वेना-कॉन्ट्रैक्टा छिद्र के आउटलेट से व्यास की एक-चौथाई दूरी पर स्थित होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "External cylindrical mouthpiece showing vena contracta.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 341
+        },
+        {
+          "id": "FM_Q668",
+          "pdf_q_no": 668,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Orifices",
+          "chapter_hi": "ऑरिफिस",
+          "topic_en": "Equal Discharge Orifices Ratio",
+          "topic_hi": "समान निस्सरण ऑरिफिस अनुपात",
+          "question_en": "Two small orifices A and B of diameters $1\\ \\mathrm{cm}$ and $2\\ \\mathrm{cm}$ are placed on the sides of a tank at depths $h_1$ and $h_2$. If discharges are equal, ratio $h_1 : h_2$ is:",
+          "question_hi": "$1\\ \\mathrm{cm}$ और $2\\ \\mathrm{cm}$ व्यास वाले दो छोटे छिद्र A और B क्रमशः $h_1$ और $h_2$ गहराई पर हैं। समान निर्वहन के लिए $h_1 : h_2$ होगा:",
+          "options": {
+            "A": {
+              "en": "16 : 1",
+              "hi": "16 : 1"
+            },
+            "B": {
+              "en": "8 : 1",
+              "hi": "8 : 1"
+            },
+            "C": {
+              "en": "4 : 1",
+              "hi": "4 : 1"
+            },
+            "D": {
+              "en": "2 : 1",
+              "hi": "2 : 1"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$d_1^2 \\sqrt{h_1} = d_2^2 \\sqrt{h_2} \\implies \\frac{h_1}{h_2} = \\left(\\frac{d_2}{d_1}\\right)^4 = 2^4 = 16:1$.",
+          "explanation_hi": "$\\frac{h_1}{h_2} = (2/1)^4 = 16:1$।",
+          "formula_used": "$\\frac{h_1}{h_2} = \\left(\\frac{d_2}{d_1}\\right)^4$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 342
+        },
+        {
+          "id": "FM_Q695",
+          "pdf_q_no": 695,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Notches and Weirs",
+          "chapter_hi": "नॉच और वियर",
+          "topic_en": "Hydraulic Jump Head Loss",
+          "topic_hi": "हाइड्रोलिक जंप शीर्ष हानि",
+          "question_en": "The depth of water below the spillway and after hydraulic jump are $1\\ \\mathrm{m}$ and $6\\ \\mathrm{m}$ respectively. The head loss will be:",
+          "question_hi": "उत्प्लव मार्ग के नीचे और हाइड्रोलिक जंप के बाद पानी की गहराई क्रमशः $1\\ \\mathrm{m}$ और $6\\ \\mathrm{m}$ है, तो हेड लॉस कितना होगा?",
+          "options": {
+            "A": {
+              "en": "1.04 m",
+              "hi": "1.04 m"
+            },
+            "B": {
+              "en": "5 m",
+              "hi": "5 m"
+            },
+            "C": {
+              "en": "1.7 m",
+              "hi": "1.7 m"
+            },
+            "D": {
+              "en": "2.05 m",
+              "hi": "2.05 m"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$h_L = \\frac{(y_2 - y_1)^3}{4 y_1 y_2} = \\frac{(6 - 1)^3}{4 \\times 6 \\times 1} = \\frac{125}{24} = 5.20\\ \\mathrm{m} \\approx 5\\ \\mathrm{m}$.",
+          "explanation_hi": "$h_L = \\frac{(6-1)^3}{4 \\times 6 \\times 1} = 5.20 \\approx 5\\ \\mathrm{m}$।",
+          "formula_used": "$h_L = \\frac{(y_2 - y_1)^3}{4 y_1 y_2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 347
+        },
+        {
+          "id": "FM_Q703",
+          "pdf_q_no": 703,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Pipe Velocity from Head Loss",
+          "topic_hi": "शीर्ष हानि से पाइप वेग",
+          "question_en": "In a horizontal pipe of $100\\ \\mathrm{mm}$ diameter, pressure head loss over $5\\ \\mathrm{m}$ is $0.85\\ \\mathrm{m}$. If coefficient of friction is $0.1$, flow velocity is:",
+          "question_hi": "$100\\ \\mathrm{mm}$ व्यास पाइप में $5\\ \\mathrm{m}$ पर दाबोच्चता ह्रास $0.85\\ \\mathrm{m}$ है। यदि घर्षण गुणांक $0.1$ है, तो वेग होगा:",
+          "options": {
+            "A": {
+              "en": "0.5 m/s",
+              "hi": "0.5 m/s"
+            },
+            "B": {
+              "en": "0.91 m/s",
+              "hi": "0.91 m/s"
+            },
+            "C": {
+              "en": "2 m/s",
+              "hi": "2 m/s"
+            },
+            "D": {
+              "en": "1.5 m/s",
+              "hi": "1.5 m/s"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$h_f = \\frac{4f' L V^2}{2gD} \\implies 0.85 = \\frac{4(0.1)(5)V^2}{2(9.81)(0.1)} \\implies V = \\sqrt{0.83385} = 0.91\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$V = \\sqrt{\\frac{0.85 \\times 2 \\times 9.81 \\times 0.1}{4 \\times 0.1 \\times 5}} = 0.91\\ \\mathrm{m/s}$।",
+          "formula_used": "$h_f = \\frac{4f' L V^2}{2gD}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 349
+        },
+        {
+          "id": "FM_Q704",
+          "pdf_q_no": 704,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Laminar Pipe Velocity Profile",
+          "topic_hi": "स्तरीय पाइप वेग वितरण",
+          "question_en": "For laminar flow through a circular pipe of diameter $400\\ \\mathrm{mm}$, max velocity is $2\\ \\mathrm{m/s}$. Velocity at $8\\ \\mathrm{cm}$ from wall is:",
+          "question_hi": "$400\\ \\mathrm{mm}$ व्यास पाइप में पटलीय प्रवाह का अधिकतम वेग $2\\ \\mathrm{m/s}$ है। दीवार से $8\\ \\mathrm{cm}$ दूरी पर वेग होगा:",
+          "options": {
+            "A": {
+              "en": "1.2 m/s",
+              "hi": "1.2 m/s"
+            },
+            "B": {
+              "en": "1.1 m/s",
+              "hi": "1.1 m/s"
+            },
+            "C": {
+              "en": "1.28 m/s",
+              "hi": "1.28 m/s"
+            },
+            "D": {
+              "en": "2.2 m/s",
+              "hi": "2.2 m/s"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$R = 20\\ \\mathrm{cm}$, $r = 20 - 8 = 12\\ \\mathrm{cm}$. $u = 2(1 - 12^2/20^2) = 2(16/25) = 1.28\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$u = 2\\left(1 - \\frac{144}{400}\\right) = 1.28\\ \\mathrm{m/s}$।",
+          "formula_used": "$u = u_{\\max}\\left(1 - \\frac{r^2}{R^2}\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 350
+        },
+        {
+          "id": "FM_Q710",
+          "pdf_q_no": 710,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Flow Regime Calculation",
+          "topic_hi": "प्रवाह प्रकृति गणना",
+          "question_en": "Water flows at $0.05\\ \\mathrm{m^3/s}$ in a $500\\ \\mathrm{mm}$ diameter pipe ($\\nu = 0.02\\ \\mathrm{stokes}$). The nature of flow is:",
+          "question_hi": "$500\\ \\mathrm{mm}$ व्यास पाइप में $0.05\\ \\mathrm{m^3/s}$ दर से पानी बह रहा है ($\\nu = 0.02\\ \\mathrm{stokes}$)। प्रवाह की प्रकृति है:",
+          "options": {
+            "A": {
+              "en": "Turbulent flow",
+              "hi": "विक्षुब्ध प्रवाह"
+            },
+            "B": {
+              "en": "Laminar flow",
+              "hi": "लैमिनार प्रवाह"
+            },
+            "C": {
+              "en": "Ideal flow",
+              "hi": "आदर्श प्रवाह"
+            },
+            "D": {
+              "en": "Transition flow",
+              "hi": "संक्रमण प्रवाह"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$V = \\frac{0.05}{\\pi(0.5)^2/4} = 0.2546\\ \\mathrm{m/s}$. $Re = \\frac{0.2546 \\times 0.5}{0.02 \\times 10^{-4}} = 63650 > 4000 \\implies$ Turbulent.",
+          "explanation_hi": "$Re = 63625 > 4000$, अतः विक्षुब्ध प्रवाह है।",
+          "formula_used": "$Re = \\frac{VD}{\\nu}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 351
+        },
+        {
+          "id": "FM_Q712",
+          "pdf_q_no": 712,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Flow Through Pipes",
+          "chapter_hi": "नलों में प्रवाह",
+          "topic_en": "Obstruction Head Loss",
+          "topic_hi": "रुकावट शीर्ष हानि",
+          "question_en": "Head loss caused by an obstruction in a pipe of area $A$ and obstruction area $a$ is:",
+          "question_hi": "क्षेत्रफल $A$ वाले पाइप में रुकावट क्षेत्रफल $a$ के कारण शीर्ष हानि है:",
+          "options": {
+            "A": {
+              "en": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 2\\right]^2 \\frac{V^2}{2g}$",
+              "hi": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 2\\right]^2 \\frac{V^2}{2g}$"
+            },
+            "B": {
+              "en": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^3 \\frac{V^2}{2g}$",
+              "hi": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^3 \\frac{V^2}{2g}$"
+            },
+            "C": {
+              "en": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{g}$",
+              "hi": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{g}$"
+            },
+            "D": {
+              "en": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{2g}$",
+              "hi": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{2g}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{2g}$.",
+          "explanation_hi": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{2g}$।",
+          "formula_used": "$h_{\\mathrm{obs}} = \\left[\\frac{A}{C_c(A-a)} - 1\\right]^2 \\frac{V^2}{2g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 352
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 10,
+    "total_questions": 100,
+    "pdf_question_numbers_covered": "Q632-Q732 (Q642 skipped in PDF numbering)",
+    "chapters_covered": {
+      "Energy and Momentum Equations": 14,
+      "Orifices": 30,
+      "Notches and Weirs": 23,
+      "Flow Through Pipes": 33
+    },
+    "types_covered": {
+      "Conceptual": 88,
+      "Numerical": 10,
+      "Statement": 2
+    },
+    "difficulty_breakdown": {
+      "Basic": 64,
+      "Medium": 29,
+      "Advanced": 7
+    },
+    "verification_status_breakdown": {
+      "verified": 96,
+      "corrected_typo": 4
+    },
+    "flagged_questions_count": 4,
+    "flagged_questions": [
+      {
+        "id": "FM_Q654",
+        "pdf_q_no": 654,
+        "status": "corrected_typo",
+        "issue_note": "Hindi text prints 'आंतरिक' (internal) typo while English text and solution use external mouthpiece (0.86)."
+      },
+      {
+        "id": "FM_Q677",
+        "pdf_q_no": 677,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q718",
+        "pdf_q_no": 718,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q719",
+        "pdf_q_no": 719,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      }
+    ],
+    "remaining_pages_or_q_numbers": "Pages 356-380 (Q733-Q857)"
+  }
+}

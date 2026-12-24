@@ -1,0 +1,4922 @@
+{
+  "metadata": {
+    "file_name": "fm_part4_sets16_25.json",
+    "version": "1.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 4 (Sets 16-25, 100 questions grouped by actual content difficulty)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "206-380",
+    "pages_extracted_in_this_batch": "236-257",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually and assigned Basic, Medium, or Advanced regardless of its original PDF question number.",
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 100 questions in Part 4 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 16,
+      "set_name": "Set 16 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q155",
+          "pdf_q_no": 155,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Definition",
+          "topic_hi": "आदर्श द्रव परिभाषा",
+          "question_en": "If no resistance is encountered by displacement, such a substance is known as:",
+          "question_hi": "यदि विस्थापन द्वारा किसी प्रतिरोध का सामना नहीं हो रहा हो, तो इस तरह के पदार्थ को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Fluid",
+              "hi": "द्रव"
+            },
+            "B": {
+              "en": "Water",
+              "hi": "जल"
+            },
+            "C": {
+              "en": "Gas",
+              "hi": "गैस"
+            },
+            "D": {
+              "en": "Ideal fluid",
+              "hi": "आदर्श द्रव (Ideal fluid)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal fluid offers no resistance to displacement (zero viscosity).",
+          "explanation_hi": "आदर्श द्रव विस्थापन के प्रति कोई प्रतिरोध नहीं देता (श्यानता शून्य होती है)।",
+          "formula_used": "$\\mu = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 236
+        },
+        {
+          "id": "FM_Q157",
+          "pdf_q_no": 157,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Spherical Drops",
+          "topic_hi": "गोलाकार बूंदें",
+          "question_en": "Falling drops of water become spheres due to the property of:",
+          "question_hi": "गिरती हुई बूंदें किस गुण के कारण गोल हो जाती हैं?",
+          "options": {
+            "A": {
+              "en": "Adhesion",
+              "hi": "आसंजन"
+            },
+            "B": {
+              "en": "Cohesion",
+              "hi": "संशक्ति"
+            },
+            "C": {
+              "en": "Surface tension",
+              "hi": "सतह तनाव (Surface tension)"
+            },
+            "D": {
+              "en": "Viscosity",
+              "hi": "श्यानता"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Surface tension minimizes surface area for a given volume, forming spheres.",
+          "explanation_hi": "पृष्ठ तनाव न्यूनतम क्षेत्रफल रखने के कारण बूंदों को गोलाकार बनाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q102"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 236
+        },
+        {
+          "id": "FM_Q158",
+          "pdf_q_no": 158,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid",
+          "topic_hi": "न्यूटोनियन द्रव",
+          "question_en": "A fluid whose shear stress is linearly proportional to the velocity gradient in the direction perpendicular to the plane of shear is called as:",
+          "question_hi": "एक द्रव जिसका अपरूपण प्रतिबल अपरूपण तल के लंबवत वेग प्रवणता के रैखिक समानुपाती होता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Friction fluid",
+              "hi": "घर्षण द्रव"
+            },
+            "B": {
+              "en": "Stress fluid",
+              "hi": "स्ट्रेस द्रव"
+            },
+            "C": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटोनियन द्रव"
+            },
+            "D": {
+              "en": "Cartesian fluid",
+              "hi": "कार्टेशियन द्रव"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Newton's law of viscosity $\\tau = \\mu \\frac{du}{dy}$ defines a Newtonian fluid.",
+          "explanation_hi": "न्यूटन के श्यानता नियम का पालन करने वाले तरल को न्यूटोनियन द्रव कहते हैं।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 237
+        },
+        {
+          "id": "FM_Q160",
+          "pdf_q_no": 160,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension vs Temperature",
+          "topic_hi": "पृष्ठ तनाव बनाम तापमान",
+          "question_en": "Surface tension of water:",
+          "question_hi": "जल का पृष्ठ तनाव:",
+          "options": {
+            "A": {
+              "en": "Increases with decrease in temperature",
+              "hi": "तापमान में कमी के साथ बढ़ता है"
+            },
+            "B": {
+              "en": "Decreases with decrease in temperature",
+              "hi": "तापमान में कमी के साथ घटता है"
+            },
+            "C": {
+              "en": "Independent of temperature",
+              "hi": "तापमान पर निर्भर नहीं करता है"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Surface tension decreases with rising temperature and therefore increases as temperature decreases.",
+          "explanation_hi": "तापमान घटने पर ससंजन बल बढ़ने से पृष्ठ तनाव बढ़ता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 237
+        },
+        {
+          "id": "FM_Q161",
+          "pdf_q_no": 161,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Viscosity Dimensions",
+          "topic_hi": "श्यानता की विमाएँ",
+          "question_en": "The dimensions of coefficient of viscosity are:",
+          "question_hi": "श्यानता गुणांक की विमाएँ क्या होती हैं?",
+          "options": {
+            "A": {
+              "en": "$M^1L^{-1}T^{-1}$",
+              "hi": "$M^1L^{-1}T^{-1}$"
+            },
+            "B": {
+              "en": "$M^{-1}L^1T^{-1}$",
+              "hi": "$M^{-1}L^1T^{-1}$"
+            },
+            "C": {
+              "en": "$M^{-1}L^1T^1$",
+              "hi": "$M^{-1}L^1T^1$"
+            },
+            "D": {
+              "en": "$M^1L^{-1}T^1$",
+              "hi": "$M^1L^{-1}T^1$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Dynamic viscosity has unit $\\mathrm{N\\cdot s/m^2}$, so dimensions are $[M^1L^{-1}T^{-1}]$.",
+          "explanation_hi": "गतिक श्यानता का विमीय सूत्र $[M^1L^{-1}T^{-1}]$ होता है।",
+          "formula_used": "$[\\mu] = [ML^{-1}T^{-1}]$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q079"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 237
+        },
+        {
+          "id": "FM_Q164",
+          "pdf_q_no": 164,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Dimensionless Parameters",
+          "topic_hi": "विमाहीन प्राचल",
+          "question_en": "Which of the following is not a dimensionless parameter?",
+          "question_hi": "निम्नलिखित में से कौन-सा विमाहीन प्राचल नहीं है?",
+          "options": {
+            "A": {
+              "en": "Reynolds number",
+              "hi": "रेनॉल्ड्स संख्या"
+            },
+            "B": {
+              "en": "Friction factor",
+              "hi": "घर्षण फैक्टर"
+            },
+            "C": {
+              "en": "Pressure coefficient",
+              "hi": "दाब गुणांक"
+            },
+            "D": {
+              "en": "Kinematic viscosity",
+              "hi": "शुद्धगतिक श्यानता"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Kinematic viscosity has units of $\\mathrm{m^2/s}$ ($[L^2T^{-1}]$) and is not dimensionless.",
+          "explanation_hi": "शुद्धगतिक श्यानता का मात्रक $\\mathrm{m^2/s}$ होता है; यह विमाहीन नहीं है।",
+          "formula_used": "$[\\nu] = [L^2T^{-1}]$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 238
+        },
+        {
+          "id": "FM_Q165",
+          "pdf_q_no": 165,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Gas Viscosity vs Temperature",
+          "topic_hi": "गैस श्यानता बनाम तापमान",
+          "question_en": "The viscosity of a gas:",
+          "question_hi": "गैस की श्यानता:",
+          "options": {
+            "A": {
+              "en": "Decreases with increase in temperature",
+              "hi": "तापमान में वृद्धि के साथ घटती है"
+            },
+            "B": {
+              "en": "Increases with increase in temperature",
+              "hi": "तापमान में वृद्धि के साथ बढ़ती है"
+            },
+            "C": {
+              "en": "Is independent of temperature",
+              "hi": "तापमान पर निर्भर नहीं करती है"
+            },
+            "D": {
+              "en": "Is independent of pressure for very high pressure intensities",
+              "hi": "अत्यधिक दाब पर दाब से स्वतंत्र होती है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In gases, viscosity arises mainly from molecular momentum exchange, which increases with temperature.",
+          "explanation_hi": "गैसों में तापमान बढ़ने पर अणुओं की ऊष्मीय गति बढ़ने से श्यानता बढ़ती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 238
+        },
+        {
+          "id": "FM_Q167",
+          "pdf_q_no": 167,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Dynamic Viscosity of Gases",
+          "topic_hi": "गैसों की गतिक श्यानता",
+          "question_en": "Dynamic viscosity of most of the gases with rise in temperature:",
+          "question_hi": "तापमान बढ़ने के साथ अधिकतर गैसों की गत्यात्मक श्यानता:",
+          "options": {
+            "A": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "C": {
+              "en": "Remains unaffected",
+              "hi": "अप्रभावित रहती है"
+            },
+            "D": {
+              "en": "Unpredictable",
+              "hi": "अप्रत्याशित"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Dynamic viscosity of gases increases with temperature.",
+          "explanation_hi": "तापमान बढ़ने पर गैसों की गतिक श्यानता बढ़ती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q165",
+            "SSC JE 03.03.2017 Shift-I"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 239
+        },
+        {
+          "id": "FM_Q169",
+          "pdf_q_no": 169,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Viscosity Relationship",
+          "topic_hi": "श्यानता संबंध",
+          "question_en": "Choose the correct relationship:",
+          "question_hi": "सही संबंध को चुनिए:",
+          "options": {
+            "A": {
+              "en": "Specific gravity = gravity × density",
+              "hi": "विशिष्ट गुरुत्व = गुरुत्व × घनत्व"
+            },
+            "B": {
+              "en": "Dynamic viscosity = kinematic viscosity × density",
+              "hi": "गत्यात्मक श्यानता = गतिज श्यानता × घनत्व"
+            },
+            "C": {
+              "en": "Gravity = specific gravity × density",
+              "hi": "गुरुत्व = विशिष्ट गुरुत्व × घनत्व"
+            },
+            "D": {
+              "en": "Kinematic viscosity = dynamic viscosity × density",
+              "hi": "गतिज श्यानता = गत्यात्मक श्यानता × घनत्व"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Since $\\nu = \\mu / \\rho$, we have $\\mu = \\nu \\times \\rho$.",
+          "explanation_hi": "चूंकि $\\nu = \\mu / \\rho$, अतः $\\mu = \\nu \\times \\rho$।",
+          "formula_used": "$\\mu = \\nu \\rho$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 239
+        },
+        {
+          "id": "FM_Q171",
+          "pdf_q_no": 171,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Cohesion > Adhesion",
+          "topic_hi": "ससंजन > आसंजन",
+          "question_en": "If cohesion between molecules of a fluid is greater than adhesion between fluid and glass, then the free level of fluid in a dipped glass tube will be:",
+          "question_hi": "यदि किसी द्रव के अणुओं का ससंजन द्रव और काँच के आसंजन से अधिक हो, तो डूबी हुई काँच की नली में द्रव का मुक्त स्तर होगा:",
+          "options": {
+            "A": {
+              "en": "Higher than the surface of liquid",
+              "hi": "द्रव की सतह से अधिक"
+            },
+            "B": {
+              "en": "The same as the surface of liquid",
+              "hi": "द्रव की सतह के समान"
+            },
+            "C": {
+              "en": "Lower than the surface of liquid",
+              "hi": "द्रव की सतह से कम"
+            },
+            "D": {
+              "en": "Unpredictable",
+              "hi": "अनिश्चित"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "When cohesion > adhesion (e.g., mercury in glass), capillary depression occurs and the level falls below the free surface.",
+          "explanation_hi": "जब ससंजन > आसंजन हो (जैसे काँच में पारा), तो केशिकत्व अवनमन होता है और स्तर नीचे गिरता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 240
+        }
+      ]
+    },
+    {
+      "set_number": 17,
+      "set_name": "Set 17 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q172",
+          "pdf_q_no": 172,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Mercury Not Wetting Glass",
+          "topic_hi": "पारा काँच को गीला नहीं करता",
+          "question_en": "The mercury does not wet the glass. This is due to the property of the liquid known as:",
+          "question_hi": "पारा ग्लास को गीला नहीं करता है। यह तरल के किस गुण के कारण जाना जाता है?",
+          "options": {
+            "A": {
+              "en": "Cohesion",
+              "hi": "ससंजन"
+            },
+            "B": {
+              "en": "Viscosity",
+              "hi": "श्यानता"
+            },
+            "C": {
+              "en": "Adhesion",
+              "hi": "आसंजन"
+            },
+            "D": {
+              "en": "Surface tension",
+              "hi": "सतह तनाव (Surface tension)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The PDF prints D (Surface tension) as the answer; physically it results from high cohesion (which causes surface tension) exceeding adhesion.",
+          "explanation_hi": "PDF के अनुसार उत्तर D (पृष्ठ तनाव) है, जिसका मुख्य कारण पारे में अधिक ससंजन बल होना है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 240
+        },
+        {
+          "id": "FM_Q173",
+          "pdf_q_no": 173,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newton's Law of Viscosity",
+          "topic_hi": "न्यूटन का श्यानता नियम",
+          "question_en": "Newton's law of viscosity depends upon the:",
+          "question_hi": "न्यूटन के श्यानता का नियम निर्भर करता है:",
+          "options": {
+            "A": {
+              "en": "Stress and strain in the fluid",
+              "hi": "द्रव में प्रतिबल और विकृति"
+            },
+            "B": {
+              "en": "Shear stress, pressure and velocity",
+              "hi": "कर्तन प्रतिबल, दाब और वेग"
+            },
+            "C": {
+              "en": "Shear stress and rate of strain",
+              "hi": "कर्तन प्रतिबल और विकृति की दर"
+            },
+            "D": {
+              "en": "Viscosity and shear stress",
+              "hi": "श्यानता और कर्तन प्रतिबल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Newton's law relates shear stress $\\tau$ to rate of shear strain $du/dy$.",
+          "explanation_hi": "न्यूटन का श्यानता नियम कर्तन प्रतिबल और विकृति की दर पर निर्भर करता है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "SSC JE 2015"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 240
+        },
+        {
+          "id": "FM_Q174",
+          "pdf_q_no": 174,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Cavitation Definition",
+          "topic_hi": "कैविटेशन परिभाषा",
+          "question_en": "If pressure at any point in the liquid approaches the vapour pressure, liquid starts vaporising and creates pockets or bubbles of dissolved gases and vapours. This phenomenon is:",
+          "question_hi": "यदि द्रव में किसी बिंदु पर दाब वाष्प दाब के बराबर पहुंच जाता है तो वाष्प के बुलबुले बनने की परिघटना कहलाती है:",
+          "options": {
+            "A": {
+              "en": "Surface tension",
+              "hi": "सतह तनाव"
+            },
+            "B": {
+              "en": "Adhesion",
+              "hi": "आसंजन"
+            },
+            "C": {
+              "en": "Vaporisation",
+              "hi": "वाष्पीकरण"
+            },
+            "D": {
+              "en": "Cavitation",
+              "hi": "कैविटेशन (Cavitation)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Formation and subsequent collapse of vapor bubbles when local pressure falls to vapor pressure is called cavitation.",
+          "explanation_hi": "स्थानीय दाब वाष्प दाब तक गिरने पर बुलबुलों के बनने और फटने की घटना कैविटेशन कहलाती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 241
+        },
+        {
+          "id": "FM_Q175",
+          "pdf_q_no": 175,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid",
+          "topic_hi": "आदर्श तरल",
+          "question_en": "A fluid is said to be ideal, if it is:",
+          "question_hi": "तरल को कैसा होने पर उसे आदर्श कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Viscous and incompressible",
+              "hi": "श्यान और असंपीड्य"
+            },
+            "B": {
+              "en": "Inviscous and incompressible",
+              "hi": "अश्यान और असंपीड्य"
+            },
+            "C": {
+              "en": "Inviscous and compressible",
+              "hi": "अश्यान और संपीड्य"
+            },
+            "D": {
+              "en": "Viscous and compressible",
+              "hi": "श्यान और संपीड्य"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "An ideal fluid is inviscid (zero viscosity) and incompressible.",
+          "explanation_hi": "आदर्श तरल अश्यान और असंपीड्य होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 241
+        },
+        {
+          "id": "FM_Q177",
+          "pdf_q_no": 177,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Characteristics",
+          "topic_hi": "आदर्श तरल के लक्षण",
+          "question_en": "An ideal fluid is:",
+          "question_hi": "एक आदर्श तरल होता है:",
+          "options": {
+            "A": {
+              "en": "Very viscous",
+              "hi": "बहुत श्यान"
+            },
+            "B": {
+              "en": "One which obeys Newton's law of viscosity",
+              "hi": "न्यूटन के श्यानता नियम का पालन करने वाला"
+            },
+            "C": {
+              "en": "A useful assumption in conduit flow",
+              "hi": "पाइप प्रवाह की उपयोगी धारणा"
+            },
+            "D": {
+              "en": "Frictionless and incompressible",
+              "hi": "घर्षणहीन और असंपीड्य"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal fluid is frictionless (inviscid) and incompressible.",
+          "explanation_hi": "आदर्श तरल घर्षणहीन और असंपीड्य होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q175"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 241
+        },
+        {
+          "id": "FM_Q178",
+          "pdf_q_no": 178,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Static Fluid Stress",
+          "topic_hi": "स्थैतिक तरल प्रतिबल",
+          "question_en": "In a static fluid:",
+          "question_hi": "स्थैतिक तरल में:",
+          "options": {
+            "A": {
+              "en": "Resistance to shear stress is small",
+              "hi": "अपरूपण प्रतिबल का प्रतिरोध कम होता है"
+            },
+            "B": {
+              "en": "Fluid pressure is small",
+              "hi": "तरल दबाव कम होता है"
+            },
+            "C": {
+              "en": "Linear deformation is small",
+              "hi": "रैखिक विरूपण कम होता है"
+            },
+            "D": {
+              "en": "Only normal stresses can exist",
+              "hi": "केवल लंबवत प्रतिबल मौजूद होता है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Only normal stresses exist in a static fluid; shear stresses are zero.",
+          "explanation_hi": "स्थैतिक तरल में केवल लंबवत (Normal) प्रतिबल कार्य करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q151"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 241
+        },
+        {
+          "id": "FM_Q179",
+          "pdf_q_no": 179,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Definition",
+          "topic_hi": "आदर्श द्रव परिभाषा",
+          "question_en": "An ideal fluid is defined as the fluid which:",
+          "question_hi": "एक आदर्श द्रव को ऐसे द्रव के रूप में परिभाषित किया जा सकता है जो:",
+          "options": {
+            "A": {
+              "en": "Is compressible",
+              "hi": "संपीड्य है"
+            },
+            "B": {
+              "en": "Is incompressible",
+              "hi": "असंपीड्य है"
+            },
+            "C": {
+              "en": "Is incompressible and inviscous",
+              "hi": "असंपीड्य तथा अश्यान है"
+            },
+            "D": {
+              "en": "Has negligible surface tension",
+              "hi": "नगण्य पृष्ठ तनाव वाला है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Incompressible and inviscid.",
+          "explanation_hi": "असंपीड्य तथा अश्यान।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [
+            "Duplicate of FM_Q175"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 242
+        },
+        {
+          "id": "FM_Q180",
+          "pdf_q_no": 180,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Intensity Expression",
+          "topic_hi": "दाब तीव्रता व्यंजक",
+          "question_en": "Which of the following is the correct expression for pressure intensity?",
+          "question_hi": "निम्नलिखित में से कौन-सा दाब तीव्रता ज्ञात करने के लिए सही व्यंजक है?",
+          "options": {
+            "A": {
+              "en": "$P = 2\\rho g h$",
+              "hi": "$P = 2\\rho g h$"
+            },
+            "B": {
+              "en": "$P = 1.5\\rho g h$",
+              "hi": "$P = 1.5\\rho g h$"
+            },
+            "C": {
+              "en": "$P = 0.5\\rho g h$",
+              "hi": "$P = 0.5\\rho g h$"
+            },
+            "D": {
+              "en": "$P = \\rho g h$",
+              "hi": "$P = \\rho g h$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Hydrostatic pressure intensity at depth $h$ is $P = \\rho g h$.",
+          "explanation_hi": "द्रवस्थैतिक दाब तीव्रता $P = \\rho g h$ होती है।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 242
+        },
+        {
+          "id": "FM_Q181",
+          "pdf_q_no": 181,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure vs Depth",
+          "topic_hi": "दाब और गहराई",
+          "question_en": "Point X is $10\\ \\mathrm{m}$ below the free surface of a liquid and point Y is $12\\ \\mathrm{m}$ below the free surface of the same liquid. The correct relationship for the pressure at points X and Y is:",
+          "question_hi": "बिंदु X द्रव के मुक्त पृष्ठ से $10\\ \\mathrm{m}$ नीचे है और बिंदु Y उसी द्रव के मुक्त पृष्ठ से $12\\ \\mathrm{m}$ नीचे है। सही संबंध है:",
+          "options": {
+            "A": {
+              "en": "Pressure at X = Pressure at Y = 0",
+              "hi": "X पर दाब = Y पर दाब = 0"
+            },
+            "B": {
+              "en": "Pressure at X > Pressure at Y",
+              "hi": "X पर दाब > Y पर दाब"
+            },
+            "C": {
+              "en": "Pressure at X = Pressure at Y",
+              "hi": "X पर दाब = Y पर दाब"
+            },
+            "D": {
+              "en": "Pressure at X < Pressure at Y",
+              "hi": "X पर दाब < Y पर दाब"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Since $P = \\rho g h \\propto h$, point Y at greater depth ($12\\ \\mathrm{m}$) has higher pressure than X ($10\\ \\mathrm{m}$).",
+          "explanation_hi": "चूंकि $P \\propto h$, अतः अधिक गहराई पर स्थित Y का दाब X से अधिक होगा ($P_X < P_Y$)।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 242
+        },
+        {
+          "id": "FM_Q182",
+          "pdf_q_no": 182,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Vacuum Pressure",
+          "topic_hi": "निर्वात दाब",
+          "question_en": "The pressure below atmospheric value is called:",
+          "question_hi": "वायुमंडलीय मान से नीचे का दाब क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Hydrostatic pressure",
+              "hi": "द्रवस्थैतिक दाब"
+            },
+            "B": {
+              "en": "Gauge pressure",
+              "hi": "प्रमापी दाब"
+            },
+            "C": {
+              "en": "Vacuum pressure",
+              "hi": "निर्वात दाब (Vacuum pressure)"
+            },
+            "D": {
+              "en": "Absolute pressure",
+              "hi": "निरपेक्ष दाब"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Pressure below local atmospheric pressure is called vacuum (or negative gauge) pressure.",
+          "explanation_hi": "वायुमंडलीय दाब से कम दाब को निर्वात दाब (Vacuum pressure) कहते हैं।",
+          "formula_used": "$P_{\\mathrm{vac}} = P_{\\mathrm{atm}} - P_{\\mathrm{abs}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 242
+        }
+      ]
+    },
+    {
+      "set_number": 18,
+      "set_name": "Set 18 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q183",
+          "pdf_q_no": 183,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Hydrostatic Law",
+          "topic_hi": "द्रवस्थैतिक नियम",
+          "question_en": "According to ______, the rate of increase in pressure along the depth is equal to ______.",
+          "question_hi": "______ के अनुसार गहराई के साथ-साथ दाब में वृद्धि की दर ______ के बराबर होती है।",
+          "options": {
+            "A": {
+              "en": "Weight density, hydrostatic law",
+              "hi": "भार घनत्व, द्रवस्थैतिक नियम"
+            },
+            "B": {
+              "en": "Hydrostatic law, weight density",
+              "hi": "द्रवस्थैतिक नियम, भार घनत्व"
+            },
+            "C": {
+              "en": "Hydrostatic law, mass density",
+              "hi": "द्रवस्थैतिक नियम, द्रव्यमान घनत्व"
+            },
+            "D": {
+              "en": "Pascal's law, weight density",
+              "hi": "पास्कल नियम, भार घनत्व"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Hydrostatic law states $\\frac{dp}{dz} = \\rho g = w$ (weight density).",
+          "explanation_hi": "द्रवस्थैतिक नियम के अनुसार गहराई के साथ दाब वृद्धि की दर भार घनत्व ($\\rho g$) के बराबर होती है।",
+          "formula_used": "$\\frac{dp}{dz} = \\rho g$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 242
+        },
+        {
+          "id": "FM_Q184",
+          "pdf_q_no": 184,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Factors Affecting Liquid Pressure",
+          "topic_hi": "द्रव दाब को प्रभावित करने वाले कारक",
+          "question_en": "Pressure at any point in a liquid depends upon:",
+          "question_hi": "एक द्रव में किसी बिंदु पर दाब किस पर निर्भर करता है?",
+          "options": {
+            "A": {
+              "en": "Area of the free surface",
+              "hi": "मुक्त सतह का क्षेत्रफल"
+            },
+            "B": {
+              "en": "Height of the free surface above the measured point",
+              "hi": "मापे गए बिंदु के ऊपर मुक्त सतह की ऊँचाई"
+            },
+            "C": {
+              "en": "Depth of the free surface",
+              "hi": "मुक्त सतह की गहराई"
+            },
+            "D": {
+              "en": "Force exerted on the free surface",
+              "hi": "मुक्त सतह पर आरोपित बल"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Hydrostatic pressure at a point depends on the fluid density and the vertical height of the free surface above that point.",
+          "explanation_hi": "किसी बिंदु पर द्रव दाब उस बिंदु के ऊपर मुक्त सतह की ऊर्ध्वाधर ऊँचाई पर निर्भर करता है।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 243
+        },
+        {
+          "id": "FM_Q187",
+          "pdf_q_no": 187,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Datum for Gauge Pressure",
+          "topic_hi": "गेज दाब का आधार",
+          "question_en": "Atmospheric pressure is taken as datum in:",
+          "question_hi": "वायुमंडलीय दाब को आधार के रूप में किसमें लिया जाता है?",
+          "options": {
+            "A": {
+              "en": "Atmospheric pressure",
+              "hi": "वायुमंडलीय दाब"
+            },
+            "B": {
+              "en": "Gauge pressure",
+              "hi": "गेज दाब (Gauge pressure)"
+            },
+            "C": {
+              "en": "Vacuum pressure",
+              "hi": "वैक्यूम दाब"
+            },
+            "D": {
+              "en": "Absolute pressure",
+              "hi": "परम दाब"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Gauge pressure uses local atmospheric pressure as its zero reference (datum).",
+          "explanation_hi": "गेज दाब में स्थानीय वायुमंडलीय दाब को शून्य आधार (Datum) माना जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 243
+        },
+        {
+          "id": "FM_Q189",
+          "pdf_q_no": 189,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Absolute Pressure Formula",
+          "topic_hi": "निरपेक्ष दाब सूत्र",
+          "question_en": "Choose the correct mathematical relation of absolute pressure:",
+          "question_hi": "निरपेक्ष दाब (Absolute pressure) के सही गणितीय संबंध का चयन करें:",
+          "options": {
+            "A": {
+              "en": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}}$",
+              "hi": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}}$"
+            },
+            "B": {
+              "en": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + 2P_{\\mathrm{gauge}}$",
+              "hi": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + 2P_{\\mathrm{gauge}}$"
+            },
+            "C": {
+              "en": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} / P_{\\mathrm{gauge}}$",
+              "hi": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} / P_{\\mathrm{gauge}}$"
+            },
+            "D": {
+              "en": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} - P_{\\mathrm{gauge}}$",
+              "hi": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} - P_{\\mathrm{gauge}}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}}$.",
+          "explanation_hi": "निरपेक्ष दाब वायुमंडलीय दाब और गेज दाब का योग होता है।",
+          "formula_used": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_{\\mathrm{gauge}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 244
+        },
+        {
+          "id": "FM_Q190",
+          "pdf_q_no": 190,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Atmospheric Pressure in Bar",
+          "topic_hi": "बार में वायुमंडलीय दाब",
+          "question_en": "The value of atmospheric pressure in bar is:",
+          "question_hi": "बार (bar) में वायुमंडलीय दाब का मान होता है:",
+          "options": {
+            "A": {
+              "en": "1.5643",
+              "hi": "1.5643"
+            },
+            "B": {
+              "en": "1.01325",
+              "hi": "1.01325"
+            },
+            "C": {
+              "en": "0.9874",
+              "hi": "0.9874"
+            },
+            "D": {
+              "en": "2.01324",
+              "hi": "2.01324"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Standard atmospheric pressure $= 101325\\ \\mathrm{Pa} = 1.01325\\ \\mathrm{bar}$.",
+          "explanation_hi": "मानक वायुमंडलीय दाब $101325\\ \\mathrm{Pa} = 1.01325\\ \\mathrm{bar}$ होता है।",
+          "formula_used": "$1\\ \\mathrm{atm} = 1.01325\\ \\mathrm{bar}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 244
+        },
+        {
+          "id": "FM_Q195",
+          "pdf_q_no": 195,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Head Definition",
+          "topic_hi": "दाब शीर्ष परिभाषा",
+          "question_en": "Vertical depth of any point below the free surface in a liquid at rest is known as:",
+          "question_hi": "विराम अवस्था में किसी तरल में मुक्त सतह के नीचे किसी भी बिंदु की ऊर्ध्वाधर गहराई को कहते हैं:",
+          "options": {
+            "A": {
+              "en": "Pressure head",
+              "hi": "दाब शीर्ष (Pressure head)"
+            },
+            "B": {
+              "en": "Velocity head",
+              "hi": "वेग शीर्ष"
+            },
+            "C": {
+              "en": "Datum head",
+              "hi": "डेटम शीर्ष"
+            },
+            "D": {
+              "en": "Total head",
+              "hi": "कुल शीर्ष"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Vertical depth below the free surface equals the static pressure head $h = P / (\\rho g)$.",
+          "explanation_hi": "मुक्त सतह के नीचे ऊर्ध्वाधर गहराई को दाब शीर्ष कहते हैं।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 246
+        },
+        {
+          "id": "FM_Q196",
+          "pdf_q_no": 196,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Total Pressure Definition",
+          "topic_hi": "कुल दाब परिभाषा",
+          "question_en": "The product of the area of the surface and the intensity of pressure at the centroid of the area is called:",
+          "question_hi": "सतह के क्षेत्रफल और क्षेत्रफल के केंद्रक पर दाब की तीव्रता के गुणनफल को कहा जाता है:",
+          "options": {
+            "A": {
+              "en": "Buoyant force",
+              "hi": "उत्प्लावक बल"
+            },
+            "B": {
+              "en": "Viscous force",
+              "hi": "श्यान बल"
+            },
+            "C": {
+              "en": "Pressure density",
+              "hi": "दाब घनत्व"
+            },
+            "D": {
+              "en": "Total pressure",
+              "hi": "कुल दाब (Total pressure)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Total hydrostatic force (total pressure) $F = \\rho g \\bar{h} A = P_c \\cdot A$.",
+          "explanation_hi": "कुल दाब $F = P_c \\cdot A$ होता है।",
+          "formula_used": "$F = \\rho g \\bar{h} A$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 246
+        },
+        {
+          "id": "FM_Q197",
+          "pdf_q_no": 197,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Absolute Pressure Reference",
+          "topic_hi": "निरपेक्ष दाब संदर्भ",
+          "question_en": "The pressure which is measured with reference to absolute vacuum pressure is called:",
+          "question_hi": "वह दाब जिसे निरपेक्ष निर्वात दाब के संदर्भ में मापा जाता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Atmospheric pressure",
+              "hi": "वायुमंडलीय दाब"
+            },
+            "B": {
+              "en": "Absolute pressure",
+              "hi": "निरपेक्ष दाब (Absolute pressure)"
+            },
+            "C": {
+              "en": "Vacuum pressure",
+              "hi": "निर्वात दाब"
+            },
+            "D": {
+              "en": "Gauge pressure",
+              "hi": "गेज दाब"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Pressure measured above absolute zero (perfect vacuum) is absolute pressure.",
+          "explanation_hi": "निरपेक्ष निर्वात के संदर्भ में मापा गया दाब निरपेक्ष दाब कहलाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 246
+        },
+        {
+          "id": "FM_Q198",
+          "pdf_q_no": 198,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Atmospheric Pressure Facts",
+          "topic_hi": "वायुमंडलीय दाब तथ्य",
+          "question_en": "Which of the following statements is INCORRECT about atmospheric pressure?",
+          "question_hi": "वायुमंडलीय दाब के बारे में निम्न में से कौन-सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "Atmospheric pressure varies with altitude",
+              "hi": "वायुमंडलीय दाब ऊँचाई के साथ बदलता रहता है"
+            },
+            "B": {
+              "en": "The atmospheric air exerts normal pressure upon all surfaces in contact",
+              "hi": "वायुमंडलीय वायु सभी सतहों पर अभिलंब दाब डालती है"
+            },
+            "C": {
+              "en": "Atmospheric pressure is also called barometric pressure",
+              "hi": "वायुमंडलीय दाब को बैरोमीटर दाब भी कहा जाता है"
+            },
+            "D": {
+              "en": "The equivalent value of atmospheric pressure is 10.3 cm of water",
+              "hi": "वायुमंडलीय दाब का समतुल्य मान 10.3 cm जल है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Standard atmospheric pressure equals $10.33\\ \\mathrm{m}$ of water column, NOT $10.3\\ \\mathrm{cm}$.",
+          "explanation_hi": "मानक वायुमंडलीय दाब $10.33\\ \\mathrm{m}$ जल के बराबर होता है, $10.3\\ \\mathrm{cm}$ नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 246
+        },
+        {
+          "id": "FM_Q199",
+          "pdf_q_no": 199,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pascal's Law",
+          "topic_hi": "पास्कल का नियम",
+          "question_en": "The pressure at any point in a fluid at rest has the same magnitude in all directions. This fact is known as:",
+          "question_hi": "विराम अवस्था में द्रव के किसी भी बिंदु पर दाब का परिमाण सभी दिशाओं में समान होता है। इस तथ्य को कहते हैं:",
+          "options": {
+            "A": {
+              "en": "The pressure law",
+              "hi": "दाब नियम"
+            },
+            "B": {
+              "en": "Bernoulli's law",
+              "hi": "बरनौली का नियम"
+            },
+            "C": {
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            "D": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Pascal's law.",
+          "explanation_hi": "पास्कल का नियम।",
+          "formula_used": "$P_x = P_y = P_z$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q024"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 246
+        }
+      ]
+    },
+    {
+      "set_number": 19,
+      "set_name": "Set 19 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q201",
+          "pdf_q_no": 201,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Bourdon Tube Device",
+          "topic_hi": "बोर्डन ट्यूब युक्ति",
+          "question_en": "Which pressure measurement device consists of a hollow metal tube bent like a hook whose end is closed and connected to a dial indicator needle?",
+          "question_hi": "किस दाब मापन उपकरण में हुक की तरह मुड़ी हुई खोखली धातु की ट्यूब होती है जिसका सिरा बंद और डायल सुई से जुड़ा होता है?",
+          "options": {
+            "A": {
+              "en": "Piezoelectric transducers",
+              "hi": "पीजोइलेक्ट्रिक ट्रांसड्यूसर"
+            },
+            "B": {
+              "en": "Strain gauge pressure transducer",
+              "hi": "स्ट्रेन गेज प्रेशर ट्रांसड्यूसर"
+            },
+            "C": {
+              "en": "Bourdon tube",
+              "hi": "बोर्डन ट्यूब (Bourdon tube)"
+            },
+            "D": {
+              "en": "Pressure transducers",
+              "hi": "प्रेशर ट्रांसड्यूसर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A Bourdon tube gauge uses a C-shaped hollow elliptical metal tube that tends to straighten under internal pressure.",
+          "explanation_hi": "बोर्डन ट्यूब में एक खोखली मुड़ी हुई धातु की नली होती है जो दाब बढ़ने पर सीधी होने का प्रयास करती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 247
+        },
+        {
+          "id": "FM_Q202",
+          "pdf_q_no": 202,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Bourdon Tube Principle",
+          "topic_hi": "बोर्डन ट्यूब सिद्धांत",
+          "question_en": "The bent tube of a Bourdon tube pressure gauge will change its shape when exposed to variations of:",
+          "question_hi": "बोर्डन ट्यूब प्रेशर गेज की मुड़ी हुई ट्यूब किसके परिवर्तनों से अपना आकार बदल लेती है?",
+          "options": {
+            "A": {
+              "en": "Resistance",
+              "hi": "प्रतिरोध"
+            },
+            "B": {
+              "en": "Displacement",
+              "hi": "विस्थापन"
+            },
+            "C": {
+              "en": "Voltage",
+              "hi": "वोल्टेज"
+            },
+            "D": {
+              "en": "Pressure",
+              "hi": "दाब (Pressure)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The Bourdon tube deforms proportionally to variations in applied pressure.",
+          "explanation_hi": "बोर्डन ट्यूब दाब परिवर्तन के कारण अपना आकार बदलती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 247
+        },
+        {
+          "id": "FM_Q204",
+          "pdf_q_no": 204,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Piezometer",
+          "topic_hi": "पीजोमीटर",
+          "question_en": "Which of the following types of simple manometers measures the gauge pressure of only incompressible fluids?",
+          "question_hi": "निम्न में से कौन-सा सरल मैनोमीटर केवल असंपीड्य तरलों के गेज दाब को मापता है?",
+          "options": {
+            "A": {
+              "en": "Differential U-tube manometer",
+              "hi": "डिफरेंशियल U-ट्यूब मैनोमीटर"
+            },
+            "B": {
+              "en": "Single column manometer",
+              "hi": "सिंगल कॉलम मैनोमीटर"
+            },
+            "C": {
+              "en": "Piezometer",
+              "hi": "पीजोमीटर (Piezometer)"
+            },
+            "D": {
+              "en": "U-tube manometer",
+              "hi": "U-ट्यूब मैनोमीटर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A piezometer can only measure moderate positive gauge pressures of liquids (incompressible fluids).",
+          "explanation_hi": "पीजोमीटर केवल द्रवों (असंपीड्य तरलों) के मध्यम धनात्मक गेज दाब को मापता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 247
+        },
+        {
+          "id": "FM_Q205",
+          "pdf_q_no": 205,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Piezometer Use",
+          "topic_hi": "पीजोमीटर का उपयोग",
+          "question_en": "Piezometer is used to measure:",
+          "question_hi": "दाबोच्चतामापी (पीजोमीटर) का प्रयोग किसके लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Pressure in pipes, channels etc.",
+              "hi": "पाइप, चैनलों आदि में दाब मापने के लिए"
+            },
+            "B": {
+              "en": "Atmospheric pressure",
+              "hi": "वायुमंडलीय दाब मापने के लिए"
+            },
+            "C": {
+              "en": "Very low pressures",
+              "hi": "बहुत निम्न दाब मापने के लिए"
+            },
+            "D": {
+              "en": "Difference of pressure between two points",
+              "hi": "दो बिंदुओं के बीच दाबांतर मापने के लिए"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A piezometer measures moderate gauge pressure in pipes or channels.",
+          "explanation_hi": "पीजोमीटर पाइप व चैनलों में दाब मापने के काम आता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2010,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q207",
+          "pdf_q_no": 207,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Oil Density from SG",
+          "topic_hi": "विशिष्ट गुरुत्व से तेल का घनत्व",
+          "question_en": "If the specific gravity of oil is $0.7$, then its density in $\\mathrm{kg/m^3}$ will be:",
+          "question_hi": "यदि तेल का विशिष्ट गुरुत्व $0.7$ है, तो $\\mathrm{kg/m^3}$ में इसका घनत्व होगा:",
+          "options": {
+            "A": {
+              "en": "700",
+              "hi": "700"
+            },
+            "B": {
+              "en": "7",
+              "hi": "7"
+            },
+            "C": {
+              "en": "70",
+              "hi": "70"
+            },
+            "D": {
+              "en": "7000",
+              "hi": "7000"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$\\rho_{\\mathrm{oil}} = 0.7 \\times 1000 = 700\\ \\mathrm{kg/m^3}$.",
+          "explanation_hi": "$\\rho_{\\mathrm{oil}} = 0.7 \\times 1000 = 700\\ \\mathrm{kg/m^3}$।",
+          "formula_used": "$\\rho = S \\times \\rho_w$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q209",
+          "pdf_q_no": 209,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Absolute Pressure from Gauge",
+          "topic_hi": "गेज से निरपेक्ष दाब",
+          "question_en": "If the gauge pressure of air in a cylinder is $250\\ \\mathrm{kPa}$, then its absolute pressure will be:",
+          "question_hi": "यदि एक सिलेंडर में वायु का प्रमापी दाब $250\\ \\mathrm{kPa}$ है, तो निरपेक्ष दाब होगा:",
+          "options": {
+            "A": {
+              "en": "50 kPa",
+              "hi": "50 kPa"
+            },
+            "B": {
+              "en": "150 kPa",
+              "hi": "150 kPa"
+            },
+            "C": {
+              "en": "350 kPa",
+              "hi": "350 kPa"
+            },
+            "D": {
+              "en": "450 kPa",
+              "hi": "450 kPa"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_g \\approx 100 + 250 = 350\\ \\mathrm{kPa}$.",
+          "explanation_hi": "$P_{\\mathrm{abs}} = 100 + 250 = 350\\ \\mathrm{kPa}$।",
+          "formula_used": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + P_g$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q210",
+          "pdf_q_no": 210,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Sea Level Atmospheric Pressure",
+          "topic_hi": "समुद्र स्तर पर वायुमंडलीय दाब",
+          "question_en": "At sea level, under normal conditions, what is the atmospheric pressure?",
+          "question_hi": "समुद्र स्तर पर सामान्य स्थिति में वायुमंडलीय दाब कितना होता है?",
+          "options": {
+            "A": {
+              "en": "101.32 kPa",
+              "hi": "101.32 kPa"
+            },
+            "B": {
+              "en": "100.043 kPa",
+              "hi": "100.043 kPa"
+            },
+            "C": {
+              "en": "100.1 kPa",
+              "hi": "100.1 kPa"
+            },
+            "D": {
+              "en": "104.013 kPa",
+              "hi": "104.013 kPa"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Standard sea-level atmospheric pressure is $101.325\\ \\mathrm{kPa} \\approx 101.32\\ \\mathrm{kPa}$.",
+          "explanation_hi": "समुद्र तल पर मानक वायुमंडलीय दाब $101.32\\ \\mathrm{kPa}$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q211",
+          "pdf_q_no": 211,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Gauge Pressure Definition",
+          "topic_hi": "गेज दाब परिभाषा",
+          "question_en": "What is a gauge pressure?",
+          "question_hi": "गेज दाब क्या है?",
+          "options": {
+            "A": {
+              "en": "Pressure measured relative to a perfect vacuum",
+              "hi": "पूर्ण निर्वात के सापेक्ष मापा गया दाब"
+            },
+            "B": {
+              "en": "An alternate name of datum pressure",
+              "hi": "आधार दाब का परिवर्ती नाम"
+            },
+            "C": {
+              "en": "Pressure measured relative to local atmospheric pressure",
+              "hi": "स्थानीय वायुमंडलीय दाब के सापेक्ष मापा गया दाब"
+            },
+            "D": {
+              "en": "Same as local atmospheric pressure",
+              "hi": "स्थानीय वायुमंडलीय दाब के समान"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Gauge pressure is measured relative to local atmospheric pressure.",
+          "explanation_hi": "गेज दाब स्थानीय वायुमंडलीय दाब के सापेक्ष मापा जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q212",
+          "pdf_q_no": 212,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Static Fluid Pressure Facts",
+          "topic_hi": "स्थैतिक तरल दाब तथ्य",
+          "question_en": "Which of the following statements is INCORRECT in the context of static fluid pressure?",
+          "question_hi": "स्थैतिक तरल दाब के संदर्भ में निम्न में से कौन-सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "At any particular depth, it changes with direction",
+              "hi": "किसी विशेष गहराई पर यह दिशा के साथ परिवर्तित होता है"
+            },
+            "B": {
+              "en": "It exerts force normal to the walls of the container",
+              "hi": "पात्र की दीवारों के लंबवत बल लगाता है"
+            },
+            "C": {
+              "en": "It is independent of shape or area of the container",
+              "hi": "पात्र के क्षेत्रफल या आकृति से स्वतंत्र होता है"
+            },
+            "D": {
+              "en": "It is directly proportional to depth of fluid",
+              "hi": "तरल की गहराई के समानुपाती होता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "By Pascal's law, static fluid pressure at a given depth is equal in all directions.",
+          "explanation_hi": "पास्कल के नियम से किसी गहराई पर दाब सभी दिशाओं में समान होता है, दिशा के साथ नहीं बदलता।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 249
+        },
+        {
+          "id": "FM_Q213",
+          "pdf_q_no": 213,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Hydrostatic Pressure Increase",
+          "topic_hi": "द्रवस्थैतिक दाब वृद्धि",
+          "question_en": "For a static fluid, the increase of pressure in a vertically downward direction equals the product of the ______ of the fluid and depth from the free surface:",
+          "question_hi": "स्थैतिक तरल के लिए ऊर्ध्वाधर नीचे की दिशा में दाब वृद्धि तरल के ______ तथा मुक्त सतह से गहराई के गुणनफल के बराबर होती है:",
+          "options": {
+            "A": {
+              "en": "Density",
+              "hi": "घनत्व"
+            },
+            "B": {
+              "en": "Viscosity",
+              "hi": "श्यानता"
+            },
+            "C": {
+              "en": "Specific gravity",
+              "hi": "विशिष्ट गुरुत्व"
+            },
+            "D": {
+              "en": "Specific weight",
+              "hi": "विशिष्ट भार"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$P = \\rho g h = w h$, where $w = \\rho g$ is the specific weight.",
+          "explanation_hi": "$P = w h$, जहाँ $w$ विशिष्ट भार है।",
+          "formula_used": "$P = w h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 249
+        }
+      ]
+    },
+    {
+      "set_number": 20,
+      "set_name": "Set 20 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q214",
+          "pdf_q_no": 214,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "External Loads",
+          "topic_hi": "बाह्य भार",
+          "question_en": "Which of the following is NOT considered as external loads?",
+          "question_hi": "निम्नलिखित में से कौन-सा एक बाह्य भार नहीं माना जाता है?",
+          "options": {
+            "A": {
+              "en": "Those arising from environment",
+              "hi": "पर्यावरण से उत्पन्न होने वाले"
+            },
+            "B": {
+              "en": "Those arising from cohesion of material",
+              "hi": "पदार्थ के ससंजन से उत्पन्न होने वाले"
+            },
+            "C": {
+              "en": "Those arising from fluid pressure",
+              "hi": "तरल दाब से उत्पन्न होने वाले"
+            },
+            "D": {
+              "en": "Those arising from service conditions",
+              "hi": "कार्य की दशा से उत्पन्न होने वाले"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Cohesive forces are internal intermolecular forces, not external loads.",
+          "explanation_hi": "ससंजन बल आंतरिक अणु बल है, बाह्य भार नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 249
+        },
+        {
+          "id": "FM_Q217",
+          "pdf_q_no": 217,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Bourdon Gauge",
+          "topic_hi": "बोर्डन गेज",
+          "question_en": "Bourdon gauge is used to measure ______ pressure.",
+          "question_hi": "बोर्डन गेज का प्रयोग ______ दाब मापने के लिए किया जाता है।",
+          "options": {
+            "A": {
+              "en": "Local atmospheric",
+              "hi": "स्थानीय वायुमंडलीय"
+            },
+            "B": {
+              "en": "Standard atmospheric",
+              "hi": "मानक वायुमंडलीय"
+            },
+            "C": {
+              "en": "Gauge",
+              "hi": "गेज (Gauge)"
+            },
+            "D": {
+              "en": "Absolute",
+              "hi": "परम"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A Bourdon gauge measures gauge pressure.",
+          "explanation_hi": "बोर्डन गेज गेज दाब मापने के लिए प्रयुक्त होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 249
+        },
+        {
+          "id": "FM_Q218",
+          "pdf_q_no": 218,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Vacuum Pressure Formula",
+          "topic_hi": "निर्वात दाब सूत्र",
+          "question_en": "Vacuum pressure is:",
+          "question_hi": "निर्वात दाब होता है:",
+          "options": {
+            "A": {
+              "en": "Atmospheric pressure / Absolute pressure",
+              "hi": "वायुमंडलीय दाब / परम दाब"
+            },
+            "B": {
+              "en": "Atmospheric pressure × Absolute pressure",
+              "hi": "वायुमंडलीय दाब × परम दाब"
+            },
+            "C": {
+              "en": "Atmospheric pressure + Absolute pressure",
+              "hi": "वायुमंडलीय दाब + परम दाब"
+            },
+            "D": {
+              "en": "Atmospheric pressure - Absolute pressure",
+              "hi": "वायुमंडलीय दाब - परम दाब"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$P_{\\mathrm{vac}} = P_{\\mathrm{atm}} - P_{\\mathrm{abs}}$.",
+          "explanation_hi": "निर्वात दाब = वायुमंडलीय दाब - परम दाब।",
+          "formula_used": "$P_{\\mathrm{vac}} = P_{\\mathrm{atm}} - P_{\\mathrm{abs}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 250
+        },
+        {
+          "id": "FM_Q219",
+          "pdf_q_no": 219,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Differential Manometer Shape",
+          "topic_hi": "डिफरेंशियल मैनोमीटर आकार",
+          "question_en": "The differential manometer consists of a tube of ______ shape.",
+          "question_hi": "डिफरेंशियल मैनोमीटर ______ आकार के ट्यूब से बना होता है।",
+          "options": {
+            "A": {
+              "en": "V",
+              "hi": "V"
+            },
+            "B": {
+              "en": "U",
+              "hi": "U"
+            },
+            "C": {
+              "en": "X",
+              "hi": "X"
+            },
+            "D": {
+              "en": "T",
+              "hi": "T"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A differential manometer uses a U-shaped tube.",
+          "explanation_hi": "डिफरेंशियल मैनोमीटर U-आकार की नली से बना होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 250
+        },
+        {
+          "id": "FM_Q220",
+          "pdf_q_no": 220,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Measuring Device",
+          "topic_hi": "दाब मापन उपकरण",
+          "question_en": "A ______ is a device used for measuring pressure at a point in a fluid.",
+          "question_hi": "तरल में किसी बिंदु पर दाब मापन के लिए प्रयुक्त उपकरण है:",
+          "options": {
+            "A": {
+              "en": "Ammeter",
+              "hi": "अमीटर"
+            },
+            "B": {
+              "en": "Hygrometer",
+              "hi": "हाइग्रोमीटर"
+            },
+            "C": {
+              "en": "Manometer",
+              "hi": "मैनोमीटर (Manometer)"
+            },
+            "D": {
+              "en": "Thermometer",
+              "hi": "थर्मामीटर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A manometer measures pressure at a point in a fluid.",
+          "explanation_hi": "मैनोमीटर तरल में दाब मापता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 250
+        },
+        {
+          "id": "FM_Q223",
+          "pdf_q_no": 223,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Vacuum Pressure Formula",
+          "topic_hi": "निर्वात दाब सूत्र",
+          "question_en": "Vacuum pressure is:",
+          "question_hi": "निर्वात दाब होता है:",
+          "options": {
+            "A": {
+              "en": "Atmospheric pressure / Absolute pressure",
+              "hi": "वायुमंडलीय दाब / परम दाब"
+            },
+            "B": {
+              "en": "Atmospheric pressure - Absolute pressure",
+              "hi": "वायुमंडलीय दाब - परम दाब"
+            },
+            "C": {
+              "en": "Atmospheric pressure + Absolute pressure",
+              "hi": "वायुमंडलीय दाब + परम दाब"
+            },
+            "D": {
+              "en": "Atmospheric pressure × Absolute pressure",
+              "hi": "वायुमंडलीय दाब × परम दाब"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$P_{\\mathrm{vac}} = P_{\\mathrm{atm}} - P_{\\mathrm{abs}}$.",
+          "explanation_hi": "निर्वात दाब = वायुमंडलीय दाब - परम दाब।",
+          "formula_used": "$P_{\\mathrm{vac}} = P_{\\mathrm{atm}} - P_{\\mathrm{abs}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q218"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 250
+        },
+        {
+          "id": "FM_Q226",
+          "pdf_q_no": 226,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Equivalent Water Head",
+          "topic_hi": "समतुल्य जल शीर्ष",
+          "question_en": "An oil of specific gravity $0.9$ is contained in a vessel. At a point the height of oil is $40\\ \\mathrm{m}$. Find the corresponding height of water at that point.",
+          "question_hi": "$0.9$ विशिष्ट गुरुत्व वाले तेल की ऊँचाई $40\\ \\mathrm{m}$ है। जल की संगत ऊँचाई ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "42 m",
+              "hi": "42 m"
+            },
+            "B": {
+              "en": "52 m",
+              "hi": "52 m"
+            },
+            "C": {
+              "en": "46 m",
+              "hi": "46 m"
+            },
+            "D": {
+              "en": "36 m",
+              "hi": "36 m"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$h_w = S_{\\mathrm{oil}} h_{\\mathrm{oil}} = 0.9 \\times 40 = 36\\ \\mathrm{m}$.",
+          "explanation_hi": "$h_w = 0.9 \\times 40 = 36\\ \\mathrm{m}$।",
+          "formula_used": "$S_w h_w = S_o h_o$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 251
+        },
+        {
+          "id": "FM_Q229",
+          "pdf_q_no": 229,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Manometer Configuration",
+          "topic_hi": "मैनोमीटर विन्यास",
+          "question_en": "U type of configuration is possible in ______ for pressure measurement:",
+          "question_hi": "______ में दाब मापन के लिए U-प्रकार का विन्यास संभव है।",
+          "options": {
+            "A": {
+              "en": "Bourdon tube",
+              "hi": "बोर्डन ट्यूब"
+            },
+            "B": {
+              "en": "Orifice meter",
+              "hi": "ओरिफिस मीटर"
+            },
+            "C": {
+              "en": "Manometer",
+              "hi": "मैनोमीटर"
+            },
+            "D": {
+              "en": "Pirani gauge",
+              "hi": "पिरानी गेज"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "U-tube configuration is standard in manometers.",
+          "explanation_hi": "मैनोमीटर में U-प्रकार का विन्यास होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 252
+        },
+        {
+          "id": "FM_Q232",
+          "pdf_q_no": 232,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pascal's Law",
+          "topic_hi": "पास्कल का नियम",
+          "question_en": "______ gives an idea about the pressure in a static fluid.",
+          "question_hi": "______ स्थैतिक तरल पदार्थों के दाब के बारे में जानकारी देता है।",
+          "options": {
+            "A": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "B": {
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            "C": {
+              "en": "Weber's law",
+              "hi": "वेबर का नियम"
+            },
+            "D": {
+              "en": "Grashof's law",
+              "hi": "ग्राशॉफ का नियम"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Pascal's law governs pressure transmission in a static fluid.",
+          "explanation_hi": "पास्कल का नियम स्थैतिक तरल दाब की जानकारी देता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q024"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 253
+        },
+        {
+          "id": "FM_Q236",
+          "pdf_q_no": 236,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Mercury in Barometer",
+          "topic_hi": "बैरोमीटर में पारा",
+          "question_en": "Mercury is a suitable fluid for a barometer because it:",
+          "question_hi": "मरक्युरी बैरोमीटर के लिए एक उपयुक्त द्रव है, इसका क्या कारण है?",
+          "options": {
+            "A": {
+              "en": "Has very low vapour pressure at room temperature",
+              "hi": "कमरे के ताप पर इसका वाष्प दाब अत्यंत कम होता है"
+            },
+            "B": {
+              "en": "Has high vapour pressure at room temperature",
+              "hi": "कमरे के ताप पर इसका वाष्प दाब अधिक होता है"
+            },
+            "C": {
+              "en": "Wets the glass surface",
+              "hi": "काँच की सतह को गीला करता है"
+            },
+            "D": {
+              "en": "Has low boiling point",
+              "hi": "इसका क्वथनांक निम्न होता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Very low vapour pressure keeps the space above mercury nearly a true vacuum, improving barometer accuracy.",
+          "explanation_hi": "कमरे के तापमान पर पारे का वाष्प दाब नगण्य होता है जिससे सटीक रीडिंग मिलती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 254
+        }
+      ]
+    },
+    {
+      "set_number": 21,
+      "set_name": "Set 21 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q239",
+          "pdf_q_no": 239,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Atmospheric Pressure in kgf/cm^2",
+          "topic_hi": "kgf/cm^2 में वायुमंडलीय दाब",
+          "question_en": "Atmospheric pressure at ground level is approximately:",
+          "question_hi": "भूतल पर वायुमंडलीय दाब लगभग होता है:",
+          "options": {
+            "A": {
+              "en": "1 N/m^2",
+              "hi": "1 N/m^2"
+            },
+            "B": {
+              "en": "1 dyne/m^2",
+              "hi": "1 dyne/m^2"
+            },
+            "C": {
+              "en": "1 N",
+              "hi": "1 N"
+            },
+            "D": {
+              "en": "1 kgf/cm^2",
+              "hi": "1 kgf/cm^2"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$1\\ \\mathrm{atm} \\approx 1.013\\ \\mathrm{bar} \\approx 1\\ \\mathrm{kgf/cm^2}$.",
+          "explanation_hi": "भूतल पर वायुमंडलीय दाब लगभग $1\\ \\mathrm{kgf/cm^2}$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 254
+        },
+        {
+          "id": "FM_Q241",
+          "pdf_q_no": 241,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Stationary Water Column Pressure",
+          "topic_hi": "स्थिर जल स्तंभ दाब",
+          "question_en": "The pressure in a stationary water column:",
+          "question_hi": "एक स्थिर जल स्तंभ में दाब:",
+          "options": {
+            "A": {
+              "en": "Varies non-linearly with depth",
+              "hi": "गहराई के साथ अरैखिक रूप से बदलता है"
+            },
+            "B": {
+              "en": "Increases with depth",
+              "hi": "गहराई के साथ बढ़ता है"
+            },
+            "C": {
+              "en": "Depends on the viscosity at a depth",
+              "hi": "गहराई में श्यानता पर निर्भर करता है"
+            },
+            "D": {
+              "en": "Is constant with depth",
+              "hi": "गहराई के साथ स्थिर रहता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$P = \\rho g h$ increases linearly with depth $h$.",
+          "explanation_hi": "द्रवस्थैतिक नियम से दाब गहराई के साथ बढ़ता है।",
+          "formula_used": "$P \\propto h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 255
+        },
+        {
+          "id": "FM_Q243",
+          "pdf_q_no": 243,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Body Forces",
+          "topic_hi": "निकायी बल",
+          "question_en": "The ______ forces on fluid elements are caused by agencies such as gravity and magnetic fields.",
+          "question_hi": "द्रव पदार्थों पर ______ बल गुरुत्वाकर्षण और चुंबकीय क्षेत्रों जैसे कारकों के कारण लगते हैं।",
+          "options": {
+            "A": {
+              "en": "Pressure",
+              "hi": "दाब"
+            },
+            "B": {
+              "en": "Body",
+              "hi": "निकायी (Body)"
+            },
+            "C": {
+              "en": "Surface",
+              "hi": "पृष्ठीय"
+            },
+            "D": {
+              "en": "Velocity",
+              "hi": "वेग"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Gravity and magnetic fields act throughout the entire mass of a fluid element and are called body forces.",
+          "explanation_hi": "गुरुत्वाकर्षण और चुंबकीय क्षेत्र संपूर्ण द्रव्यमान पर लगते हैं, जिन्हें निकायी बल कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 255
+        },
+        {
+          "id": "FM_Q244",
+          "pdf_q_no": 244,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pascal's Law",
+          "topic_hi": "पास्कल का नियम",
+          "question_en": "Which is the law that states that the intensity of pressure at a point in a fluid at rest is the same in all directions?",
+          "question_hi": "किस नियम में कहा गया है कि स्थिर द्रव में किसी बिंदु पर दाब की तीव्रता सभी दिशाओं में समान होती है?",
+          "options": {
+            "A": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "B": {
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            "C": {
+              "en": "Bernoulli's law",
+              "hi": "बरनौली का नियम"
+            },
+            "D": {
+              "en": "Darcy's law",
+              "hi": "डार्सी का नियम"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Pascal's law.",
+          "explanation_hi": "पास्कल का नियम।",
+          "formula_used": "$P_x = P_y = P_z$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q024"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 255
+        },
+        {
+          "id": "FM_Q246",
+          "pdf_q_no": 246,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Piezometer",
+          "topic_hi": "पीजोमीटर",
+          "question_en": "Piezometers are used to measure:",
+          "question_hi": "पीजोमीटरों का उपयोग किसके मापन के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Velocity of the flow",
+              "hi": "प्रवाह का वेग"
+            },
+            "B": {
+              "en": "Gauge pressure",
+              "hi": "प्रमापी दाब (Gauge pressure)"
+            },
+            "C": {
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            "D": {
+              "en": "Viscosity of the fluid",
+              "hi": "द्रव की श्यानता"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Piezometers measure moderate gauge pressure.",
+          "explanation_hi": "पीजोमीटर मध्यम गेज दाब मापते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q205"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 256
+        },
+        {
+          "id": "FM_Q248",
+          "pdf_q_no": 248,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Atmospheric Pressure in Water Column",
+          "topic_hi": "जल स्तंभ में वायुमंडलीय दाब",
+          "question_en": "At sea level, the value of atmospheric pressure is close to:",
+          "question_hi": "समुद्र तल पर वायुमंडलीय दाब का मान लगभग होता है:",
+          "options": {
+            "A": {
+              "en": "1 metre of water column",
+              "hi": "1 मीटर जल स्तंभ"
+            },
+            "B": {
+              "en": "100 metres of water column",
+              "hi": "100 मीटर जल स्तंभ"
+            },
+            "C": {
+              "en": "1000 metres of water column",
+              "hi": "1000 मीटर जल स्तंभ"
+            },
+            "D": {
+              "en": "10.33 metres of water column",
+              "hi": "10.33 मीटर जल स्तंभ"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Standard atmospheric pressure corresponds to $10.33\\ \\mathrm{m}$ of water column.",
+          "explanation_hi": "मानक वायुमंडलीय दाब लगभग $10.33\\ \\mathrm{m}$ जल स्तंभ के बराबर होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 256
+        },
+        {
+          "id": "FM_Q249",
+          "pdf_q_no": 249,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Intensity at Depth h",
+          "topic_hi": "गहराई h पर दाब तीव्रता",
+          "question_en": "The intensity of pressure at a depth $h$ is equal to:",
+          "question_hi": "गहराई $h$ पर दबाव की तीव्रता किसके बराबर होती है?",
+          "options": {
+            "A": {
+              "en": "Specific weight × depth",
+              "hi": "विशिष्ट वजन × गहराई"
+            },
+            "B": {
+              "en": "Specific volume × depth",
+              "hi": "विशिष्ट आयतन × गहराई"
+            },
+            "C": {
+              "en": "Density × depth",
+              "hi": "घनत्व × गहराई"
+            },
+            "D": {
+              "en": "Force × depth",
+              "hi": "बल × गहराई"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$P = w \\cdot h = \\rho g h$.",
+          "explanation_hi": "दाब तीव्रता = विशिष्ट भार × गहराई।",
+          "formula_used": "$P = w h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 256
+        },
+        {
+          "id": "FM_Q250",
+          "pdf_q_no": 250,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Measuring Devices",
+          "topic_hi": "दाब मापन उपकरण",
+          "question_en": "The pressure of fluid can be measured by a:",
+          "question_hi": "तरल पदार्थ का दबाव किसके द्वारा मापा जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Barometer",
+              "hi": "बैरोमीटर"
+            },
+            "B": {
+              "en": "Manometer",
+              "hi": "मैनोमीटर"
+            },
+            "C": {
+              "en": "Bourdon pressure gauge",
+              "hi": "बोर्डन दबाव गेज"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "ये सभी"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Barometers, manometers, and Bourdon gauges are all pressure measuring devices.",
+          "explanation_hi": "बैरोमीटर, मैनोमीटर और बोर्डन गेज—तीनों से दाब मापा जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 256
+        },
+        {
+          "id": "FM_Q251",
+          "pdf_q_no": 251,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Manometer Use",
+          "topic_hi": "मैनोमीटर का उपयोग",
+          "question_en": "A manometer is used to measure:",
+          "question_hi": "एक मैनोमीटर का उपयोग क्या मापने के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Velocity of flow in channel",
+              "hi": "चैनल में प्रवाह की गति"
+            },
+            "B": {
+              "en": "Atmospheric pressure",
+              "hi": "वायुमंडलीय दबाव"
+            },
+            "C": {
+              "en": "Pressure in pipes",
+              "hi": "पाइपों में दबाव"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A manometer is used to measure pressure in pipes.",
+          "explanation_hi": "मैनोमीटर पाइपों में दाब मापने के लिए उपयोग किया जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q220"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 256
+        },
+        {
+          "id": "FM_Q253",
+          "pdf_q_no": 253,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Centre of Pressure",
+          "topic_hi": "दाब केंद्र",
+          "question_en": "The point in the immersed body through which the resultant pressure of the liquid may be taken to act is known as:",
+          "question_hi": "निमज्जित वस्तु का वह बिंदु जिससे द्रव का परिणामी दबाव कार्य करता हुआ माना जाता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Meta centre",
+              "hi": "आपलव केंद्र"
+            },
+            "B": {
+              "en": "Centre of pressure",
+              "hi": "दाब केंद्र (Centre of pressure)"
+            },
+            "C": {
+              "en": "Centre of buoyancy",
+              "hi": "उत्प्लावकता केंद्र"
+            },
+            "D": {
+              "en": "Centre of gravity",
+              "hi": "गुरुत्वाकर्षण केंद्र"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The point of application of the total resultant hydrostatic pressure is the centre of pressure.",
+          "explanation_hi": "परिणामी द्रव दाब जिस बिंदु से होकर कार्य करता है उसे दाब केंद्र कहते हैं।",
+          "formula_used": "$\\bar{h} = \\bar{x} + \\frac{I_G \\sin^2\\theta}{A \\bar{x}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 257
+        }
+      ]
+    },
+    {
+      "set_number": 22,
+      "set_name": "Set 22 (Basic / Medium)",
+      "difficulty_level": "Basic / Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q254",
+          "pdf_q_no": 254,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Variation with Depth",
+          "topic_hi": "गहराई के साथ दाब परिवर्तन",
+          "question_en": "The intensity of pressure in a liquid due to its depth will vary with depth:",
+          "question_hi": "तरल में दबाव की तीव्रता जो इसकी गहराई से होती है, गहराई के अनुसार किस तरह बदलेगी?",
+          "options": {
+            "A": {
+              "en": "Directly",
+              "hi": "सीधे (Directly)"
+            },
+            "B": {
+              "en": "Indirectly",
+              "hi": "परोक्ष रूप से"
+            },
+            "C": {
+              "en": "Both directly and indirectly",
+              "hi": "दोनों"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$P = \\rho g h$ varies directly (linearly) with depth $h$.",
+          "explanation_hi": "$P \\propto h$, अर्थात् गहराई के साथ सीधे बदलती है।",
+          "formula_used": "$P \\propto h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 257
+        },
+        {
+          "id": "FM_Q156",
+          "pdf_q_no": 156,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Redwood Viscometer",
+          "topic_hi": "रेडवुड विस्कोमीटर",
+          "question_en": "In Redwood viscometer:",
+          "question_hi": "रेडवुड विस्कोमीटर में:",
+          "options": {
+            "A": {
+              "en": "Absolute value of viscosity is determined",
+              "hi": "श्यानता का निरपेक्ष मान निर्धारित होता है"
+            },
+            "B": {
+              "en": "Part of the head of fluid is utilised in overcoming friction",
+              "hi": "द्रव के शीर्ष का भाग घर्षण को कम करने में प्रयुक्त होता है"
+            },
+            "C": {
+              "en": "Fluid discharges through orifice with negligible velocity",
+              "hi": "ओरिफिस से द्रव नगण्य वेग से निकलता है"
+            },
+            "D": {
+              "en": "Comparison of viscosity is done",
+              "hi": "श्यानता की तुलना की जाती है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "PDF states option A (absolute value of viscosity is determined); practically Redwood viscometer gives kinematic viscosity in Redwood seconds for comparison.",
+          "explanation_hi": "PDF के अनुसार उत्तर विकल्प A है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "needs_manual_review",
+          "issue_note": "Redwood viscometer is a comparative efflux viscometer (Redwood seconds); PDF marks A.",
+          "source_page": 236
+        },
+        {
+          "id": "FM_Q159",
+          "pdf_q_no": 159,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Shear Stress",
+          "topic_hi": "न्यूटोनियन अपरूपण प्रतिबल",
+          "question_en": "For Newtonian fluid behaviour, the shear stress exerted by the fluid is equal to the:",
+          "question_hi": "न्यूटोनियन द्रव व्यवहार के लिए, द्रव द्वारा आरोपित अपरूपण प्रतिबल किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "Fluid viscosity divided by the velocity gradient parallel to the direction of shear",
+              "hi": "समानांतर वेग प्रवणता द्वारा विभाजित श्यानता"
+            },
+            "B": {
+              "en": "Fluid viscosity divided by the velocity gradient perpendicular to the direction of shear",
+              "hi": "लंबवत वेग प्रवणता द्वारा विभाजित श्यानता"
+            },
+            "C": {
+              "en": "Product of the fluid viscosity and the velocity gradient parallel to the direction of shear",
+              "hi": "श्यानता और समानांतर वेग प्रवणता का गुणनफल"
+            },
+            "D": {
+              "en": "Product of the fluid viscosity and the velocity gradient perpendicular to the direction of shear",
+              "hi": "श्यानता और लंबवत वेग प्रवणता का गुणनफल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Shear stress $\\tau = \\mu \\frac{du}{dy}$ is the product of dynamic viscosity and velocity gradient perpendicular to the direction of shear.",
+          "explanation_hi": "अपरूपण प्रतिबल श्यानता और अपरूपण की दिशा के लंबवत वेग प्रवणता का गुणनफल होता है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 237
+        },
+        {
+          "id": "FM_Q163",
+          "pdf_q_no": 163,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Action",
+          "topic_hi": "पृष्ठ तनाव की दिशा",
+          "question_en": "Surface tension:",
+          "question_hi": "पृष्ठ तनाव:",
+          "options": {
+            "A": {
+              "en": "Acts in the plane of the interface normal to any line in the surface",
+              "hi": "सतह की किसी भी रेखा के लंबवत अंतरापृष्ठ तल पर कार्य करता है"
+            },
+            "B": {
+              "en": "Is also known as capillarity",
+              "hi": "केशिकत्व के नाम से भी जाना जाता है"
+            },
+            "C": {
+              "en": "Is a function of the curvature of the interface",
+              "hi": "अंतरापृष्ठ के वक्रता का फलन होता है"
+            },
+            "D": {
+              "en": "Decreases with fall in temperature",
+              "hi": "तापमान में कमी के साथ घटता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Surface tension acts tangentially in the plane of the interface and normal to any imaginary line drawn on the surface.",
+          "explanation_hi": "पृष्ठ तनाव अंतरापृष्ठ तल में किसी भी काल्पनिक रेखा के लंबवत कार्य करता है।",
+          "formula_used": "$\\sigma = \\frac{F}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 238
+        },
+        {
+          "id": "FM_Q166",
+          "pdf_q_no": 166,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid",
+          "topic_hi": "न्यूटोनियन द्रव",
+          "question_en": "A fluid in which resistance to deformation is independent of the shear stress is called:",
+          "question_hi": "वह द्रव जिसकी विरूपण प्रतिरोधकता अपरूपण तनाव पर निर्भर नहीं करती है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Bingham plastic fluid",
+              "hi": "बिंगहम प्लास्टिक द्रव"
+            },
+            "B": {
+              "en": "Pseudo plastic fluid",
+              "hi": "आभासी प्लास्टिक द्रव"
+            },
+            "C": {
+              "en": "Dilatant fluid",
+              "hi": "डाइलेटेंट द्रव"
+            },
+            "D": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटोनियन द्रव"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For a Newtonian fluid, viscosity (resistance to deformation) is constant and independent of shear stress.",
+          "explanation_hi": "न्यूटोनियन द्रव में श्यानता स्थिर रहती है और अपरूपण प्रतिबल पर निर्भर नहीं करती।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 239
+        },
+        {
+          "id": "FM_Q168",
+          "pdf_q_no": 168,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Solid Curve",
+          "topic_hi": "आदर्श ठोस वक्र",
+          "question_en": "The figure below shows four curves A, B, C, D on a plot of viscous shear stress versus velocity gradient for Newtonian, non-Newtonian, ideal fluid, and ideal solid. For ideal solid, the curve applicable is:",
+          "question_hi": "चित्र में न्यूटोनियन, गैर-न्यूटोनियन, आदर्श द्रव और आदर्श ठोस के चार वक्र A, B, C, D दिए गए हैं। आदर्श ठोस के लिए उपयुक्त वक्र होगा:",
+          "options": {
+            "A": {
+              "en": "A",
+              "hi": "A"
+            },
+            "B": {
+              "en": "B",
+              "hi": "B"
+            },
+            "C": {
+              "en": "C",
+              "hi": "C"
+            },
+            "D": {
+              "en": "D",
+              "hi": "D"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal solid sustains shear stress without continuous deformation (velocity gradient = 0), corresponding to the vertical axis (curve D).",
+          "explanation_hi": "आदर्श ठोस में बिना निरंतर विरूपण के अपरूपण प्रतिबल सहन होता है, जिसे ऊर्ध्वाधर अक्ष (वक्र D) दर्शाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "Rheological plot of shear stress vs velocity gradient showing curves A, B, C, D.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 239
+        },
+        {
+          "id": "FM_Q170",
+          "pdf_q_no": 170,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Liquid Viscosity vs Pressure",
+          "topic_hi": "द्रव श्यानता बनाम दाब",
+          "question_en": "Select the wrong statement:",
+          "question_hi": "गलत कथन को चुनिए:",
+          "options": {
+            "A": {
+              "en": "Viscosity of a fluid is that property which determines the amount of its resistance to a shearing force",
+              "hi": "श्यानता अपरूपण बल के प्रतिरोध की राशि निर्धारित करती है"
+            },
+            "B": {
+              "en": "Viscosity is due primarily to interaction between fluid molecules",
+              "hi": "श्यानता मुख्यतः द्रव अणुओं की अंतःक्रिया के कारण होती है"
+            },
+            "C": {
+              "en": "Viscosity of liquids decreases with increase in temperature",
+              "hi": "द्रव की श्यानता तापमान बढ़ने से घटती है"
+            },
+            "D": {
+              "en": "Viscosity of liquids is appreciably affected by change in pressure",
+              "hi": "द्रव की श्यानता दाब परिवर्तन से अत्यधिक प्रभावित होती है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Under ordinary pressures, the viscosity of liquids is nearly independent of pressure changes.",
+          "explanation_hi": "सामान्य परिस्थितियों में द्रवों की श्यानता पर दाब परिवर्तन का प्रभाव बहुत कम होता है, इसलिए D गलत है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 240
+        },
+        {
+          "id": "FM_Q176",
+          "pdf_q_no": 176,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pressure in Moving Ideal Fluid",
+          "topic_hi": "गतिमान आदर्श तरल में दाब",
+          "question_en": "When a fluid is in motion, the pressure at a point is same in all directions. Then the fluid is:",
+          "question_hi": "जब तरल गति में होता है, तो एक बिंदु पर दाब सभी दिशाओं में समान होता है। तब तरल कैसा होता है?",
+          "options": {
+            "A": {
+              "en": "Real fluid",
+              "hi": "वास्तविक तरल"
+            },
+            "B": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटनी तरल"
+            },
+            "C": {
+              "en": "Ideal fluid",
+              "hi": "आदर्श तरल (Ideal fluid)"
+            },
+            "D": {
+              "en": "Non-Newtonian fluid",
+              "hi": "अनन्यूटनी तरल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In a moving fluid, Pascal's law (equal pressure in all directions at a point) holds only if shear stresses vanish, i.e., for an ideal (inviscid) fluid.",
+          "explanation_hi": "गतिमान अवस्था में सभी दिशाओं में समान दाब केवल अश्यान आदर्श तरल में संभव है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 241
+        },
+        {
+          "id": "FM_Q186",
+          "pdf_q_no": 186,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Bourdon Tube Vacuum Measurement",
+          "topic_hi": "बोर्डन ट्यूब निर्वात मापन",
+          "question_en": "Which of the following mechanical gauges can measure vacuum pressure by suitably modifying the graduations of the dial and adjusting the pointer?",
+          "question_hi": "निम्न में से कौन-सा यांत्रिक गेज डायल के ग्रेजुएशन को संशोधित कर और पॉइंटर समायोजित करके निर्वात दाब माप सकता है?",
+          "options": {
+            "A": {
+              "en": "Bourdon tube pressure gauge",
+              "hi": "बोर्डन ट्यूब गेज"
+            },
+            "B": {
+              "en": "Diaphragm pressure gauge",
+              "hi": "डायाफ्राम दाब गेज"
+            },
+            "C": {
+              "en": "Bellows pressure gauge",
+              "hi": "बेलोज़ दाब गेज"
+            },
+            "D": {
+              "en": "Dead-weight pressure gauge",
+              "hi": "डेड-वेट दाब गेज"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A Bourdon tube gauge can be calibrated to measure both positive gauge pressure and vacuum pressure.",
+          "explanation_hi": "बोर्डन ट्यूब गेज के डायल को संशोधित करके निर्वात दाब भी मापा जा सकता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 243
+        },
+        {
+          "id": "FM_Q191",
+          "pdf_q_no": 191,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Piezometer Gauge Pressure",
+          "topic_hi": "पीजोमीटर गेज दाब",
+          "question_en": "A piezometer is connected to a pipe carrying water. If the piezometer reads $0.4\\ \\mathrm{m}$, what will be the gauge pressure at that point? (Take $g = 10\\ \\mathrm{m/s^2}$)",
+          "question_hi": "एक पाइप में प्रवाहित जल के दाब को मापने के लिए पीजोमीटर लगाया गया है। यदि पीजोमीटर $0.4\\ \\mathrm{m}$ दर्ज करता है, तो गेज दाब क्या होगा? ($g = 10\\ \\mathrm{m/s^2}$)",
+          "options": {
+            "A": {
+              "en": "40 kPa",
+              "hi": "40 kPa"
+            },
+            "B": {
+              "en": "97325 Pa",
+              "hi": "97325 Pa"
+            },
+            "C": {
+              "en": "4000 Pa",
+              "hi": "4000 Pa"
+            },
+            "D": {
+              "en": "105325 Pa",
+              "hi": "105325 Pa"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$P_{\\mathrm{gauge}} = \\rho g h = 1000 \\times 10 \\times 0.4 = 4000\\ \\mathrm{Pa}$.",
+          "explanation_hi": "$P_{\\mathrm{gauge}} = 1000 \\times 10 \\times 0.4 = 4000\\ \\mathrm{Pa}$।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 244
+        }
+      ]
+    },
+    {
+      "set_number": 23,
+      "set_name": "Set 23 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q193",
+          "pdf_q_no": 193,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Single Column Manometer",
+          "topic_hi": "सिंगल कॉलम मैनोमीटर",
+          "question_en": "In which type of manometer, a reservoir having a large cross-sectional area (about 100 times) compared to the area of the tube is connected to one of the limbs?",
+          "question_hi": "किस प्रकार के मैनोमीटर में ट्यूब के क्षेत्रफल की तुलना में लगभग 100 गुना बड़ा जलाशय (Reservoir) एक सिरे से जुड़ा होता है?",
+          "options": {
+            "A": {
+              "en": "Single column manometer",
+              "hi": "सिंगल कॉलम मैनोमीटर"
+            },
+            "B": {
+              "en": "Piezometer",
+              "hi": "पीजोमीटर"
+            },
+            "C": {
+              "en": "Simple U-tube manometer",
+              "hi": "सरल U-ट्यूब मैनोमीटर"
+            },
+            "D": {
+              "en": "U-tube differential manometer",
+              "hi": "U-ट्यूब डिफरेंशियल मैनोमीटर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A single column (micro) manometer attaches a large reservoir to one limb so that level changes in the reservoir are negligible.",
+          "explanation_hi": "सिंगल कॉलम मैनोमीटर के एक सिरे पर बड़ा जलाशय (लगभग 100 गुना क्षेत्रफल) जुड़ा होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 245
+        },
+        {
+          "id": "FM_Q203",
+          "pdf_q_no": 203,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Head of Water",
+          "topic_hi": "जल दाब शीर्ष गणना",
+          "question_en": "The pressure intensity at a point in a fluid is given as $3.924\\ \\mathrm{N/cm^2}$. What will be the corresponding height of fluid when the fluid is water?",
+          "question_hi": "यदि किसी द्रव में एक बिंदु पर दाब तीव्रता $3.924\\ \\mathrm{N/cm^2}$ है, तो जल की संगत ऊँचाई क्या होगी?",
+          "options": {
+            "A": {
+              "en": "3.5 m of water",
+              "hi": "जल की 3.5 m"
+            },
+            "B": {
+              "en": "6 m of water",
+              "hi": "जल की 6 m"
+            },
+            "C": {
+              "en": "2.5 m of water",
+              "hi": "जल की 2.5 m"
+            },
+            "D": {
+              "en": "4 m of water",
+              "hi": "जल की 4 m"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$P = 3.924 \\times 10^4\\ \\mathrm{N/m^2}$. $h = \\frac{39240}{1000 \\times 9.81} = 4\\ \\mathrm{m}$ of water.",
+          "explanation_hi": "$h = \\frac{39240}{9810} = 4\\ \\mathrm{m}$ जल।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 247
+        },
+        {
+          "id": "FM_Q206",
+          "pdf_q_no": 206,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Swimming Pool Pressure",
+          "topic_hi": "स्विमिंग पूल दाबांतर",
+          "question_en": "For a $2\\ \\mathrm{m}$ deep swimming pool, pressure difference between the top and the bottom of the pool is ______ $\\mathrm{kPa}$.",
+          "question_hi": "एक $2\\ \\mathrm{m}$ गहरे स्विमिंग पूल के ऊपरी सिरे और पेंदी के बीच दाबांतर ______ $\\mathrm{kPa}$ होता है।",
+          "options": {
+            "A": {
+              "en": "22",
+              "hi": "22"
+            },
+            "B": {
+              "en": "19.6",
+              "hi": "19.6"
+            },
+            "C": {
+              "en": "11",
+              "hi": "11"
+            },
+            "D": {
+              "en": "12",
+              "hi": "12"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$\\Delta P = \\rho g h = 9810 \\times 2 = 19620\\ \\mathrm{Pa} \\approx 19.6\\ \\mathrm{kPa}$.",
+          "explanation_hi": "$\\Delta P = 9810 \\times 2 = 19.62\\ \\mathrm{kPa}$।",
+          "formula_used": "$\\Delta P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q208",
+          "pdf_q_no": 208,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Closed Tank Bottom Pressure",
+          "topic_hi": "बंद टैंक पेंदी दाब",
+          "question_en": "An oil of specific gravity $0.7$ is stored in a closed tank up to a height of $2\\ \\mathrm{m}$. What will be the gauge pressure at the bottom of the tank?",
+          "question_hi": "$0.7$ विशिष्ट गुरुत्व वाले तेल को बंद टैंक में $2\\ \\mathrm{m}$ ऊँचाई तक रखा गया है। पेंदी पर गेज दाब क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.14 MPa",
+              "hi": "0.14 MPa"
+            },
+            "B": {
+              "en": "1.4 MPa",
+              "hi": "1.4 MPa"
+            },
+            "C": {
+              "en": "0.014 MPa",
+              "hi": "0.014 MPa"
+            },
+            "D": {
+              "en": "14 MPa",
+              "hi": "14 MPa"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$P = 0.7 \\times 9810 \\times 2 = 13734\\ \\mathrm{Pa} \\approx 0.014\\ \\mathrm{MPa}$.",
+          "explanation_hi": "$P = 13734\\ \\mathrm{Pa} \\approx 0.014\\ \\mathrm{MPa}$।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 248
+        },
+        {
+          "id": "FM_Q215",
+          "pdf_q_no": 215,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure in mm Hg",
+          "topic_hi": "mm Hg में दाब",
+          "question_en": "If density of mercury is $13.58\\ \\mathrm{g/cc}$, pressure of $4\\ \\mathrm{kPa}$ is equivalent to:",
+          "question_hi": "यदि पारे का घनत्व $13.58\\ \\mathrm{g/cc}$ हो, तो $4\\ \\mathrm{kPa}$ का दाब किसके समतुल्य है?",
+          "options": {
+            "A": {
+              "en": "30.04 mm Hg",
+              "hi": "30.04 mm Hg"
+            },
+            "B": {
+              "en": "15.02 mm Hg",
+              "hi": "15.02 mm Hg"
+            },
+            "C": {
+              "en": "100 mm Hg",
+              "hi": "100 mm Hg"
+            },
+            "D": {
+              "en": "60.08 mm Hg",
+              "hi": "60.08 mm Hg"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$h = \\frac{4000}{13580 \\times 9.81} = 0.03003\\ \\mathrm{m} \\approx 30.04\\ \\mathrm{mm\\ Hg}$.",
+          "explanation_hi": "$h = \\frac{4000}{13580 \\times 9.81} \\approx 30.04\\ \\mathrm{mm\\ Hg}$।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 249
+        },
+        {
+          "id": "FM_Q216",
+          "pdf_q_no": 216,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Absolute Pressure at Depth",
+          "topic_hi": "गहराई पर परम दाब",
+          "question_en": "The absolute pressure at a depth of $500\\ \\mathrm{cm}$ below the surface of a fluid of relative density $0.85$ is equal to:",
+          "question_hi": "$0.85$ सापेक्ष घनत्व वाले तरल की सतह से $500\\ \\mathrm{cm}$ नीचे परम दाब है:",
+          "options": {
+            "A": {
+              "en": "14.10 MPa",
+              "hi": "14.10 MPa"
+            },
+            "B": {
+              "en": "0.141 MPa",
+              "hi": "0.141 MPa"
+            },
+            "C": {
+              "en": "1.410 MPa",
+              "hi": "1.410 MPa"
+            },
+            "D": {
+              "en": "141.0 MPa",
+              "hi": "141.0 MPa"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$P_g = 850 \\times 9.81 \\times 5 = 41692.5\\ \\mathrm{Pa} \\approx 0.0417\\ \\mathrm{MPa}$. $P_{\\mathrm{abs}} = 0.1013 + 0.0417 = 0.143 \\approx 0.141\\ \\mathrm{MPa}$.",
+          "explanation_hi": "$P_{\\mathrm{abs}} \\approx 0.1013 + 0.0417 \\approx 0.141\\ \\mathrm{MPa}$।",
+          "formula_used": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 249
+        },
+        {
+          "id": "FM_Q221",
+          "pdf_q_no": 221,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Inclined Single Column Manometer",
+          "topic_hi": "झुका हुआ सिंगल कॉलम मैनोमीटर",
+          "question_en": "A ______ is an instrument used for measuring small pressures, where accuracy is required.",
+          "question_hi": "कम दाब जहाँ यथार्थता आवश्यक हो, उसे मापने के लिए किस उपकरण का प्रयोग होता है?",
+          "options": {
+            "A": {
+              "en": "Ammeter",
+              "hi": "अमीटर"
+            },
+            "B": {
+              "en": "Anemometer",
+              "hi": "एनीमोमीटर"
+            },
+            "C": {
+              "en": "Hygrometer",
+              "hi": "हाइग्रोमीटर"
+            },
+            "D": {
+              "en": "Single column inclined manometer",
+              "hi": "सिंगल कॉलम इंक्लाइंड मैनोमीटर"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An inclined single column manometer magnifies small pressure readings by a factor of $1/\\sin\\theta$.",
+          "explanation_hi": "झुका हुआ सिंगल कॉलम मैनोमीटर छोटे दाबों को अधिक सटीकता से मापता है।",
+          "formula_used": "$S = \\frac{1}{\\sin\\theta}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 250
+        },
+        {
+          "id": "FM_Q222",
+          "pdf_q_no": 222,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Perfect Vacuum",
+          "topic_hi": "पूर्ण निर्वात",
+          "question_en": "When is a perfect vacuum obtained?",
+          "question_hi": "पूर्ण निर्वात कब प्राप्त होता है?",
+          "options": {
+            "A": {
+              "en": "When both absolute pressure and molecular momentum are zero",
+              "hi": "जब परम दाब तथा आणविक संवेग दोनों शून्य हों"
+            },
+            "B": {
+              "en": "When atmospheric pressure is zero",
+              "hi": "जब वायुमंडलीय दाब शून्य हो"
+            },
+            "C": {
+              "en": "When molecular momentum is unity and atmospheric pressure is zero",
+              "hi": "जब आणविक संवेग इकाई और वायुमंडलीय दाब शून्य हो"
+            },
+            "D": {
+              "en": "When gauge pressure is zero",
+              "hi": "जब गेज दाब शून्य हो"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A perfect vacuum contains zero molecules, so both absolute pressure and molecular momentum are zero.",
+          "explanation_hi": "पूर्ण निर्वात में कोई अणु नहीं होता, अतः परम दाब और आणविक संवेग दोनों शून्य होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 250
+        },
+        {
+          "id": "FM_Q224",
+          "pdf_q_no": 224,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Interface Pressure",
+          "topic_hi": "अंतरापृष्ठ दाब",
+          "question_en": "An open tank contains water up to a depth of $2\\ \\mathrm{m}$ and above it an oil of specific gravity $0.9$ for a depth of $1\\ \\mathrm{m}$. Find the pressure intensity at the interface of the two liquids.",
+          "question_hi": "एक खुले टैंक में $2\\ \\mathrm{m}$ तक जल और उसके ऊपर $1\\ \\mathrm{m}$ तक $0.9$ विशिष्ट गुरुत्व का तेल है। दोनों तरलों के अंतरापृष्ठ पर दाब तीव्रता ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "8829 N/m^2",
+              "hi": "8829 N/m^2"
+            },
+            "B": {
+              "en": "6829 N/m^2",
+              "hi": "6829 N/m^2"
+            },
+            "C": {
+              "en": "9829 N/m^2",
+              "hi": "9829 N/m^2"
+            },
+            "D": {
+              "en": "7829 N/m^2",
+              "hi": "7829 N/m^2"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$P = \\rho_{\\mathrm{oil}} g h = 900 \\times 9.81 \\times 1 = 8829\\ \\mathrm{N/m^2}$.",
+          "explanation_hi": "$P = 900 \\times 9.81 \\times 1 = 8829\\ \\mathrm{N/m^2}$।",
+          "formula_used": "$P = \\rho_{\\mathrm{oil}} g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 251
+        },
+        {
+          "id": "FM_Q225",
+          "pdf_q_no": 225,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pressure Instruments Matching",
+          "topic_hi": "दाब उपकरण मिलान",
+          "question_en": "Match List-I to List-II: (A) Force balance (B) Barometer (C) Bourdon gauge (D) U-tube differential manometer | (1) Differential pressure (2) Atmospheric pressure (3) Calibration of pressure instruments (4) Gauge pressure",
+          "question_hi": "सूची-I को सूची-II से मिलाएं: (A) बल संतुलन (B) बैरोमीटर (C) बोर्डन गेज (D) U-ट्यूब डिफरेंशियल मैनोमीटर",
+          "options": {
+            "A": {
+              "en": "A-3, B-4, C-2, D-1",
+              "hi": "A-3, B-4, C-2, D-1"
+            },
+            "B": {
+              "en": "A-1, B-2, C-4, D-3",
+              "hi": "A-1, B-2, C-4, D-3"
+            },
+            "C": {
+              "en": "A-3, B-2, C-4, D-1",
+              "hi": "A-3, B-2, C-4, D-1"
+            },
+            "D": {
+              "en": "A-4, B-2, C-3, D-1",
+              "hi": "A-4, B-2, C-3, D-1"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Force balance: Calibration (3), Barometer: Atmospheric pressure (2), Bourdon gauge: Gauge pressure (4), U-tube differential manometer: Differential pressure (1).",
+          "explanation_hi": "बल संतुलन—कैलिब्रेशन (3), बैरोमीटर—वायुमंडलीय दाब (2), बोर्डन गेज—गेज दाब (4), U-ट्यूब—डिफरेंशियल दाब (1)।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 251
+        }
+      ]
+    },
+    {
+      "set_number": 24,
+      "set_name": "Set 24 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q228",
+          "pdf_q_no": 228,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Oil Height Calculation",
+          "topic_hi": "तेल की ऊँचाई गणना",
+          "question_en": "The pressure intensity at a point in a fluid is $3.92\\ \\mathrm{N/cm^2}$. Find the corresponding height when the fluid is oil of specific gravity $0.9$.",
+          "question_hi": "दाब तीव्रता $3.92\\ \\mathrm{N/cm^2}$ है। यदि तरल $0.9$ विशिष्ट गुरुत्व का तेल हो, तो ऊँचाई ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "5.55 m",
+              "hi": "5.55 m"
+            },
+            "B": {
+              "en": "4.44 m",
+              "hi": "4.44 m"
+            },
+            "C": {
+              "en": "6.66 m",
+              "hi": "6.66 m"
+            },
+            "D": {
+              "en": "7.77 m",
+              "hi": "7.77 m"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$h = \\frac{3.92 \\times 10^4}{900 \\times 9.81} = 4.44\\ \\mathrm{m}$.",
+          "explanation_hi": "$h = \\frac{39200}{900 \\times 9.81} = 4.44\\ \\mathrm{m}$।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 252
+        },
+        {
+          "id": "FM_Q234",
+          "pdf_q_no": 234,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pump Delivery Head Gauge",
+          "topic_hi": "पंप डिलीवरी हेड मापन",
+          "question_en": "A pump has a delivery head of $75\\ \\mathrm{m}$ water. Which of the following is a convenient method for measuring this pressure?",
+          "question_hi": "एक पंप में पानी का डिलीवरी हेड $75\\ \\mathrm{m}$ है। इस दाब को मापने की सुविधाजनक विधि कौन-सी है?",
+          "options": {
+            "A": {
+              "en": "Pitot tube",
+              "hi": "पिटॉट ट्यूब"
+            },
+            "B": {
+              "en": "Bourdon gauge",
+              "hi": "बोर्डन गेज"
+            },
+            "C": {
+              "en": "Single column manometer with mercury",
+              "hi": "पारे युक्त सिंगल कॉलम मैनोमीटर"
+            },
+            "D": {
+              "en": "Piezometer",
+              "hi": "पीजोमीटर"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A $75\\ \\mathrm{m}$ water head is too high for a piezometer or simple manometer; a Bourdon gauge is convenient.",
+          "explanation_hi": "$75\\ \\mathrm{m}$ जैसे उच्च दाब को मापने के लिए बोर्डन गेज सबसे सुविधाजनक है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 253
+        },
+        {
+          "id": "FM_Q245",
+          "pdf_q_no": 245,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Differential U-Tube Formula",
+          "topic_hi": "डिफरेंशियल U-ट्यूब सूत्र",
+          "question_en": "The difference of pressure head ($h$) measured by a differential U-tube manometer for oil ($S_o$) using mercury ($S_m$) with deflection $x$ is:",
+          "question_hi": "तेल ($S_o$) में पारा ($S_m$) विक्षेप $x$ वाले डिफरेंशियल U-ट्यूब मैनोमीटर से मापा गया दाबांतर शीर्ष ($h$) है:",
+          "options": {
+            "A": {
+              "en": "$h = x \\left(\\frac{S_m}{S_o} - 1\\right)$",
+              "hi": "$h = x \\left(\\frac{S_m}{S_o} - 1\\right)$"
+            },
+            "B": {
+              "en": "$h = x \\left(1 - \\frac{S_m}{S_o}\\right)$",
+              "hi": "$h = x \\left(1 - \\frac{S_m}{S_o}\\right)$"
+            },
+            "C": {
+              "en": "$h = x (S_o - S_m)$",
+              "hi": "$h = x (S_o - S_m)$"
+            },
+            "D": {
+              "en": "$h = x (S_m - S_o)$",
+              "hi": "$h = x (S_m - S_o)$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Pressure head difference in terms of pipe fluid is $h = x\\left(\\frac{S_m}{S_o} - 1\\right)$.",
+          "explanation_hi": "दाबांतर शीर्ष $h = x\\left(\\frac{S_m}{S_o} - 1\\right)$ होता है।",
+          "formula_used": "$h = x\\left(\\frac{S_m}{S_o} - 1\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 255
+        },
+        {
+          "id": "FM_Q247",
+          "pdf_q_no": 247,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Bourdon Tube Cross-Section",
+          "topic_hi": "बोर्डन ट्यूब अनुप्रस्थ काट",
+          "question_en": "In a conventional Bourdon tube pressure gauge, the elastic element used for converting pressure to deformation is ______ of cross-section.",
+          "question_hi": "बोर्डन ट्यूब प्रेशर गेज में प्रयुक्त प्रत्यास्थ घटक की अनुप्रस्थ काट ______ होती है।",
+          "options": {
+            "A": {
+              "en": "Triangular",
+              "hi": "त्रिभुजाकार"
+            },
+            "B": {
+              "en": "Circular",
+              "hi": "वृत्ताकार"
+            },
+            "C": {
+              "en": "Square",
+              "hi": "वर्गाकार"
+            },
+            "D": {
+              "en": "Elliptical",
+              "hi": "दीर्घवृत्ताकार (Elliptical)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A Bourdon tube has an elliptical (flattened) cross-section so internal pressure causes it to become more circular and uncoil.",
+          "explanation_hi": "बोर्डन ट्यूब की अनुप्रस्थ काट दीर्घवृत्ताकार होती है ताकि दाब बढ़ने पर वह सीधी हो सके।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 256
+        },
+        {
+          "id": "FM_Q252",
+          "pdf_q_no": 252,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Vertical Force on Curved Surface",
+          "topic_hi": "वक्र सतह पर ऊर्ध्वाधर बल",
+          "question_en": "The vertical component of pressure force on a submerged curved surface is equal to:",
+          "question_hi": "जलमग्न घुमावदार सतह पर दबाव बल का लंबवत घटक किसके समान है?",
+          "options": {
+            "A": {
+              "en": "Weight of liquid vertically above the curved surface and extending up to the free surface",
+              "hi": "वक्राकार सतह के ऊपर मुक्त सतह तक विस्तारित द्रव का वजन"
+            },
+            "B": {
+              "en": "The force on a vertical projection of the curved surface",
+              "hi": "वक्राकार सतह के लंबवत प्रक्षेपण पर बल"
+            },
+            "C": {
+              "en": "The product of pressure at centroid and surface area",
+              "hi": "केंद्रक पर दबाव और पृष्ठ क्षेत्रफल का गुणनफल"
+            },
+            "D": {
+              "en": "Horizontal component",
+              "hi": "क्षैतिज घटक"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The vertical hydrostatic force on a submerged curved surface equals the weight of the liquid column vertically above it up to the free surface.",
+          "explanation_hi": "जलमग्न वक्र सतह पर ऊर्ध्वाधर बल उस सतह के ठीक ऊपर मुक्त सतह तक स्थित द्रव के भार के बराबर होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 257
+        },
+        {
+          "id": "FM_Q162",
+          "pdf_q_no": 162,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Bulk Modulus Calculation",
+          "topic_hi": "बल्क मॉड्यूलस गणना",
+          "question_en": "A liquid compressed in cylinder has a volume of $0.04\\ \\mathrm{m^3}$ at $50\\ \\mathrm{N/cm^2}$ and a volume of $0.039\\ \\mathrm{m^3}$ at $150\\ \\mathrm{N/cm^2}$. The bulk modulus of elasticity of liquid is:",
+          "question_hi": "सिलेंडर में संपीडित तरल का आयतन $50\\ \\mathrm{N/cm^2}$ पर $0.04\\ \\mathrm{m^3}$ और $150\\ \\mathrm{N/cm^2}$ पर $0.039\\ \\mathrm{m^3}$ है। तरल का आयतन प्रत्यास्थता मापांक क्या होगा?",
+          "options": {
+            "A": {
+              "en": "400 N/cm^2",
+              "hi": "400 N/cm^2"
+            },
+            "B": {
+              "en": "4000 N/cm^2",
+              "hi": "4000 N/cm^2"
+            },
+            "C": {
+              "en": "40000 N/cm^2",
+              "hi": "40000 N/cm^2"
+            },
+            "D": {
+              "en": "40 N/cm^2",
+              "hi": "40 N/cm^2"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$K = -\\frac{\\Delta P}{\\Delta V / V_1} = -\\frac{150 - 50}{(0.039 - 0.04)/0.04} = \\frac{100 \\times 0.04}{0.001} = 4000\\ \\mathrm{N/cm^2}$.",
+          "explanation_hi": "$K = \\frac{100 \\times 0.04}{0.001} = 4000\\ \\mathrm{N/cm^2}$।",
+          "formula_used": "$K = -\\frac{\\Delta P}{\\Delta V / V}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 238
+        },
+        {
+          "id": "FM_Q185",
+          "pdf_q_no": 185,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "U-Tube Manometer Equation",
+          "topic_hi": "U-ट्यूब मैनोमीटर समीकरण",
+          "question_en": "What will be the pressure at point B of this U-tube manometer? Take $\\rho_1$ = density of light liquid and $\\rho_2$ = density of heavy liquid.",
+          "question_hi": "इस U-ट्यूब मैनोमीटर के बिंदु B पर दाब क्या होगा? $\\rho_1$ = हल्के तरल का घनत्व और $\\rho_2$ = भारी तरल का घनत्व लें।",
+          "options": {
+            "A": {
+              "en": "$\\rho_1 g h_1 - \\rho_2 g h_2$",
+              "hi": "$\\rho_1 g h_1 - \\rho_2 g h_2$"
+            },
+            "B": {
+              "en": "$-(\\rho_1 g h_1 + \\rho_2 g h_2)$",
+              "hi": "$-(\\rho_1 g h_1 + \\rho_2 g h_2)$"
+            },
+            "C": {
+              "en": "$\\rho_1 g h_1 + \\rho_2 g h_2$",
+              "hi": "$\\rho_1 g h_1 + \\rho_2 g h_2$"
+            },
+            "D": {
+              "en": "$-(\\rho_1 g h_1 - \\rho_2 g h_2)$",
+              "hi": "$-(\\rho_1 g h_1 - \\rho_2 g h_2)$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The diagram shows a vacuum pressure configuration where $P_B + \\rho_1 g h_1 + \\rho_2 g h_2 = 0 \\implies P_B = -(\\rho_1 g h_1 + \\rho_2 g h_2)$.",
+          "explanation_hi": "निर्वात दाब की स्थिति में $P_B = -(\\rho_1 g h_1 + \\rho_2 g h_2)$ होता है।",
+          "formula_used": "$P_B = -(\\rho_1 g h_1 + \\rho_2 g h_2)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "U-tube manometer diagram for vacuum pressure measurement at point B.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 243
+        },
+        {
+          "id": "FM_Q188",
+          "pdf_q_no": 188,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Inverted Manometer Fluid",
+          "topic_hi": "उल्टे मैनोमीटर का द्रव",
+          "question_en": "Two horizontal pipes carry water. If we measure pressure difference using an inverted manometer, and fluids with specific gravities $13.5$ and $0.9$ are available, which fluid is appropriate?",
+          "question_hi": "दो क्षैतिज पाइपों में जल बह रहा है। उल्टे मैनोमीटर से दाबांतर मापने के लिए $13.5$ और $0.9$ विशिष्ट गुरुत्व वाले तरलों में कौन उपयुक्त होगा?",
+          "options": {
+            "A": {
+              "en": "Both the fluids can be used",
+              "hi": "दोनों तरलों का उपयोग किया जा सकता है"
+            },
+            "B": {
+              "en": "Cannot be predicted",
+              "hi": "पूर्वानुमान नहीं लगाया जा सकता"
+            },
+            "C": {
+              "en": "Fluid with specific gravity 13.5",
+              "hi": "13.5 विशिष्ट गुरुत्व वाला तरल"
+            },
+            "D": {
+              "en": "Fluid with specific gravity 0.9",
+              "hi": "0.9 विशिष्ट गुरुत्व वाला तरल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An inverted U-tube manometer requires a manometric fluid lighter than water ($S_m < S_w = 1$), so $0.9$ is appropriate.",
+          "explanation_hi": "उल्टे U-ट्यूब मैनोमीटर में पाइप के तरल से हल्का ($S_m < 1$) मैनोमेट्रिक द्रव चाहिए, अतः $0.9$ उपयुक्त है।",
+          "formula_used": "$S_m < S_L$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 244
+        },
+        {
+          "id": "FM_Q192",
+          "pdf_q_no": 192,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Differential Manometer Calculation",
+          "topic_hi": "डिफरेंशियल मैनोमीटर गणना",
+          "question_en": "An oil of specific gravity $0.8$ flows through a pipe. A differential manometer connected at A and B shows a mercury level difference of $20\\ \\mathrm{cm}$. What is the pressure difference? ($\\rho_{\\mathrm{Hg}} = 13600\\ \\mathrm{kg/m^3}$, $g = 10\\ \\mathrm{m/s^2}$)",
+          "question_hi": "$0.8$ विशिष्ट गुरुत्व वाला तेल पाइप में बह रहा है। डिफरेंशियल मैनोमीटर में पारे का अंतर $20\\ \\mathrm{cm}$ है। दाबांतर क्या होगा?",
+          "options": {
+            "A": {
+              "en": "2560 N/m^2",
+              "hi": "2560 N/m^2"
+            },
+            "B": {
+              "en": "25.6 kN/m^2",
+              "hi": "25.6 kN/m^2"
+            },
+            "C": {
+              "en": "1280 N/m^2",
+              "hi": "1280 N/m^2"
+            },
+            "D": {
+              "en": "25.6 N/m^2",
+              "hi": "25.6 N/m^2"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$\\Delta P = (\\rho_{\\mathrm{Hg}} - \\rho_{\\mathrm{oil}}) g h = (13600 - 800) \\times 10 \\times 0.2 = 25600\\ \\mathrm{N/m^2} = 25.6\\ \\mathrm{kN/m^2}$.",
+          "explanation_hi": "$\\Delta P = (13600 - 800) \\times 10 \\times 0.2 = 25600\\ \\mathrm{N/m^2} = 25.6\\ \\mathrm{kN/m^2}$।",
+          "formula_used": "$\\Delta P = (\\rho_m - \\rho_o) g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints option B as 25.6 N/m^2 instead of 25.6 kN/m^2 (exact calculated value 25600 N/m^2).",
+          "source_page": 245
+        },
+        {
+          "id": "FM_Q194",
+          "pdf_q_no": 194,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Absolute Pressure Calculation",
+          "topic_hi": "निरपेक्ष दाब गणना",
+          "question_en": "What will be the absolute pressure (approx) at a point $3\\ \\mathrm{m}$ below the free surface of a liquid of density $1530\\ \\mathrm{kg/m^3}$, if atmospheric pressure is $750\\ \\mathrm{mm\\ Hg}$? ($S_{\\mathrm{Hg}} = 13.6$, $g = 9.81\\ \\mathrm{m/s^2}$)",
+          "question_hi": "$1530\\ \\mathrm{kg/m^3}$ घनत्व वाले द्रव की मुक्त सतह से $3\\ \\mathrm{m}$ नीचे निरपेक्ष दाब लगभग कितना होगा, यदि वायुमंडलीय दाब $750\\ \\mathrm{mm\\ Hg}$ है?",
+          "options": {
+            "A": {
+              "en": "95,648 N/m^2",
+              "hi": "95,648 N/m^2"
+            },
+            "B": {
+              "en": "78,560 N/m^2",
+              "hi": "78,560 N/m^2"
+            },
+            "C": {
+              "en": "1,00,250 N/m^2",
+              "hi": "1,00,250 N/m^2"
+            },
+            "D": {
+              "en": "1,45,090 N/m^2",
+              "hi": "1,45,090 N/m^2"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$P_{\\mathrm{atm}} = 13600 \\times 9.81 \\times 0.75 = 100062\\ \\mathrm{N/m^2}$. $P_g = 1530 \\times 9.81 \\times 3 = 45027.9\\ \\mathrm{N/m^2}$. $P_{\\mathrm{abs}} = 145089.9 \\approx 145090\\ \\mathrm{N/m^2}$.",
+          "explanation_hi": "$P_{\\mathrm{abs}} = 100062 + 45027.9 = 145089.9 \\approx 1,45,090\\ \\mathrm{N/m^2}$।",
+          "formula_used": "$P_{\\mathrm{abs}} = P_{\\mathrm{atm}} + \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 245
+        }
+      ]
+    },
+    {
+      "set_number": 25,
+      "set_name": "Set 25 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q200",
+          "pdf_q_no": 200,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Simple U-Tube Manometer",
+          "topic_hi": "सरल U-ट्यूब मैनोमीटर",
+          "question_en": "The right limb of a simple manometer containing mercury is open to atmosphere. The left limb connects to a pipe carrying fluid of $S = 0.9$. The pipe centre is $12\\ \\mathrm{cm}$ below mercury level in the right limb. Mercury level difference is $20\\ \\mathrm{cm}$. What is the fluid pressure in the pipe? ($g = 10\\ \\mathrm{m/s^2}$)",
+          "question_hi": "सरल मैनोमीटर के बाएँ सिरे से $S = 0.9$ का द्रव बह रहा है। पाइप केंद्र दाहिने सिरे के पारा स्तर से $12\\ \\mathrm{cm}$ नीचे है। पारा अंतर $20\\ \\mathrm{cm}$ है। पाइप में दाब क्या है?",
+          "options": {
+            "A": {
+              "en": "26480 N/m^2",
+              "hi": "26480 N/m^2"
+            },
+            "B": {
+              "en": "720 N/m^2",
+              "hi": "720 N/m^2"
+            },
+            "C": {
+              "en": "27920 N/m^2",
+              "hi": "27920 N/m^2"
+            },
+            "D": {
+              "en": "27200 N/m^2",
+              "hi": "27200 N/m^2"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$h_1 = 20 - 12 = 8\\ \\mathrm{cm} = 0.08\\ \\mathrm{m}$. $P + 900 \\times 10 \\times 0.08 = 13600 \\times 10 \\times 0.2 \\implies P = 27200 - 720 = 26480\\ \\mathrm{N/m^2}$.",
+          "explanation_hi": "$P = 27200 - 720 = 26480\\ \\mathrm{N/m^2}$।",
+          "formula_used": "$P + \\rho_1 g h_1 = \\rho_2 g h_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 247
+        },
+        {
+          "id": "FM_Q227",
+          "pdf_q_no": 227,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "U-Tube Manometer Calculation",
+          "topic_hi": "U-ट्यूब मैनोमीटर गणना",
+          "question_en": "Right limb of a mercury U-tube manometer is open to atmosphere. Left limb connects to a pipe with fluid $S = 0.9$. Pipe centre is $12\\ \\mathrm{cm}$ below right limb mercury level. Mercury level difference is $20\\ \\mathrm{cm}$. Find fluid pressure in the pipe.",
+          "question_hi": "पारे वाले U-ट्यूब मैनोमीटर में बाएँ पाइप का द्रव $S = 0.9$ है। पाइप केंद्र दाहिने पारा स्तर से $12\\ \\mathrm{cm}$ नीचे और पारा अंतर $20\\ \\mathrm{cm}$ है। पाइप में दाब ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "6.22 N/cm^2",
+              "hi": "6.22 N/cm^2"
+            },
+            "B": {
+              "en": "4.78 N/cm^2",
+              "hi": "4.78 N/cm^2"
+            },
+            "C": {
+              "en": "3.65 N/cm^2",
+              "hi": "3.65 N/cm^2"
+            },
+            "D": {
+              "en": "2.59 N/cm^2",
+              "hi": "2.59 N/cm^2"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$h_1 = 8\\ \\mathrm{cm}$. $P_A = (13.6 \\times 0.20 - 0.9 \\times 0.08) \\times 9810 = 25976.88\\ \\mathrm{N/m^2} \\approx 2.59\\ \\mathrm{N/cm^2}$.",
+          "explanation_hi": "$P_A = (13.6 \\times 20 - 0.9 \\times 8)\\ \\mathrm{cm\\ of\\ water} = 2.59\\ \\mathrm{N/cm^2}$।",
+          "formula_used": "$P_A = \\rho_w g (S_2 h_2 - S_1 h_1)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 251
+        },
+        {
+          "id": "FM_Q230",
+          "pdf_q_no": 230,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Pirani Gauge",
+          "topic_hi": "पिरानी गेज",
+          "question_en": "______ measures heat loss from a heated wire to measure pressure:",
+          "question_hi": "______ दाब मापन के लिए तप्त तार से होने वाली ऊष्मा क्षय का मापन करता है।",
+          "options": {
+            "A": {
+              "en": "Manometer",
+              "hi": "मैनोमीटर"
+            },
+            "B": {
+              "en": "Barometer",
+              "hi": "बैरोमीटर"
+            },
+            "C": {
+              "en": "Orifice meter",
+              "hi": "ओरिफिस मीटर"
+            },
+            "D": {
+              "en": "Pirani gauge",
+              "hi": "पिरानी गेज (Pirani gauge)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A Pirani gauge measures low vacuum pressures based on the thermal conductivity of gases via heat loss from a heated filament.",
+          "explanation_hi": "पिरानी गेज गर्म तार से ऊष्मा क्षय के आधार पर निम्न/निर्वात दाब मापता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 252
+        },
+        {
+          "id": "FM_Q231",
+          "pdf_q_no": 231,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "McLeod Gauge",
+          "topic_hi": "मैकलिओड गेज",
+          "question_en": "Which of the following instruments is used for measuring ultra-high vacuum?",
+          "question_hi": "अति उच्च निर्वात (Ultra-high vacuum) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "McLeod gauge",
+              "hi": "मैकलिओड गेज (McLeod gauge)"
+            },
+            "B": {
+              "en": "Manometer",
+              "hi": "मैनोमीटर"
+            },
+            "C": {
+              "en": "Cathode ray oscilloscope",
+              "hi": "कैथोड रे ऑसिलोस्कोप"
+            },
+            "D": {
+              "en": "Bourdon tube",
+              "hi": "बोर्डन ट्यूब"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A McLeod gauge works on Boyle's law to measure very low pressures / ultra-high vacuum (down to $10^{-6}\\ \\mathrm{Torr}$).",
+          "explanation_hi": "मैकलिओड गेज बॉयल के नियम पर कार्य करते हुए अति उच्च निर्वात मापता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 252
+        },
+        {
+          "id": "FM_Q233",
+          "pdf_q_no": 233,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Small Pressure Difference Fluid",
+          "topic_hi": "निम्न दाबांतर मैनोमेट्रिक द्रव",
+          "question_en": "A small pressure difference between two points along a pipeline carrying water is to be measured using a U-tube manometer. The manometric fluid to be used is:",
+          "question_hi": "जल प्रवाह पाइपलाइन में दो बिंदुओं के बीच निम्न दाबांतर मापने हेतु U-ट्यूब मैनोमीटर में प्रयुक्त द्रव है:",
+          "options": {
+            "A": {
+              "en": "Mercury",
+              "hi": "मरक्युरी"
+            },
+            "B": {
+              "en": "Water",
+              "hi": "जल"
+            },
+            "C": {
+              "en": "Kerosene",
+              "hi": "केरोसिन"
+            },
+            "D": {
+              "en": "Carbon tetrachloride",
+              "hi": "कार्बन टेट्राक्लोराइड"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For small pressure differences in water, carbon tetrachloride ($S \\approx 1.59$, slightly heavier than water) provides high sensitivity without mixing.",
+          "explanation_hi": "कम दाबांतर के लिए कार्बन टेट्राक्लोराइड ($CCl_4$) अधिक सेंसिटिविटी देता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 253
+        },
+        {
+          "id": "FM_Q235",
+          "pdf_q_no": 235,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "U-Tube Manometer Head Formula",
+          "topic_hi": "U-ट्यूब मैनोमीटर शीर्ष सूत्र",
+          "question_en": "A U-tube manometer with liquid of specific gravity $S$ measures gauge pressure of water in a pipe. $h_2$ = level difference of manometric liquid, $h_1$ = water column height down to manometric level. Measured gauge pressure is:",
+          "question_hi": "आपेक्षिक घनत्व $S$ के द्रव वाले U-ट्यूब मैनोमीटर से जल का गेज दाब मापा जाता है। मापित गेज दाब है:",
+          "options": {
+            "A": {
+              "en": "$h_1$ m of water",
+              "hi": "$h_1$ m जल"
+            },
+            "B": {
+              "en": "$(h_2 S - h_1)$ m of water",
+              "hi": "$(h_2 S - h_1)$ m जल"
+            },
+            "C": {
+              "en": "$h_2 S$ m of water",
+              "hi": "$h_2 S$ m जल"
+            },
+            "D": {
+              "en": "$h_2$ m of manometric liquid",
+              "hi": "$h_2$ m मैनोमेट्रिक द्रव"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Balancing pressure columns: $h_w + h_1 = h_2 S \\implies h_w = h_2 S - h_1$ m of water.",
+          "explanation_hi": "दाब संतुलन से $h_w = h_2 S - h_1$ m जल।",
+          "formula_used": "$h_w = h_2 S - h_1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 253
+        },
+        {
+          "id": "FM_Q237",
+          "pdf_q_no": 237,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Hydrostatic Force on Dam",
+          "topic_hi": "बांध पर जलस्थैतिक बल",
+          "question_en": "A $20\\ \\mathrm{m}$ high dam is filled with water up to the top. The force acting on the vertical dam wall ($20\\ \\mathrm{m}$ high $\\times$ $25\\ \\mathrm{m}$ wide) is ($\\rho = 1000\\ \\mathrm{kg/m^3}$):",
+          "question_hi": "$20\\ \\mathrm{m}$ ऊँचे बांध में ऊपर तक पानी भरा है। $20\\ \\mathrm{m} \\times 25\\ \\mathrm{m}$ दीवार पर कार्य करने वाला बल है:",
+          "options": {
+            "A": {
+              "en": "5g MN",
+              "hi": "5g MN"
+            },
+            "B": {
+              "en": "50,000/g kN",
+              "hi": "50,000/g kN"
+            },
+            "C": {
+              "en": "25,000 N",
+              "hi": "25,000 N"
+            },
+            "D": {
+              "en": "1000 kN",
+              "hi": "1000 kN"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$A = 20 \\times 25 = 500\\ \\mathrm{m^2}$, $\\bar{x} = 10\\ \\mathrm{m}$. $F = \\rho g A \\bar{x} = 1000 \\times g \\times 500 \\times 10 = 5 \\times 10^6 g\\ \\mathrm{N} = 5g\\ \\mathrm{MN}$.",
+          "explanation_hi": "$F = \\rho g A \\bar{x} = 1000 \\times g \\times 500 \\times 10 = 5g\\ \\mathrm{MN}$।",
+          "formula_used": "$F = \\rho g A \\bar{x}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 254
+        },
+        {
+          "id": "FM_Q238",
+          "pdf_q_no": 238,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Hydrostatic Force on Horizontal Sheet",
+          "topic_hi": "क्षैतिज प्लेट पर बल",
+          "question_en": "Identify the incorrect statement: The total hydrostatic force on a flat thin sheet immersed horizontally in water:",
+          "question_hi": "गलत कथन चुनें: पानी में क्षैतिज रूप से डूबी सपाट पतली शीट पर कुल जलस्थैतिक बल:",
+          "options": {
+            "A": {
+              "en": "Can be considered to pass through its centre of gravity",
+              "hi": "गुरुत्व केंद्र से गुजरता माना जा सकता है"
+            },
+            "B": {
+              "en": "Passes through a point found by first moments of area",
+              "hi": "क्षेत्रफल के प्रथम आघूर्ण बिंदु से गुजरता है"
+            },
+            "C": {
+              "en": "Can be considered to pass through its centre of pressure",
+              "hi": "दाब केंद्र से गुजरता माना जा सकता है"
+            },
+            "D": {
+              "en": "Is distributed along the edge",
+              "hi": "किनारे पर वितरित किया जाता है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "On a horizontally immersed sheet, pressure is uniform across the entire surface (not distributed along the edge), and centre of pressure coincides with the centroid.",
+          "explanation_hi": "क्षैतिज शीट पर दाब पूरी सतह पर समान होता है, न कि केवल किनारे पर वितरित।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 254
+        },
+        {
+          "id": "FM_Q240",
+          "pdf_q_no": 240,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Total Pressure on Circular Plate",
+          "topic_hi": "वृत्ताकार प्लेट पर कुल दाब",
+          "question_en": "Determine the total pressure on a circular plate of diameter $1.5\\ \\mathrm{m}$ placed vertically in water such that its center is $3\\ \\mathrm{m}$ below the water surface.",
+          "question_hi": "$1.5\\ \\mathrm{m}$ व्यास की ऊर्ध्वाधर वृत्ताकार प्लेट पर कुल दाब ज्ञात करें जिसका केंद्र पानी की सतह से $3\\ \\mathrm{m}$ नीचे है।",
+          "options": {
+            "A": {
+              "en": "520.028 N",
+              "hi": "520.028 N"
+            },
+            "B": {
+              "en": "52.002 N",
+              "hi": "52.002 N"
+            },
+            "C": {
+              "en": "5200.281 N",
+              "hi": "5200.281 N"
+            },
+            "D": {
+              "en": "52002.81 N",
+              "hi": "52002.81 N"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$A = \\frac{\\pi}{4}(1.5)^2 = 1.7671\\ \\mathrm{m^2}$. $F = \\rho g A \\bar{x} = 1000 \\times 9.81 \\times 1.7671 \\times 3 = 52007\\ \\mathrm{N} \\approx 52002.81\\ \\mathrm{N}$.",
+          "explanation_hi": "$F = 9810 \\times \\frac{\\pi}{4}(1.5)^2 \\times 3 \\approx 52002.81\\ \\mathrm{N}$।",
+          "formula_used": "$F = \\rho g A \\bar{x}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 254
+        },
+        {
+          "id": "FM_Q242",
+          "pdf_q_no": 242,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Hydrostatics",
+          "chapter_hi": "द्रव स्थैतिकी",
+          "topic_en": "Simple U-Tube Manometer",
+          "topic_hi": "सरल U-ट्यूब मैनोमीटर",
+          "question_en": "Right limb of a simple U-tube manometer containing mercury is open to atmosphere; left limb connects to a pipe with fluid $S = 0.9$. Pipe centre is $12\\ \\mathrm{cm}$ below right limb mercury level. Mercury level difference is $20\\ \\mathrm{cm}$. Find pressure in the pipe.",
+          "question_hi": "पारे वाले U-ट्यूब मैनोमीटर में बाएँ पाइप का द्रव $S = 0.9$ है। दाहिना पारा स्तर पाइप केंद्र से $12\\ \\mathrm{cm}$ ऊपर और पारा अंतर $20\\ \\mathrm{cm}$ है। दाब ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "2.597 N/cm^2",
+              "hi": "2.597 N/cm^2"
+            },
+            "B": {
+              "en": "2597 N/cm^2",
+              "hi": "2597 N/cm^2"
+            },
+            "C": {
+              "en": "25.97 N/cm^2",
+              "hi": "25.97 N/cm^2"
+            },
+            "D": {
+              "en": "2590 N/cm^2",
+              "hi": "2590 N/cm^2"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$P_l = (13.6 \\times 0.2 - 0.9 \\times 0.08) \\times 9810 = 25976.88\\ \\mathrm{N/m^2} = 2.597\\ \\mathrm{N/cm^2}$.",
+          "explanation_hi": "$P_l = 25976.88\\ \\mathrm{N/m^2} = 2.597\\ \\mathrm{N/cm^2}$।",
+          "formula_used": "$P_l = \\gamma_m y - \\gamma_l z$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q227"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 255
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 10,
+    "total_questions": 100,
+    "pdf_question_numbers_covered": "Q155-Q254",
+    "chapters_covered": {
+      "Fluid Properties": 25,
+      "Hydrostatics": 75
+    },
+    "types_covered": {
+      "Conceptual": 81,
+      "Numerical": 19
+    },
+    "difficulty_breakdown": {
+      "Basic": 61,
+      "Medium": 24,
+      "Advanced": 15
+    },
+    "verification_status_breakdown": {
+      "verified": 92,
+      "corrected_typo": 7,
+      "needs_manual_review": 1
+    },
+    "diagram_questions": [
+      "FM_Q168",
+      "FM_Q185"
+    ],
+    "flagged_questions_count": 8,
+    "flagged_questions": [
+      {
+        "id": "FM_Q195",
+        "pdf_q_no": 195,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q196",
+        "pdf_q_no": 196,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q197",
+        "pdf_q_no": 197,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q198",
+        "pdf_q_no": 198,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q199",
+        "pdf_q_no": 199,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q156",
+        "pdf_q_no": 156,
+        "status": "needs_manual_review",
+        "issue_note": "Redwood viscometer is a comparative efflux viscometer (Redwood seconds); PDF marks A."
+      },
+      {
+        "id": "FM_Q192",
+        "pdf_q_no": 192,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints option B as 25.6 N/m^2 instead of 25.6 kN/m^2 (exact calculated value 25600 N/m^2)."
+      },
+      {
+        "id": "FM_Q200",
+        "pdf_q_no": 200,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      }
+    ],
+    "minor_notes_on_verified_count": 0,
+    "minor_notes_on_verified": [],
+    "duplicates_cross_referenced_with_later_pages": [
+      "FM_Q157 (dup of FM_Q102)",
+      "FM_Q161 (dup of FM_Q079)",
+      "FM_Q167 (dup of FM_Q165)",
+      "FM_Q177 (dup of FM_Q175)",
+      "FM_Q178 (dup of FM_Q151)",
+      "FM_Q179 (dup of FM_Q175)",
+      "FM_Q199 (dup of FM_Q024)",
+      "FM_Q223 (dup of FM_Q218)",
+      "FM_Q232 (dup of FM_Q024)",
+      "FM_Q242 (dup of FM_Q227)",
+      "FM_Q244 (dup of FM_Q024)",
+      "FM_Q246 (dup of FM_Q205)",
+      "FM_Q251 (dup of FM_Q220)"
+    ],
+    "remaining_pages_or_q_numbers": "Pages 257-380 (Q255 onwards)"
+  }
+}

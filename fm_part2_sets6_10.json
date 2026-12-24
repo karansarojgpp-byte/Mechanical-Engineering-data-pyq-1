@@ -1,0 +1,2464 @@
+{
+  "metadata": {
+    "file_name": "fm_part2_sets6_10.json",
+    "version": "1.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 2 (Sets 6-10, 50 questions grouped by actual content difficulty)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "206-380",
+    "pages_extracted_in_this_batch": "217-226",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually and assigned Basic, Medium, or Advanced regardless of its original PDF question number.",
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 50 questions in Part 2 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 6,
+      "set_name": "Set 6 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q055",
+          "pdf_q_no": 55,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newton's Law of Viscosity",
+          "topic_hi": "न्यूटन का श्यानता नियम",
+          "question_en": "For fluid the shear stress is directly proportional to:",
+          "question_hi": "तरल के लिए कर्तन प्रतिबल किसके प्रत्यक्ष समानुपाती होता है?",
+          "options": {
+            "A": {
+              "en": "Size",
+              "hi": "साइज"
+            },
+            "B": {
+              "en": "Shape",
+              "hi": "आकृति"
+            },
+            "C": {
+              "en": "Strain rate",
+              "hi": "विकृति दर"
+            },
+            "D": {
+              "en": "Strain",
+              "hi": "विकृति"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "By Newton's law of viscosity, shear stress in a fluid is directly proportional to the rate of shear strain ($d\\theta/dt$ or $du/dy$).",
+          "explanation_hi": "न्यूटन के श्यानता नियम के अनुसार, तरल में कर्तन प्रतिबल कर्तन विकृति की दर ($d\\theta/dt$ या $du/dy$) के समानुपाती होता है।",
+          "formula_used": "$\\tau \\propto \\frac{d\\theta}{dt} = \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 217
+        },
+        {
+          "id": "FM_Q057",
+          "pdf_q_no": 57,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Viscosity Definition",
+          "topic_hi": "श्यानता की परिभाषा",
+          "question_en": "The property of a fluid which offers resistance to the movement of one layer of fluid over another layer of fluid is called:",
+          "question_hi": "तरल का वह गुण जिसके कारण तरल की एक परत दूसरी परत की गति का विरोध करती है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Turbidity",
+              "hi": "मैलापन"
+            },
+            "B": {
+              "en": "Specific weight",
+              "hi": "विशिष्ट भार"
+            },
+            "C": {
+              "en": "Viscosity",
+              "hi": "श्यानता (Viscosity)"
+            },
+            "D": {
+              "en": "Fluidity",
+              "hi": "तरलता"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Viscosity is the internal resistance of a fluid to flow, caused by internal friction between adjacent layers.",
+          "explanation_hi": "श्यानता तरल का वह गुण है जो उसकी एक परत के दूसरी परत पर फिसलने का विरोध करता है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 217
+        },
+        {
+          "id": "FM_Q058",
+          "pdf_q_no": 58,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid",
+          "topic_hi": "न्यूटनी तरल",
+          "question_en": "A real fluid in which shear stress is proportional to rate of shear strain is:",
+          "question_hi": "एक वास्तविक तरल जिसमें कर्तन प्रतिबल, कर्तन विकृति की दर के समानुपाती होता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Ideal fluid",
+              "hi": "आदर्श तरल"
+            },
+            "B": {
+              "en": "Non-Newtonian fluid",
+              "hi": "अनन्यूटनी तरल"
+            },
+            "C": {
+              "en": "Ideal solid",
+              "hi": "आदर्श ठोस"
+            },
+            "D": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटनी तरल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A real fluid that obeys Newton's law of viscosity ($\\tau = \\mu \\frac{du}{dy}$) is called a Newtonian fluid.",
+          "explanation_hi": "वह वास्तविक तरल जो न्यूटन के श्यानता नियम का पालन करता है, न्यूटनी तरल कहलाता है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 217
+        },
+        {
+          "id": "FM_Q059",
+          "pdf_q_no": 59,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Basic Property of Fluid",
+          "topic_hi": "तरल का मूल गुणधर्म",
+          "question_en": "Which of the following is the basic property of fluid?",
+          "question_hi": "तरल का मूल गुणधर्म निम्न में से कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "It undergoes a definite deformation",
+              "hi": "इसमें निश्चित विरूपण होता है"
+            },
+            "B": {
+              "en": "Never regains its original shape on release of shear stress",
+              "hi": "कर्तन प्रतिबल हटाने पर अपने वास्तविक आकार में कभी नहीं आता है"
+            },
+            "C": {
+              "en": "More compact in structure",
+              "hi": "संरचना में अधिक सघन"
+            },
+            "D": {
+              "en": "Can resist tangential stresses in static condition",
+              "hi": "स्थिर अवस्था में स्पर्शीय प्रतिबलों का प्रतिरोध कर सकता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Unlike elastic solids, fluids deform continuously under shear stress and never regain their original shape when the shear stress is removed.",
+          "explanation_hi": "ठोस के विपरीत, कर्तन प्रतिबल हटाने पर तरल कभी भी अपने प्रारंभिक आकार में वापस नहीं आता।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 217
+        },
+        {
+          "id": "FM_Q060",
+          "pdf_q_no": 60,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Volume",
+          "topic_hi": "विशिष्ट आयतन",
+          "question_en": "Specific volume is reciprocal of:",
+          "question_hi": "विशिष्ट आयतन ______ का व्युत्क्रम है।",
+          "options": {
+            "A": {
+              "en": "Area",
+              "hi": "क्षेत्रफल"
+            },
+            "B": {
+              "en": "Mass",
+              "hi": "द्रव्यमान"
+            },
+            "C": {
+              "en": "Mass density",
+              "hi": "द्रव्यमान घनत्व"
+            },
+            "D": {
+              "en": "Volume",
+              "hi": "आयतन"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Specific volume $v = \\frac{V}{m} = \\frac{1}{\\rho}$, which is the reciprocal of mass density.",
+          "explanation_hi": "विशिष्ट आयतन $v = \\frac{V}{m} = \\frac{1}{\\rho}$ द्रव्यमान घनत्व का व्युत्क्रम होता है।",
+          "formula_used": "$v = \\frac{1}{\\rho}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 218
+        },
+        {
+          "id": "FM_Q062",
+          "pdf_q_no": 62,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Shear Stress at Rest",
+          "topic_hi": "स्थिर अवस्था में कर्तन प्रतिबल",
+          "question_en": "When the fluid is at rest, the shear stress in $\\mathrm{N/m^2}$ is:",
+          "question_hi": "जब तरल स्थिर अवस्था में होता है, तब $\\mathrm{N/m^2}$ में कर्तन प्रतिबल क्या होता है?",
+          "options": {
+            "A": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "B": {
+              "en": "1",
+              "hi": "1"
+            },
+            "C": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "D": {
+              "en": "0",
+              "hi": "0"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "When a fluid is at rest, $du/dy = 0$, so shear stress $\\tau = \\mu (du/dy) = 0$.",
+          "explanation_hi": "स्थिर अवस्था में $du/dy = 0$ होता है, इसलिए कर्तन प्रतिबल $\\tau = 0$ होता है।",
+          "formula_used": "$\\tau = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 218
+        },
+        {
+          "id": "FM_Q064",
+          "pdf_q_no": 64,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Laminar Flow Law",
+          "topic_hi": "पटलीय प्रवाह नियम",
+          "question_en": "In a laminar flow, ______ can be applied.",
+          "question_hi": "पटलीय प्रवाह (Laminar flow) में ______ नियम को लागू किया जा सकता है।",
+          "options": {
+            "A": {
+              "en": "Fresnel law",
+              "hi": "फ्रेस्नेल नियम"
+            },
+            "B": {
+              "en": "Snell's law",
+              "hi": "स्नेल नियम"
+            },
+            "C": {
+              "en": "Newton's law of viscosity",
+              "hi": "न्यूटन का श्यानता नियम"
+            },
+            "D": {
+              "en": "Grashof's law",
+              "hi": "ग्राशॉफ नियम"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In laminar flow, fluid layers slide smoothly over one another, so Newton's law of viscosity applies directly.",
+          "explanation_hi": "पटलीय प्रवाह में तरल परतें एक-दूसरे पर आसानी से फिसलती हैं और इसमें न्यूटन का श्यानता नियम लागू होता है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 218
+        },
+        {
+          "id": "FM_Q065",
+          "pdf_q_no": 65,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Forces on Static Fluid",
+          "topic_hi": "स्थिर तरल पर बल",
+          "question_en": "Which of the following forces does NOT act on fluid which is at rest?",
+          "question_hi": "यदि कोई तरल पदार्थ स्थिर अवस्था में है, तो उस पर निम्न में से कौन-सा बल कार्य नहीं करता है?",
+          "options": {
+            "A": {
+              "en": "Viscous",
+              "hi": "श्यान बल (Viscous)"
+            },
+            "B": {
+              "en": "Surface tension",
+              "hi": "पृष्ठ तनाव"
+            },
+            "C": {
+              "en": "Hydrostatic",
+              "hi": "द्रवस्थैतिक"
+            },
+            "D": {
+              "en": "Gravity",
+              "hi": "गुरुत्वाकर्षण"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Viscous forces arise only due to relative motion between fluid layers; hence they are zero when the fluid is at rest.",
+          "explanation_hi": "श्यान बल केवल सापेक्ष गति होने पर लगता है, इसलिए स्थिर तरल पर श्यान बल कार्य नहीं करता।",
+          "formula_used": "$F_v = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q066",
+          "pdf_q_no": 66,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Viscosity",
+          "topic_hi": "आदर्श तरल श्यानता",
+          "question_en": "The value of viscosity of an ideal fluid is:",
+          "question_hi": "एक आदर्श तरल पदार्थ की श्यानता का मान कितना होता है?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": ">2",
+              "hi": ">2"
+            },
+            "C": {
+              "en": ">1",
+              "hi": ">1"
+            },
+            "D": {
+              "en": "0",
+              "hi": "0"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal fluid is inviscid, meaning its viscosity is zero.",
+          "explanation_hi": "आदर्श तरल अश्यान होता है, अतः इसकी श्यानता शून्य ($0$) होती है।",
+          "formula_used": "$\\mu = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q068",
+          "pdf_q_no": 68,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Density",
+          "topic_hi": "आदर्श तरल घनत्व",
+          "question_en": "Density of an ideal fluid is always:",
+          "question_hi": "एक आदर्श तरल का घनत्व हमेशा ______ होता है।",
+          "options": {
+            "A": {
+              "en": "Decreasing",
+              "hi": "घटता हुआ"
+            },
+            "B": {
+              "en": "Zero",
+              "hi": "शून्य"
+            },
+            "C": {
+              "en": "Increasing",
+              "hi": "बढ़ता हुआ"
+            },
+            "D": {
+              "en": "Constant",
+              "hi": "स्थिर (Constant)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal fluid is incompressible, so its density remains constant.",
+          "explanation_hi": "आदर्श तरल असंपीड्य होता है, इसलिए उसका घनत्व हमेशा स्थिर (Constant) रहता है।",
+          "formula_used": "$\\rho = \\mathrm{constant}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "set_name": "Set 7 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q070",
+          "pdf_q_no": 70,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Static Shear Stress",
+          "topic_hi": "स्थिर अवस्था अपरूपण प्रतिबल",
+          "question_en": "Shear stress for a fluid at rest is:",
+          "question_hi": "स्थिर अवस्था वाले तरल पदार्थों का अपरूपण प्रतिबल ______ होता है।",
+          "options": {
+            "A": {
+              "en": "Positive",
+              "hi": "धनात्मक"
+            },
+            "B": {
+              "en": "Zero",
+              "hi": "शून्य"
+            },
+            "C": {
+              "en": "Unpredictable",
+              "hi": "अननुमेय"
+            },
+            "D": {
+              "en": "Negative",
+              "hi": "ऋणात्मक"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Shear stress is zero for any fluid at rest.",
+          "explanation_hi": "स्थिर अवस्था में तरल पदार्थों पर अपरूपण प्रतिबल शून्य होता है।",
+          "formula_used": "$\\tau = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q062"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q071",
+          "pdf_q_no": 71,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Incompressible Fluid",
+          "topic_hi": "असंपीड्य तरल",
+          "question_en": "______ fluid is incompressible.",
+          "question_hi": "______ तरल असंपीड्य (Incompressible) होता है।",
+          "options": {
+            "A": {
+              "en": "Non-Newtonian",
+              "hi": "गैर-न्यूटोनियन"
+            },
+            "B": {
+              "en": "Newtonian",
+              "hi": "न्यूटोनियन"
+            },
+            "C": {
+              "en": "Real",
+              "hi": "वास्तविक"
+            },
+            "D": {
+              "en": "Ideal",
+              "hi": "आदर्श (Ideal)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal fluid is defined as incompressible and inviscid.",
+          "explanation_hi": "आदर्श तरल को असंपीड्य और अश्यान माना जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q073",
+          "pdf_q_no": 73,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Viscosity Meaning",
+          "topic_hi": "श्यानता का अर्थ",
+          "question_en": "The viscosity as a property of a fluid indicates:",
+          "question_hi": "द्रव पदार्थ की श्यानता क्या दर्शाती है?",
+          "options": {
+            "A": {
+              "en": "Its resistance to flow over the surface",
+              "hi": "सतह पर प्रवाहित होने के प्रति इसका प्रतिरोध"
+            },
+            "B": {
+              "en": "How well the fluid will adhere to a metal surface",
+              "hi": "कोई द्रव धातु की सतह पर कितनी अच्छी तरह चिपकता है"
+            },
+            "C": {
+              "en": "Variation of static pressure with height in the liquid body",
+              "hi": "द्रव पिंड में ऊँचाई के साथ स्थैतिक दाब में परिवर्तन"
+            },
+            "D": {
+              "en": "Variation of thermal conductivity with temperature",
+              "hi": "ताप के साथ तापीय चालकता में परिवर्तन"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Viscosity quantifies a fluid's internal resistance to flowing or shearing.",
+          "explanation_hi": "श्यानता तरल के प्रवाह या विरूपण के प्रति आंतरिक प्रतिरोध को दर्शाती है।",
+          "formula_used": "$\\tau = \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 220
+        },
+        {
+          "id": "FM_Q075",
+          "pdf_q_no": 75,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Fluid Definition",
+          "topic_hi": "तरल की परिभाषा",
+          "question_en": "A fluid is defined as one which:",
+          "question_hi": "द्रव पदार्थ को ऐसे पदार्थ के रूप में परिभाषित किया जाता है जो:",
+          "options": {
+            "A": {
+              "en": "Is solid-like when there is no motion",
+              "hi": "गति न होने पर ठोस जैसा होता है"
+            },
+            "B": {
+              "en": "Deforms continuously when subjected to shear stress",
+              "hi": "अपरूपण प्रतिबल के अधीन होने पर लगातार विकृत होता है"
+            },
+            "C": {
+              "en": "Can withstand elongation",
+              "hi": "दीर्घाकरण को सहन कर सकता है"
+            },
+            "D": {
+              "en": "Cannot withstand shear",
+              "hi": "अपरूपण को सहन नहीं कर सकता"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "By definition, a fluid deforms continuously under the application of any shear stress.",
+          "explanation_hi": "परिभाषा के अनुसार, तरल अपरूपण प्रतिबल लगने पर लगातार विरूपित होता रहता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 220
+        },
+        {
+          "id": "FM_Q076",
+          "pdf_q_no": 76,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Kinematic Viscosity Ratio",
+          "topic_hi": "शुद्धगतिक श्यानता अनुपात",
+          "question_en": "Kinematic viscosity is the ratio of:",
+          "question_hi": "शुद्धगतिक श्यानता किसका अनुपात है?",
+          "options": {
+            "A": {
+              "en": "Mass of liquid to absolute viscosity",
+              "hi": "द्रव के द्रव्यमान एवं आपेक्षिक श्यानता का"
+            },
+            "B": {
+              "en": "Absolute viscosity to density of liquid",
+              "hi": "आपेक्षिक श्यानता एवं द्रव के घनत्व का"
+            },
+            "C": {
+              "en": "Density of liquid to absolute viscosity",
+              "hi": "द्रव के घनत्व एवं आपेक्षिक श्यानता का"
+            },
+            "D": {
+              "en": "Absolute viscosity to mass of the liquid",
+              "hi": "आपेक्षिक श्यानता एवं द्रव के द्रव्यमान का"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$\\nu = \\frac{\\mu}{\\rho}$, absolute (dynamic) viscosity divided by mass density.",
+          "explanation_hi": "शुद्धगतिक श्यानता $\\nu = \\frac{\\mu}{\\rho}$ गतिक श्यानता और घनत्व का अनुपात है।",
+          "formula_used": "$\\nu = \\frac{\\mu}{\\rho}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q039"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 220
+        },
+        {
+          "id": "FM_Q077",
+          "pdf_q_no": 77,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Water Fluid Type",
+          "topic_hi": "जल का प्रकार",
+          "question_en": "Water is a:",
+          "question_hi": "जल ______ है।",
+          "options": {
+            "A": {
+              "en": "Brinkmann fluid",
+              "hi": "ब्रिंकमैन द्रव"
+            },
+            "B": {
+              "en": "Hydrodynamic fluid",
+              "hi": "हाइड्रोडायनामिक द्रव"
+            },
+            "C": {
+              "en": "Hydrostatic fluid",
+              "hi": "हाइड्रोस्टैटिक द्रव"
+            },
+            "D": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटोनियन द्रव"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Water obeys Newton's law of viscosity at constant temperature and pressure, so it is a Newtonian fluid.",
+          "explanation_hi": "जल स्थिर ताप और दाब पर न्यूटन के श्यानता नियम का पालन करता है, इसलिए यह न्यूटोनियन द्रव है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        },
+        {
+          "id": "FM_Q078",
+          "pdf_q_no": 78,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Kinematic Viscosity Definition",
+          "topic_hi": "शुद्धगतिक श्यानता परिभाषा",
+          "question_en": "The kinematic viscosity of a fluid is the:",
+          "question_hi": "तरल की शुद्धगतिक श्यानता है:",
+          "options": {
+            "A": {
+              "en": "Viscous force / strain",
+              "hi": "श्यान बल / विकृति"
+            },
+            "B": {
+              "en": "Dynamic viscosity / pressure",
+              "hi": "गतिक श्यानता / दाब"
+            },
+            "C": {
+              "en": "Dynamic viscosity / density",
+              "hi": "गतिक श्यानता / घनत्व"
+            },
+            "D": {
+              "en": "Viscous force / flow rate",
+              "hi": "श्यान बल / प्रवाह दर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$\\nu = \\frac{\\mu}{\\rho}$.",
+          "explanation_hi": "$\\nu = \\frac{\\mu}{\\rho}$।",
+          "formula_used": "$\\nu = \\frac{\\mu}{\\rho}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q039"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        },
+        {
+          "id": "FM_Q079",
+          "pdf_q_no": 79,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Dynamic Viscosity Dimensions",
+          "topic_hi": "गतिक श्यानता की विमा",
+          "question_en": "The dimension of dynamic viscosity of a fluid is:",
+          "question_hi": "किसी द्रव की गतिक श्यानता की विमा है:",
+          "options": {
+            "A": {
+              "en": "$[MLT^{-1}]$",
+              "hi": "$[MLT^{-1}]$"
+            },
+            "B": {
+              "en": "$[ML^{-1}T^{-1}]$",
+              "hi": "$[ML^{-1}T^{-1}]$"
+            },
+            "C": {
+              "en": "$[LT^{-2}]$",
+              "hi": "$[LT^{-2}]$"
+            },
+            "D": {
+              "en": "$[L^2T^{-1}]$",
+              "hi": "$[L^2T^{-1}]$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$\\mu$ has SI unit $\\mathrm{N\\cdot s/m^2} = \\mathrm{kg/(m\\cdot s)}$, giving dimensions $[ML^{-1}T^{-1}]$.",
+          "explanation_hi": "गतिक श्यानता का SI मात्रक $\\mathrm{N\\cdot s/m^2}$ है, अतः विमा $[ML^{-1}T^{-1}]$ है।",
+          "formula_used": "$[\\mu] = [ML^{-1}T^{-1}]$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        },
+        {
+          "id": "FM_Q080",
+          "pdf_q_no": 80,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Flow",
+          "topic_hi": "आदर्श द्रव प्रवाह",
+          "question_en": "In an ideal fluid flow, the:",
+          "question_hi": "आदर्श द्रव प्रवाह में:",
+          "options": {
+            "A": {
+              "en": "Viscosity is zero",
+              "hi": "श्यानता शून्य होती है"
+            },
+            "B": {
+              "en": "Pressure is equal everywhere",
+              "hi": "दाब हर जगह बराबर होता है"
+            },
+            "C": {
+              "en": "Pressure increases linearly with depth",
+              "hi": "दाब गहराई के साथ रैखिक बढ़ता है"
+            },
+            "D": {
+              "en": "Surface tension forces are zero",
+              "hi": "पृष्ठ तनाव बल शून्य होते हैं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "An ideal fluid flow assumes zero viscosity (no viscous friction loss).",
+          "explanation_hi": "आदर्श द्रव प्रवाह में श्यानता शून्य ($\\mu = 0$) मानी जाती है।",
+          "formula_used": "$\\mu = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        },
+        {
+          "id": "FM_Q081",
+          "pdf_q_no": 81,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Shear Stress in Newtonian Fluid",
+          "topic_hi": "न्यूटोनियन द्रव में अपरूपण प्रतिबल",
+          "question_en": "In a Newtonian fluid, the shear stress:",
+          "question_hi": "न्यूटोनियन द्रव में अपरूपण प्रतिबल:",
+          "options": {
+            "A": {
+              "en": "Balances pressure",
+              "hi": "दाब को संतुलित करता है"
+            },
+            "B": {
+              "en": "Balances inertia stress",
+              "hi": "जड़त्व प्रतिबल को संतुलित करता है"
+            },
+            "C": {
+              "en": "Is directly proportional to rate of shear strain",
+              "hi": "अपरूपण विकृति की दर के समानुपाती होता है"
+            },
+            "D": {
+              "en": "Is inversely proportional to the strain",
+              "hi": "विकृति के व्युत्क्रमानुपाती होता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "By Newton's law of viscosity, $\\tau = \\mu \\frac{d\\theta}{dt}$.",
+          "explanation_hi": "न्यूटन के श्यानता नियम से $\\tau \\propto \\frac{d\\theta}{dt}$।",
+          "formula_used": "$\\tau = \\mu \\frac{d\\theta}{dt}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q055"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "set_name": "Set 8 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q082",
+          "pdf_q_no": 82,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pascal Unit Conversion",
+          "topic_hi": "पास्कल मात्रक रूपांतरण",
+          "question_en": "$1.0\\ \\mathrm{N/m^2}$ is equal to:",
+          "question_hi": "$1.0\\ \\mathrm{N/m^2}$ किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "1.0 Pa",
+              "hi": "1.0 Pa"
+            },
+            "B": {
+              "en": "1.0 MPa",
+              "hi": "1.0 MPa"
+            },
+            "C": {
+              "en": "1.0 bar",
+              "hi": "1.0 bar"
+            },
+            "D": {
+              "en": "1.0 kPa",
+              "hi": "1.0 kPa"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "By definition, $1\\ \\mathrm{Pa} = 1\\ \\mathrm{N/m^2}$.",
+          "explanation_hi": "परिभाषा से $1\\ \\mathrm{Pa} = 1\\ \\mathrm{N/m^2}$ होता है।",
+          "formula_used": "$1\\ \\mathrm{Pa} = 1\\ \\mathrm{N/m^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        },
+        {
+          "id": "FM_Q083",
+          "pdf_q_no": 83,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Gravity Definition",
+          "topic_hi": "आपेक्षिक घनत्व परिभाषा",
+          "question_en": "The ratio of the weight density of a fluid to the weight density of a standard fluid is called:",
+          "question_hi": "एक द्रव के भार घनत्व और मानक द्रव के भार घनत्व का अनुपात क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Specific weight",
+              "hi": "आपेक्षिक भार"
+            },
+            "B": {
+              "en": "Specific volume",
+              "hi": "विशिष्ट आयतन"
+            },
+            "C": {
+              "en": "Specific gravity",
+              "hi": "आपेक्षिक घनत्व (Specific gravity)"
+            },
+            "D": {
+              "en": "Mass density",
+              "hi": "द्रव्यमान घनत्व"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Specific gravity $S = \\frac{w_{\\mathrm{fluid}}}{w_{\\mathrm{standard}}}$.",
+          "explanation_hi": "आपेक्षिक घनत्व (विशिष्ट गुरुत्व) द्रव के भार घनत्व और मानक द्रव के भार घनत्व का अनुपात है।",
+          "formula_used": "$S = \\frac{\\gamma_{\\mathrm{fluid}}}{\\gamma_{\\mathrm{standard}}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 221
+        },
+        {
+          "id": "FM_Q084",
+          "pdf_q_no": 84,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Non-Fluid Property",
+          "topic_hi": "तरल का गुण नहीं",
+          "question_en": "______ is NOT a property of fluid.",
+          "question_hi": "______ द्रव का गुण नहीं है।",
+          "options": {
+            "A": {
+              "en": "Area",
+              "hi": "क्षेत्रफल (Area)"
+            },
+            "B": {
+              "en": "Specific volume",
+              "hi": "विशिष्ट आयतन"
+            },
+            "C": {
+              "en": "Specific weight",
+              "hi": "आपेक्षिक भार"
+            },
+            "D": {
+              "en": "Mass density",
+              "hi": "द्रव्यमान घनत्व"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Area is a geometric property, not an intrinsic fluid property.",
+          "explanation_hi": "क्षेत्रफल एक ज्यामितीय माप है, तरल का गुण नहीं है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 222
+        },
+        {
+          "id": "FM_Q086",
+          "pdf_q_no": 86,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Imaginary Fluid",
+          "topic_hi": "काल्पनिक द्रव",
+          "question_en": "Which of the following is an imaginary fluid?",
+          "question_hi": "निम्नलिखित में से कौन-सा एक काल्पनिक द्रव है?",
+          "options": {
+            "A": {
+              "en": "Non-Newtonian fluid",
+              "hi": "नॉन-न्यूटोनियन द्रव"
+            },
+            "B": {
+              "en": "Ideal fluid",
+              "hi": "आदर्श द्रव (Ideal fluid)"
+            },
+            "C": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटोनियन द्रव"
+            },
+            "D": {
+              "en": "Real fluid",
+              "hi": "वास्तविक द्रव"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "An ideal fluid (zero viscosity, incompressible, zero surface tension) does not exist in reality and is imaginary.",
+          "explanation_hi": "आदर्श द्रव (शून्य श्यानता, असंपीड्य) एक काल्पनिक द्रव है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 222
+        },
+        {
+          "id": "FM_Q088",
+          "pdf_q_no": 88,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Boiling Point vs Pressure",
+          "topic_hi": "दाब और क्वथनांक",
+          "question_en": "With a decrease in pressure the boiling point of water will:",
+          "question_hi": "दाब में कमी होने पर जल का क्वथनांक:",
+          "options": {
+            "A": {
+              "en": "Remain the same",
+              "hi": "समान रहेगा"
+            },
+            "B": {
+              "en": "Increase",
+              "hi": "बढ़ेगा"
+            },
+            "C": {
+              "en": "Decrease",
+              "hi": "घटेगा (Decrease)"
+            },
+            "D": {
+              "en": "First increase and then decrease",
+              "hi": "पहले बढ़ेगा और फिर घटेगा"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Boiling occurs when vapor pressure equals surrounding pressure. Decreasing pressure lowers the boiling point.",
+          "explanation_hi": "दाब घटने पर जल का क्वथनांक घटता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 222
+        },
+        {
+          "id": "FM_Q091",
+          "pdf_q_no": 91,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Kinematic Viscosity Formula",
+          "topic_hi": "शुद्धगतिक श्यानता सूत्र",
+          "question_en": "The kinematic viscosity $\\varepsilon$ is given by the relation:",
+          "question_hi": "काइनेमेटिक श्यानता $\\varepsilon$ किस संबंध के द्वारा दिया जाता है?",
+          "options": {
+            "A": {
+              "en": "$\\varepsilon = \\eta / \\rho$",
+              "hi": "$\\varepsilon = \\eta / \\rho$"
+            },
+            "B": {
+              "en": "$\\varepsilon = \\eta \\rho$",
+              "hi": "$\\varepsilon = \\eta \\rho$"
+            },
+            "C": {
+              "en": "$\\varepsilon = \\rho / \\eta$",
+              "hi": "$\\varepsilon = \\rho / \\eta$"
+            },
+            "D": {
+              "en": "$\\varepsilon = \\eta + \\rho$",
+              "hi": "$\\varepsilon = \\eta + \\rho$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Kinematic viscosity is the ratio of dynamic viscosity ($\\eta$) to density ($\\rho$): $\\varepsilon = \\eta / \\rho$.",
+          "explanation_hi": "काइनेमेटिक श्यानता गतिक श्यानता ($\\eta$) और घनत्व ($\\rho$) का अनुपात है।",
+          "formula_used": "$\\varepsilon = \\frac{\\eta}{\\rho}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 223
+        },
+        {
+          "id": "FM_Q092",
+          "pdf_q_no": 92,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Specific Gravity Ratio",
+          "topic_hi": "विशिष्ट गुरुत्व अनुपात",
+          "question_en": "The ratio of the specific weight of the liquid to the specific weight of a standard fluid is known as:",
+          "question_hi": "मानक तरल पदार्थ के विशिष्ट वजन से तरल के विशिष्ट वजन का अनुपात कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Specific volume",
+              "hi": "विशिष्ट आयतन"
+            },
+            "B": {
+              "en": "Weight density",
+              "hi": "वजन घनत्व"
+            },
+            "C": {
+              "en": "Specific gravity",
+              "hi": "विशिष्ट गुरुत्व"
+            },
+            "D": {
+              "en": "Viscosity",
+              "hi": "श्यानता"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Specific gravity is the ratio of specific weight of a liquid to that of standard water.",
+          "explanation_hi": "विशिष्ट गुरुत्व तरल के विशिष्ट भार और मानक तरल के विशिष्ट भार का अनुपात है।",
+          "formula_used": "$S = \\frac{w}{w_s}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "Duplicate of FM_Q083"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 223
+        },
+        {
+          "id": "FM_Q097",
+          "pdf_q_no": 97,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension Units",
+          "topic_hi": "पृष्ठ तनाव मात्रक",
+          "question_en": "Surface tension has the units of:",
+          "question_hi": "पृष्ठ तनाव की इकाई होती है:",
+          "options": {
+            "A": {
+              "en": "Newtons/m^2",
+              "hi": "न्यूटन/मी^2"
+            },
+            "B": {
+              "en": "Newtons/mm^2",
+              "hi": "न्यूटन/मिमी^2"
+            },
+            "C": {
+              "en": "Newtons/m",
+              "hi": "न्यूटन/मी"
+            },
+            "D": {
+              "en": "Newtons",
+              "hi": "न्यूटन"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Surface tension $\\sigma = F/L$ has SI unit $\\mathrm{N/m}$.",
+          "explanation_hi": "पृष्ठ तनाव की इकाई न्यूटन/मीटर ($\\mathrm{N/m}$) होती है।",
+          "formula_used": "$\\sigma = \\frac{F}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q018"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 224
+        },
+        {
+          "id": "FM_Q099",
+          "pdf_q_no": 99,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Poise Unit",
+          "topic_hi": "पॉइज मात्रक",
+          "question_en": "Poise is the unit of:",
+          "question_hi": "पॉइज किसकी इकाई है?",
+          "options": {
+            "A": {
+              "en": "Surface tension",
+              "hi": "पृष्ठ तनाव"
+            },
+            "B": {
+              "en": "Capillarity",
+              "hi": "केशिकत्व"
+            },
+            "C": {
+              "en": "Viscosity",
+              "hi": "श्यानता (Viscosity)"
+            },
+            "D": {
+              "en": "Shear stress in fluids",
+              "hi": "तरल में अपरूपण प्रतिबल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Poise is the CGS unit of dynamic viscosity ($1\\ \\mathrm{Poise} = 0.1\\ \\mathrm{Pa\\cdot s}$).",
+          "explanation_hi": "पॉइज गतिक श्यानता की CGS इकाई है।",
+          "formula_used": "$1\\ \\mathrm{Pa\\cdot s} = 10\\ \\mathrm{Poise}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 225
+        },
+        {
+          "id": "FM_Q100",
+          "pdf_q_no": 100,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Hydraulics Definition",
+          "topic_hi": "हाइड्रोलिक्स की परिभाषा",
+          "question_en": "The branch of Engineering Science which deals with water at rest or in motion is called:",
+          "question_hi": "इंजीनियरिंग विज्ञान की वह शाखा जो पानी के स्थिर या गति की स्थिति से संबंधित है, कहलाती है:",
+          "options": {
+            "A": {
+              "en": "Hydraulics",
+              "hi": "हाइड्रोलिक्स"
+            },
+            "B": {
+              "en": "Fluid mechanics",
+              "hi": "तरल यांत्रिकी"
+            },
+            "C": {
+              "en": "Applied mechanics",
+              "hi": "अनुप्रयुक्त यांत्रिकी"
+            },
+            "D": {
+              "en": "Kinematics",
+              "hi": "शुद्धगतिकी"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Hydraulics specifically deals with the behavior of water (and liquids) at rest or in motion.",
+          "explanation_hi": "हाइड्रोलिक्स पानी के स्थिर या गतिमान व्यवहार के अध्ययन से संबंधित शाखा है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 225
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "set_name": "Set 9 (Basic / Medium)",
+      "difficulty_level": "Basic / Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q102",
+          "pdf_q_no": 102,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Spherical Raindrops",
+          "topic_hi": "वर्षा की बूंदों का गोलाकार होना",
+          "question_en": "Rain drops are spherical because of:",
+          "question_hi": "बारिश की बूंदें गोलाकार होती हैं क्योंकि:",
+          "options": {
+            "A": {
+              "en": "Viscosity",
+              "hi": "श्यानता"
+            },
+            "B": {
+              "en": "Air resistance",
+              "hi": "हवा प्रतिरोध"
+            },
+            "C": {
+              "en": "Surface tension forces",
+              "hi": "पृष्ठ तनाव बल"
+            },
+            "D": {
+              "en": "Atmospheric pressure",
+              "hi": "वायुमंडलीय दाब"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Surface tension minimizes the surface area for a given volume, pulling raindrops into spherical shapes.",
+          "explanation_hi": "पृष्ठ तनाव न्यूनतम क्षेत्रफल रखने की प्रवृत्ति के कारण बारिश की बूंदों को गोलाकार बना देता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 225
+        },
+        {
+          "id": "FM_Q104",
+          "pdf_q_no": 104,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Surface Tension of Mercury",
+          "topic_hi": "पारे का पृष्ठ तनाव",
+          "question_en": "The surface tension of mercury at normal temperature compared to that of water is:",
+          "question_hi": "सामान्य तापमान पर पारे का पृष्ठ तनाव पानी की तुलना में:",
+          "options": {
+            "A": {
+              "en": "More",
+              "hi": "अधिक होता है"
+            },
+            "B": {
+              "en": "Less",
+              "hi": "कम होता है"
+            },
+            "C": {
+              "en": "Same",
+              "hi": "समान रहता है"
+            },
+            "D": {
+              "en": "More or less depending on size of glass tube",
+              "hi": "काँच नली के आकार पर निर्भर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "At $20^\\circ\\mathrm{C}$, surface tension of mercury is $\\approx 0.480\\ \\mathrm{N/m}$ vs water $\\approx 0.0736\\ \\mathrm{N/m}$, so mercury's surface tension is much higher.",
+          "explanation_hi": "$20^\\circ\\mathrm{C}$ पर पारे का पृष्ठ तनाव ($0.480\\ \\mathrm{N/m}$) पानी ($0.0736\\ \\mathrm{N/m}$) से बहुत अधिक होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 226
+        },
+        {
+          "id": "FM_Q056",
+          "pdf_q_no": 56,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Plastic Fluid",
+          "topic_hi": "आदर्श प्लास्टिक तरल",
+          "question_en": "A fluid in which shear stress is more than the yield value, and shear stress is proportional to the rate of shear strain, is:",
+          "question_hi": "वह तरल जिसमें कर्तन प्रतिबल, पराभव मान से अधिक होता है तथा कर्तन प्रतिबल विकृति दर के समानुपाती होता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Ideal fluid",
+              "hi": "आदर्श तरल"
+            },
+            "B": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटनी तरल"
+            },
+            "C": {
+              "en": "Real fluid",
+              "hi": "वास्तविक तरल"
+            },
+            "D": {
+              "en": "Ideal plastic fluid",
+              "hi": "आदर्श प्लास्टिक तरल (Bingham plastic)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An ideal plastic (Bingham plastic) fluid requires a finite yield stress $\\tau_0$ to start flowing, after which $\\tau = \\tau_0 + \\mu \\frac{du}{dy}$. Example: toothpaste.",
+          "explanation_hi": "आदर्श प्लास्टिक (बिंगहम प्लास्टिक) तरल में प्रवाह शुरू होने के लिए न्यूनतम पराभव प्रतिबल $\\tau_0$ चाहिए, उसके बाद कर्तन प्रतिबल विकृति दर के समानुपाती होता है। उदाहरण: टूथपेस्ट।",
+          "formula_used": "$\\tau = \\tau_0 + \\mu \\frac{du}{dy}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 217
+        },
+        {
+          "id": "FM_Q061",
+          "pdf_q_no": 61,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newtonian Fluid Force-Velocity",
+          "topic_hi": "न्यूटनी तरल बल-वेग गणना",
+          "question_en": "A Newtonian fluid fills the clearance between a shaft and a sleeve. When a force of $0.9\\ \\mathrm{kN}$ is applied to the shaft parallel to the sleeve, the shaft attains a speed of $1.25\\ \\mathrm{cm/s}$. What will be the speed of the shaft if a force of $3\\ \\mathrm{kN}$ is applied?",
+          "question_hi": "एक न्यूटनी तरल शाफ्ट एवं स्लीव के बीच के अवकाश को भरता है। जब स्लीव के समानांतर शाफ्ट पर $0.9\\ \\mathrm{kN}$ बल लगाया जाता है तो शाफ्ट $1.25\\ \\mathrm{cm/s}$ गति प्राप्त करता है। यदि $3\\ \\mathrm{kN}$ बल लगाया जाए तो गति क्या होगी?",
+          "options": {
+            "A": {
+              "en": "5.26 cm/s",
+              "hi": "5.26 cm/s"
+            },
+            "B": {
+              "en": "6.32 cm/s",
+              "hi": "6.32 cm/s"
+            },
+            "C": {
+              "en": "5.19 cm/s",
+              "hi": "5.19 cm/s"
+            },
+            "D": {
+              "en": "4.16 cm/s",
+              "hi": "4.16 cm/s"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For a Newtonian fluid with constant geometry and viscosity, $F = \\mu A \\frac{u}{y} \\implies F \\propto u$. Thus $u_2 = u_1 \\frac{F_2}{F_1} = 1.25 \\times \\frac{3}{0.9} = 4.167 \\approx 4.16\\ \\mathrm{cm/s}$.",
+          "explanation_hi": "न्यूटनी तरल में $F \\propto u$, अतः $u_2 = 1.25 \\times \\frac{3}{0.9} = 4.16\\ \\mathrm{cm/s}$।",
+          "formula_used": "$\\frac{F_1}{F_2} = \\frac{u_1}{u_2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 218
+        },
+        {
+          "id": "FM_Q063",
+          "pdf_q_no": 63,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Dilatant Fluid",
+          "topic_hi": "डाइलेटेंट तरल",
+          "question_en": "Dynamic viscosity increases with the rate of shear increase for:",
+          "question_hi": "______ के लिए कर्तन की दर में वृद्धि के साथ गतिक श्यानता में वृद्धि होती है।",
+          "options": {
+            "A": {
+              "en": "Rheopectic fluid",
+              "hi": "रियोपेक्टिक तरल"
+            },
+            "B": {
+              "en": "Pseudoplastic fluid",
+              "hi": "स्यूडोप्लास्टिक तरल"
+            },
+            "C": {
+              "en": "Thixotropic fluid",
+              "hi": "थिक्सोट्रॉपिक तरल"
+            },
+            "D": {
+              "en": "Dilatant fluid",
+              "hi": "डाइलेटेंट तरल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For dilatant (shear-thickening) fluids, apparent dynamic viscosity increases as the shear rate increases.",
+          "explanation_hi": "डाइलेटेंट (शियर-थिकनिंग) तरलों में कर्तन दर बढ़ने के साथ गतिक श्यानता बढ़ती है।",
+          "formula_used": "$\\tau = K\\left(\\frac{du}{dy}\\right)^n,\\ n > 1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 218
+        },
+        {
+          "id": "FM_Q067",
+          "pdf_q_no": 67,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Oil Spreading on Water",
+          "topic_hi": "पानी पर तेल फैलना",
+          "question_en": "Oil spreads on the surface of water because:",
+          "question_hi": "तेल पानी की सतह पर ______ के कारण फैलता है।",
+          "options": {
+            "A": {
+              "en": "Oil is heavier than water",
+              "hi": "तेल पानी से भारी होता है"
+            },
+            "B": {
+              "en": "Of surface tension effect",
+              "hi": "पृष्ठ तनाव प्रभाव के कारण"
+            },
+            "C": {
+              "en": "Oil has low vapour pressure",
+              "hi": "तेल का वाष्प दाब कम होता है"
+            },
+            "D": {
+              "en": "Oil is lighter than water",
+              "hi": "तेल पानी से हल्का होता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Oil spreads into a thin film on water due to the surface tension effect (water has a higher surface tension than oil).",
+          "explanation_hi": "जल का पृष्ठ तनाव तेल से अधिक होने के कारण पृष्ठ तनाव प्रभाव से तेल पानी की सतह पर फैल जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q069",
+          "pdf_q_no": 69,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pseudo-Plastic Examples",
+          "topic_hi": "छद्म-प्लास्टिक उदाहरण",
+          "question_en": "Milk, blood and clay are examples of ______ fluid.",
+          "question_hi": "दूध, रक्त और मिट्टी ______ तरल के उदाहरण हैं।",
+          "options": {
+            "A": {
+              "en": "Newtonian",
+              "hi": "न्यूटोनियन"
+            },
+            "B": {
+              "en": "Pseudo-plastic",
+              "hi": "स्यूडो-प्लास्टिक"
+            },
+            "C": {
+              "en": "Perfect",
+              "hi": "उत्तम"
+            },
+            "D": {
+              "en": "Ideal",
+              "hi": "आदर्श"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Milk, blood, and clay suspensions are shear-thinning (pseudo-plastic) non-Newtonian fluids.",
+          "explanation_hi": "दूध, रक्त और मिट्टी का घोल स्यूडो-प्लास्टिक (गैर-न्यूटोनियन) तरल के उदाहरण हैं।",
+          "formula_used": "$\\tau = K\\left(\\frac{du}{dy}\\right)^n,\\ n < 1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q074",
+          "pdf_q_no": 74,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Mass from Specific Gravity",
+          "topic_hi": "विशिष्ट गुरुत्व से द्रव्यमान",
+          "question_en": "Specific gravity of a liquid substance is $2.5$. Taking $g = 9.8\\ \\mathrm{m/s^2}$, what is the value of mass of $1$ litre liquid?",
+          "question_hi": "एक द्रव का आपेक्षिक घनत्व $2.5$ है। माना $g = 9.8\\ \\mathrm{m/s^2}$ है, तो $1$ लीटर द्रव का द्रव्यमान होगा:",
+          "options": {
+            "A": {
+              "en": "24.5 kg",
+              "hi": "24.5 kg"
+            },
+            "B": {
+              "en": "9.8 kg",
+              "hi": "9.8 kg"
+            },
+            "C": {
+              "en": "2.5 kg",
+              "hi": "2.5 kg"
+            },
+            "D": {
+              "en": "1.0 kg",
+              "hi": "1.0 kg"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Density $\\rho = 2.5 \\times 1000 = 2500\\ \\mathrm{kg/m^3}$. Volume $V = 1\\ \\mathrm{L} = 10^{-3}\\ \\mathrm{m^3}$. Mass $m = \\rho V = 2500 \\times 10^{-3} = 2.5\\ \\mathrm{kg}$.",
+          "explanation_hi": "घनत्व $\\rho = 2500\\ \\mathrm{kg/m^3}$, आयतन $V = 10^{-3}\\ \\mathrm{m^3}$। द्रव्यमान $m = \\rho V = 2.5\\ \\mathrm{kg}$।",
+          "formula_used": "$m = \\rho V$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 220
+        },
+        {
+          "id": "FM_Q085",
+          "pdf_q_no": 85,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Hydrostatic Pressure Calculation",
+          "topic_hi": "द्रवस्थैतिक दाब गणना",
+          "question_en": "A tank is containing water up to a height of $2\\ \\mathrm{m}$. Calculate the pressure at the bottom of the tank in $\\mathrm{N/m^2}$.",
+          "question_hi": "एक टैंक में $2\\ \\mathrm{m}$ ऊँचाई तक पानी भरा है। टैंक की तली पर दाब $\\mathrm{N/m^2}$ में ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "19.62",
+              "hi": "19.62"
+            },
+            "B": {
+              "en": "196.2",
+              "hi": "196.2"
+            },
+            "C": {
+              "en": "19620",
+              "hi": "19620"
+            },
+            "D": {
+              "en": "1.962",
+              "hi": "1.962"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$P = \\rho g h = 1000 \\times 9.81 \\times 2 = 19620\\ \\mathrm{N/m^2}$.",
+          "explanation_hi": "$P = \\rho g h = 1000 \\times 9.81 \\times 2 = 19620\\ \\mathrm{N/m^2}$।",
+          "formula_used": "$P = \\rho g h$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 222
+        },
+        {
+          "id": "FM_Q087",
+          "pdf_q_no": 87,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Uniform Flow",
+          "topic_hi": "एकसमान प्रवाह",
+          "question_en": "In a uniform flow, the velocities of fluid particles:",
+          "question_hi": "एक एकसमान प्रवाह में द्रव कणों के वेग:",
+          "options": {
+            "A": {
+              "en": "Move in a well defined path",
+              "hi": "अच्छी तरह परिभाषित मार्ग पर चलते हैं"
+            },
+            "B": {
+              "en": "Do not change with respect to space at any given time",
+              "hi": "किसी भी समय स्थान के संबंध में परिवर्तित नहीं होते हैं"
+            },
+            "C": {
+              "en": "Are always dependent on time",
+              "hi": "हमेशा समय पर निर्भर करते हैं"
+            },
+            "D": {
+              "en": "Are perpendicular to each other",
+              "hi": "एक-दूसरे के लंबवत होते हैं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In uniform flow, velocity does not vary with position (space) at a given instant ($\\partial v / \\partial s = 0$).",
+          "explanation_hi": "एकसमान प्रवाह में किसी निश्चित समय पर वेग स्थान के साथ नहीं बदलता।",
+          "formula_used": "$\\frac{\\partial v}{\\partial s} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 222
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "set_name": "Set 10 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q093",
+          "pdf_q_no": 93,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Capillary Rise Formula",
+          "topic_hi": "केशिकत्व उत्थान सूत्र",
+          "question_en": "The capillary rise of water in the glass tube is given by:",
+          "question_hi": "काँच की ट्यूब में पानी के केशिकत्व उत्थान (Capillary rise) को किसके द्वारा दिया जाता है?",
+          "options": {
+            "A": {
+              "en": "$h = 2\\sigma / wd$",
+              "hi": "$h = 2\\sigma / wd$"
+            },
+            "B": {
+              "en": "$h = 3\\sigma / wd$",
+              "hi": "$h = 3\\sigma / wd$"
+            },
+            "C": {
+              "en": "$h = 4\\sigma / wd$",
+              "hi": "$h = 4\\sigma / wd$"
+            },
+            "D": {
+              "en": "$h = 6\\sigma / wd$",
+              "hi": "$h = 6\\sigma / wd$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$h = \\frac{4\\sigma \\cos\\theta}{\\rho g d}$. For pure water in a clean glass tube, $\\theta \\approx 0^\\circ$ ($\\cos\\theta = 1$), so $h = \\frac{4\\sigma}{wd}$.",
+          "explanation_hi": "शुद्ध पानी और काँच के लिए $\\theta = 0^\\circ$, अतः $h = \\frac{4\\sigma}{wd}$ होता है।",
+          "formula_used": "$h = \\frac{4\\sigma \\cos\\theta}{w d}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 223
+        },
+        {
+          "id": "FM_Q094",
+          "pdf_q_no": 94,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Cause of Capillarity",
+          "topic_hi": "केशिकत्व का कारण",
+          "question_en": "Capillary action is due to the:",
+          "question_hi": "केशिकत्व क्रिया किसके कारण होती है?",
+          "options": {
+            "A": {
+              "en": "Surface tension",
+              "hi": "पृष्ठ तनाव"
+            },
+            "B": {
+              "en": "Cohesion of the liquid",
+              "hi": "तरल का ससंजन"
+            },
+            "C": {
+              "en": "Adhesion of the liquid molecules and the molecules on the surface of a solid",
+              "hi": "तरल अणुओं और ठोस सतह के अणुओं का आसंजन"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Capillary action arises from the combined effect of surface tension, cohesion, and adhesion.",
+          "explanation_hi": "केशिकत्व क्रिया पृष्ठ तनाव, ससंजन और आसंजन तीनों के संयुक्त प्रभाव से होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 224
+        },
+        {
+          "id": "FM_Q098",
+          "pdf_q_no": 98,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Alcohol in Manometers",
+          "topic_hi": "मैनोमीटर में अल्कोहल",
+          "question_en": "Alcohol is used in manometers because:",
+          "question_hi": "अल्कोहल का उपयोग दाबमापी (मैनोमीटर) में किया जाता है क्योंकि:",
+          "options": {
+            "A": {
+              "en": "It has low vapor pressure",
+              "hi": "इसका वाष्प दाब कम होता है"
+            },
+            "B": {
+              "en": "It is clearly visible",
+              "hi": "यह स्पष्ट रूप से दृश्यमान होता है"
+            },
+            "C": {
+              "en": "It has low surface tension",
+              "hi": "इसका पृष्ठ तनाव कम होता है"
+            },
+            "D": {
+              "en": "It can provide longer column due to low density",
+              "hi": "कम घनत्व के कारण यह बड़ा स्तंभ प्रदान करता है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Since $P = \\rho g h$, a lower-density liquid like alcohol gives a longer column height $h$ for the same small pressure difference, improving reading sensitivity.",
+          "explanation_hi": "कम घनत्व के कारण छोटे दाब अंतर के लिए भी अल्कोहल अधिक ऊँचा स्तंभ बनाता है, जिससे सटीक रीडिंग मिलती है।",
+          "formula_used": "$h = \\frac{P}{\\rho g}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 224
+        },
+        {
+          "id": "FM_Q101",
+          "pdf_q_no": 101,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Pressure Inside Water Droplet",
+          "topic_hi": "पानी की बूंद के अंदर दाब",
+          "question_en": "Pressure inside a water droplet is given by the relation:",
+          "question_hi": "पानी की छोटी बूंद के अंदर का दाब किस संबंध के द्वारा दिया जाता है?",
+          "options": {
+            "A": {
+              "en": "$P = 4\\sigma / d$",
+              "hi": "$P = 4\\sigma / d$"
+            },
+            "B": {
+              "en": "$P = 3\\sigma / d$",
+              "hi": "$P = 3\\sigma / d$"
+            },
+            "C": {
+              "en": "$P = 8\\sigma / d$",
+              "hi": "$P = 8\\sigma / d$"
+            },
+            "D": {
+              "en": "$P = 16\\sigma / d$",
+              "hi": "$P = 16\\sigma / d$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Excess pressure inside a liquid droplet $= \\frac{4\\sigma}{d}$ (for a soap bubble it is $\\frac{8\\sigma}{d}$, for a jet $\\frac{2\\sigma}{d}$).",
+          "explanation_hi": "द्रव की बूंद के अंदर अतिरिक्त दाब $P = \\frac{4\\sigma}{d}$ होता है (साबुन के बुलबुले में $\\frac{8\\sigma}{d}$ और जेट में $\\frac{2\\sigma}{d}$)।",
+          "formula_used": "$\\Delta P = \\frac{4\\sigma}{d}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 225
+        },
+        {
+          "id": "FM_Q103",
+          "pdf_q_no": 103,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Newton's Law of Viscosity",
+          "topic_hi": "न्यूटन का श्यानता नियम",
+          "question_en": "Newton's law of viscosity is a relationship between:",
+          "question_hi": "न्यूटन का श्यानता नियम किनके बीच एक संबंध है?",
+          "options": {
+            "A": {
+              "en": "Shear stress and the rate of angular distortion",
+              "hi": "अपरूपण प्रतिबल और कोणीय विरूपण की दर"
+            },
+            "B": {
+              "en": "Shear stress and viscosity",
+              "hi": "अपरूपण प्रतिबल और श्यानता"
+            },
+            "C": {
+              "en": "Shear stress, velocity and viscosity",
+              "hi": "अपरूपण प्रतिबल, वेग और श्यानता"
+            },
+            "D": {
+              "en": "Pressure, velocity and viscosity",
+              "hi": "दाब, वेग और श्यानता"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Newton's law of viscosity relates shear stress $\\tau$ linearly to the rate of angular distortion ($d\\theta/dt = du/dy$).",
+          "explanation_hi": "न्यूटन का श्यानता नियम अपरूपण प्रतिबल और कोणीय विरूपण की दर ($d\\theta/dt$) के बीच संबंध बताता है।",
+          "formula_used": "$\\tau = \\mu \\frac{d\\theta}{dt}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 225
+        },
+        {
+          "id": "FM_Q072",
+          "pdf_q_no": 72,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Inclined Plate Viscous Resistance",
+          "topic_hi": "आनत प्लेट श्यान प्रतिरोध",
+          "question_en": "A rectangular plate of mass $M$ slides down on a film of oil at a uniform velocity on an inclined surface sloping at $30^\\circ$. Under this condition:",
+          "question_hi": "एक $M$ द्रव्यमान की आयताकार प्लेट $30^\\circ$ ढलान वाली सतह पर तेल की फिल्म पर एकसमान वेग से सरकती है। इस स्थिति में:",
+          "options": {
+            "A": {
+              "en": "The coefficient of friction = 0.5",
+              "hi": "घर्षण गुणांक = 0.5"
+            },
+            "B": {
+              "en": "There is no resistance to motion as it slides down",
+              "hi": "गति का कोई प्रतिरोध नहीं होता"
+            },
+            "C": {
+              "en": "The viscous resistance to motion = $M \\sin 30^\\circ$",
+              "hi": "गति का श्यान प्रतिरोध = $M \\sin 30^\\circ$"
+            },
+            "D": {
+              "en": "The resistance due to viscosity of oil = $M$",
+              "hi": "तेल की श्यानता का प्रतिरोध = $M$"
+            }
+          },
+          "correct_option": "NONE",
+          "pdf_printed_option": "*",
+          "explanation_en": "At uniform velocity, the viscous resistance balances the gravity component along the plane: $F_v = M g \\sin 30^\\circ$. Since option (C) omits $g$, no option is strictly correct and the commission awarded no correct answer.",
+          "explanation_hi": "एकसमान वेग के लिए श्यान प्रतिरोध $F_v = M g \\sin 30^\\circ$ होता है। विकल्प (C) में $g$ छूटा है, इसलिए आयोग ने इसे ड्रॉप किया।",
+          "formula_used": "$F_v = M g \\sin 30^\\circ$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "commission_dropped",
+          "issue_note": "PDF prints Ans: (*) — no correct option because factor g is missing in option C.",
+          "source_page": 219
+        },
+        {
+          "id": "FM_Q089",
+          "pdf_q_no": 89,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Fluid Classification from Data",
+          "topic_hi": "आंकड़ों से तरल वर्गीकरण",
+          "question_en": "In an experiment, shear strain rate ($1/\\mathrm{s}$) = $[0, 2, 3, 4]$ and corresponding shear stress ($\\mathrm{kPa}$) = $[0, 1.4, 2.6, 4]$. How can the fluid be classified?",
+          "question_hi": "एक प्रयोग में कर्तन विकृति दर ($1/\\mathrm{s}$) = $[0, 2, 3, 4]$ पर कर्तन प्रतिबल ($\\mathrm{kPa}$) = $[0, 1.4, 2.6, 4]$ प्राप्त होता है। तरल कैसे वर्गीकृत होगा?",
+          "options": {
+            "A": {
+              "en": "Newtonian fluid",
+              "hi": "न्यूटोनियन तरल"
+            },
+            "B": {
+              "en": "Bingham plastic",
+              "hi": "बिंगहम प्लास्टिक"
+            },
+            "C": {
+              "en": "Pseudo plastic",
+              "hi": "स्यूडो प्लास्टिक"
+            },
+            "D": {
+              "en": "Dilatant",
+              "hi": "डाइलेटेंट (Dilatant)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Apparent viscosity $\\tau / \\dot{\\gamma}$ increases: $1.4/2 = 0.70$, $2.6/3 = 0.87$, $4/4 = 1.00$. Increasing apparent viscosity with shear rate identifies a dilatant (shear-thickening) fluid.",
+          "explanation_hi": "आभासी श्यानता $\\tau / \\dot{\\gamma}$ का मान क्रमशः $0.70, 0.87, 1.00$ बढ़ रहा है, इसलिए यह डाइलेटेंट (शियर-थिकनिंग) तरल है।",
+          "formula_used": "$\\mu_{\\mathrm{app}} = \\frac{\\tau}{\\dot{\\gamma}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 223
+        },
+        {
+          "id": "FM_Q090",
+          "pdf_q_no": 90,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Hydraulic Intensifier",
+          "topic_hi": "हाइड्रोलिक इंटेंसिफायर",
+          "question_en": "The intensifier can raise the pressure of water up to:",
+          "question_hi": "इंटेंसिफायर पानी का दबाव किस सीमा तक बढ़ा सकता है?",
+          "options": {
+            "A": {
+              "en": "100 kg/cm^2",
+              "hi": "100 kg/cm^2"
+            },
+            "B": {
+              "en": "560 kg/cm^2",
+              "hi": "560 kg/cm^2"
+            },
+            "C": {
+              "en": "950 kg/cm^2",
+              "hi": "950 kg/cm^2"
+            },
+            "D": {
+              "en": "1600 kg/cm^2",
+              "hi": "1600 kg/cm^2"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A hydraulic intensifier can raise water pressure up to about $1600\\ \\mathrm{kg/cm^2}$.",
+          "explanation_hi": "हाइड्रोलिक इंटेंसिफायर पानी का दाब लगभग $1600\\ \\mathrm{kg/cm^2}$ तक बढ़ा सकता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 223
+        },
+        {
+          "id": "FM_Q095",
+          "pdf_q_no": 95,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Angle of Contact",
+          "topic_hi": "संपर्क कोण",
+          "question_en": "The angle of contact in case of a liquid depends upon: A. The nature of the liquid and the solid B. The material which exists above the free surface of the liquid.",
+          "question_hi": "द्रव में संपर्क कोण किस पर निर्भर करता है? A. द्रव और ठोस की प्रकृति पर B. द्रव के मुक्त पृष्ठ के ऊपर मौजूद पदार्थ पर।",
+          "options": {
+            "A": {
+              "en": "Only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "Only B",
+              "hi": "केवल B"
+            },
+            "C": {
+              "en": "Both A and B",
+              "hi": "A और B दोनों"
+            },
+            "D": {
+              "en": "Neither A nor B",
+              "hi": "न तो A और न ही B"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The angle of contact depends on the nature of the liquid-solid pair and the medium (gas/vapor) above the free liquid surface.",
+          "explanation_hi": "संपर्क कोण द्रव व ठोस की प्रकृति तथा मुक्त सतह के ऊपर स्थित माध्यम दोनों पर निर्भर करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 224
+        },
+        {
+          "id": "FM_Q096",
+          "pdf_q_no": 96,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Properties",
+          "chapter_hi": "तरल के गुण",
+          "topic_en": "Ideal Fluid Curve",
+          "topic_hi": "आदर्श तरल वक्र",
+          "question_en": "In the figure given above, for the ideal fluid, the curve that is applicable is:",
+          "question_hi": "ऊपर दिए गए चित्र में आदर्श तरल पदार्थ के लिए लागू वक्र कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "A",
+              "hi": "A"
+            },
+            "B": {
+              "en": "B",
+              "hi": "B"
+            },
+            "C": {
+              "en": "C",
+              "hi": "C"
+            },
+            "D": {
+              "en": "D",
+              "hi": "D"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "On a shear stress vs velocity gradient diagram, the ideal fluid (zero shear stress at all strain rates) is represented by the horizontal axis (curve A).",
+          "explanation_hi": "आदर्श तरल के लिए श्यानता शून्य होती है, इसलिए कर्तन प्रतिबल हमेशा शून्य रहता है (वक्र A, क्षैतिज अक्ष)।",
+          "formula_used": "$\\tau = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Rheological diagram showing shear stress vs velocity gradient curves A, B, C, D.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 224
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "pdf_question_numbers_covered": "Q55-Q104",
+    "chapters_covered": {
+      "Fluid Properties": 50
+    },
+    "types_covered": {
+      "Conceptual": 44,
+      "Numerical": 5,
+      "Statement": 1
+    },
+    "difficulty_breakdown": {
+      "Basic": 32,
+      "Medium": 13,
+      "Advanced": 5
+    },
+    "verification_status_breakdown": {
+      "verified": 49,
+      "commission_dropped": 1
+    },
+    "diagram_questions": [
+      "FM_Q096"
+    ],
+    "flagged_questions_count": 1,
+    "flagged_questions": [
+      {
+        "id": "FM_Q072",
+        "pdf_q_no": 72,
+        "status": "commission_dropped",
+        "issue_note": "PDF prints Ans: (*) — no correct option because factor g is missing in option C."
+      }
+    ],
+    "minor_notes_on_verified_count": 0,
+    "minor_notes_on_verified": [],
+    "duplicates_cross_referenced_with_later_pages": [
+      "FM_Q070 (dup of FM_Q062)",
+      "FM_Q076 (dup of FM_Q039)",
+      "FM_Q078 (dup of FM_Q039)",
+      "FM_Q081 (dup of FM_Q055)",
+      "FM_Q092 (dup of FM_Q083)",
+      "FM_Q097 (dup of FM_Q018)"
+    ],
+    "remaining_pages_or_q_numbers": "Pages 226-380 (Q105 onwards)"
+  }
+}

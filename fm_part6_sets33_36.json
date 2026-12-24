@@ -1,0 +1,2002 @@
+{
+  "metadata": {
+    "file_name": "fm_part6_sets33_36.json",
+    "version": "1.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 6 (Sets 33-36, 40 questions grouped by actual content difficulty)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "206-380",
+    "pages_extracted_in_this_batch": "271-280",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually and assigned Basic, Medium, or Advanced regardless of its original PDF question number.",
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 40 questions in Part 6 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 33,
+      "set_name": "Set 33 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q325",
+          "pdf_q_no": 325,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Location of Centre of Pressure",
+          "topic_hi": "दाब केंद्र की स्थिति",
+          "question_en": "Which of the following statements is correct about the location of centre of pressure?",
+          "question_hi": "दाब के केंद्र के स्थान के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Centre of pressure coincides with the centre of gravity of the vertically immersed surface",
+              "hi": "दाब का केंद्र लंबवत विसर्जित सतह के गुरुत्वाकर्षण के केंद्र के साथ मेल खाता है"
+            },
+            "B": {
+              "en": "Centre of pressure may lie at any location irrespective of the centre of gravity of the vertically immersed surface",
+              "hi": "दाब का केंद्र किसी भी स्थान पर स्थित हो सकता है"
+            },
+            "C": {
+              "en": "Centre of pressure lies below the centre of gravity of the vertically immersed surface",
+              "hi": "दाब का केंद्र लंबवत रूप से विसर्जित सतह के गुरुत्वाकर्षण के केंद्र के नीचे स्थित होता है"
+            },
+            "D": {
+              "en": "Centre of pressure lies above the centre of gravity of the vertically immersed surface",
+              "hi": "दाब का केंद्र गुरुत्वाकर्षण के केंद्र के ऊपर होता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For a vertically immersed plane surface, $h^* = \\bar{h} + \\frac{I_G}{A\\bar{h}}$. Since $\\frac{I_G}{A\\bar{h}} > 0$, the centre of pressure always lies below the centre of gravity.",
+          "explanation_hi": "लंबवत निमज्जित समतल सतह के लिए $h^* = \\bar{h} + \\frac{I_G}{A\\bar{h}}$ होता है। चूंकि $\\frac{I_G}{A\\bar{h}}$ धनात्मक होता है, इसलिए दाब केंद्र गुरुत्व केंद्र के नीचे स्थित होता है।",
+          "formula_used": "$h^* = \\bar{h} + \\frac{I_G}{A\\bar{h}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 271
+        },
+        {
+          "id": "FM_Q326",
+          "pdf_q_no": 326,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Stable Equilibrium of Submerged Body",
+          "topic_hi": "निमज्जित पिंड की स्थायी साम्यावस्था",
+          "question_en": "If a submerged body displaced from its equilibrium position returns to its original position, it is called:",
+          "question_hi": "यदि एक डूबा हुआ पिंड साम्य स्थिति से विस्थापित करने पर वापस अपनी वास्तविक स्थिति में आ जाता है, तो कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Thermal equilibrium",
+              "hi": "तापीय साम्यावस्था"
+            },
+            "B": {
+              "en": "Neutral equilibrium",
+              "hi": "उदासीन साम्यावस्था"
+            },
+            "C": {
+              "en": "Unstable equilibrium",
+              "hi": "अस्थायी साम्यावस्था"
+            },
+            "D": {
+              "en": "Stable equilibrium",
+              "hi": "स्थायी साम्यावस्था (Stable equilibrium)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A body returning to its original equilibrium position after a small displacement is in stable equilibrium.",
+          "explanation_hi": "छोटे विस्थापन के बाद पुनः अपनी प्रारंभिक स्थिति में लौट आने वाला पिंड स्थायी साम्यावस्था में होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 272
+        },
+        {
+          "id": "FM_Q327",
+          "pdf_q_no": 327,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Unstable Equilibrium of Floating Body",
+          "topic_hi": "तैरते पिंड की अस्थायी साम्यावस्था",
+          "question_en": "For a floating body, if the metacentre is below the centre of gravity, then the body is said to be in ______ equilibrium.",
+          "question_hi": "एक तैरते पिंड के लिए यदि आपलवकेंद्र गुरुत्व केंद्र के नीचे होता है, तो पिंड ______ साम्यावस्था में कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "Thermal",
+              "hi": "तापीय"
+            },
+            "B": {
+              "en": "Stable",
+              "hi": "स्थायी"
+            },
+            "C": {
+              "en": "Unstable",
+              "hi": "अस्थायी (Unstable)"
+            },
+            "D": {
+              "en": "Neutral",
+              "hi": "उदासीन"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "When the metacentre (M) lies below the centre of gravity (G), the metacentric height GM is negative, creating an overturning couple (unstable equilibrium).",
+          "explanation_hi": "जब आपलव केंद्र (M) गुरुत्व केंद्र (G) से नीचे होता है, तो पिंड अस्थायी साम्यावस्था में होता है।",
+          "formula_used": "$GM < 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 272
+        },
+        {
+          "id": "FM_Q330",
+          "pdf_q_no": 330,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Positive Metacentric Height",
+          "topic_hi": "धनात्मक आपलव ऊँचाई",
+          "question_en": "If metacentric height of a floating object is positive, the object will be in:",
+          "question_hi": "यदि एक तैरती हुई वस्तु की आपलव केंद्रीय ऊँचाई धनात्मक हो, तो वस्तु ______ में होगी।",
+          "options": {
+            "A": {
+              "en": "Stable equilibrium",
+              "hi": "स्थिर साम्यावस्था"
+            },
+            "B": {
+              "en": "Neutral equilibrium",
+              "hi": "उदासीन साम्यावस्था"
+            },
+            "C": {
+              "en": "Stable or unstable equilibrium",
+              "hi": "स्थिर या अस्थिर साम्यावस्था"
+            },
+            "D": {
+              "en": "Unstable equilibrium",
+              "hi": "अस्थायी साम्यावस्था"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Positive metacentric height ($GM > 0$, i.e., M above G) ensures stable equilibrium.",
+          "explanation_hi": "धनात्मक आपलव केंद्रीय ऊँचाई ($GM > 0$) होने पर वस्तु स्थिर साम्यावस्था में होती है।",
+          "formula_used": "$GM > 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 273
+        },
+        {
+          "id": "FM_Q331",
+          "pdf_q_no": 331,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Centre of Buoyancy",
+          "topic_hi": "उत्प्लावन केंद्र",
+          "question_en": "In a floating body, the buoyancy force acts through the centre of gravity of the displaced volume of the fluid, termed as:",
+          "question_hi": "तैरते हुए पिंड में उत्प्लावन बल तरल द्वारा हटाए गए आयतन के गुरुत्व केंद्र पर कार्य करता है, इसे क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Centre of buoyancy",
+              "hi": "उत्प्लावन केंद्र"
+            },
+            "B": {
+              "en": "Centre of activity",
+              "hi": "कार्यशीलता केंद्र"
+            },
+            "C": {
+              "en": "Metacentre",
+              "hi": "आपलव केंद्र"
+            },
+            "D": {
+              "en": "Centre of gravity",
+              "hi": "गुरुत्व केंद्र"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The point through which the buoyant force acts is the centre of buoyancy.",
+          "explanation_hi": "विस्थापित द्रव के आयतन का गुरुत्व केंद्र उत्प्लावन केंद्र (Centre of buoyancy) कहलाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 273
+        },
+        {
+          "id": "FM_Q332",
+          "pdf_q_no": 332,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Buoyancy Definition",
+          "topic_hi": "उत्प्लावन परिभाषा",
+          "question_en": "The upward force equal to the weight of fluid displaced by the body is called:",
+          "question_hi": "ऊपर की ओर लगाया जाने वाला बल जो पिंड द्वारा हटाए गए तरल के भार के बराबर होता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Centre of mass",
+              "hi": "द्रव्यमान केंद्र"
+            },
+            "B": {
+              "en": "Buoyancy",
+              "hi": "उत्प्लावन (Buoyancy)"
+            },
+            "C": {
+              "en": "Metacentre",
+              "hi": "आपलव केंद्र"
+            },
+            "D": {
+              "en": "Metacentric height",
+              "hi": "आपलव केंद्रीय ऊँचाई"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The upward thrust equal to the weight of displaced fluid is called buoyancy (buoyant force).",
+          "explanation_hi": "विस्थापित द्रव के भार के बराबर ऊपर की ओर लगने वाला बल उत्प्लावन कहलाता है।",
+          "formula_used": "$F_B = \\rho g V_d$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 273
+        },
+        {
+          "id": "FM_Q333",
+          "pdf_q_no": 333,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Stability Data Required",
+          "topic_hi": "स्थिरता निर्धारण हेतु आवश्यक डेटा",
+          "question_en": "What data is required to determine the stability of a floating body?",
+          "question_hi": "तैरते हुए पिंड की स्थिरता को निर्धारित करने के लिए किस विवरण की आवश्यकता होती है?",
+          "options": {
+            "A": {
+              "en": "Mass of the floating body",
+              "hi": "तैरते पिंड का द्रव्यमान"
+            },
+            "B": {
+              "en": "Position of the metacentre",
+              "hi": "आपलव केंद्र की स्थिति"
+            },
+            "C": {
+              "en": "Displaced volume of the floating body",
+              "hi": "विस्थापित आयतन"
+            },
+            "D": {
+              "en": "Angle of tilt of the floating body",
+              "hi": "झुकाव कोण"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Stability of a floating body is governed by the relative position of the metacentre (M) with respect to the centre of gravity (G).",
+          "explanation_hi": "तैरते पिंड की स्थिरता जानने के लिए आपलव केंद्र (Metacentre) की स्थिति आवश्यक होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 273
+        },
+        {
+          "id": "FM_Q334",
+          "pdf_q_no": 334,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Stable Equilibrium Condition",
+          "topic_hi": "स्थायी साम्यावस्था शर्त",
+          "question_en": "For a floating body to be in stable equilibrium, where G is C.G., B is centre of buoyancy, and M is metacentre:",
+          "question_hi": "तैरते पिंड के स्थायी साम्यावस्था के लिए निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "M and B coincide",
+              "hi": "M तथा B संपाती होते हैं"
+            },
+            "B": {
+              "en": "M and G coincide",
+              "hi": "M तथा G संपाती होते हैं"
+            },
+            "C": {
+              "en": "M is above G",
+              "hi": "M, G से ऊपर होता है"
+            },
+            "D": {
+              "en": "M is below G",
+              "hi": "M, G से नीचे होता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For stable equilibrium of a floating body, the metacentre M must lie above the centre of gravity G.",
+          "explanation_hi": "स्थायी साम्यावस्था के लिए आपलव केंद्र M, गुरुत्व केंद्र G से ऊपर होना चाहिए।",
+          "formula_used": "$GM > 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 274
+        },
+        {
+          "id": "FM_Q335",
+          "pdf_q_no": 335,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Metacentre Definition",
+          "topic_hi": "आपलव केंद्र की परिभाषा",
+          "question_en": "Name the point about which a body starts oscillating when a floating body is tilted by a small angle:",
+          "question_hi": "उस बिंदु का नाम बताएं जिसके सापेक्ष तैरते पिंड को कम कोण पर झुकाने से वह दोलन करना शुरू कर देता है:",
+          "options": {
+            "A": {
+              "en": "Shear center",
+              "hi": "कर्तन केंद्र"
+            },
+            "B": {
+              "en": "Metacentre",
+              "hi": "आपलव केंद्र (Metacentre)"
+            },
+            "C": {
+              "en": "Center of gravity",
+              "hi": "गुरुत्व केंद्र"
+            },
+            "D": {
+              "en": "Center of buoyancy",
+              "hi": "उत्प्लावन केंद्र"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A floating body oscillates about its metacentre when given a small angular tilt.",
+          "explanation_hi": "तैरता हुआ पिंड छोटे कोणीय विस्थापन पर आपलव केंद्र (Metacentre) के परितः दोलन करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 274
+        },
+        {
+          "id": "FM_Q336",
+          "pdf_q_no": 336,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Buoyancy Force",
+          "topic_hi": "उत्प्लावन बल",
+          "question_en": "The upward force on a body immersed in water, because of the fluid surrounding it, is known as:",
+          "question_hi": "पानी में डूबे पिंड पर चारों ओर के द्रव के कारण ऊपर की ओर लगने वाला बल क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Gravitation force",
+              "hi": "गुरुत्वाकर्षण बल"
+            },
+            "B": {
+              "en": "Force of viscosity",
+              "hi": "श्यानता बल"
+            },
+            "C": {
+              "en": "Buoyancy force",
+              "hi": "उत्प्लावन बल (Buoyancy force)"
+            },
+            "D": {
+              "en": "Archimedes force",
+              "hi": "आर्किमिडीज बल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The net upward force exerted by the surrounding fluid is the buoyancy force.",
+          "explanation_hi": "चारों ओर के द्रव के कारण ऊपर की ओर लगने वाला बल उत्प्लावन बल कहलाता है।",
+          "formula_used": "$F_B = \\rho g V_d$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q332"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 274
+        }
+      ]
+    },
+    {
+      "set_number": 34,
+      "set_name": "Set 34 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q341",
+          "pdf_q_no": 341,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Partially Immersed Body",
+          "topic_hi": "आंशिक रूप से डूबा पिंड",
+          "question_en": "In case of partially immersed body in a liquid:",
+          "question_hi": "एक तरल में आंशिक रूप से डूबे तत्व के मामले में:",
+          "options": {
+            "A": {
+              "en": "The upward force > weight of fluid displaced",
+              "hi": "ऊपर की ओर बल > विस्थापित द्रव का वजन"
+            },
+            "B": {
+              "en": "The upward force < weight of fluid displaced",
+              "hi": "ऊपर की ओर बल < विस्थापित द्रव का वजन"
+            },
+            "C": {
+              "en": "The upward force = weight of fluid displaced",
+              "hi": "ऊपरी बल = विस्थापित द्रव का वजन"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "By Archimedes' principle, the buoyant force always equals the weight of fluid displaced.",
+          "explanation_hi": "आर्किमिडीज के सिद्धांत से उत्प्लावन बल विस्थापित द्रव के भार के बराबर होता है।",
+          "formula_used": "$F_B = W_{\\mathrm{displaced}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 275
+        },
+        {
+          "id": "FM_Q342",
+          "pdf_q_no": 342,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Centre of Buoyancy",
+          "topic_hi": "उत्प्लावकता केंद्र",
+          "question_en": "The centre of gravity of the volume of the liquid displaced by an immersed body is called:",
+          "question_hi": "किसी निमज्जित वस्तु द्वारा विस्थापित द्रव के आयतन के गुरुत्वाकर्षण केंद्र को कहा जाता है:",
+          "options": {
+            "A": {
+              "en": "Metacentre",
+              "hi": "आपलव केंद्र"
+            },
+            "B": {
+              "en": "Centre of pressure",
+              "hi": "दबाव केंद्र"
+            },
+            "C": {
+              "en": "Centre of buoyancy",
+              "hi": "उत्प्लावकता केंद्र"
+            },
+            "D": {
+              "en": "Centre of gravity",
+              "hi": "गुरुत्वाकर्षण केंद्र"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Centre of buoyancy.",
+          "explanation_hi": "उत्प्लावकता केंद्र।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "Duplicate of FM_Q331"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 275
+        },
+        {
+          "id": "FM_Q343",
+          "pdf_q_no": 343,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Metacentric Height Definition",
+          "topic_hi": "मेटासेंट्रिक ऊँचाई परिभाषा",
+          "question_en": "Metacentric height is the distance between:",
+          "question_hi": "मेटासेंट्रिक ऊँचाई किन दो बिंदुओं के बीच की दूरी होती है?",
+          "options": {
+            "A": {
+              "en": "CG of body and centre of pressure",
+              "hi": "पिंड का CG और दाब केंद्र"
+            },
+            "B": {
+              "en": "CG of body and the metacentre",
+              "hi": "पिंड का CG और मेटासेंटर"
+            },
+            "C": {
+              "en": "CG of body and centre of buoyancy",
+              "hi": "पिंड का CG और उत्प्लावन केंद्र"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Metacentric height $GM$ is the distance between the centre of gravity ($G$) and the metacentre ($M$).",
+          "explanation_hi": "मेटासेंट्रिक ऊँचाई ($GM$) गुरुत्व केंद्र और मेटासेंटर के बीच की दूरी होती है।",
+          "formula_used": "$GM = \\frac{I}{V} - BG$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 275
+        },
+        {
+          "id": "FM_Q345",
+          "pdf_q_no": 345,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Principle of Floatation",
+          "topic_hi": "प्लवन का सिद्धांत",
+          "question_en": "According to principle of floatation, the weight of liquid displaced as compared to the weight of the body is:",
+          "question_hi": "प्लवन के सिद्धांत के मुताबिक, विस्थापित द्रव का वजन वस्तु के वजन की तुलना में होता है:",
+          "options": {
+            "A": {
+              "en": "More",
+              "hi": "अधिक"
+            },
+            "B": {
+              "en": "Less",
+              "hi": "कम"
+            },
+            "C": {
+              "en": "Same",
+              "hi": "वही / बराबर (Same)"
+            },
+            "D": {
+              "en": "Depending upon the shape of the body",
+              "hi": "आकार के आधार पर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For a floating body in equilibrium, the weight of displaced liquid equals the weight of the body.",
+          "explanation_hi": "प्लवन सिद्धांत से तैरते पिंड के लिए विस्थापित द्रव का भार पिंड के भार के बराबर होता है।",
+          "formula_used": "$W = F_B$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 276
+        },
+        {
+          "id": "FM_Q348",
+          "pdf_q_no": 348,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Buoyancy Definition",
+          "topic_hi": "उत्प्लावकता परिभाषा",
+          "question_en": "The resultant upward pressure of the fluid on an immersed body is called:",
+          "question_hi": "किसी डूबी हुई वस्तु पर तरल पदार्थ का परिणामी ऊर्ध्वमुखी दबाव कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Upthrust",
+              "hi": "उत्क्षेप"
+            },
+            "B": {
+              "en": "Buoyancy",
+              "hi": "उत्प्लावकता (Buoyancy)"
+            },
+            "C": {
+              "en": "Centre of pressure",
+              "hi": "दबाव का केंद्र"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "PDF gives buoyancy (B) as the answer.",
+          "explanation_hi": "PDF के अनुसार उत्प्लावकता (B) सही है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 277
+        },
+        {
+          "id": "FM_Q350",
+          "pdf_q_no": 350,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Buoyancy Dependence",
+          "topic_hi": "उत्प्लावकता की निर्भरता",
+          "question_en": "The buoyancy depends on:",
+          "question_hi": "प्लवनशीलता किस पर निर्भर करती है?",
+          "options": {
+            "A": {
+              "en": "Mass of liquid displaced",
+              "hi": "विस्थापित तरल का द्रव्यमान"
+            },
+            "B": {
+              "en": "Viscosity of the liquid",
+              "hi": "तरल की श्यानता"
+            },
+            "C": {
+              "en": "Pressure of the liquid displaced",
+              "hi": "विस्थापित तरल का दाब"
+            },
+            "D": {
+              "en": "Depth of immersion",
+              "hi": "आप्लावन की गहराई"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Buoyancy equals the weight ($mg$) of the liquid displaced, hence depends on the mass of liquid displaced.",
+          "explanation_hi": "उत्प्लावकता विस्थापित तरल के द्रव्यमान (भार) पर निर्भर करती है।",
+          "formula_used": "$F_B = m_{\\mathrm{displaced}} g$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 277
+        },
+        {
+          "id": "FM_Q351",
+          "pdf_q_no": 351,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Stability of Floating Body",
+          "topic_hi": "तैरते पिंड की स्थिरता",
+          "question_en": "The stability of a floating body depends upon:",
+          "question_hi": "तैरते पिंड की स्थिरता किस पर निर्भर करती है?",
+          "options": {
+            "A": {
+              "en": "Its volume",
+              "hi": "इसका आयतन"
+            },
+            "B": {
+              "en": "Its weight",
+              "hi": "इसका वजन"
+            },
+            "C": {
+              "en": "Its metacentric height",
+              "hi": "इसकी मेटासेंट्रिक ऊँचाई"
+            },
+            "D": {
+              "en": "The specific weight of fluid",
+              "hi": "तरल का विशिष्ट वजन"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The stability of a floating body depends directly on its metacentric height ($GM$).",
+          "explanation_hi": "तैरते पिंड की स्थिरता उसकी मेटासेंट्रिक ऊँचाई पर निर्भर करती है।",
+          "formula_used": "$T = 2\\pi \\sqrt{\\frac{k_G^2}{g \\cdot GM}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 277
+        },
+        {
+          "id": "FM_Q353",
+          "pdf_q_no": 353,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Submerged Body Stability",
+          "topic_hi": "निमज्जित पिंड की स्थिरता",
+          "question_en": "A submerged body will be in stable equilibrium if the centre of gravity is:",
+          "question_hi": "एक जलमग्न पिंड स्थिर संतुलन में तब होगा जब गुरुत्वाकर्षण का केंद्र हो:",
+          "options": {
+            "A": {
+              "en": "Below the centre of buoyancy",
+              "hi": "उत्प्लावन केंद्र के नीचे"
+            },
+            "B": {
+              "en": "Above the centre of buoyancy",
+              "hi": "उत्प्लावन केंद्र से ऊपर"
+            },
+            "C": {
+              "en": "Coinciding with the centre of buoyancy",
+              "hi": "उत्प्लावन केंद्र के साथ मिलकर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For a submerged body, stable equilibrium requires C.G. (G) to be below the centre of buoyancy (B).",
+          "explanation_hi": "डूबे हुए पिंड के स्थायी संतुलन के लिए गुरुत्व केंद्र (G) उत्प्लावन केंद्र (B) के नीचे होना चाहिए।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 278
+        },
+        {
+          "id": "FM_Q356",
+          "pdf_q_no": 356,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Oscillation Point",
+          "topic_hi": "दोलन बिंदु",
+          "question_en": "When a body floating in a liquid is displaced slightly, it oscillates about:",
+          "question_hi": "जब किसी वस्तु को द्रव में थोड़ा विस्थापित किया जाता है, तो यह किसके परितः दोलन करती है?",
+          "options": {
+            "A": {
+              "en": "Centre of gravity of body",
+              "hi": "गुरुत्वाकर्षण केंद्र"
+            },
+            "B": {
+              "en": "Centre of pressure",
+              "hi": "दबाव केंद्र"
+            },
+            "C": {
+              "en": "Centre of buoyancy",
+              "hi": "उत्प्लावन केंद्र"
+            },
+            "D": {
+              "en": "Metacentre",
+              "hi": "अधिकेंद्र (Metacentre)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A floating body oscillates about its metacentre.",
+          "explanation_hi": "तैरती वस्तु मेटासेंटर के परितः दोलन करती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q335"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 278
+        },
+        {
+          "id": "FM_Q357",
+          "pdf_q_no": 357,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Centre of Buoyancy",
+          "topic_hi": "उत्प्लावन केंद्र",
+          "question_en": "The centre of gravity of the volume of the liquid displaced is called:",
+          "question_hi": "विस्थापित तरल के आयतन का गुरुत्व केंद्र क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Centre of pressure",
+              "hi": "दाब केंद्र"
+            },
+            "B": {
+              "en": "Centre of buoyancy",
+              "hi": "उत्प्लावन केंद्र"
+            },
+            "C": {
+              "en": "Metacentre",
+              "hi": "मेटासेंटर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Centre of buoyancy.",
+          "explanation_hi": "उत्प्लावन केंद्र।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [
+            "Duplicate of FM_Q331"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 279
+        }
+      ]
+    },
+    {
+      "set_number": 35,
+      "set_name": "Set 35 (Basic / Medium)",
+      "difficulty_level": "Basic / Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q359",
+          "pdf_q_no": 359,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Forces on Floating Body",
+          "topic_hi": "तैरती वस्तु पर बल",
+          "question_en": "The two important forces for a floating body are:",
+          "question_hi": "तैरती वस्तु के लिए दो महत्वपूर्ण बल हैं:",
+          "options": {
+            "A": {
+              "en": "Buoyancy, gravity",
+              "hi": "उत्प्लावन, गुरुत्व"
+            },
+            "B": {
+              "en": "Buoyancy, pressure",
+              "hi": "उत्प्लावन, दाब"
+            },
+            "C": {
+              "en": "Buoyancy, inertial",
+              "hi": "उत्प्लावन, जड़त्वीय"
+            },
+            "D": {
+              "en": "Inertial, gravity",
+              "hi": "जड़त्वीय, गुरुत्व"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Gravity acts downward and buoyancy acts upward.",
+          "explanation_hi": "गुरुत्व बल नीचे और उत्प्लावन बल ऊपर कार्य करता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 279
+        },
+        {
+          "id": "FM_Q360",
+          "pdf_q_no": 360,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Buoyant Force Definition",
+          "topic_hi": "उत्प्लावन बल परिभाषा",
+          "question_en": "Buoyant force is:",
+          "question_hi": "उत्प्लावन बल होता है:",
+          "options": {
+            "A": {
+              "en": "Resultant of up-thrust and gravity forces",
+              "hi": "गुरुत्व बल और उत्क्षेप का योग"
+            },
+            "B": {
+              "en": "Resultant force on the body due to the fluid surrounding it",
+              "hi": "वस्तु पर चारों ओर के द्रव के कारण लगने वाला कुल बल"
+            },
+            "C": {
+              "en": "Resultant of static weight and dynamic thrust",
+              "hi": "स्थैतिक भार और गत्यात्मक उत्क्षेप का योग"
+            },
+            "D": {
+              "en": "Equal to the volume of liquid displaced",
+              "hi": "विस्थापित द्रव के आयतन के बराबर"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Buoyant force is the net resultant force exerted on a body by the surrounding fluid.",
+          "explanation_hi": "उत्प्लावन बल चारों ओर के द्रव द्वारा वस्तु पर लगाया गया परिणामी बल है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 279
+        },
+        {
+          "id": "FM_Q362",
+          "pdf_q_no": 362,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Stable Equilibrium of Floating Body",
+          "topic_hi": "तैरते पिंड की स्थायी साम्यावस्था",
+          "question_en": "A floating body is said to be in a state of stable equilibrium:",
+          "question_hi": "एक तैरती हुई वस्तु को स्थायी संतुलन की अवस्था में कहेंगे:",
+          "options": {
+            "A": {
+              "en": "When its metacentric height is zero",
+              "hi": "जब मेटासेंट्रिक ऊँचाई शून्य हो"
+            },
+            "B": {
+              "en": "When the metacentre is above the centre of gravity",
+              "hi": "जब मेटासेंटर गुरुत्व केंद्र से ऊपर हो"
+            },
+            "C": {
+              "en": "When the metacentre is below the centre of gravity",
+              "hi": "जब मेटासेंटर गुरुत्व केंद्र से नीचे हो"
+            },
+            "D": {
+              "en": "Only when its C.G. is below its centre of buoyancy",
+              "hi": "केवल जब CG उत्प्लावन केंद्र से नीचे हो"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Metacentre must lie above C.G. ($GM > 0$).",
+          "explanation_hi": "मेटासेंटर गुरुत्व केंद्र से ऊपर होना चाहिए।",
+          "formula_used": "$GM > 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "SSC JE 04.03.2017 Shift-I",
+            "Duplicate of FM_Q334"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 280
+        },
+        {
+          "id": "FM_Q363",
+          "pdf_q_no": 363,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Buoyance Force of Floating Body",
+          "topic_hi": "तैरती वस्तु का उत्प्लावन बल",
+          "question_en": "Force of buoyancy of a floating body equals:",
+          "question_hi": "तैरती वस्तु का उत्प्लावन बल किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "Total pressure on the vertical projection",
+              "hi": "लंब प्रक्षेप पर कुल दाब"
+            },
+            "B": {
+              "en": "Total pressure on the horizontal projection",
+              "hi": "क्षैतिज प्रक्षेप पर कुल दाब"
+            },
+            "C": {
+              "en": "Weight of liquid equal to volume of body",
+              "hi": "वस्तु के कुल आयतन के बराबर द्रव का भार"
+            },
+            "D": {
+              "en": "Weight of liquid equal to immersed volume of body",
+              "hi": "वस्तु के जलमग्न आयतन के बराबर द्रव का भार"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Equals the weight of liquid displaced by the immersed volume of the body.",
+          "explanation_hi": "वस्तु के डूबे हुए आयतन के बराबर विस्थापित द्रव के भार के बराबर।",
+          "formula_used": "$F_B = \\rho g V_{\\mathrm{sub}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 280
+        },
+        {
+          "id": "FM_Q328",
+          "pdf_q_no": 328,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Centre of Buoyancy of Submerged Body",
+          "topic_hi": "निमज्जित पिंड का उत्प्लावन केंद्र",
+          "question_en": "Which of the following statements is more relevant in the context?",
+          "question_hi": "निम्नलिखित में से कौन-सा कथन इस संदर्भ में सबसे उपयुक्त है?",
+          "options": {
+            "A": {
+              "en": "If centre of gravity is below the centre of buoyancy, the body is unstable",
+              "hi": "यदि गुरुत्व केंद्र उत्प्लावन केंद्र से नीचे हो तो पिंड अस्थिर है"
+            },
+            "B": {
+              "en": "Metacentric height is positive in case of unstable equilibrium",
+              "hi": "अस्थिर साम्यावस्था में आपलव केंद्र ऊँचाई धनात्मक होती है"
+            },
+            "C": {
+              "en": "The centre of buoyancy in a submerged body remains unchanged",
+              "hi": "एक डूबे हुए पिंड में उत्प्लावन केंद्र अपरिवर्तित रहता है"
+            },
+            "D": {
+              "en": "When the body is fully submerged, shape of the displaced fluid alters when the body is tilted",
+              "hi": "पूर्ण डूबे पिंड को झुकाने पर विस्थापित तरल का आकार बदलता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For a completely submerged body, the shape of the displaced fluid does not change when tilted, so the centre of buoyancy remains fixed relative to the body.",
+          "explanation_hi": "पूर्णतः डूबे हुए पिंड के लिए विस्थापित द्रव का आकार नहीं बदलता, इसलिए उत्प्लावन केंद्र अपरिवर्तित रहता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 272
+        },
+        {
+          "id": "FM_Q329",
+          "pdf_q_no": 329,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Continuity Equation Calculation",
+          "topic_hi": "सांतत्य समीकरण गणना",
+          "question_en": "Water flows through a pipe having areas $0.05\\ \\mathrm{m^2}$ and $0.01\\ \\mathrm{m^2}$ at sections 1 and 2 respectively. Flow rate is $50\\ \\mathrm{L/s}$. The velocities at sections 1 and 2 are:",
+          "question_hi": "एक पाइप के काट 1 व 2 के क्षेत्रफल क्रमशः $0.05\\ \\mathrm{m^2}$ तथा $0.01\\ \\mathrm{m^2}$ हैं। प्रवाह दर $50\\ \\mathrm{L/s}$ है। काट 1 व 2 पर वेग हैं:",
+          "options": {
+            "A": {
+              "en": "$V_1 = 1\\ \\mathrm{m/s}$ and $V_2 = 0.5\\ \\mathrm{m/s}$",
+              "hi": "$V_1 = 1\\ \\mathrm{m/s}$ तथा $V_2 = 0.5\\ \\mathrm{m/s}$"
+            },
+            "B": {
+              "en": "$V_1 = 0.1\\ \\mathrm{m/s}$ and $V_2 = 5\\ \\mathrm{m/s}$",
+              "hi": "$V_1 = 0.1\\ \\mathrm{m/s}$ तथा $V_2 = 5\\ \\mathrm{m/s}$"
+            },
+            "C": {
+              "en": "$V_1 = 1\\ \\mathrm{m/s}$ and $V_2 = 5\\ \\mathrm{m/s}$",
+              "hi": "$V_1 = 1\\ \\mathrm{m/s}$ तथा $V_2 = 5\\ \\mathrm{m/s}$"
+            },
+            "D": {
+              "en": "$V_1 = 0.1\\ \\mathrm{m/s}$ and $V_2 = 0.5\\ \\mathrm{m/s}$",
+              "hi": "$V_1 = 0.1\\ \\mathrm{m/s}$ तथा $V_2 = 0.5\\ \\mathrm{m/s}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$Q = 50\\ \\mathrm{L/s} = 0.05\\ \\mathrm{m^3/s}$. $V_1 = Q/A_1 = 0.05/0.05 = 1\\ \\mathrm{m/s}$. $V_2 = Q/A_2 = 0.05/0.01 = 5\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$Q = 0.05\\ \\mathrm{m^3/s}$। $V_1 = 0.05/0.05 = 1\\ \\mathrm{m/s}$, $V_2 = 0.05/0.01 = 5\\ \\mathrm{m/s}$।",
+          "formula_used": "$Q = A_1 V_1 = A_2 V_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 272
+        },
+        {
+          "id": "FM_Q337",
+          "pdf_q_no": 337,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Immersion Depth of Cube",
+          "topic_hi": "घन की निमज्जन गहराई",
+          "question_en": "A cubical block of wood of $1\\ \\mathrm{m}$ side and density $500\\ \\mathrm{kg/m^3}$ floats in sea water of density $1000\\ \\mathrm{kg/m^3}$. The immersion of the block is:",
+          "question_hi": "$1\\ \\mathrm{m}$ भुजा और $500\\ \\mathrm{kg/m^3}$ घनत्व वाला लकड़ी का घनाकार ब्लॉक $1000\\ \\mathrm{kg/m^3}$ घनत्व वाले जल में तैरता है। निमज्जन गहराई है:",
+          "options": {
+            "A": {
+              "en": "23 cm",
+              "hi": "23 cm"
+            },
+            "B": {
+              "en": "1 m",
+              "hi": "1 m"
+            },
+            "C": {
+              "en": "0.625 m",
+              "hi": "0.625 m"
+            },
+            "D": {
+              "en": "0.5 m",
+              "hi": "0.5 m"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$h = \\frac{\\rho_b}{\\rho_f} H = \\frac{500}{1000} \\times 1 = 0.5\\ \\mathrm{m}$.",
+          "explanation_hi": "निमज्जित गहराई $h = \\frac{500}{1000} \\times 1 = 0.5\\ \\mathrm{m}$।",
+          "formula_used": "$h = \\frac{\\rho_b}{\\rho_f} H$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 274
+        },
+        {
+          "id": "FM_Q339",
+          "pdf_q_no": 339,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Immersed Volume Calculation",
+          "topic_hi": "निमज्जित आयतन गणना",
+          "question_en": "The volume of a wooden block of specific gravity $0.5$ is $0.1\\ \\mathrm{m^3}$. The volume of the block immersed in water when floating is:",
+          "question_hi": "$0.5$ आपेक्षिक घनत्व वाले लकड़ी के ब्लॉक का आयतन $0.1\\ \\mathrm{m^3}$ है। तैरते समय पानी में डूबा आयतन होगा:",
+          "options": {
+            "A": {
+              "en": "0.02 m^3",
+              "hi": "0.02 m^3"
+            },
+            "B": {
+              "en": "0.05 m^3",
+              "hi": "0.05 m^3"
+            },
+            "C": {
+              "en": "0.005 m^3",
+              "hi": "0.005 m^3"
+            },
+            "D": {
+              "en": "0.1 m^3",
+              "hi": "0.1 m^3"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$V_{\\mathrm{immersed}} = S \\times V = 0.5 \\times 0.1 = 0.05\\ \\mathrm{m^3}$.",
+          "explanation_hi": "डूबा हुआ आयतन $= 0.5 \\times 0.1 = 0.05\\ \\mathrm{m^3}$।",
+          "formula_used": "$V_i = \\frac{\\rho_b}{\\rho_w} V$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 275
+        },
+        {
+          "id": "FM_Q340",
+          "pdf_q_no": 340,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Specific Gravity from Floatation",
+          "topic_hi": "प्लवन से विशिष्ट गुरुत्व",
+          "question_en": "A piece of wood having weight $5\\ \\mathrm{kg}$ floats in water with $60\\%$ of its volume under the liquid. The specific gravity of wood is:",
+          "question_hi": "$5\\ \\mathrm{kg}$ की लकड़ी का टुकड़ा पानी में $60\\%$ आयतन डूबकर तैरता है। लकड़ी का विशिष्ट गुरुत्व होगा:",
+          "options": {
+            "A": {
+              "en": "0.83",
+              "hi": "0.83"
+            },
+            "B": {
+              "en": "0.6",
+              "hi": "0.6"
+            },
+            "C": {
+              "en": "0.4",
+              "hi": "0.4"
+            },
+            "D": {
+              "en": "0.3",
+              "hi": "0.3"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "For floating in water, $S_{\\mathrm{wood}} = \\frac{V_{\\mathrm{sub}}}{V} = 0.60 = 0.6$.",
+          "explanation_hi": "पानी में तैरते पिंड का विशिष्ट गुरुत्व डूबे हुए अंश के बराबर होता है: $S = 0.6$।",
+          "formula_used": "$S = \\frac{V_i}{V}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 275
+        },
+        {
+          "id": "FM_Q346",
+          "pdf_q_no": 346,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Equal Density Immersion",
+          "topic_hi": "समान घनत्व निमज्जन",
+          "question_en": "A piece of metal of specific gravity $13.6$ is placed in mercury of specific gravity $13.6$. What happens?",
+          "question_hi": "विशिष्ट घनत्व $13.6$ का धातु का टुकड़ा $13.6$ विशिष्ट घनत्व के पारे में रखा जाता है। क्या होगा?",
+          "options": {
+            "A": {
+              "en": "The metal piece will simply float over the mercury",
+              "hi": "धातु केवल पारे पर तैरेगी"
+            },
+            "B": {
+              "en": "The metal piece will be immersed by half",
+              "hi": "धातु पारे में आधी डूबी होगी"
+            },
+            "C": {
+              "en": "Whole of the metal piece will be immersed with its top surface just at mercury level",
+              "hi": "धातु का पूरा टुकड़ा डूबा होगा और शीर्ष सतह पारे के स्तर पर होगी"
+            },
+            "D": {
+              "en": "Metal piece will sink to the bottom",
+              "hi": "धातु नीचे तल पर डूब जाएगी"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Since $\\rho_{\\mathrm{metal}} = \\rho_{\\mathrm{Hg}}$, $V_{\\mathrm{sub}}/V = 1$, so it is completely immersed with its top flush with the mercury surface.",
+          "explanation_hi": "दोनों का घनत्व बराबर होने से धातु पूरी डूबकर ऊपरी सतह के स्तर पर रहेगी।",
+          "formula_used": "$\\frac{V_i}{V} = \\frac{13.6}{13.6} = 1$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 276
+        }
+      ]
+    },
+    {
+      "set_number": 36,
+      "set_name": "Set 36 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q347",
+          "pdf_q_no": 347,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Stable Equilibrium Conditions",
+          "topic_hi": "स्थायी साम्यावस्था की शर्तें",
+          "question_en": "The conditions of stable equilibrium of a floating body are:",
+          "question_hi": "किसी प्लवमान पिंड की स्थिर साम्यावस्था की शर्तें हैं:",
+          "options": {
+            "A": {
+              "en": "The metacentre should lie above the centre of gravity",
+              "hi": "मेटा-केंद्र गुरुत्व केंद्र के ऊपर होना चाहिए"
+            },
+            "B": {
+              "en": "The centre of buoyancy and centre of gravity must lie on the same vertical line",
+              "hi": "उत्प्लावन केंद्र और गुरुत्व केंद्र एक ही ऊर्ध्वाधर रेखा पर हों"
+            },
+            "C": {
+              "en": "A righting couple should be formed",
+              "hi": "एक राइटिंग कपल बनना चाहिए"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "All three conditions hold for stable equilibrium of a floating body.",
+          "explanation_hi": "स्थिर साम्यावस्था के लिए उपर्युक्त तीनों शर्तें आवश्यक हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 276
+        },
+        {
+          "id": "FM_Q352",
+          "pdf_q_no": 352,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Floating Condition",
+          "topic_hi": "प्लवन की शर्त",
+          "question_en": "The body is said to be floating when (where $W$ = weight of body and $F_b$ = buoyant force):",
+          "question_hi": "किसी पिंड को तैरता हुआ (Floating) तब कहा जाता है जब ($W$ = भार, $F_b$ = उत्प्लावक बल):",
+          "options": {
+            "A": {
+              "en": "$W > F_b$",
+              "hi": "$W > F_b$"
+            },
+            "B": {
+              "en": "$W = F_b$",
+              "hi": "$W = F_b$"
+            },
+            "C": {
+              "en": "$W < F_b$",
+              "hi": "$W < F_b$"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In equilibrium floatation, $W = F_b$ (SSC official key selected B; PDF explanation discusses $W < F_b$ for rising to surface).",
+          "explanation_hi": "साम्यावस्था प्लवन में $W = F_b$ होता है (आयोग ने B को सही माना है)।",
+          "formula_used": "$W = F_b$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "answer_mismatch",
+          "issue_note": "PDF prints Ans (c) in text while noting the commission selected (b) W = F_b.",
+          "source_page": 278
+        },
+        {
+          "id": "FM_Q354",
+          "pdf_q_no": 354,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Floating Metal Fraction",
+          "topic_hi": "तैरते धातु का अंश",
+          "question_en": "A piece of metal of specific gravity $7$ floats in mercury of specific gravity $13.6$. What fraction of its volume is under mercury?",
+          "question_hi": "$7$ विशिष्ट गुरुत्व का धातु का टुकड़ा $13.6$ विशिष्ट गुरुत्व के पारे में तैरता है। कितना अंश पारे के नीचे है?",
+          "options": {
+            "A": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "B": {
+              "en": "0.4",
+              "hi": "0.4"
+            },
+            "C": {
+              "en": "0.515",
+              "hi": "0.515"
+            },
+            "D": {
+              "en": "0.2",
+              "hi": "0.2"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$\\frac{V_{\\mathrm{sub}}}{V} = \\frac{7}{13.6} \\approx 0.515$.",
+          "explanation_hi": "डूबा अंश $= 7/13.6 \\approx 0.515$।",
+          "formula_used": "$\\frac{V_i}{V} = \\frac{S_b}{S_f}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "Duplicate of FM_Q272"
+          ],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 278
+        },
+        {
+          "id": "FM_Q355",
+          "pdf_q_no": 355,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Drag Force Direction",
+          "topic_hi": "ड्रैग बल की दिशा",
+          "question_en": "Drag is defined as the force component exerted on an immersed object acting in a direction:",
+          "question_hi": "डूबी हुई वस्तु पर लगने वाला ड्रैग बल किस दिशा में कार्य करता है?",
+          "options": {
+            "A": {
+              "en": "Normal to flow direction",
+              "hi": "प्रवाह दिशा के लंबवत"
+            },
+            "B": {
+              "en": "Parallel to flow direction",
+              "hi": "प्रवाह दिशा के समानांतर"
+            },
+            "C": {
+              "en": "At resultant angle",
+              "hi": "परिणामी कोण पर"
+            },
+            "D": {
+              "en": "Radial to flow direction",
+              "hi": "त्रिज्यीय दिशा में"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Drag acts parallel to the direction of flow, while lift acts normal (perpendicular) to it. (PDF prints option A by typo while its own explanation states drag is along the flow direction.)",
+          "explanation_hi": "ड्रैग बल प्रवाह की दिशा के समानांतर लगता है (PDF के उत्तर में A छपा है जबकि व्याख्या में सही समानांतर बताया है)।",
+          "formula_used": "$F_D = \\frac{1}{2} C_D \\rho A v^2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints Ans (a) typo, whereas its explanation correctly states drag is along flow direction (b).",
+          "source_page": 278
+        },
+        {
+          "id": "FM_Q358",
+          "pdf_q_no": 358,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Metacentre Intersection",
+          "topic_hi": "आपलव केंद्र प्रतिच्छेदन",
+          "question_en": "Metacentre is the point of intersection of:",
+          "question_hi": "आपलव केंद्र किसका प्रतिच्छेदन बिंदु होता है?",
+          "options": {
+            "A": {
+              "en": "Vertical upward force through C.G. and center line of body",
+              "hi": "गुरुत्व केंद्र से ऊर्ध्वाधर बल और केंद्र रेखा"
+            },
+            "B": {
+              "en": "Buoyant force and the centre line of body",
+              "hi": "उत्प्लावन बल और वस्तु की केंद्र रेखा"
+            },
+            "C": {
+              "en": "Mid-point between C.G. and center of buoyancy",
+              "hi": "G और B का मध्य बिंदु"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "ये सभी"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Metacentre is the intersection of the vertical line of action of the buoyant force (in the tilted position) and the original centre line of the body.",
+          "explanation_hi": "झुकी हुई स्थिति में उत्प्लावन बल की ऊर्ध्वाधर क्रिया रेखा और पिंड की केंद्र रेखा का कटान बिंदु मेटासेंटर है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 279
+        },
+        {
+          "id": "FM_Q361",
+          "pdf_q_no": 361,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Vertical Force on Curved Surface",
+          "topic_hi": "वक्र सतह पर ऊर्ध्वाधर बल",
+          "question_en": "For a submerged curved surface, the vertical component of force due to static liquid is equal to:",
+          "question_hi": "जलमग्न वक्र सतह पर स्थैतिक द्रव के कारण बल का ऊर्ध्वाधर घटक किसके बराबर है?",
+          "options": {
+            "A": {
+              "en": "Weight of the liquid supported by curved surface",
+              "hi": "वक्र सतह द्वारा समर्थित जल के भार"
+            },
+            "B": {
+              "en": "Force on a projection on a vertical plane",
+              "hi": "ऊर्ध्वाधर तल पर प्रक्षेपण बल"
+            },
+            "C": {
+              "en": "Area × pressure at centroid",
+              "hi": "क्षेत्रफल × केंद्रक पर दाब"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Equals the weight of the liquid column above/supported by the curved surface.",
+          "explanation_hi": "वक्र सतह द्वारा समर्थित द्रव के भार के बराबर।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q252"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 280
+        },
+        {
+          "id": "FM_Q364",
+          "pdf_q_no": 364,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Melting Ice in Water",
+          "topic_hi": "बर्फ पिघलने पर जल स्तर",
+          "question_en": "A block of ice floating over water in a vessel slowly melts in it. The water level in the vessel will:",
+          "question_hi": "बर्तन में पानी के ऊपर तैर रहा बर्फ का टुकड़ा धीरे-धीरे पिघलता है। पानी का स्तर:",
+          "options": {
+            "A": {
+              "en": "Start rising",
+              "hi": "बढ़ना आरंभ होगा"
+            },
+            "B": {
+              "en": "Start falling",
+              "hi": "गिरना आरंभ होगा"
+            },
+            "C": {
+              "en": "Remain constant",
+              "hi": "स्थिर रहेगा"
+            },
+            "D": {
+              "en": "Depend on temperature of water",
+              "hi": "तापमान पर निर्भर करेगा"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "When floating ice melts, the water produced occupies the exact volume of water that the ice originally displaced, so the level remains constant.",
+          "explanation_hi": "बर्फ पिघलने पर उतने ही आयतन का पानी बनता है जितना उसने विस्थापित किया था, अतः जल स्तर स्थिर रहता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 280
+        },
+        {
+          "id": "FM_Q283",
+          "pdf_q_no": 283,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Metacentric Height of Battle Ships",
+          "topic_hi": "युद्ध जहाजों की मेटासेंट्रिक ऊँचाई",
+          "question_en": "The metacentric height of battle ships is:",
+          "question_hi": "युद्ध जहाजों (Battle ships) की मेटासेंट्रिक ऊँचाई होती है:",
+          "options": {
+            "A": {
+              "en": "0.3 m to 0.8 m",
+              "hi": "0.3 m से 0.8 m"
+            },
+            "B": {
+              "en": "1.0 m to 1.5 m",
+              "hi": "1.0 m से 1.5 m"
+            },
+            "C": {
+              "en": "2.5 m to 3.5 m",
+              "hi": "2.5 m से 3.5 m"
+            },
+            "D": {
+              "en": "5.0 m to 6.0 m",
+              "hi": "5.0 m से 6.0 m"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Battle ships typically have a metacentric height of $1.0\\ \\mathrm{m}$ to $1.5\\ \\mathrm{m}$.",
+          "explanation_hi": "युद्धपोतों की मेटासेंट्रिक ऊँचाई $1.0\\ \\mathrm{m}$ से $1.5\\ \\mathrm{m}$ होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "PDF misnumbered as 283 on p.277"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF misprints question number as 283 between Q349 and Q350.",
+          "source_page": 277
+        },
+        {
+          "id": "FM_Q338",
+          "pdf_q_no": 338,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Inverted Bucket in Water",
+          "topic_hi": "पानी में उल्टी बाल्टी",
+          "question_en": "An empty bucket of negligible weight is inverted, forced down and submerged completely slightly below the surface. Select the incorrect outcome:",
+          "question_hi": "नगण्य भार की खाली बाल्टी को उल्टा कर पानी के नीचे दबाया जाता है। गलत परिणाम चुनें:",
+          "options": {
+            "A": {
+              "en": "If released, the bucket will sink",
+              "hi": "यदि उसे छोड़ दिया जाता है, तो बाल्टी डूब जाएगी"
+            },
+            "B": {
+              "en": "Pressure of air in the bucket rises above atmospheric pressure",
+              "hi": "बाल्टी में वायु का दाब वायुमंडलीय दाब से बढ़ जाता है"
+            },
+            "C": {
+              "en": "Water enters the bucket up to some distance above the rim",
+              "hi": "पानी रिम के ऊपर कुछ दूरी तक बाल्टी में प्रवेश करता है"
+            },
+            "D": {
+              "en": "A force needs to be exerted downward to keep it submerged",
+              "hi": "डुबोए रखने के लिए नीचे की ओर बल लगाना पड़ता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Because the trapped air makes the inverted bucket far less dense than water, releasing it causes it to rise to the surface, not sink.",
+          "explanation_hi": "बाल्टी के अंदर फंसी हवा के कारण छोड़ने पर बाल्टी ऊपर आएगी, डूबेगी नहीं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 274
+        },
+        {
+          "id": "FM_Q344",
+          "pdf_q_no": 344,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Metacentric Height of Sailing Ships",
+          "topic_hi": "नौकायन जहाजों की मेटासेंट्रिक ऊँचाई",
+          "question_en": "The metacentric height of sailing ships is:",
+          "question_hi": "नौकायन जहाजों (Sailing ships) की मेटासेंट्रिक ऊँचाई होती है:",
+          "options": {
+            "A": {
+              "en": "0.45 m to 1.25 m",
+              "hi": "0.45 m से 1.25 m"
+            },
+            "B": {
+              "en": "1.5 m to 3.5 m",
+              "hi": "1.5 m से 3.5 m"
+            },
+            "C": {
+              "en": "0.25 m to 0.35 m",
+              "hi": "0.25 m से 0.35 m"
+            },
+            "D": {
+              "en": "5 m to 7.5 m",
+              "hi": "5 m से 7.5 m"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For sailing ships, metacentric height typically lies in the range of $0.45\\ \\mathrm{m}$ to $1.25\\ \\mathrm{m}$.",
+          "explanation_hi": "नौकायन जहाजों के लिए मेटासेंट्रिक ऊँचाई सामान्यतः $0.45\\ \\mathrm{m}$ से $1.25\\ \\mathrm{m}$ होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 276
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 4,
+    "total_questions": 41,
+    "pdf_question_numbers_covered": "Q325-Q364 (incl. misnumbered Q283 on p.277)",
+    "chapters_covered": {
+      "Buoyancy of a Fluid": 41
+    },
+    "types_covered": {
+      "Conceptual": 36,
+      "Numerical": 5
+    },
+    "difficulty_breakdown": {
+      "Basic": 24,
+      "Medium": 13,
+      "Advanced": 4
+    },
+    "verification_status_breakdown": {
+      "verified": 39,
+      "answer_mismatch": 1,
+      "corrected_typo": 1
+    },
+    "diagram_questions": [],
+    "flagged_questions_count": 2,
+    "flagged_questions": [
+      {
+        "id": "FM_Q352",
+        "pdf_q_no": 352,
+        "status": "answer_mismatch",
+        "issue_note": "PDF prints Ans (c) in text while noting the commission selected (b) W = F_b."
+      },
+      {
+        "id": "FM_Q355",
+        "pdf_q_no": 355,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints Ans (a) typo, whereas its explanation correctly states drag is along flow direction (b)."
+      }
+    ],
+    "minor_notes_on_verified_count": 1,
+    "minor_notes_on_verified": [
+      {
+        "id": "FM_Q283",
+        "pdf_q_no": 283,
+        "note": "PDF misprints question number as 283 between Q349 and Q350."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [
+      "FM_Q336 (dup of FM_Q332)",
+      "FM_Q342 (dup of FM_Q331)",
+      "FM_Q354 (dup of FM_Q272)",
+      "FM_Q356 (dup of FM_Q335)",
+      "FM_Q357 (dup of FM_Q331)",
+      "FM_Q361 (dup of FM_Q252)",
+      "FM_Q362 (dup of FM_Q334)"
+    ],
+    "remaining_pages_or_q_numbers": "Pages 281-380 (Q365 onwards)"
+  }
+}

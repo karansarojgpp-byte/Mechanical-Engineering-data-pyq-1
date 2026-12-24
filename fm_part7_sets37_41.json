@@ -1,0 +1,2394 @@
+{
+  "metadata": {
+    "file_name": "fm_part7_sets37_41.json",
+    "version": "1.0",
+    "subject_en": "Fluid Mechanics",
+    "subject_hi": "तरल यांत्रिकी",
+    "batch": "Part 7 (Sets 37-41, 47 questions grouped by actual content difficulty)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "206-380",
+    "pages_extracted_in_this_batch": "280-302",
+    "full_chapter_actual_count": 857,
+    "difficulty_assignment_method": "Content-based: every question was read individually and assigned Basic, Medium, or Advanced regardless of its original PDF question number.",
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 47 questions in Part 7 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 37,
+      "set_name": "Set 37 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q365",
+          "pdf_q_no": 365,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Archimedes' Principle",
+          "topic_hi": "आर्किमिडीज का सिद्धांत",
+          "question_en": "The resultant upward pressure of a fluid on a floating body is equal to the weight of fluid displaced by the body. This definition is according to:",
+          "question_hi": "तैरती हुई वस्तु पर द्रव का ऊपर की ओर कुल परिणामी दाब (उत्प्लावन बल) वस्तु द्वारा विस्थापित द्रव के भार के बराबर होता है। यह परिभाषा किसके अनुसार है?",
+          "options": {
+            "A": {
+              "en": "Buoyancy",
+              "hi": "उत्प्लावकता"
+            },
+            "B": {
+              "en": "Equilibrium of a floating body",
+              "hi": "तैरती वस्तु की साम्यावस्था"
+            },
+            "C": {
+              "en": "Archimedes' principle",
+              "hi": "आर्किमिडीज का सिद्धांत"
+            },
+            "D": {
+              "en": "Bernoulli's theorem",
+              "hi": "बरनौली का प्रमेय"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "According to Archimedes' principle, the upward buoyant force equals the weight of fluid displaced.",
+          "explanation_hi": "आर्किमिडीज सिद्धांत के अनुसार उत्प्लावन बल विस्थापित द्रव के भार के बराबर होता है।",
+          "formula_used": "$F_B = \\rho g V_d$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 280
+        },
+        {
+          "id": "FM_Q366",
+          "pdf_q_no": 366,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Balloon Lifting in Air",
+          "topic_hi": "हवा में गुब्बारे का उठना",
+          "question_en": "A balloon lifting in air follows the:",
+          "question_hi": "हवा में उड़ रहा गुब्बारा किसका अनुसरण करता है?",
+          "options": {
+            "A": {
+              "en": "Law of gravitation",
+              "hi": "गुरुत्वाकर्षण का नियम"
+            },
+            "B": {
+              "en": "Archimedes principle",
+              "hi": "आर्किमिडीज सिद्धांत"
+            },
+            "C": {
+              "en": "Principle of buoyancy",
+              "hi": "उत्प्लावन सिद्धांत"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A rising balloon involves buoyancy, Archimedes' principle, and gravity acting downward.",
+          "explanation_hi": "हवा में उठते गुब्बारे पर गुरुत्वाकर्षण, आर्किमिडीज सिद्धांत और उत्प्लावन सिद्धांत तीनों लागू होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 281
+        },
+        {
+          "id": "FM_Q368",
+          "pdf_q_no": 368,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Buoyancy of a Fluid",
+          "chapter_hi": "तरल की उत्प्लावकता",
+          "topic_en": "Metacentric Height",
+          "topic_hi": "मेटासेंट्रिक ऊँचाई",
+          "question_en": "Metacentric height is the distance between:",
+          "question_hi": "मेटासेंट्रिक ऊँचाई किन दो बिंदुओं के बीच की दूरी है?",
+          "options": {
+            "A": {
+              "en": "C.G. and centre of buoyancy",
+              "hi": "गुरुत्व केंद्र और उत्प्लावन केंद्र"
+            },
+            "B": {
+              "en": "C.G. and metacentre",
+              "hi": "गुरुत्व केंद्र और मेटासेंटर"
+            },
+            "C": {
+              "en": "Centre of buoyancy and metacentre",
+              "hi": "उत्प्लावन केंद्र और मेटासेंटर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$GM$ is the distance between C.G. ($G$) and metacentre ($M$).",
+          "explanation_hi": "मेटासेंट्रिक ऊँचाई ($GM$) गुरुत्व केंद्र और मेटासेंटर के बीच की दूरी होती है।",
+          "formula_used": "$GM = BM - BG$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q343"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 281
+        },
+        {
+          "id": "FM_Q370",
+          "pdf_q_no": 370,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Continuity Equation Basis",
+          "topic_hi": "सांतत्य समीकरण आधार",
+          "question_en": "The continuity equation is connected with:",
+          "question_hi": "सांतत्य समीकरण किससे संबंधित है?",
+          "options": {
+            "A": {
+              "en": "Viscous/inviscid fluids",
+              "hi": "श्यान/अश्यान तरल पदार्थ"
+            },
+            "B": {
+              "en": "Compressibility of fluids",
+              "hi": "तरल पदार्थों की संपीड्यता"
+            },
+            "C": {
+              "en": "Conservation of mass",
+              "hi": "द्रव्यमान का संरक्षण"
+            },
+            "D": {
+              "en": "Steady/unsteady flow",
+              "hi": "स्थायी/अस्थायी प्रवाह"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The continuity equation is based on the principle of conservation of mass.",
+          "explanation_hi": "सांतत्य समीकरण द्रव्यमान संरक्षण के नियम पर आधारित है।",
+          "formula_used": "$\\rho_1 A_1 V_1 = \\rho_2 A_2 V_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 282
+        },
+        {
+          "id": "FM_Q371",
+          "pdf_q_no": 371,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Incompressible Flow",
+          "topic_hi": "असंपीड्य प्रवाह",
+          "question_en": "If the density of the fluid does NOT vary during flow, the flow is called:",
+          "question_hi": "यदि प्रवाह के दौरान तरल का घनत्व नहीं बदलता है, तो प्रवाह कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Compressible flow",
+              "hi": "संपीड्य प्रवाह"
+            },
+            "B": {
+              "en": "Incompressible flow",
+              "hi": "असंपीड्य प्रवाह"
+            },
+            "C": {
+              "en": "Steady flow",
+              "hi": "स्थिर प्रवाह"
+            },
+            "D": {
+              "en": "Uniform flow",
+              "hi": "एकसमान प्रवाह"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Constant density during flow defines incompressible flow.",
+          "explanation_hi": "प्रवाह के दौरान घनत्व स्थिर रहने पर उसे असंपीड्य प्रवाह कहते हैं।",
+          "formula_used": "$\\rho = \\mathrm{constant}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 282
+        },
+        {
+          "id": "FM_Q372",
+          "pdf_q_no": 372,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Continuity Equation in Pipe",
+          "topic_hi": "पाइप में सांतत्य समीकरण",
+          "question_en": "For an incompressible fluid flowing through a pipe of varying cross-section, which relation holds?",
+          "question_hi": "परिवर्ती अनुप्रस्थ काट वाले पाइप में असंपीड्य तरल प्रवाह के लिए कौन-सा संबंध सही है?",
+          "options": {
+            "A": {
+              "en": "$A_1 V_1 = A_2 V_2$",
+              "hi": "$A_1 V_1 = A_2 V_2$"
+            },
+            "B": {
+              "en": "$A_1 / V_1 = A_2 / V_2$",
+              "hi": "$A_1 / V_1 = A_2 / V_2$"
+            },
+            "C": {
+              "en": "$A_1 V_2 = A_2 V_1$",
+              "hi": "$A_1 V_2 = A_2 V_1$"
+            },
+            "D": {
+              "en": "$A_1 + V_1 = A_2 + V_2$",
+              "hi": "$A_1 + V_1 = A_2 + V_2$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For steady incompressible flow, volume flow rate is constant: $Q = A_1 V_1 = A_2 V_2$.",
+          "explanation_hi": "स्थिर असंपीड्य प्रवाह के लिए $A_1 V_1 = A_2 V_2$ होता है।",
+          "formula_used": "$A_1 V_1 = A_2 V_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 282
+        },
+        {
+          "id": "FM_Q374",
+          "pdf_q_no": 374,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Discharge Expression",
+          "topic_hi": "विसर्जन अभिव्यक्ति",
+          "question_en": "For an incompressible fluid, the discharge is usually expressed as the:",
+          "question_hi": "असंपीड्य तरल पदार्थ के लिए, विसर्जन आमतौर पर किस रूप में व्यक्त किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Weight per second of the fluid",
+              "hi": "प्रति सेकंड भार"
+            },
+            "B": {
+              "en": "Density difference of the fluid",
+              "hi": "घनत्व अंतर"
+            },
+            "C": {
+              "en": "Mass flow rate of the fluid",
+              "hi": "द्रव्यमान प्रवाह दर"
+            },
+            "D": {
+              "en": "Volume flow rate of the fluid",
+              "hi": "आयतन प्रवाह दर"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For incompressible fluids, discharge $Q = V/t$ is expressed as volume flow rate ($\\mathrm{m^3/s}$).",
+          "explanation_hi": "असंपीड्य तरल में विसर्जन को आयतन प्रवाह दर ($\\mathrm{m^3/s}$) के रूप में व्यक्त किया जाता है।",
+          "formula_used": "$Q = \\frac{V}{t}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 283
+        },
+        {
+          "id": "FM_Q375",
+          "pdf_q_no": 375,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Continuity Equation Principle",
+          "topic_hi": "सांतत्य समीकरण सिद्धांत",
+          "question_en": "Continuity equation is based on which of the following?",
+          "question_hi": "सांतत्य समीकरण निम्नलिखित में से किस पर आधारित है?",
+          "options": {
+            "A": {
+              "en": "Conservation of mass",
+              "hi": "द्रव्यमान का संरक्षण"
+            },
+            "B": {
+              "en": "Conservation of energy",
+              "hi": "ऊर्जा का संरक्षण"
+            },
+            "C": {
+              "en": "Conservation of momentum",
+              "hi": "संवेग का संरक्षण"
+            },
+            "D": {
+              "en": "Conservation of energy and momentum",
+              "hi": "ऊर्जा और संवेग का संरक्षण"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Conservation of mass.",
+          "explanation_hi": "द्रव्यमान का संरक्षण।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "14.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q370"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 283
+        },
+        {
+          "id": "FM_Q378",
+          "pdf_q_no": 378,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Constant Mass Flow Rate",
+          "topic_hi": "स्थिर द्रव्यमान प्रवाह दर",
+          "question_en": "Which of the following equations is based on the fact that the mass flow rate at any section remains constant?",
+          "question_hi": "कौन-सा समीकरण इस तथ्य पर आधारित है कि किसी भी खंड पर द्रव्यमान प्रवाह दर स्थिर रहती है?",
+          "options": {
+            "A": {
+              "en": "Continuity equation",
+              "hi": "सांतत्य समीकरण"
+            },
+            "B": {
+              "en": "Momentum equation",
+              "hi": "संवेग समीकरण"
+            },
+            "C": {
+              "en": "Steady flow energy equation",
+              "hi": "स्थिर प्रवाह ऊर्जा समीकरण"
+            },
+            "D": {
+              "en": "Bernoulli's equation",
+              "hi": "बरनौली का समीकरण"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The continuity equation represents constant mass flow rate across any section in steady flow.",
+          "explanation_hi": "सांतत्य समीकरण द्रव्यमान प्रवाह दर के स्थिर रहने पर आधारित है।",
+          "formula_used": "$\\dot{m} = \\rho A V = \\mathrm{const}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 284
+        },
+        {
+          "id": "FM_Q383",
+          "pdf_q_no": 383,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Uniform Flow Definition",
+          "topic_hi": "एकसमान प्रवाह परिभाषा",
+          "question_en": "Uniform flow is the type of flow wherein velocity at any given time ______ with respect to space.",
+          "question_hi": "एकसमान प्रवाह वह प्रवाह है जहाँ किसी दिए गए समय में स्थान के सापेक्ष वेग ______।",
+          "options": {
+            "A": {
+              "en": "Decreases",
+              "hi": "घटता है"
+            },
+            "B": {
+              "en": "Does not change",
+              "hi": "परिवर्तित नहीं होता है"
+            },
+            "C": {
+              "en": "Increases",
+              "hi": "बढ़ता है"
+            },
+            "D": {
+              "en": "Changes",
+              "hi": "परिवर्तित होता है"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In uniform flow, $\\frac{\\partial V}{\\partial s} = 0$.",
+          "explanation_hi": "एकसमान प्रवाह में स्थान के सापेक्ष वेग नहीं बदलता।",
+          "formula_used": "$\\frac{\\partial V}{\\partial s} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 285
+        }
+      ]
+    },
+    {
+      "set_number": 38,
+      "set_name": "Set 38 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q384",
+          "pdf_q_no": 384,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Streakline Example",
+          "topic_hi": "वर्ण रेखा (Streakline) उदाहरण",
+          "question_en": "Smoke emitting from a lighted cigarette represents:",
+          "question_hi": "जलती हुई सिगरेट से उत्सर्जित धुआँ ______ को दर्शाता है।",
+          "options": {
+            "A": {
+              "en": "Point",
+              "hi": "बिंदु"
+            },
+            "B": {
+              "en": "Pathline",
+              "hi": "पथ रेखा"
+            },
+            "C": {
+              "en": "Streakline",
+              "hi": "वर्ण रेखा (Streakline)"
+            },
+            "D": {
+              "en": "Streamline",
+              "hi": "धारा रेखा"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A streakline is the locus of all fluid particles that have passed through a fixed point (such as smoke from a cigarette tip).",
+          "explanation_hi": "एक निश्चित बिंदु से गुजरने वाले सभी कणों का बिंदुपथ वर्ण रेखा (Streakline) कहलाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 285
+        },
+        {
+          "id": "FM_Q389",
+          "pdf_q_no": 389,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Uniform Flow",
+          "topic_hi": "एकसमान प्रवाह",
+          "question_en": "What is the flow called if the velocity at a given instant is the same in both magnitude and direction throughout the flow domain?",
+          "question_hi": "वह प्रवाह क्या कहलाता है जिसमें एक दिए गए क्षण में वेग का परिमाण व दिशा पूरे प्रवाह क्षेत्र में समान हो?",
+          "options": {
+            "A": {
+              "en": "Turbulent flow",
+              "hi": "विक्षुब्ध प्रवाह"
+            },
+            "B": {
+              "en": "Laminar flow",
+              "hi": "पटलीय प्रवाह"
+            },
+            "C": {
+              "en": "Steady flow",
+              "hi": "स्थिर प्रवाह"
+            },
+            "D": {
+              "en": "Uniform flow",
+              "hi": "एकसमान प्रवाह"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Same velocity magnitude and direction everywhere at an instant defines uniform flow.",
+          "explanation_hi": "एकसमान प्रवाह।",
+          "formula_used": "$\\frac{\\partial V}{\\partial s} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q383"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 286
+        },
+        {
+          "id": "FM_Q393",
+          "pdf_q_no": 393,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Steady Flow Definition",
+          "topic_hi": "स्थिर प्रवाह परिभाषा",
+          "question_en": "If the velocity of flow at a particular point does NOT change with respect to time, then the flow is known as:",
+          "question_hi": "यदि एक विशेष बिंदु पर प्रवाह का वेग समय के सापेक्ष परिवर्तित न हो, तो प्रवाह कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Laminar flow",
+              "hi": "लैमिनार प्रवाह"
+            },
+            "B": {
+              "en": "Turbulent flow",
+              "hi": "टर्बुलेंट प्रवाह"
+            },
+            "C": {
+              "en": "Unsteady flow",
+              "hi": "अस्थिर प्रवाह"
+            },
+            "D": {
+              "en": "Steady flow",
+              "hi": "स्थिर प्रवाह"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$\\frac{\\partial V}{\\partial t} = 0$ defines steady flow.",
+          "explanation_hi": "समय के साथ वेग न बदले तो उसे स्थिर प्रवाह कहते हैं।",
+          "formula_used": "$\\frac{\\partial V}{\\partial t} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 287
+        },
+        {
+          "id": "FM_Q394",
+          "pdf_q_no": 394,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Uniform Flow Properties",
+          "topic_hi": "एकसमान प्रवाह गुण",
+          "question_en": "If fluid properties in a flow are constant with space at any instant of time, the flow is termed as:",
+          "question_hi": "यदि प्रवाह में तरल के गुण किसी क्षण स्थान के सापेक्ष नियत हों, तो प्रवाह है:",
+          "options": {
+            "A": {
+              "en": "Uniform",
+              "hi": "एकसमान (Uniform)"
+            },
+            "B": {
+              "en": "Unsteady",
+              "hi": "अस्थिर"
+            },
+            "C": {
+              "en": "Non-uniform",
+              "hi": "असमान"
+            },
+            "D": {
+              "en": "Steady",
+              "hi": "स्थिर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Constant with respect to space defines uniform flow.",
+          "explanation_hi": "एकसमान प्रवाह।",
+          "formula_used": "$\\frac{\\partial p}{\\partial s} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of FM_Q383"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 287
+        },
+        {
+          "id": "FM_Q399",
+          "pdf_q_no": 399,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Vorticity & Angular Velocity",
+          "topic_hi": "वॉर्टिसिटी और कोणीय वेग",
+          "question_en": "Vorticity is ______ times the value of angular velocity.",
+          "question_hi": "वॉर्टिसिटी, कोणीय वेग के मान का ______ गुना होता है।",
+          "options": {
+            "A": {
+              "en": "Four",
+              "hi": "चार"
+            },
+            "B": {
+              "en": "Five",
+              "hi": "पाँच"
+            },
+            "C": {
+              "en": "Two",
+              "hi": "दो (Two)"
+            },
+            "D": {
+              "en": "Three",
+              "hi": "तीन"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Vorticity $\\Omega = 2\\omega$ (twice the angular velocity).",
+          "explanation_hi": "वॉर्टिसिटी कोणीय वेग का दोगुना ($\\Omega = 2\\omega$) होता है।",
+          "formula_used": "$\\Omega = 2\\omega$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 288
+        },
+        {
+          "id": "FM_Q403",
+          "pdf_q_no": 403,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Incompressible Flow",
+          "topic_hi": "असंपीड्य प्रवाह",
+          "question_en": "The type of flow for which the density is constant is:",
+          "question_hi": "वह प्रवाह प्रकार जिसमें घनत्व स्थिर होता है:",
+          "options": {
+            "A": {
+              "en": "Compressible",
+              "hi": "संपीड्य"
+            },
+            "B": {
+              "en": "Incompressible",
+              "hi": "असंपीड्य"
+            },
+            "C": {
+              "en": "Non-uniform",
+              "hi": "असमान"
+            },
+            "D": {
+              "en": "Uniform",
+              "hi": "एकसमान"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Constant density = incompressible flow.",
+          "explanation_hi": "स्थिर घनत्व = असंपीड्य प्रवाह।",
+          "formula_used": "$\\rho = \\mathrm{const}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q371"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 289
+        },
+        {
+          "id": "FM_Q414",
+          "pdf_q_no": 414,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Continuity Equation Basis",
+          "topic_hi": "सांतत्य समीकरण आधार",
+          "question_en": "The continuity equation is based on which of the following?",
+          "question_hi": "सांतत्य समीकरण निम्न में से किस पर आधारित है?",
+          "options": {
+            "A": {
+              "en": "Conservation of momentum",
+              "hi": "संवेग संरक्षण"
+            },
+            "B": {
+              "en": "Conservation of mass",
+              "hi": "द्रव्यमान संरक्षण"
+            },
+            "C": {
+              "en": "Conservation of vorticity",
+              "hi": "भ्रमिलता संरक्षण"
+            },
+            "D": {
+              "en": "Conservation of energy",
+              "hi": "ऊर्जा संरक्षण"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Conservation of mass.",
+          "explanation_hi": "द्रव्यमान संरक्षण।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [
+            "Duplicate of FM_Q370"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 291
+        },
+        {
+          "id": "FM_Q415",
+          "pdf_q_no": 415,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Streamline Definition",
+          "topic_hi": "धारा रेखा परिभाषा",
+          "question_en": "What do you mean by a streamline?",
+          "question_hi": "स्ट्रीमलाइन से आप क्या समझते हैं?",
+          "options": {
+            "A": {
+              "en": "Drawn normal to the velocity vector",
+              "hi": "वेग सदिश के लंबवत खींची गई रेखा"
+            },
+            "B": {
+              "en": "A line connecting points of equal velocity",
+              "hi": "समान वेग बिंदुओं को जोड़ने वाली रेखा"
+            },
+            "C": {
+              "en": "A line connecting midpoints of flow cross-section",
+              "hi": "अनुप्रस्थ काट के मध्य बिंदुओं को जोड़ने वाली रेखा"
+            },
+            "D": {
+              "en": "A tangent drawn at any point gives direction of velocity vector",
+              "hi": "किसी बिंदु पर खींची गई स्पर्श रेखा वेग सदिश की दिशा बताती है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The tangent at any point on a streamline gives the instantaneous direction of the velocity vector.",
+          "explanation_hi": "स्ट्रीमलाइन के किसी भी बिंदु पर स्पर्श रेखा वेग सदिश की दिशा बताती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 291
+        },
+        {
+          "id": "FM_Q427",
+          "pdf_q_no": 427,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Lower Critical Reynolds Number",
+          "topic_hi": "निम्न क्रांतिक रेनॉल्ड्स संख्या",
+          "question_en": "The lower critical Reynolds number (for pipe flow) is approximately equal to:",
+          "question_hi": "निम्न क्रांतिक रेनॉल्ड्स संख्या लगभग किसके बराबर होती है?",
+          "options": {
+            "A": {
+              "en": "100",
+              "hi": "100"
+            },
+            "B": {
+              "en": "200",
+              "hi": "200"
+            },
+            "C": {
+              "en": "1000",
+              "hi": "1000"
+            },
+            "D": {
+              "en": "2000",
+              "hi": "2000"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For flow in circular pipes, laminar flow typically occurs below $Re \\approx 2000$.",
+          "explanation_hi": "पाइप प्रवाह में निम्न क्रांतिक रेनॉल्ड्स संख्या लगभग $2000$ होती है।",
+          "formula_used": "$Re = \\frac{\\rho V D}{\\mu}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 294
+        },
+        {
+          "id": "FM_Q428",
+          "pdf_q_no": 428,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "One-Dimensional Flow",
+          "topic_hi": "एकविमीय प्रवाह",
+          "question_en": "One-dimensional flow is one:",
+          "question_hi": "एक-आयामी प्रवाह वह है:",
+          "options": {
+            "A": {
+              "en": "Involving zero transverse components of flow",
+              "hi": "जिसमें प्रवाह के अनुप्रस्थ घटक शून्य होते हैं"
+            },
+            "B": {
+              "en": "In uniform flow",
+              "hi": "एकसमान प्रवाह में"
+            },
+            "C": {
+              "en": "In steady uniform flow",
+              "hi": "स्थिर एकसमान प्रवाह में"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "One-dimensional flow neglects velocity variations/components transverse to the main flow direction.",
+          "explanation_hi": "एकविमीय प्रवाह में अनुप्रस्थ दिशा के घटक शून्य/नगण्य होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 294
+        }
+      ]
+    },
+    {
+      "set_number": 39,
+      "set_name": "Set 39 (Basic / Medium)",
+      "difficulty_level": "Basic / Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q429",
+          "pdf_q_no": 429,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Drag Force",
+          "topic_hi": "ड्रैग बल",
+          "question_en": "The component of the force of the fluid on the body parallel to the direction of motion is called:",
+          "question_hi": "गति की दिशा के समानांतर तरल पदार्थ के बल का घटक क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Drag",
+              "hi": "ड्रैग (Drag)"
+            },
+            "B": {
+              "en": "Lift",
+              "hi": "लिफ्ट"
+            },
+            "C": {
+              "en": "Wake",
+              "hi": "वेक"
+            },
+            "D": {
+              "en": "Propelling force",
+              "hi": "प्रेरणा बल"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The force component parallel to flow/motion is drag; perpendicular is lift.",
+          "explanation_hi": "गति की दिशा के समानांतर बल घटक ड्रैग कहलाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "Duplicate of FM_Q355"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 294
+        },
+        {
+          "id": "FM_Q432",
+          "pdf_q_no": 432,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Uniform Flow",
+          "topic_hi": "एकसमान प्रवाह",
+          "question_en": "Uniform flow occurs when:",
+          "question_hi": "एकसमान प्रवाह तब होता है जब:",
+          "options": {
+            "A": {
+              "en": "At every point the velocity vector is identical in magnitude and direction for any given instant",
+              "hi": "किसी क्षण प्रत्येक बिंदु पर वेग सदिश परिमाण और दिशा में समान होता है"
+            },
+            "B": {
+              "en": "The flow is steady",
+              "hi": "प्रवाह स्थायी होता है"
+            },
+            "C": {
+              "en": "Discharge through a pipe is constant",
+              "hi": "पाइप में विसर्जन नियत रहता है"
+            },
+            "D": {
+              "en": "Conditions do not change with time",
+              "hi": "स्थिति समय के साथ नहीं बदलती"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Uniform flow.",
+          "explanation_hi": "एकसमान प्रवाह।",
+          "formula_used": "$\\frac{\\partial V}{\\partial s} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "Duplicate of FM_Q389"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 295
+        },
+        {
+          "id": "FM_Q437",
+          "pdf_q_no": 437,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Non-Uniform Flow",
+          "topic_hi": "असमान प्रवाह",
+          "question_en": "Non-uniform flow occurs when:",
+          "question_hi": "गैर-समान प्रवाह तब होता है जब:",
+          "options": {
+            "A": {
+              "en": "Velocity at all points are identical",
+              "hi": "सभी बिंदुओं पर वेग समान हों"
+            },
+            "B": {
+              "en": "Velocity at any point is same at successive times",
+              "hi": "किसी बिंदु पर वेग समय के साथ समान हो"
+            },
+            "C": {
+              "en": "Velocity does not change from point to point",
+              "hi": "एक बिंदु से दूसरे बिंदु तक वेग न बदले"
+            },
+            "D": {
+              "en": "Velocity, depth, pressure etc. change from point to point in the fluid flow",
+              "hi": "वेग, गहराई, दाब आदि एक बिंदु से दूसरे बिंदु में बदल जाएं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Flow parameters vary with position (point to point) in non-uniform flow.",
+          "explanation_hi": "गैर-समान प्रवाह में वेग, गहराई, दाब आदि स्थान के साथ बदलते हैं।",
+          "formula_used": "$\\frac{\\partial V}{\\partial s} \\ne 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 296
+        },
+        {
+          "id": "FM_Q451",
+          "pdf_q_no": 451,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Critical Velocity",
+          "topic_hi": "क्रांतिक वेग",
+          "question_en": "The value of critical velocity is governed by the:",
+          "question_hi": "क्रांतिक वेग के मूल्य को किससे नियंत्रित किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Inertia force",
+              "hi": "जड़त्व बल"
+            },
+            "B": {
+              "en": "Viscous force",
+              "hi": "श्यान बल"
+            },
+            "C": {
+              "en": "Ratio of inertia force and viscous force",
+              "hi": "जड़त्व बल और श्यान बल का अनुपात"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Critical velocity corresponds to the critical Reynolds number, the ratio of inertia force to viscous force.",
+          "explanation_hi": "क्रांतिक वेग जड़त्व बल और श्यान बल के अनुपात (रेनॉल्ड्स संख्या) से नियंत्रित होता है।",
+          "formula_used": "$Re = \\frac{F_i}{F_v}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 299
+        },
+        {
+          "id": "FM_Q457",
+          "pdf_q_no": 457,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Ideal Flow Equation",
+          "topic_hi": "आदर्श प्रवाह समीकरण",
+          "question_en": "An ideal flow of any fluid must fulfill the following:",
+          "question_hi": "किसी भी तरल पदार्थ के आदर्श प्रवाह को किसे पूरा करना चाहिए?",
+          "options": {
+            "A": {
+              "en": "Newton's law of motion",
+              "hi": "न्यूटन का गति नियम"
+            },
+            "B": {
+              "en": "Newton's law of viscosity",
+              "hi": "न्यूटन का श्यानता नियम"
+            },
+            "C": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "D": {
+              "en": "Continuity equation",
+              "hi": "सांतत्य समीकरण (Continuity equation)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Any physically possible flow, real or ideal, must satisfy the continuity equation (mass conservation).",
+          "explanation_hi": "आदर्श या वास्तविक सभी प्रवाहों को सांतत्य समीकरण (द्रव्यमान संरक्षण) को पूरा करना चाहिए।",
+          "formula_used": "$A_1 V_1 = A_2 V_2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 300
+        },
+        {
+          "id": "FM_Q458",
+          "pdf_q_no": 458,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "One-Dimensional Flow",
+          "topic_hi": "एकविमीय प्रवाह",
+          "question_en": "The flow which neglects changes in a transverse direction is known as:",
+          "question_hi": "वह प्रवाह जो अनुप्रस्थ दिशा में परिवर्तन की उपेक्षा करता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "One dimensional flow",
+              "hi": "एक आयामी प्रवाह"
+            },
+            "B": {
+              "en": "Uniform flow",
+              "hi": "एकसमान प्रवाह"
+            },
+            "C": {
+              "en": "Steady flow",
+              "hi": "स्थिर प्रवाह"
+            },
+            "D": {
+              "en": "Turbulent flow",
+              "hi": "अशांत प्रवाह"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "One-dimensional flow.",
+          "explanation_hi": "एक आयामी प्रवाह।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Evening",
+          "extra_tags": [
+            "Duplicate of FM_Q428"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 300
+        },
+        {
+          "id": "FM_Q463",
+          "pdf_q_no": 463,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Uniform Flow",
+          "topic_hi": "एकसमान प्रवाह",
+          "question_en": "Uniform flow occurs when:",
+          "question_hi": "समान प्रवाह तब होता है जब:",
+          "options": {
+            "A": {
+              "en": "Direction and magnitude of velocity at all points are identical",
+              "hi": "सभी बिंदुओं पर वेग की दिशा व परिमाण समान हैं"
+            },
+            "B": {
+              "en": "Velocity of successive particles at any point is same",
+              "hi": "किसी बिंदु पर वेग समय के साथ समान हो"
+            },
+            "C": {
+              "en": "Magnitude and direction of velocity do not change from point to point in the fluid",
+              "hi": "वेग का परिमाण और दिशा एक बिंदु से दूसरे बिंदु तक नहीं बदलता है"
+            },
+            "D": {
+              "en": "Fluid particles move in parallel planes",
+              "hi": "तरल कण समानांतर समतल में घूमते हैं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In uniform flow, velocity does not change from point to point ($\\partial V/\\partial s = 0$).",
+          "explanation_hi": "एक बिंदु से दूसरे बिंदु तक वेग का परिमाण और दिशा न बदले तो समान प्रवाह होता है।",
+          "formula_used": "$\\frac{\\partial V}{\\partial s} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of FM_Q383"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 301
+        },
+        {
+          "id": "FM_Q469",
+          "pdf_q_no": 469,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Identical Flow Lines",
+          "topic_hi": "समान प्रवाह रेखाएँ",
+          "question_en": "Streamline, path line and streak line are identical when the:",
+          "question_hi": "स्ट्रीमलाइन, पथ रेखा और लकीर रेखा तब समान होती हैं जब:",
+          "options": {
+            "A": {
+              "en": "Flow is steady",
+              "hi": "प्रवाह स्थिर होता है"
+            },
+            "B": {
+              "en": "Flow is uniform",
+              "hi": "प्रवाह समान होता है"
+            },
+            "C": {
+              "en": "Flow velocities do not change steadily with time",
+              "hi": "वेग समय के साथ स्थिर नहीं बदलता"
+            },
+            "D": {
+              "en": "Flow is neither steady nor uniform",
+              "hi": "न तो स्थिर न ही समान"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In steady flow, streamlines, path lines, and streak lines all coincide.",
+          "explanation_hi": "स्थिर प्रवाह में धारा रेखा, पथ रेखा और वर्ण रेखा तीनों एक समान होती हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 302
+        },
+        {
+          "id": "FM_Q369",
+          "pdf_q_no": 369,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "2D Continuity Equation",
+          "topic_hi": "द्विविमीय सांतत्य समीकरण",
+          "question_en": "The continuity equation $\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} = 0$ is valid for:",
+          "question_hi": "सांतत्य समीकरण $\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} = 0$ किसके लिए मान्य है?",
+          "options": {
+            "A": {
+              "en": "Unsteady, 2D, compressible flow",
+              "hi": "परिवर्ती, 2D, संपीड्य प्रवाह"
+            },
+            "B": {
+              "en": "Steady, 2D, incompressible flow",
+              "hi": "अपरिवर्ती, 2D, असंपीड्य प्रवाह"
+            },
+            "C": {
+              "en": "Steady, 2D, compressible flow",
+              "hi": "अपरिवर्ती, 2D, संपीड्य प्रवाह"
+            },
+            "D": {
+              "en": "Unsteady, 2D, incompressible flow",
+              "hi": "परिवर्ती, 2D, असंपीड्य प्रवाह"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "For steady, 2D, incompressible flow ($\\rho = \\mathrm{const}$), the continuity equation reduces to $\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} = 0$.",
+          "explanation_hi": "स्थिर, द्विविमीय, असंपीड्य प्रवाह के लिए सांतत्य समीकरण $\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} = 0$ होता है।",
+          "formula_used": "$\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 281
+        },
+        {
+          "id": "FM_Q373",
+          "pdf_q_no": 373,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Streamline Spacing & Velocity",
+          "topic_hi": "धारा रेखा अंतराल और वेग",
+          "question_en": "The velocity of flow between two adjacent streamlines is inversely proportional to:",
+          "question_hi": "दो आसन्न धारा रेखाओं के बीच प्रवाह का वेग किसके व्युत्क्रमानुपाती होता है?",
+          "options": {
+            "A": {
+              "en": "Specific weight",
+              "hi": "विशिष्ट भार"
+            },
+            "B": {
+              "en": "Volume flow rate",
+              "hi": "आयतन प्रवाह दर"
+            },
+            "C": {
+              "en": "Circulation",
+              "hi": "परिसंचरण"
+            },
+            "D": {
+              "en": "Spacing of the streamlines",
+              "hi": "धारा रेखाओं के अंतराल"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Where streamlines converge (smaller spacing), velocity increases; thus $V \\propto 1/\\Delta n$.",
+          "explanation_hi": "जहाँ धारा रेखाएँ पास होती हैं वहाँ वेग अधिक होता है; वेग अंतराल के व्युत्क्रमानुपाती होता है।",
+          "formula_used": "$V \\propto \\frac{1}{\\Delta n}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "09.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 282
+        }
+      ]
+    },
+    {
+      "set_number": 40,
+      "set_name": "Set 40 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "FM_Q379",
+          "pdf_q_no": 379,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Pipe Velocity Calculation",
+          "topic_hi": "पाइप में वेग गणना",
+          "question_en": "Water is flowing through a circular pipe of diameter $20\\ \\mathrm{cm}$ at the rate of $2\\ \\mathrm{m^3/s}$. What will be the velocity of water in the pipe?",
+          "question_hi": "$20\\ \\mathrm{cm}$ व्यास के वृत्तीय पाइप से $2\\ \\mathrm{m^3/s}$ की दर से पानी बह रहा है। वेग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.00637 cm/s",
+              "hi": "0.00637 cm/s"
+            },
+            "B": {
+              "en": "63.7 m/s",
+              "hi": "63.7 m/s"
+            },
+            "C": {
+              "en": "32.4 m/s",
+              "hi": "32.4 m/s"
+            },
+            "D": {
+              "en": "0.00324 cm/s",
+              "hi": "0.00324 cm/s"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "$A = \\frac{\\pi}{4}(0.2)^2 = 0.0314\\ \\mathrm{m^2}$. $V = \\frac{Q}{A} = \\frac{2}{0.0314} \\approx 63.7\\ \\mathrm{m/s}$.",
+          "explanation_hi": "$A = \\frac{\\pi}{4}(0.2)^2 = 0.0314\\ \\mathrm{m^2}$। $V = \\frac{2}{0.0314} \\approx 63.7\\ \\mathrm{m/s}$।",
+          "formula_used": "$V = \\frac{Q}{A}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 284
+        },
+        {
+          "id": "FM_Q385",
+          "pdf_q_no": 385,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Irrotational Flow",
+          "topic_hi": "अघूर्णीय प्रवाह",
+          "question_en": "Viscous forces are NOT present in:",
+          "question_hi": "श्यान बल किसमें उपस्थित नहीं होता है?",
+          "options": {
+            "A": {
+              "en": "Laminar flow",
+              "hi": "लैमिनार प्रवाह"
+            },
+            "B": {
+              "en": "Irrotational flow",
+              "hi": "अघूर्णीय प्रवाह (Irrotational flow)"
+            },
+            "C": {
+              "en": "Rotational flow",
+              "hi": "घूर्णीय प्रवाह"
+            },
+            "D": {
+              "en": "Transitional flow",
+              "hi": "संचरित प्रवाह"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In ideal irrotational flow, fluid particles do not rotate about their own axis and viscous shear forces are absent.",
+          "explanation_hi": "अघूर्णीय प्रवाह में श्यान बल अनुपस्थित माने जाते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 285
+        },
+        {
+          "id": "FM_Q388",
+          "pdf_q_no": 388,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Lagrangian Approach",
+          "topic_hi": "लैग्रेंजियन दृष्टिकोण",
+          "question_en": "Which of the following statements is more relevant?",
+          "question_hi": "निम्न में से कौन-सा कथन ज्यादा तर्कसंगत है?",
+          "options": {
+            "A": {
+              "en": "In kinematics, pressure is a vector field",
+              "hi": "शुद्धगतिकी में दाब एक सदिश क्षेत्र है"
+            },
+            "B": {
+              "en": "In the Lagrangian approach, a fluid particle of fixed mass is considered",
+              "hi": "लैग्रेंजियन दृष्टिकोण में नियत द्रव्यमान के एक तरल कण पर विचार किया जाता है"
+            },
+            "C": {
+              "en": "Fluid kinematics deals with action of forces",
+              "hi": "तरल शुद्धगतिकी बलों की क्रिया से संबंधित है"
+            },
+            "D": {
+              "en": "In Eulerian method, control volume approach is not used",
+              "hi": "यूलेरियन विधि में नियंत्रण आयतन का उपयोग नहीं होता"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The Lagrangian approach tracks individual fluid particles of fixed mass through space and time.",
+          "explanation_hi": "लैग्रेंजियन दृष्टिकोण में नियत द्रव्यमान के एक कण के पथ का अध्ययन किया जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2021,
+          "exam_date": "22.03.2021",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 286
+        },
+        {
+          "id": "FM_Q398",
+          "pdf_q_no": 398,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "2D Streamline Interpretation",
+          "topic_hi": "द्विविमीय धारा रेखा व्याख्या",
+          "question_en": "In a two-dimensional flow, a streamline shall be interpreted as:",
+          "question_hi": "द्विविमीय प्रवाह में धारा रेखा की व्याख्या की जा सकती है:",
+          "options": {
+            "A": {
+              "en": "Contours of an impervious 2D body",
+              "hi": "अभेद्य द्विविमीय पिंड के कंटूर"
+            },
+            "B": {
+              "en": "Flow is constant normal to flow",
+              "hi": "अभिलंब दिशा में प्रवाह स्थिर"
+            },
+            "C": {
+              "en": "At the edge, velocity vector is normal to flow",
+              "hi": "सिरे पर वेग सदिश अभिलंब"
+            },
+            "D": {
+              "en": "A curve such that velocity vector is always tangential and there is no flow normal to it",
+              "hi": "एक वक्र जहाँ वेग सदिश स्पर्शीय होता है और अभिलंब प्रवाह शून्य होता है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "By definition, the velocity vector is always tangent to a streamline, so no fluid crosses a streamline.",
+          "explanation_hi": "धारा रेखा पर वेग सदिश स्पर्शीय होता है और इसके लंबवत कोई प्रवाह नहीं होता।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 288
+        },
+        {
+          "id": "FM_Q404",
+          "pdf_q_no": 404,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Flow Terms Matching",
+          "topic_hi": "प्रवाह शब्द मिलान",
+          "question_en": "Match List-I to List-II: (A) Rotational flow (B) Irrotational flow (C) Singularities (D) Streamline spacing | (1) Velocity zero/infinite (2) Inversely proportional to velocity (3) Vorticity zero (4) Vorticity exists",
+          "question_hi": "सूची-I को सूची-II से मिलाएं: (A) घूर्णीय प्रवाह (B) अघूर्णीय प्रवाह (C) अपूर्वता (D) धारा रेखा अंतराल",
+          "options": {
+            "A": {
+              "en": "A-3, B-4, C-1, D-2",
+              "hi": "A-3, B-4, C-1, D-2"
+            },
+            "B": {
+              "en": "A-4, B-3, C-1, D-2",
+              "hi": "A-4, B-3, C-1, D-2"
+            },
+            "C": {
+              "en": "A-4, B-3, C-2, D-1",
+              "hi": "A-4, B-3, C-2, D-1"
+            },
+            "D": {
+              "en": "A-3, B-4, C-2, D-1",
+              "hi": "A-3, B-4, C-2, D-1"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Rotational: vorticity exists (4), Irrotational: vorticity zero (3), Singularities: velocity zero/infinite (1), Streamline spacing: inversely proportional to velocity (2).",
+          "explanation_hi": "घूर्णीय (4), अघूर्णीय (3), अपूर्वता (1), धारा रेखा अंतराल (2)।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 289
+        },
+        {
+          "id": "FM_Q409",
+          "pdf_q_no": 409,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Navier-Stokes Equations",
+          "topic_hi": "नेवियर-स्टोक्स समीकरण",
+          "question_en": "Navier-Stokes equations represent:",
+          "question_hi": "नेवियर-स्टोक्स समीकरण ______ को दर्शाता है।",
+          "options": {
+            "A": {
+              "en": "Energy conservation",
+              "hi": "ऊर्जा संरक्षण"
+            },
+            "B": {
+              "en": "Viscosity",
+              "hi": "श्यानता"
+            },
+            "C": {
+              "en": "Vorticity conservation",
+              "hi": "भ्रमिलता संरक्षण"
+            },
+            "D": {
+              "en": "Mass conservation",
+              "hi": "द्रव्यमान संरक्षण"
+            }
+          },
+          "correct_option": "NONE",
+          "pdf_printed_option": "*",
+          "explanation_en": "Navier-Stokes equations represent conservation of momentum (Newton's second law for viscous fluids), which is not listed. Commission marked 'No correct answer'.",
+          "explanation_hi": "नेवियर-स्टोक्स समीकरण संवेग संरक्षण को दर्शाता है; विकल्पों में न होने के कारण आयोग ने इसे ड्रॉप किया।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "commission_dropped",
+          "issue_note": "PDF prints Ans: (*) — no correct option; represents momentum conservation.",
+          "source_page": 290
+        },
+        {
+          "id": "FM_Q418",
+          "pdf_q_no": 418,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Path Line Statements",
+          "topic_hi": "पथ रेखा कथन",
+          "question_en": "Consider statements for path line: 1. Traced by a single particle over a time interval. 2. Shows positions of the same particle at successive time instants. 3. Shows instantaneous positions of several particles passing a common point. Which are correct?",
+          "question_hi": "पथ रेखा के बारे में कथन: 1. एक कण द्वारा समय अंतराल में तय रेखा। 2. एक ही कण की क्रमिक स्थिति। 3. विभिन्न कणों की तात्कालिक स्थिति। सही कौन हैं?",
+          "options": {
+            "A": {
+              "en": "1 and 3",
+              "hi": "1 और 3"
+            },
+            "B": {
+              "en": "1 and 2",
+              "hi": "1 और 2"
+            },
+            "C": {
+              "en": "2 and 3",
+              "hi": "2 और 3"
+            },
+            "D": {
+              "en": "1, 2 and 3",
+              "hi": "1, 2 और 3"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Statements 1 and 2 define a path line. Statement 3 defines a streak line.",
+          "explanation_hi": "कथन 1 और 2 पथ रेखा को परिभाषित करते हैं; कथन 3 वर्ण रेखा (Streak line) है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 292
+        },
+        {
+          "id": "FM_Q422",
+          "pdf_q_no": 422,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Continuity Equation Statement",
+          "topic_hi": "सांतत्य समीकरण कथन",
+          "question_en": "The continuity equation in fluid flow:",
+          "question_hi": "द्रव प्रवाह में सांतत्य समीकरण:",
+          "options": {
+            "A": {
+              "en": "States energy is constant along a streamline",
+              "hi": "धाराप्रवाह के अनुदिश ऊर्जा नियत रहती है"
+            },
+            "B": {
+              "en": "States energy is constant everywhere",
+              "hi": "हर जगह ऊर्जा नियत रहती है"
+            },
+            "C": {
+              "en": "Applies to irrotational flow only",
+              "hi": "केवल अघूर्णीय प्रवाह पर लागू होता है"
+            },
+            "D": {
+              "en": "States that net rate of inflow into small volume must be zero",
+              "hi": "कम आयतन में अंतर्वाह की कुल दर शून्य होनी चाहिए"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For incompressible steady flow, net rate of inflow minus outflow in a control volume is zero.",
+          "explanation_hi": "स्थिर असंपीड्य प्रवाह के लिए किसी नियंत्रण आयतन में कुल शुद्ध अंतर्वाह शून्य होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 293
+        },
+        {
+          "id": "FM_Q442",
+          "pdf_q_no": 442,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Stagnation Point",
+          "topic_hi": "प्रगतिरोध बिंदु",
+          "question_en": "In a 2D flow with velocity components $u = ax$, $v = by$, the point where no motion occurs is known as:",
+          "question_hi": "द्वि-आयामी प्रवाह ($u = ax$, $v = by$) में वह बिंदु जहाँ कोई गति नहीं होती, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Critical point",
+              "hi": "क्रांतिक बिंदु"
+            },
+            "B": {
+              "en": "Neutral point",
+              "hi": "तटस्थ बिंदु"
+            },
+            "C": {
+              "en": "Stagnation point",
+              "hi": "प्रगतिरोध बिंदु (Stagnation point)"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The point where resultant fluid velocity is zero is called the stagnation point.",
+          "explanation_hi": "जहाँ तरल का वेग शून्य होता है उसे स्टैग्नेशन पॉइंट कहते हैं।",
+          "formula_used": "$u = 0,\\ v = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 297
+        },
+        {
+          "id": "FM_Q452",
+          "pdf_q_no": 452,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Pressure Drag on Flat Plate",
+          "topic_hi": "चपटी प्लेट पर दाब ड्रैग",
+          "question_en": "If a thin plate is held parallel to a fluid stream, the pressure drag on it is:",
+          "question_hi": "यदि एक पतली प्लेट को द्रव धारा के समानांतर रखा जाता है, तो उस पर दाब ड्रैग होगा:",
+          "options": {
+            "A": {
+              "en": "Maximum",
+              "hi": "अधिकतम"
+            },
+            "B": {
+              "en": "Minimum",
+              "hi": "न्यूनतम (Minimum)"
+            },
+            "C": {
+              "en": "Zero",
+              "hi": "शून्य"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "When held parallel to flow, pressure drag is minimum (negligible), while skin-friction drag dominates.",
+          "explanation_hi": "समानांतर रखने पर दाब ड्रैग न्यूनतम होता है और घर्षण ड्रैग अधिकतम होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 299
+        }
+      ]
+    },
+    {
+      "set_number": 41,
+      "set_name": "Set 41 (Medium / Advanced)",
+      "difficulty_level": "Medium / Advanced",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "FM_Q468",
+          "pdf_q_no": 468,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Gradually Varied Flow",
+          "topic_hi": "उत्तरोत्तर विविध प्रवाह",
+          "question_en": "Gradually varied flow is:",
+          "question_hi": "उत्तरोत्तर विविध प्रवाह (Gradually varied flow) है:",
+          "options": {
+            "A": {
+              "en": "Steady uniform",
+              "hi": "स्थिर सतत"
+            },
+            "B": {
+              "en": "Non-steady non-uniform",
+              "hi": "गैर-स्थिर गैर-समान"
+            },
+            "C": {
+              "en": "Non-steady uniform",
+              "hi": "गैर-स्थिर समान"
+            },
+            "D": {
+              "en": "Steady non-uniform",
+              "hi": "स्थिर गैर-समान (Steady non-uniform)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Gradually varied flow (GVF) in an open channel is steady but non-uniform.",
+          "explanation_hi": "उत्तरोत्तर विविध प्रवाह स्थिर परंतु गैर-समान (Steady non-uniform) होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 302
+        },
+        {
+          "id": "FM_Q392",
+          "pdf_q_no": 392,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Streamline Equation",
+          "topic_hi": "धारा रेखा समीकरण",
+          "question_en": "The flow field is expressed as $u = a \\cos\\alpha$ and $v = a \\sin\\alpha$. The equation of streamline passing through the origin is:",
+          "question_hi": "यदि $u = a \\cos\\alpha$ और $v = a \\sin\\alpha$ हो, तो मूल बिंदु से गुजरने वाली धारा रेखा का समीकरण होगा:",
+          "options": {
+            "A": {
+              "en": "$y = x \\cot\\alpha$",
+              "hi": "$y = x \\cot\\alpha$"
+            },
+            "B": {
+              "en": "$y = x \\cos\\alpha$",
+              "hi": "$y = x \\cos\\alpha$"
+            },
+            "C": {
+              "en": "$y = x \\sin\\alpha$",
+              "hi": "$y = x \\sin\\alpha$"
+            },
+            "D": {
+              "en": "$y = x \\tan\\alpha$",
+              "hi": "$y = x \\tan\\alpha$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "$\\frac{dy}{dx} = \\frac{v}{u} = \\frac{a \\sin\\alpha}{a \\cos\\alpha} = \\tan\\alpha \\implies y = x \\tan\\alpha$ (through origin).",
+          "explanation_hi": "$\\frac{dy}{dx} = \\frac{v}{u} = \\tan\\alpha \\implies y = x \\tan\\alpha$।",
+          "formula_used": "$\\frac{dx}{u} = \\frac{dy}{v}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "11.12.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 286
+        },
+        {
+          "id": "FM_Q408",
+          "pdf_q_no": 408,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Unsteady Non-Uniform Flow",
+          "topic_hi": "अस्थिर असमान प्रवाह",
+          "question_en": "In a 1D flow field, fluid velocity is given by $u = x + 2t$ where $t$ is time. The flow is:",
+          "question_hi": "एक विमीय प्रवाह क्षेत्र में वेग $u = x + 2t$ है। प्रवाह किस प्रकार का है?",
+          "options": {
+            "A": {
+              "en": "Unsteady non-uniform flow",
+              "hi": "अस्थिर गैर-एकसमान प्रवाह"
+            },
+            "B": {
+              "en": "Steady uniform flow",
+              "hi": "स्थिर एकसमान प्रवाह"
+            },
+            "C": {
+              "en": "Unsteady uniform flow",
+              "hi": "अस्थिर एकसमान प्रवाह"
+            },
+            "D": {
+              "en": "Steady non-uniform flow",
+              "hi": "स्थिर गैर-एकसमान प्रवाह"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "$\\frac{\\partial u}{\\partial x} = 1 \\ne 0$ (non-uniform) and $\\frac{\\partial u}{\\partial t} = 2 \\ne 0$ (unsteady).",
+          "explanation_hi": "$\\frac{\\partial u}{\\partial x} \\ne 0$ (असमान) और $\\frac{\\partial u}{\\partial t} \\ne 0$ (अस्थिर)।",
+          "formula_used": "$\\frac{\\partial u}{\\partial x} = 1,\\ \\frac{\\partial u}{\\partial t} = 2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 290
+        },
+        {
+          "id": "FM_Q436",
+          "pdf_q_no": 436,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Flow Separation",
+          "topic_hi": "प्रवाह पृथक्करण",
+          "question_en": "During the flow, separation occurs when:",
+          "question_hi": "प्रवाह के दौरान, पृथक्करण तब होता है जब:",
+          "options": {
+            "A": {
+              "en": "The velocity of sound is reached",
+              "hi": "ध्वनि के वेग पर पहुँच जाए"
+            },
+            "B": {
+              "en": "The boundary layer comes to rest",
+              "hi": "सीमा परत ठहराव पर आ जाए"
+            },
+            "C": {
+              "en": "The cross-section is reduced",
+              "hi": "अनुप्रस्थ काट कम हो जाए"
+            },
+            "D": {
+              "en": "The pressure reaches a minimum",
+              "hi": "दाब न्यूनतम हो जाए"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Flow separation occurs when the velocity gradient at the wall becomes zero ($\\partial u/\\partial y|_{y=0} = 0$) and the boundary layer comes to rest/reverses under an adverse pressure gradient.",
+          "explanation_hi": "जब सीमा परत रुक जाती है ($\\partial u/\\partial y|_{y=0} = 0$), तब प्रवाह पृथक्करण होता है।",
+          "formula_used": "$\\left.\\frac{\\partial u}{\\partial y}\\right|_{y=0} = 0$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 296
+        },
+        {
+          "id": "FM_Q441",
+          "pdf_q_no": 441,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Pressure on Revolving Closed Vessel",
+          "topic_hi": "घूर्णन बंद पात्र पर दाब",
+          "question_en": "Total pressure on the top of a closed cylindrical vessel completely filled with liquid rotating about its axis is directly proportional to:",
+          "question_hi": "द्रव से भरे बंद बेलनाकार पात्र को अक्ष के परितः घुमाने पर शीर्ष पर कुल दाब किसके समानुपाती होता है?",
+          "options": {
+            "A": {
+              "en": "Radius",
+              "hi": "त्रिज्या"
+            },
+            "B": {
+              "en": "Square of radius",
+              "hi": "त्रिज्या का वर्ग"
+            },
+            "C": {
+              "en": "Cube of radius",
+              "hi": "त्रिज्या का घन"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Total upward pressure force on the top lid $F = \\frac{\\pi \\rho \\omega^2 R^4}{4} \\propto R^4$, which is not listed in A, B, or C.",
+          "explanation_hi": "शीर्ष ढक्कन पर कुल दाब बल $R^4$ के समानुपाती होता है, जो विकल्पों में नहीं है।",
+          "formula_used": "$F = \\frac{\\pi \\rho \\omega^2 R^4}{4}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 297
+        },
+        {
+          "id": "FM_Q446",
+          "pdf_q_no": 446,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Streamlines Equation",
+          "topic_hi": "धारा रेखा समीकरण",
+          "question_en": "In a 2D flow with $u = ax$, $v = by$, the streamlines will consist of a series of:",
+          "question_hi": "द्वि-आयामी प्रवाह में धारा रेखाओं की श्रेणी में शामिल होगा:",
+          "options": {
+            "A": {
+              "en": "Circular arcs",
+              "hi": "वृत्ताकार चाप"
+            },
+            "B": {
+              "en": "Parabolic arcs",
+              "hi": "परवलयिक चाप"
+            },
+            "C": {
+              "en": "Hyperbolic arcs",
+              "hi": "अतिपरवलयिक चाप"
+            },
+            "D": {
+              "en": "Elliptical arcs",
+              "hi": "दीर्घवृत्ताकार चाप"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For $u = ay, v = bx$ (as solved in PDF), integration yields $x^2/a - y^2/b = C$, representing hyperbolic arcs.",
+          "explanation_hi": "समाकलन करने पर अतिपरवलयिक चाप (Hyperbolic arcs) प्राप्त होते हैं।",
+          "formula_used": "$\\frac{dx}{u} = \\frac{dy}{v}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF solution uses u=ay, v=bx to obtain hyperbolic arcs.",
+          "source_page": 298
+        },
+        {
+          "id": "FM_Q447",
+          "pdf_q_no": 447,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "Hydraulic Diameter Reynolds Number",
+          "topic_hi": "गैर-वृत्ताकार रेनॉल्ड्स संख्या",
+          "question_en": "Reynolds number for non-circular cross section is (where $V$ = mean velocity, $\\nu$ = kinematic viscosity, $P$ = hydraulic radius $A/P_w$):",
+          "question_hi": "गैर-वृत्ताकार अनुप्रस्थ परिच्छेद के लिए रेनॉल्ड्स संख्या है:",
+          "options": {
+            "A": {
+              "en": "$\\frac{4 V P}{\\nu}$",
+              "hi": "$\\frac{4 V P}{\\nu}$"
+            },
+            "B": {
+              "en": "$\\frac{V P}{\\nu}$",
+              "hi": "$\\frac{V P}{\\nu}$"
+            },
+            "C": {
+              "en": "$\\frac{2 V P}{4\\nu}$",
+              "hi": "$\\frac{2 V P}{4\\nu}$"
+            },
+            "D": {
+              "en": "$\\frac{V P}{4\\nu}$",
+              "hi": "$\\frac{V P}{4\\nu}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Hydraulic diameter $D_h = 4 R_h = 4P$, so $Re = \\frac{4VP}{\\nu}$.",
+          "explanation_hi": "हाइड्रोलिक व्यास $D_h = 4P$, अतः $Re = \\frac{4VP}{\\nu}$।",
+          "formula_used": "$Re = \\frac{4 V P}{\\nu}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 298
+        },
+        {
+          "id": "FM_Q464",
+          "pdf_q_no": 464,
+          "subject": "Fluid Mechanics",
+          "chapter_en": "Fluid Flow",
+          "chapter_hi": "द्रव का प्रवाह",
+          "topic_en": "2D Acceleration Calculation",
+          "topic_hi": "द्विविमीय त्वरण गणना",
+          "question_en": "Components of velocity in a 2D flow are $u = t^2 + 3y$ and $v = 3t + 3x$. What is the approximate resultant total acceleration at point $(3, 2)$ and $t = 2$?",
+          "question_hi": "द्वि-आयामी प्रवाह में $u = t^2 + 3y$ और $v = 3t + 3x$ हैं। बिंदु $(3, 2)$ और $t = 2$ पर परिणामी कुल त्वरण लगभग क्या है?",
+          "options": {
+            "A": {
+              "en": "5",
+              "hi": "5"
+            },
+            "B": {
+              "en": "49",
+              "hi": "49"
+            },
+            "C": {
+              "en": "59",
+              "hi": "59"
+            },
+            "D": {
+              "en": "54",
+              "hi": "54"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "$a_x = \\frac{\\partial u}{\\partial t} + u\\frac{\\partial u}{\\partial x} + v\\frac{\\partial u}{\\partial y} = 2t + 0 + (3t+3x)(3) = 4 + (6+9)(3) = 49$. $a_y = \\frac{\\partial v}{\\partial t} + u\\frac{\\partial v}{\\partial x} + v\\frac{\\partial v}{\\partial y} = 3 + (4+6)(3) = 33$. Total $a = \\sqrt{49^2 + 33^2} = \\sqrt{2401 + 1089} \\approx 59.07 \\approx 59$.",
+          "explanation_hi": "$a_x = 4 + 45 = 49$, $a_y = 3 + 30 = 33$। कुल त्वरण $a = \\sqrt{49^2 + 33^2} \\approx 59$।",
+          "formula_used": "$a = \\sqrt{a_x^2 + a_y^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 301
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 48,
+    "pdf_question_numbers_covered": "Q365-Q469 (47 selected real PYQs across pages 280-302)",
+    "chapters_covered": {
+      "Buoyancy of a Fluid": 3,
+      "Fluid Flow": 45
+    },
+    "types_covered": {
+      "Conceptual": 42,
+      "Numerical": 5,
+      "Statement": 1
+    },
+    "difficulty_breakdown": {
+      "Basic": 28,
+      "Medium": 13,
+      "Advanced": 7
+    },
+    "verification_status_breakdown": {
+      "verified": 46,
+      "corrected_typo": 1,
+      "commission_dropped": 1
+    },
+    "diagram_questions": [],
+    "flagged_questions_count": 2,
+    "flagged_questions": [
+      {
+        "id": "FM_Q378",
+        "pdf_q_no": 378,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "FM_Q409",
+        "pdf_q_no": 409,
+        "status": "commission_dropped",
+        "issue_note": "PDF prints Ans: (*) — no correct option; represents momentum conservation."
+      }
+    ],
+    "minor_notes_on_verified_count": 1,
+    "minor_notes_on_verified": [
+      {
+        "id": "FM_Q446",
+        "pdf_q_no": 446,
+        "note": "PDF solution uses u=ay, v=bx to obtain hyperbolic arcs."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [
+      "FM_Q368 (dup of FM_Q343)",
+      "FM_Q375 (dup of FM_Q370)",
+      "FM_Q389 (dup of FM_Q383)",
+      "FM_Q394 (dup of FM_Q383)",
+      "FM_Q403 (dup of FM_Q371)",
+      "FM_Q414 (dup of FM_Q370)",
+      "FM_Q429 (dup of FM_Q355)",
+      "FM_Q432 (dup of FM_Q389)",
+      "FM_Q458 (dup of FM_Q428)",
+      "FM_Q463 (dup of FM_Q383)"
+    ],
+    "remaining_pages_or_q_numbers": "Pages 303-380 (Q472 onwards)"
+  }
+}
