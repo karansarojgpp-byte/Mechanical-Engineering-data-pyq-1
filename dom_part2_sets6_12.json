@@ -1,0 +1,3369 @@
+{
+  "metadata": {
+    "file_name": "dom_part2_sets6_12.json",
+    "version": "1.0",
+    "subject_en": "Design of Machine",
+    "subject_hi": "मशीन डिज़ाइन",
+    "batch": "Part 2 & 3 Combined (Sets 6-12, Q51-Q118)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "181-205",
+    "pages_extracted_in_this_batch": "192-205",
+    "full_chapter_actual_count": 118,
+    "chapter_set_plan": {
+      "total_sets": 12,
+      "questions_per_set": "Sets 1-11: 10 questions each, Set 12: 8 questions",
+      "difficulty_distribution": {
+        "Basic": "Sets 1-4 (40 questions, 33.9%)",
+        "Medium": "Sets 5-9 (50 questions, 42.4%)",
+        "Advanced": "Sets 10-12 (28 questions, 23.7%)"
+      }
+    },
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 68 questions in this file are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 6,
+      "set_name": "Set 6 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q051",
+          "pdf_q_no": 51,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Theories of Failure",
+          "topic_hi": "विफलता के सिद्धांत",
+          "question_en": "Which of the following theories is best applied to brittle materials?",
+          "question_hi": "निम्नलिखित में से कौन-सा सिद्धांत भंगुर पदार्थों (Brittle materials) पर सर्वाधिक लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Minimum principal strain theory",
+              "hi": "न्यूनतम मुख्य विकृति सिद्धांत"
+            },
+            "B": {
+              "en": "Maximum strain energy theory",
+              "hi": "उच्चतम विकृति ऊर्जा सिद्धांत"
+            },
+            "C": {
+              "en": "Maximum shear stress theory",
+              "hi": "उच्चतम अपरूपण प्रतिबल सिद्धांत"
+            },
+            "D": {
+              "en": "Maximum principal stress theory",
+              "hi": "उच्चतम मुख्य प्रतिबल सिद्धांत"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Maximum principal stress theory (Rankine's theory) is best suited for brittle materials because they are weak in tension and fail when the maximum principal stress reaches the ultimate tensile stress.",
+          "explanation_hi": "उच्चतम मुख्य प्रतिबल सिद्धांत (रैंकाइन का सिद्धांत) भंगुर पदार्थों के लिए सबसे उपयुक्त है क्योंकि भंगुर पदार्थ तनन में कमजोर होते हैं और मुख्य प्रतिबल के पराभव/चरम सीमा तक पहुँचते ही विफल हो जाते हैं।",
+          "formula_used": "$\\sigma_1 \\le \\frac{\\sigma_y}{\\mathrm{FoS}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 192
+        },
+        {
+          "id": "DOM_Q052",
+          "pdf_q_no": 52,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Equivalent Torque and Bending Moment",
+          "topic_hi": "समतुल्य मरोड़ एवं नमन घूर्ण",
+          "question_en": "What is the equivalent torque ($\\mathrm{N\\cdot m}$) and bending moment ($\\mathrm{N\\cdot m}$) in a member subjected to the torque of magnitude $400\\ \\mathrm{N\\cdot m}$ and the bending moment of $300\\ \\mathrm{N\\cdot m}$?",
+          "question_hi": "एक अवयव $400\\ \\mathrm{N\\cdot m}$ के मरोड़ आघूर्ण और $300\\ \\mathrm{N\\cdot m}$ के नमन आघूर्ण के अधीन है। इसका समतुल्य मरोड़ आघूर्ण और नमन आघूर्ण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "500 and 400",
+              "hi": "500 और 400"
+            },
+            "B": {
+              "en": "400 and 300",
+              "hi": "400 और 300"
+            },
+            "C": {
+              "en": "400 and 500",
+              "hi": "400 और 500"
+            },
+            "D": {
+              "en": "300 and 400",
+              "hi": "300 और 400"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Given $M = 300\\ \\mathrm{N\\cdot m}$, $T = 400\\ \\mathrm{N\\cdot m}$. Equivalent torque $T_e = \\sqrt{M^2 + T^2} = \\sqrt{300^2 + 400^2} = 500\\ \\mathrm{N\\cdot m}$. Equivalent bending moment $M_e = \\frac{1}{2}(M + \\sqrt{M^2 + T^2}) = \\frac{1}{2}(300 + 500) = 400\\ \\mathrm{N\\cdot m}$.",
+          "explanation_hi": "दिया है: $M = 300\\ \\mathrm{N\\cdot m}$, $T = 400\\ \\mathrm{N\\cdot m}$। समतुल्य मरोड़ आघूर्ण $T_e = \\sqrt{300^2 + 400^2} = 500\\ \\mathrm{N\\cdot m}$। समतुल्य नमन आघूर्ण $M_e = \\frac{1}{2}(300 + 500) = 400\\ \\mathrm{N\\cdot m}$।",
+          "formula_used": "$T_e = \\sqrt{M^2 + T^2},\\ M_e = \\frac{1}{2}(M + \\sqrt{M^2 + T^2})$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 192
+        },
+        {
+          "id": "DOM_Q053",
+          "pdf_q_no": 53,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Equivalent Bending Moment",
+          "topic_hi": "समतुल्य नमन घूर्ण",
+          "question_en": "The equivalent bending moment for a shaft which is subjected to the combined twisting moment ($T$) and bending moment ($M$) is given by equation:",
+          "question_hi": "संयुक्त मरोड़ आघूर्ण ($T$) और नमन आघूर्ण ($M$) के अधीन शाफ्ट के लिए समतुल्य नमन आघूर्ण किस समीकरण से दिया जाता है?",
+          "options": {
+            "A": {
+              "en": "$\\frac{1}{2}\\sqrt{M^2 - T^2}$",
+              "hi": "$\\frac{1}{2}\\sqrt{M^2 - T^2}$"
+            },
+            "B": {
+              "en": "$\\sqrt{M^2 - T^2}$",
+              "hi": "$\\sqrt{M^2 - T^2}$"
+            },
+            "C": {
+              "en": "$\\frac{1}{2}\\left(M + \\sqrt{M^2 + T^2}\\right)$",
+              "hi": "$\\frac{1}{2}\\left(M + \\sqrt{M^2 + T^2}\\right)$"
+            },
+            "D": {
+              "en": "$M - \\sqrt{M^2 + T^2}$",
+              "hi": "$M - \\sqrt{M^2 + T^2}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "According to maximum principal stress theory, the equivalent bending moment is $M_e = \\frac{1}{2}\\left(M + \\sqrt{M^2 + T^2}\\right)$.",
+          "explanation_hi": "अधिकतम मुख्य प्रतिबल सिद्धांत के अनुसार, समतुल्य नमन आघूर्ण $M_e = \\frac{1}{2}\\left(M + \\sqrt{M^2 + T^2}\\right)$ होता है।",
+          "formula_used": "$M_e = \\frac{1}{2}\\left(M + \\sqrt{M^2 + T^2}\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 193
+        },
+        {
+          "id": "DOM_Q054",
+          "pdf_q_no": 54,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Equivalent Torque and Bending Moment",
+          "topic_hi": "समतुल्य मरोड़ एवं नमन घूर्ण",
+          "question_en": "If the equivalent torque in a shaft is $500\\ \\mathrm{N\\cdot m}$ and the bending moment is $300\\ \\mathrm{N\\cdot m}$. Calculate the magnitude of the required torque and the equivalent bending moment.",
+          "question_hi": "यदि शाफ्ट में समतुल्य मरोड़ आघूर्ण $500\\ \\mathrm{N\\cdot m}$ और नमन आघूर्ण $300\\ \\mathrm{N\\cdot m}$ है, तो आवश्यक मरोड़ आघूर्ण और समतुल्य नमन आघूर्ण की गणना करें।",
+          "options": {
+            "A": {
+              "en": "500 Nm and 400 Nm",
+              "hi": "500 Nm और 400 Nm"
+            },
+            "B": {
+              "en": "400 Nm and 400 Nm",
+              "hi": "400 Nm और 400 Nm"
+            },
+            "C": {
+              "en": "400 Nm and 500 Nm",
+              "hi": "400 Nm और 500 Nm"
+            },
+            "D": {
+              "en": "300 Nm and 400 Nm",
+              "hi": "300 Nm और 400 Nm"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "From $T_e = \\sqrt{M^2 + T^2}$, $500^2 = 300^2 + T^2 \\implies T = 400\\ \\mathrm{N\\cdot m}$. Then $M_e = \\frac{1}{2}(M + T_e) = \\frac{1}{2}(300 + 500) = 400\\ \\mathrm{N\\cdot m}$.",
+          "explanation_hi": "$T_e = \\sqrt{M^2 + T^2}$ से $500^2 = 300^2 + T^2 \\implies T = 400\\ \\mathrm{N\\cdot m}$। समतुल्य नमन आघूर्ण $M_e = \\frac{1}{2}(300 + 500) = 400\\ \\mathrm{N\\cdot m}$।",
+          "formula_used": "$T = \\sqrt{T_e^2 - M^2},\\ M_e = \\frac{1}{2}(M + T_e)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 193
+        },
+        {
+          "id": "DOM_Q055",
+          "pdf_q_no": 55,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Theories of Failure",
+          "topic_hi": "विफलता के सिद्धांत",
+          "question_en": "Maximum principal stress theory was postulated by:",
+          "question_hi": "अधिकतम मुख्य प्रतिबल सिद्धांत किसके द्वारा प्रतिपादित किया गया था?",
+          "options": {
+            "A": {
+              "en": "St. Venant",
+              "hi": "सेंट वेनेंट"
+            },
+            "B": {
+              "en": "Mohr",
+              "hi": "मोहर"
+            },
+            "C": {
+              "en": "Rankine",
+              "hi": "रैंकाइन (Rankine)"
+            },
+            "D": {
+              "en": "Tresca",
+              "hi": "ट्रेस्का"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Maximum principal stress theory was postulated by Rankine and is used for brittle materials.",
+          "explanation_hi": "अधिकतम मुख्य प्रतिबल सिद्धांत रैंकाइन द्वारा दिया गया था और यह भंगुर पदार्थों के लिए प्रयुक्त होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 193
+        },
+        {
+          "id": "DOM_Q056",
+          "pdf_q_no": 56,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Theories of Failure",
+          "topic_hi": "विफलता के सिद्धांत",
+          "question_en": "Maximum shear stress theory was postulated by:",
+          "question_hi": "अधिकतम अपरूपण प्रतिबल सिद्धांत किसके द्वारा दिया गया है?",
+          "options": {
+            "A": {
+              "en": "St. Venant",
+              "hi": "सेंट वेनेंट"
+            },
+            "B": {
+              "en": "Mohr",
+              "hi": "मोहर"
+            },
+            "C": {
+              "en": "Rankine",
+              "hi": "रैंकाइन"
+            },
+            "D": {
+              "en": "Tresca",
+              "hi": "ट्रेस्का (Tresca)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Maximum shear stress theory (also known as Guest's theory) was postulated by Tresca and is used for ductile materials.",
+          "explanation_hi": "अधिकतम अपरूपण प्रतिबल सिद्धांत (जिसे गेस्ट सिद्धांत भी कहते हैं) ट्रेस्का द्वारा दिया गया है और तन्य पदार्थों के लिए प्रयुक्त होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 193
+        },
+        {
+          "id": "DOM_Q057",
+          "pdf_q_no": 57,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Theories of Failure for Ductile Materials",
+          "topic_hi": "तन्य पदार्थों के लिए विफलता सिद्धांत",
+          "question_en": "Consider the following theories of failure: A. Maximum stress theory B. Maximum strain theory C. Maximum shear stress theory D. Maximum energy or distortion theory. The most suitable for ductile material is:",
+          "question_hi": "विफलता के निम्नलिखित सिद्धांतों पर विचार कीजिए: A. अधिकतम प्रतिबल सिद्धांत B. अधिकतम विकृति सिद्धांत C. अधिकतम अपरूपण प्रतिबल सिद्धांत D. अधिकतम ऊर्जा या विरूपण सिद्धांत। तन्य सामग्री के लिए सबसे उपयुक्त कौन-से हैं?",
+          "options": {
+            "A": {
+              "en": "A and B",
+              "hi": "A और B"
+            },
+            "B": {
+              "en": "A and C",
+              "hi": "A और C"
+            },
+            "C": {
+              "en": "A and D",
+              "hi": "A और D"
+            },
+            "D": {
+              "en": "C and D",
+              "hi": "C और D"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For ductile materials, maximum shear stress theory (Tresca/Guest) and maximum distortion energy theory (Von Mises-Hencky) are the most suitable failure theories.",
+          "explanation_hi": "तन्य पदार्थों के लिए अधिकतम अपरूपण प्रतिबल सिद्धांत (C) और अधिकतम विरूपण ऊर्जा सिद्धांत (D) सबसे उपयुक्त हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 193
+        },
+        {
+          "id": "DOM_Q058",
+          "pdf_q_no": 58,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Theories of Failure for Ductile Materials",
+          "topic_hi": "तन्य पदार्थों के लिए विफलता सिद्धांत",
+          "question_en": "For ductile materials, the most appropriate failure theory is:",
+          "question_hi": "तन्य सामग्री के लिए सबसे उपयुक्त विफलता सिद्धांत कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Maximum shear stress theory",
+              "hi": "अधिकतम अपरूपण प्रतिबल सिद्धांत"
+            },
+            "B": {
+              "en": "Maximum principal stress theory",
+              "hi": "अधिकतम प्रमुख प्रतिबल सिद्धांत"
+            },
+            "C": {
+              "en": "Maximum principal strain theory",
+              "hi": "अधिकतम प्रमुख विकृति सिद्धांत"
+            },
+            "D": {
+              "en": "Shear strain energy theory",
+              "hi": "अपरूपण विकृति ऊर्जा सिद्धांत"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In standard SSC JE design context, maximum shear stress theory (Guest/Tresca) is taken as the conservative and most commonly applied theory for ductile materials (though distortion energy theory is also accurate).",
+          "explanation_hi": "तन्य पदार्थों के लिए अधिकतम अपरूपण प्रतिबल सिद्धांत (गेस्ट/ट्रेस्का) को सबसे उपयुक्त व सुरक्षित सिद्धांत माना जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Both (A) and (D) apply to ductile materials; PDF prints (A) as the official answer.",
+          "source_page": 194
+        },
+        {
+          "id": "DOM_Q059",
+          "pdf_q_no": 59,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Comparison of Failure Theories",
+          "topic_hi": "विफलता सिद्धांतों की तुलना",
+          "question_en": "All the failure theories give nearly the same result:",
+          "question_hi": "सभी विफलता सिद्धांत लगभग एक समान परिणाम कब देते हैं?",
+          "options": {
+            "A": {
+              "en": "When one of the principal stresses at a point is larger in comparison to the other",
+              "hi": "जब किसी बिंदु पर कोई एक प्रमुख प्रतिबल अन्य की तुलना में अधिक होता है"
+            },
+            "B": {
+              "en": "When shear stresses act",
+              "hi": "जब अपरूपण प्रतिबल कार्य करता है"
+            },
+            "C": {
+              "en": "When both the principal stresses are numerically equal",
+              "hi": "जब दोनों प्रमुख प्रतिबल अंकीय रूप से समान हों"
+            },
+            "D": {
+              "en": "For all situations of stress",
+              "hi": "प्रतिबल की सभी परिस्थितियों के लिए"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "When one principal stress dominates (approaching a uniaxial stress state), all major failure theories predict yielding at nearly the same stress value.",
+          "explanation_hi": "जब किसी बिंदु पर एक मुख्य प्रतिबल अन्य की तुलना में बहुत अधिक हो (एक-अक्षीय प्रतिबल अवस्था के समान), तब सभी विफलता सिद्धांत लगभग समान परिणाम देते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 194
+        },
+        {
+          "id": "DOM_Q060",
+          "pdf_q_no": 60,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Rankine's Theory",
+          "topic_hi": "रैंकाइन का सिद्धांत",
+          "question_en": "From the hypothesis given by Rankine, the criteria for failure of brittle materials is:",
+          "question_hi": "रैंकाइन द्वारा दी गई परिकल्पना से, भंगुर पदार्थ के लिए विफलता का मानदंड क्या है?",
+          "options": {
+            "A": {
+              "en": "Maximum principal stress",
+              "hi": "अधिकतम प्रमुख प्रतिबल"
+            },
+            "B": {
+              "en": "Maximum strain energy",
+              "hi": "अधिकतम विकृति ऊर्जा"
+            },
+            "C": {
+              "en": "Maximum shear stress",
+              "hi": "अधिकतम अपरूपण प्रतिबल"
+            },
+            "D": {
+              "en": "Maximum shear strain energy",
+              "hi": "अधिकतम अपरूपण विकृति ऊर्जा"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Rankine's hypothesis states that failure occurs when the maximum principal stress reaches the elastic/ultimate limit in simple tension.",
+          "explanation_hi": "रैंकाइन सिद्धांत के अनुसार, भंगुर पदार्थ तब विफल होते हैं जब अधिकतम प्रमुख प्रतिबल सरल तनन की सीमा तक पहुँच जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 194
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "set_name": "Set 7 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q061",
+          "pdf_q_no": 61,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Combined Bending and Torsion",
+          "topic_hi": "संयुक्त नमन तथा मरोड़",
+          "question_en": "A circular shaft can transmit a torque of $13\\ \\mathrm{kN\\cdot m}$. If the torque is reduced to $12\\ \\mathrm{kN\\cdot m}$, then the maximum value of bending moment that can be applied to the shaft is:",
+          "question_hi": "एक वृत्ताकार शाफ्ट $13\\ \\mathrm{kN\\cdot m}$ बल आघूर्ण संचारित कर सकता है। यदि बल आघूर्ण को $12\\ \\mathrm{kN\\cdot m}$ तक कम कर दिया जाए, तो शाफ्ट पर लगाए जा सकने वाले नमन आघूर्ण का अधिकतम मान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1 kN-m",
+              "hi": "1 kN-m"
+            },
+            "B": {
+              "en": "3 kN-m",
+              "hi": "3 kN-m"
+            },
+            "C": {
+              "en": "5 kN-m",
+              "hi": "5 kN-m"
+            },
+            "D": {
+              "en": "7 kN-m",
+              "hi": "7 kN-m"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Given $T_e = 13\\ \\mathrm{kN\\cdot m}$ and $T = 12\\ \\mathrm{kN\\cdot m}$. Since $T_e = \\sqrt{M^2 + T^2}$, $M = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5\\ \\mathrm{kN\\cdot m}$.",
+          "explanation_hi": "दिया है: $T_e = 13\\ \\mathrm{kN\\cdot m}$, $T = 12\\ \\mathrm{kN\\cdot m}$। सूत्र $T_e = \\sqrt{M^2 + T^2}$ से, $M = \\sqrt{13^2 - 12^2} = \\sqrt{25} = 5\\ \\mathrm{kN\\cdot m}$।",
+          "formula_used": "$M = \\sqrt{T_e^2 - T^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 194
+        },
+        {
+          "id": "DOM_Q062",
+          "pdf_q_no": 62,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Guest's Theory",
+          "topic_hi": "गेस्ट सिद्धांत",
+          "question_en": "Guest's theory of failure is applicable for following type of materials:",
+          "question_hi": "विफलता का गेस्ट सिद्धांत निम्नलिखित में से किस प्रकार के पदार्थ पर लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Brittle",
+              "hi": "भंगुर"
+            },
+            "B": {
+              "en": "Ductile",
+              "hi": "नमनीय / तन्य (Ductile)"
+            },
+            "C": {
+              "en": "Elastic",
+              "hi": "प्रत्यास्थ"
+            },
+            "D": {
+              "en": "Plastic",
+              "hi": "प्लास्टिक"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Guest's theory (maximum shear stress theory) is applicable to ductile materials.",
+          "explanation_hi": "गेस्ट सिद्धांत (अधिकतम अपरूपण प्रतिबल सिद्धांत) तन्य पदार्थों (Ductile materials) के लिए लागू होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 195
+        },
+        {
+          "id": "DOM_Q063",
+          "pdf_q_no": 63,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Brittle Material Failure Theory",
+          "topic_hi": "भंगुर पदार्थ विफलता सिद्धांत",
+          "question_en": "Which of the following is applied to brittle materials?",
+          "question_hi": "निम्नलिखित में से कौन भंगुर पदार्थों पर लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Maximum principal stress theory",
+              "hi": "अधिकतम प्रमुख प्रतिबल सिद्धांत"
+            },
+            "B": {
+              "en": "Maximum principal strain theory",
+              "hi": "अधिकतम प्रमुख विकृति सिद्धांत"
+            },
+            "C": {
+              "en": "Maximum strain energy theory",
+              "hi": "अधिकतम विकृति ऊर्जा सिद्धांत"
+            },
+            "D": {
+              "en": "Maximum shear stress theory",
+              "hi": "अधिकतम अपरूपण प्रतिबल सिद्धांत"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Maximum principal stress theory (Rankine's theory) is applied to brittle materials.",
+          "explanation_hi": "अधिकतम प्रमुख प्रतिबल सिद्धांत भंगुर पदार्थों पर लागू होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 195
+        },
+        {
+          "id": "DOM_Q064",
+          "pdf_q_no": 64,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Shaft Design for Brittle Materials",
+          "topic_hi": "भंगुर शाफ्ट का डिज़ाइन",
+          "question_en": "Design of shafts made of brittle materials is based on:",
+          "question_hi": "भंगुर सामग्री से बने शाफ्ट का डिज़ाइन किस पर आधारित होता है?",
+          "options": {
+            "A": {
+              "en": "Guest's theory",
+              "hi": "गेस्ट सिद्धांत"
+            },
+            "B": {
+              "en": "Rankine's theory",
+              "hi": "रैंकाइन सिद्धांत (Rankine's theory)"
+            },
+            "C": {
+              "en": "St. Venant's theory",
+              "hi": "सेंट वेनेंट सिद्धांत"
+            },
+            "D": {
+              "en": "Von Mises theory",
+              "hi": "वॉन मिसेस सिद्धांत"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Shafts made of brittle materials are designed using Rankine's (maximum principal stress) theory.",
+          "explanation_hi": "भंगुर पदार्थ से बने शाफ्ट का डिज़ाइन रैंकाइन के अधिकतम मुख्य प्रतिबल सिद्धांत पर आधारित होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 195
+        },
+        {
+          "id": "DOM_Q065",
+          "pdf_q_no": 65,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Compound Shaft Safe Twisting Moment",
+          "topic_hi": "कंपाउंड शाफ्ट सुरक्षित मरोड़ आघूर्ण",
+          "question_en": "The safe twisting moment for a compound shaft is equal to the:",
+          "question_hi": "मिश्रित शाफ्ट (Compound shaft) के लिए सुरक्षित मरोड़ आघूर्ण किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "Maximum calculated value",
+              "hi": "अधिकतम परिकलित मान"
+            },
+            "B": {
+              "en": "Minimum calculated value",
+              "hi": "न्यूनतम परिकलित मान"
+            },
+            "C": {
+              "en": "Mean value",
+              "hi": "औसत मान"
+            },
+            "D": {
+              "en": "Extreme value",
+              "hi": "चरम मान"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The safe twisting moment of a compound shaft is governed by the minimum calculated torque capacity among its sections.",
+          "explanation_hi": "मिश्रित शाफ्ट का सुरक्षित मरोड़ आघूर्ण उसके न्यूनतम परिकलित मान के बराबर होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "Duplicate of DOM_Q040"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Repeated question concept from Q40 (different shift).",
+          "source_page": 195
+        },
+        {
+          "id": "DOM_Q066",
+          "pdf_q_no": 66,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Rankine's Theory Applicability",
+          "topic_hi": "रैंकाइन सिद्धांत की प्रयोज्यता",
+          "question_en": "Rankine's theory of failure is applicable for which of the following type of materials?",
+          "question_hi": "निम्नलिखित में से किस प्रकार के पदार्थ के लिए विफलता का रैंकाइन सिद्धांत लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Brittle",
+              "hi": "भंगुर (Brittle)"
+            },
+            "B": {
+              "en": "Ductile",
+              "hi": "तन्य (Ductile)"
+            },
+            "C": {
+              "en": "Elastic",
+              "hi": "प्रत्यास्थ"
+            },
+            "D": {
+              "en": "Plastic",
+              "hi": "प्लास्टिक"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Rankine's failure theory applies to brittle materials.",
+          "explanation_hi": "रैंकाइन का विफलता सिद्धांत भंगुर पदार्थों (Brittle materials) पर लागू होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 195
+        },
+        {
+          "id": "DOM_Q067",
+          "pdf_q_no": 67,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Combined Bending and Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर संयुक्त नमन तथा मरोड़ घूर्ण",
+          "topic_en": "Equivalent Torque Calculation",
+          "topic_hi": "समतुल्य मरोड़ आघूर्ण गणना",
+          "question_en": "A solid shaft can resist a bending moment of $3\\ \\mathrm{kN\\cdot m}$ and a twisting moment of $4\\ \\mathrm{kN\\cdot m}$ together, then the maximum torque that can be applied is:",
+          "question_hi": "एक ठोस शाफ्ट एक साथ $3\\ \\mathrm{kN\\cdot m}$ नमन आघूर्ण और $4\\ \\mathrm{kN\\cdot m}$ मरोड़ आघूर्ण को सहन कर सकता है। इस पर आरोपित अधिकतम समतुल्य बल आघूर्ण (Torque) क्या हो सकता है?",
+          "options": {
+            "A": {
+              "en": "7.0 kNm",
+              "hi": "7.0 kNm"
+            },
+            "B": {
+              "en": "3.5 kNm",
+              "hi": "3.5 kNm"
+            },
+            "C": {
+              "en": "4.5 kNm",
+              "hi": "4.5 kNm"
+            },
+            "D": {
+              "en": "5.0 kNm",
+              "hi": "5.0 kNm"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Equivalent torque $T_e = \\sqrt{M^2 + T^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = 5.0\\ \\mathrm{kN\\cdot m}$.",
+          "explanation_hi": "समतुल्य बल आघूर्ण $T_e = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5.0\\ \\mathrm{kN\\cdot m}$।",
+          "formula_used": "$T_e = \\sqrt{M^2 + T^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 195
+        },
+        {
+          "id": "DOM_Q068",
+          "pdf_q_no": 68,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Involute Gear Terminology",
+          "topic_hi": "इनवॉल्यूट गियर शब्दावली",
+          "question_en": "In spur gears, the circle on which the involute is generated is called:",
+          "question_hi": "स्पर गियर में वह वृत्त जिस पर इनवॉल्यूट वक्र बनता है, क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Addendum circle",
+              "hi": "अडेंडम वृत्त"
+            },
+            "B": {
+              "en": "Pitch circle",
+              "hi": "पिच वृत्त"
+            },
+            "C": {
+              "en": "Clearance angle",
+              "hi": "अवकाश कोण"
+            },
+            "D": {
+              "en": "Base circle",
+              "hi": "आधार वृत्त (Base circle)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The base circle is the circle from which the involute tooth profile is generated.",
+          "explanation_hi": "आधार वृत्त (Base circle) वह वृत्त है जिससे इनवॉल्यूट दांते की प्रोफ़ाइल खींची जाती है।",
+          "formula_used": "$r_b = r_p \\cos\\phi$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 196
+        },
+        {
+          "id": "DOM_Q069",
+          "pdf_q_no": 69,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Mitre Gears",
+          "topic_hi": "माइटर गियर",
+          "question_en": "Mitre gears are generally used for:",
+          "question_hi": "माइटर गियर (Mitre gear) का उपयोग आमतौर पर किसके लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Speed reduction",
+              "hi": "गति में कमी"
+            },
+            "B": {
+              "en": "Minimum axial thrust",
+              "hi": "न्यूनतम अक्षीय प्रणोद"
+            },
+            "C": {
+              "en": "Minimum backlash",
+              "hi": "न्यूनतम पिछछट (Backlash)"
+            },
+            "D": {
+              "en": "Change in direction without affecting speed",
+              "hi": "गति को प्रभावित किए बिना दिशा में परिवर्तन"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Mitre gears are identical bevel gears (1:1 ratio) mounted at $90^\\circ$ to change the direction of shaft rotation without altering speed.",
+          "explanation_hi": "माइटर गियर समान आकार के बेवल गियर (1:1 अनुपात) होते हैं जो $90^\\circ$ पर शाफ्ट की गति बदले बिना केवल दिशा बदलने में प्रयुक्त होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 196
+        },
+        {
+          "id": "DOM_Q070",
+          "pdf_q_no": 70,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Gear Tooth Hardness",
+          "topic_hi": "गियर दांते की कठोरता",
+          "question_en": "Hardness is induced within the gear teeth to avoid:",
+          "question_hi": "गियर दांतों के बीच ______ को रोकने के लिए कठोरता (Hardness) उत्पन्न की जाती है।",
+          "options": {
+            "A": {
+              "en": "Abrasion",
+              "hi": "अपघर्षण (Abrasion)"
+            },
+            "B": {
+              "en": "Wear",
+              "hi": "घर्षण-क्षय (Wear)"
+            },
+            "C": {
+              "en": "Pitting",
+              "hi": "गर्तन (Pitting)"
+            },
+            "D": {
+              "en": "Meshing",
+              "hi": "मेशिंग"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Surface hardening of gear teeth increases wear resistance during continuous meshing under load.",
+          "explanation_hi": "गियर दांतों को कठोर बनाने से आपसी संपर्क में होने वाला घिसाव (Wear) कम होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 196
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "set_name": "Set 8 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q071",
+          "pdf_q_no": 71,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Circular Pitch Calculation",
+          "topic_hi": "वृत्तीय पिच गणना",
+          "question_en": "If pitch diameter is $200\\ \\mathrm{mm}$ and number of teeth are $20$, then circular pitch of the gear will be:",
+          "question_hi": "यदि पिच का व्यास $200\\ \\mathrm{mm}$ है और दांतों की संख्या $20$ है, तो गियर का वृत्तीय अंतराल (Circular pitch) कितना होगा?",
+          "options": {
+            "A": {
+              "en": "31.4 mm",
+              "hi": "31.4 mm"
+            },
+            "B": {
+              "en": "0.314 mm",
+              "hi": "0.314 mm"
+            },
+            "C": {
+              "en": "3.14 mm",
+              "hi": "3.14 mm"
+            },
+            "D": {
+              "en": "314 mm",
+              "hi": "314 mm"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Circular pitch $P_c = \\frac{\\pi D}{T} = \\frac{3.14 \\times 200}{20} = 31.4\\ \\mathrm{mm}$.",
+          "explanation_hi": "वृत्तीय पिच $P_c = \\frac{\\pi D}{T} = \\frac{3.14 \\times 200}{20} = 31.4\\ \\mathrm{mm}$।",
+          "formula_used": "$P_c = \\frac{\\pi D}{T}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 196
+        },
+        {
+          "id": "DOM_Q072",
+          "pdf_q_no": 72,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Airfoil Terminology",
+          "topic_hi": "एयरफॉइल शब्दावली",
+          "question_en": "The line joining the leading and trailing edge of the airfoil is known as:",
+          "question_hi": "एयरफॉइल (Airfoil) के अग्रणी (Leading) और पश्च (Trailing) किनारे को मिलाने वाली रेखा को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Profile centre line",
+              "hi": "प्रोफ़ाइल केंद्र रेखा"
+            },
+            "B": {
+              "en": "Chord line",
+              "hi": "तार रेखा (Chord line)"
+            },
+            "C": {
+              "en": "Camber line",
+              "hi": "कैंबर लाइन"
+            },
+            "D": {
+              "en": "Curvature line",
+              "hi": "वक्रता रेखा"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The straight line joining the leading edge and trailing edge of an airfoil is called the chord line.",
+          "explanation_hi": "एयरफॉइल के अग्रणी और पश्च सिरे को जोड़ने वाली सीधी रेखा को कॉर्ड लाइन (Chord line) कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 196
+        },
+        {
+          "id": "DOM_Q073",
+          "pdf_q_no": 73,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Cycloidal Gear Tooth",
+          "topic_hi": "साइक्लॉइडल गियर दांता",
+          "question_en": "What is the addendum (face) of a cycloidal gear tooth?",
+          "question_hi": "साइक्लॉइडल गियर दांते का परिशिष्ट (Addendum/face) किस आकार का होता है?",
+          "options": {
+            "A": {
+              "en": "Cycloid",
+              "hi": "साइक्लॉइड"
+            },
+            "B": {
+              "en": "Involute",
+              "hi": "इनवॉल्यूट"
+            },
+            "C": {
+              "en": "Epicycloid",
+              "hi": "एपीसाइक्लॉइड (Epicycloid)"
+            },
+            "D": {
+              "en": "Hypocycloid",
+              "hi": "हाइपोसाइक्लॉइड"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In a cycloidal gear tooth, the face (addendum portion) is an epicycloid and the flank (dedendum portion) is a hypocycloid.",
+          "explanation_hi": "साइक्लॉइडल गियर दांते का ऊपरी भाग (Face/Addendum) एपीसाइक्लॉइड और निचला भाग (Flank) हाइपोसाइक्लॉइड होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 196
+        },
+        {
+          "id": "DOM_Q074",
+          "pdf_q_no": 74,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Base Circle Position",
+          "topic_hi": "आधार वृत्त की स्थिति",
+          "question_en": "In an involute gear, the base circle must be:",
+          "question_hi": "एक इनवॉल्यूट गियर में आधार वृत्त (Base circle) कहाँ होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "At root circle",
+              "hi": "रूट सर्कल पर"
+            },
+            "B": {
+              "en": "Under root circle",
+              "hi": "रूट सर्कल के भीतर"
+            },
+            "C": {
+              "en": "Above root circle",
+              "hi": "रूट सर्कल के बाहर"
+            },
+            "D": {
+              "en": "Under pitch circle",
+              "hi": "पिच सर्कल के भीतर"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "To avoid interference during meshing, the base circle is generally kept inside (under) the root circle so the tooth profile remains involute throughout contact.",
+          "explanation_hi": "गियर की मेशिंग में व्यवधान (Interference) से बचने के लिए आधार वृत्त को रूट सर्कल के अंदर रखा जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 197
+        },
+        {
+          "id": "DOM_Q075",
+          "pdf_q_no": 75,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Lewis Equation",
+          "topic_hi": "लुईस समीकरण",
+          "question_en": "In spur gears, Lewis equation is applied:",
+          "question_hi": "स्पर गियरों में लुईस समीकरण (Lewis equation) किस पर लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Only to the pinion",
+              "hi": "केवल पिनियन के लिए"
+            },
+            "B": {
+              "en": "Only to the gear",
+              "hi": "केवल गियर के लिए"
+            },
+            "C": {
+              "en": "To weaker of pinion or gear",
+              "hi": "कमजोर पिनियन या गियर के लिए"
+            },
+            "D": {
+              "en": "To stronger of pinion or gear",
+              "hi": "मजबूत पिनियन या गियर के लिए"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Lewis beam strength equation is applied to the weaker of the pinion and gear (the one with the smaller value of $\\sigma_b \\cdot y$).",
+          "explanation_hi": "लुईस समीकरण पिनियन और गियर में से जो भी कमजोर हो (जिसका $\\sigma_b \\cdot y$ मान कम हो) उस पर लागू किया जाता है।",
+          "formula_used": "$F_t = \\sigma_w \\cdot b \\cdot \\pi \\cdot m \\cdot y$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 197
+        },
+        {
+          "id": "DOM_Q076",
+          "pdf_q_no": 76,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Involute Gear Radius Ratio",
+          "topic_hi": "इनवॉल्यूट गियर त्रिज्या अनुपात",
+          "question_en": "For an involute gear, the ratio of pitch circle radius to base circle radius is:",
+          "question_hi": "इनवॉल्यूट गियर के लिए पिच वृत्त त्रिज्या और आधार वृत्त त्रिज्या का अनुपात क्या होता है?",
+          "options": {
+            "A": {
+              "en": "$\\cos \\phi$",
+              "hi": "$\\cos \\phi$"
+            },
+            "B": {
+              "en": "$\\sin \\phi$",
+              "hi": "$\\sin \\phi$"
+            },
+            "C": {
+              "en": "$\\sec \\phi$",
+              "hi": "$\\sec \\phi$"
+            },
+            "D": {
+              "en": "$\\csc \\phi$",
+              "hi": "$\\csc \\phi$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Since base circle radius $r_b = r_p \\cos\\phi$, the ratio $\\frac{r_p}{r_b} = \\frac{1}{\\cos\\phi} = \\sec\\phi$.",
+          "explanation_hi": "चूंकि $r_b = r_p \\cos\\phi$, इसलिए $\\frac{r_p}{r_b} = \\frac{1}{\\cos\\phi} = \\sec\\phi$।",
+          "formula_used": "$\\frac{r_p}{r_b} = \\sec \\phi$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2011,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 197
+        },
+        {
+          "id": "DOM_Q077",
+          "pdf_q_no": 77,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Worm Gear Efficiency",
+          "topic_hi": "वर्म गियर दक्षता",
+          "question_en": "The maximum efficiency of worm and worm wheel system is:",
+          "question_hi": "वर्म और वर्म पहिया तंत्र की अधिकतम दक्षता कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "$\\frac{1 - \\cos\\phi}{1 + \\cos\\phi}$",
+              "hi": "$\\frac{1 - \\cos\\phi}{1 + \\cos\\phi}$"
+            },
+            "B": {
+              "en": "$\\frac{1 - \\sin\\phi}{1 + \\cos\\phi}$",
+              "hi": "$\\frac{1 - \\sin\\phi}{1 + \\cos\\phi}$"
+            },
+            "C": {
+              "en": "$\\frac{1 - \\sin\\phi}{1 + \\sin\\phi}$",
+              "hi": "$\\frac{1 - \\sin\\phi}{1 + \\sin\\phi}$"
+            },
+            "D": {
+              "en": "$\\frac{1 - \\tan\\phi}{1 + \\tan\\phi}$",
+              "hi": "$\\frac{1 - \\tan\\phi}{1 + \\tan\\phi}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Maximum efficiency of a worm gear drive occurs at lead angle $\\lambda = 45^\\circ - \\frac{\\phi}{2}$ and is given by $\\eta_{\\max} = \\frac{1 - \\sin\\phi}{1 + \\sin\\phi}$.",
+          "explanation_hi": "वर्म और वर्म व्हील तंत्र की अधिकतम दक्षता $\\eta_{\\max} = \\frac{1 - \\sin\\phi}{1 + \\sin\\phi}$ होती है, जहाँ $\\phi$ घर्षण कोण है।",
+          "formula_used": "$\\eta_{\\max} = \\frac{1 - \\sin\\phi}{1 + \\sin\\phi}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2011,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 197
+        },
+        {
+          "id": "DOM_Q078",
+          "pdf_q_no": 78,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Worm Gear Efficiency Range",
+          "topic_hi": "वर्म गियर दक्षता सीमा",
+          "question_en": "The efficiency in case of worm gear drives is generally in the range of:",
+          "question_hi": "वर्म गियर चालन की स्थिति में दक्षता सामान्यतः किस परिसर में होती है?",
+          "options": {
+            "A": {
+              "en": "10-25%",
+              "hi": "10-25%"
+            },
+            "B": {
+              "en": "40-60%",
+              "hi": "40-60%"
+            },
+            "C": {
+              "en": "50-70%",
+              "hi": "50-70%"
+            },
+            "D": {
+              "en": "70-85%",
+              "hi": "70-85%"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Due to high sliding friction between the worm and worm wheel, efficiency generally ranges from 50% to 70%.",
+          "explanation_hi": "वर्म और वर्म व्हील के बीच अधिक सर्पी घर्षण के कारण दक्षता सामान्यतः 50% से 70% के बीच होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 197
+        },
+        {
+          "id": "DOM_Q079",
+          "pdf_q_no": 79,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Helical Gear Helix Angle",
+          "topic_hi": "हेलिकल गियर हेलिक्स कोण",
+          "question_en": "For helical gears, the helix angle generally ranges from:",
+          "question_hi": "कुंडलित (Helical) गियरों के लिए हेलिक्स कोण प्रायः कितना होता है?",
+          "options": {
+            "A": {
+              "en": "45 to 60 degrees",
+              "hi": "45 से 60 डिग्री"
+            },
+            "B": {
+              "en": "30 to 75 degrees",
+              "hi": "30 से 75 डिग्री"
+            },
+            "C": {
+              "en": "0 to 30 degrees",
+              "hi": "0 से 30 डिग्री"
+            },
+            "D": {
+              "en": "30 to 45 degrees",
+              "hi": "30 से 45 डिग्री"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Helical gears typically use helix angles up to $30^\\circ$ for single helical and $30^\\circ$ to $45^\\circ$ for double helical (herringbone) gears.",
+          "explanation_hi": "कुंडलित गियरों के लिए हेलिक्स कोण सामान्यतः $30^\\circ$ से $45^\\circ$ के बीच रखा जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 197
+        },
+        {
+          "id": "DOM_Q080",
+          "pdf_q_no": 80,
+          "subject": "Design of Machine",
+          "chapter_en": "Design of Gear",
+          "chapter_hi": "गियर का डिज़ाइन",
+          "topic_en": "Lewis Strength Factor",
+          "topic_hi": "लुईस सामर्थ्य गुणांक",
+          "question_en": "From the Lewis equation $f_b = f \\cdot p \\cdot y \\cdot b$, the strength factor of the gear is given by the product:",
+          "question_hi": "लुईस समीकरण $f_b = f \\cdot p \\cdot y \\cdot b$ से, गियर का शक्ति गुणांक (Strength factor) किस गुणनफल से प्रदर्शित होता है?",
+          "options": {
+            "A": {
+              "en": "p . y",
+              "hi": "p . y"
+            },
+            "B": {
+              "en": "p . b",
+              "hi": "p . b"
+            },
+            "C": {
+              "en": "f . b",
+              "hi": "f . b"
+            },
+            "D": {
+              "en": "f . y",
+              "hi": "f . y"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The product of allowable static stress ($f$) and Lewis form factor ($y$), i.e., $f \\cdot y$, is called the strength factor of the gear.",
+          "explanation_hi": "अनुमत स्थैतिक प्रतिबल ($f$) और लुईस फॉर्म फैक्टर ($y$) का गुणनफल $f \\cdot y$ गियर का शक्ति गुणांक (Strength factor) कहलाता है।",
+          "formula_used": "$\\mathrm{Strength\\ factor} = f \\cdot y$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 198
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "set_name": "Set 9 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q081",
+          "pdf_q_no": 81,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Cone Clutch Semi-Cone Angle",
+          "topic_hi": "शंकु क्लच अर्द्ध-शंकु कोण",
+          "question_en": "Under steady state operation of a cone clutch, if semi-cone angle ($\\alpha$) decreases then:",
+          "question_hi": "शंकु क्लच के स्थिर अवस्था संचालन के तहत, यदि अर्द्ध-शंकु कोण ($\\alpha$) घटता है, तो:",
+          "options": {
+            "A": {
+              "en": "Does not affect the axial force",
+              "hi": "अक्षीय बल प्रभावित नहीं होता है"
+            },
+            "B": {
+              "en": "The axial force increases",
+              "hi": "अक्षीय बल बढ़ता है"
+            },
+            "C": {
+              "en": "The torque produced by clutch increases",
+              "hi": "क्लच द्वारा उत्पन्न बलाघूर्ण बढ़ता है"
+            },
+            "D": {
+              "en": "The torque produced by clutch decreases",
+              "hi": "क्लच द्वारा उत्पन्न बलाघूर्ण घटता है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In a cone clutch, torque $T \\propto \\csc\\alpha = \\frac{1}{\\sin\\alpha}$. Therefore, as semi-cone angle $\\alpha$ decreases, $\\sin\\alpha$ decreases and the torque transmitted increases.",
+          "explanation_hi": "शंकु क्लच में बलाघूर्ण $T \\propto \\frac{1}{\\sin\\alpha}$। इसलिए अर्द्ध-शंकु कोण $\\alpha$ घटने पर उत्पन्न बलाघूर्ण बढ़ता है।",
+          "formula_used": "$T = \\frac{1}{2}\\mu W (r_1 + r_2)\\csc\\alpha$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2023,
+          "exam_date": "11.10.2023",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 198
+        },
+        {
+          "id": "DOM_Q082",
+          "pdf_q_no": 82,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Average Pressure in Plate Clutch",
+          "topic_hi": "प्लेट क्लच में औसत दाब",
+          "question_en": "What will be the average pressure in plate clutch when the axial force is $4\\ \\mathrm{kN}$. The inside radius of the contact surface is $50\\ \\mathrm{mm}$ and the outside radius is $100\\ \\mathrm{mm}$. Assume uniform wear.",
+          "question_hi": "प्लेट क्लच में औसत दाब क्या होगा जब अक्षीय बल $4\\ \\mathrm{kN}$, संपर्क सतह की आंतरिक त्रिज्या $50\\ \\mathrm{mm}$ और बाह्य त्रिज्या $100\\ \\mathrm{mm}$ है? एकसमान घिसाव (Uniform wear) मानिए।",
+          "options": {
+            "A": {
+              "en": "0.17 N/mm^2",
+              "hi": "0.17 N/mm^2"
+            },
+            "B": {
+              "en": "0.17 N/m^2",
+              "hi": "0.17 N/m^2"
+            },
+            "C": {
+              "en": "1.7 N/mm^2",
+              "hi": "1.7 N/mm^2"
+            },
+            "D": {
+              "en": "17 N/mm^2",
+              "hi": "17 N/mm^2"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Average pressure $p_{\\mathrm{avg}} = \\frac{F}{\\pi(r_o^2 - r_i^2)} = \\frac{4000}{\\pi(100^2 - 50^2)} = \\frac{4000}{\\pi \\times 7500} = 0.1698 \\approx 0.17\\ \\mathrm{N/mm^2}$.",
+          "explanation_hi": "औसत दाब $p_{\\mathrm{avg}} = \\frac{4000}{\\pi(100^2 - 50^2)} = \\frac{4000}{7500\\pi} \\approx 0.17\\ \\mathrm{N/mm^2}$।",
+          "formula_used": "$p_{\\mathrm{avg}} = \\frac{F}{\\pi(r_o^2 - r_i^2)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 198
+        },
+        {
+          "id": "DOM_Q083",
+          "pdf_q_no": 83,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Conical Pivot Bearing Torque",
+          "topic_hi": "शंक्वाकार पिवट बियरिंग बलाघूर्ण",
+          "question_en": "The frictional torque transmitted in a conical pivot bearing with assumption of uniform wear is ______ as compared to uniform pressure theory.",
+          "question_hi": "एकसमान दाब सिद्धांत की तुलना में एकसमान घिसाव की धारणा के साथ शंक्वाकार पिवट बियरिंग में संचारित घर्षण बलाघूर्ण ______ होता है।",
+          "options": {
+            "A": {
+              "en": "More",
+              "hi": "अधिक"
+            },
+            "B": {
+              "en": "Always equal",
+              "hi": "हमेशा बराबर"
+            },
+            "C": {
+              "en": "Less",
+              "hi": "कम (Less)"
+            },
+            "D": {
+              "en": "Equal when bearing is new",
+              "hi": "जब बियरिंग नया हो तो बराबर"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For a conical pivot bearing, $(T_f)_{\\mathrm{UPT}} = \\frac{2}{3}\\mu W R \\csc\\alpha$ and $(T_f)_{\\mathrm{UWT}} = \\frac{1}{2}\\mu W R \\csc\\alpha$. Thus, $(T_f)_{\\mathrm{UWT}} = 0.75 (T_f)_{\\mathrm{UPT}} < (T_f)_{\\mathrm{UPT}}$.",
+          "explanation_hi": "शंक्वाकार पिवट बियरिंग में $(T_f)_{\\mathrm{UWT}} = \\frac{1}{2}\\mu W R \\csc\\alpha$ और $(T_f)_{\\mathrm{UPT}} = \\frac{2}{3}\\mu W R \\csc\\alpha$, अतः एकसमान घिसाव में बलाघूर्ण कम होता है।",
+          "formula_used": "$\\frac{(T_f)_{\\mathrm{UWT}}}{(T_f)_{\\mathrm{UPT}}} = \\frac{3}{4}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2022,
+          "exam_date": "16.11.2022",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 198
+        },
+        {
+          "id": "DOM_Q084",
+          "pdf_q_no": 84,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Collar Bearing",
+          "topic_hi": "कॉलर बियरिंग",
+          "question_en": "The bearing surface provided at any position along the shaft (but not at the end of the shaft) to carry the axial thrust is known as:",
+          "question_hi": "अक्षीय प्रणोद वहन करने के लिए शाफ्ट के साथ किसी भी स्थिति में (लेकिन सिरे पर नहीं) प्रदान की गई बियरिंग सतह को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Collar",
+              "hi": "कॉलर (Collar)"
+            },
+            "B": {
+              "en": "Flat bearing surface",
+              "hi": "समतल बियरिंग सतह"
+            },
+            "C": {
+              "en": "Conical bearing surface",
+              "hi": "शंक्वाकार बियरिंग सतह"
+            },
+            "D": {
+              "en": "Truncated bearing surface",
+              "hi": "लूनाग्र बियरिंग सतह"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A collar bearing provides thrust support anywhere along the length of a shaft, whereas a pivot/footstep bearing sits at the end of the shaft.",
+          "explanation_hi": "शाफ्ट के किसी भी मध्य भाग पर अक्षीय प्रणोद (Axial thrust) सहन करने के लिए कॉलर बियरिंग (Collar bearing) प्रदान किया जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 199
+        },
+        {
+          "id": "DOM_Q085",
+          "pdf_q_no": 85,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Flat Pivot Bearing",
+          "topic_hi": "सपाट पिवट बियरिंग",
+          "question_en": "In case of a flat pivot bearing, which of the following options is correct about the sliding friction?",
+          "question_hi": "सपाट पिवट बियरिंग के मामले में सर्पी घर्षण के बारे में निम्नलिखित में से कौन-सा विकल्प सही है?",
+          "options": {
+            "A": {
+              "en": "The sliding friction consideration is along the flat surface of contact between the pivot and the shaft",
+              "hi": "सर्पी घर्षण पिवट और शाफ्ट के बीच संपर्क की सपाट सतह पर होता है"
+            },
+            "B": {
+              "en": "There is no sliding friction between the pivot and the shaft",
+              "hi": "पिवट और शाफ्ट के बीच कोई सर्पी घर्षण नहीं होता है"
+            },
+            "C": {
+              "en": "The sliding friction consideration is along the length of the shaft which is inside the bearing",
+              "hi": "सर्पी घर्षण बियरिंग के अंदर शाफ्ट की लंबाई के साथ होता है"
+            },
+            "D": {
+              "en": "The sliding friction consideration is along the vertical curved surface of contact between the pivot and the shaft",
+              "hi": "सर्पी घर्षण पिवट और शाफ्ट की ऊर्ध्वाधर घुमावदार सतह पर होता है"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In a flat pivot (footstep) bearing, axial load acts on the flat circular end face of the shaft, where sliding friction occurs.",
+          "explanation_hi": "सपाट पिवट बियरिंग में अक्षीय भार शाफ्ट के समतल सिरे पर आता है, इसलिए सर्पी घर्षण इसी सपाट संपर्क सतह पर होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "07.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart.",
+          "source_page": 199
+        },
+        {
+          "id": "DOM_Q086",
+          "pdf_q_no": 86,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Trapezoidal Thread Designation",
+          "topic_hi": "ट्रैपेज़ॉइडल थ्रेड विनिर्देशन",
+          "question_en": "The pitch value in the specification $\\mathrm{Tr}\\ 40 \\times 14\\ (P7)$ of multiple start trapezoidal thread is:",
+          "question_hi": "मल्टीपल स्टार्ट ट्रैपेज़ॉइडल थ्रेड के विनिर्देशन $\\mathrm{Tr}\\ 40 \\times 14\\ (P7)$ में पिच का मान क्या है?",
+          "options": {
+            "A": {
+              "en": "40 mm",
+              "hi": "40 mm"
+            },
+            "B": {
+              "en": "7 mm",
+              "hi": "7 mm"
+            },
+            "C": {
+              "en": "2 mm",
+              "hi": "2 mm"
+            },
+            "D": {
+              "en": "14 mm",
+              "hi": "14 mm"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In the ISO metric trapezoidal designation $\\mathrm{Tr}\\ d \\times L\\ (Pp)$, $d = 40\\ \\mathrm{mm}$ is nominal diameter, $L = 14\\ \\mathrm{mm}$ is lead, and $P = 7\\ \\mathrm{mm}$ is pitch (so it is a 2-start thread).",
+          "explanation_hi": "$\\mathrm{Tr}\\ 40 \\times 14\\ (P7)$ में $40\\ \\mathrm{mm}$ नाममात्र व्यास, $14\\ \\mathrm{mm}$ लीड, और $P7$ यानी $7\\ \\mathrm{mm}$ पिच है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 199
+        },
+        {
+          "id": "DOM_Q087",
+          "pdf_q_no": 87,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Anti-friction Bearing",
+          "topic_hi": "घर्षण-रोधी बियरिंग",
+          "question_en": "______ is a type of anti-frictional bearing.",
+          "question_hi": "______ एक प्रकार का घर्षण-रोधी (Anti-friction) बियरिंग है।",
+          "options": {
+            "A": {
+              "en": "Hydrostatic bearing",
+              "hi": "हाइड्रोस्टैटिक बियरिंग"
+            },
+            "B": {
+              "en": "Needle bearing",
+              "hi": "नीडल बियरिंग (Needle bearing)"
+            },
+            "C": {
+              "en": "Pedestal bearing",
+              "hi": "पेडेस्टल बियरिंग"
+            },
+            "D": {
+              "en": "Collar bearing",
+              "hi": "कॉलर बियरिंग"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Rolling contact bearings (ball, roller, needle bearings) are classified as anti-friction bearings.",
+          "explanation_hi": "रोलिंग कॉन्टैक्ट बियरिंग जैसे नीडल बियरिंग घर्षण-रोधी बियरिंग होते हैं। बाकी तीनों स्लाइडिंग कॉन्टैक्ट बियरिंग हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 199
+        },
+        {
+          "id": "DOM_Q088",
+          "pdf_q_no": 88,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Hydrodynamic Lubrication",
+          "topic_hi": "हाइड्रोडायनामिक स्नेहन",
+          "question_en": "Select the incorrect statement from the following about hydrodynamic lubrication:",
+          "question_hi": "हाइड्रोडायनामिक स्नेहन के संबंध में इनमें से कौन-सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "It cannot be used with thrust bearings",
+              "hi": "इसे थ्रस्ट बियरिंग के साथ उपयोग नहीं किया जा सकता है"
+            },
+            "B": {
+              "en": "It does not require pressurised supply of lubricant",
+              "hi": "इसमें स्नेहक की दाबित आपूर्ति की आवश्यकता नहीं होती है"
+            },
+            "C": {
+              "en": "It is used with sliding bearings",
+              "hi": "इसका उपयोग स्लाइडिंग बियरिंग के साथ किया जाता है"
+            },
+            "D": {
+              "en": "The surfaces do not contact each other during rotation",
+              "hi": "परिक्रमण के दौरान सतहें एक-दूसरे के संपर्क में नहीं रहती हैं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Hydrodynamic lubrication can be used with both journal bearings and thrust bearings (e.g., tilting-pad thrust bearings).",
+          "explanation_hi": "हाइड्रोडायनामिक स्नेहन का उपयोग थ्रस्ट बियरिंग के साथ भी किया जा सकता है, इसलिए विकल्प A गलत है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "25.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 200
+        },
+        {
+          "id": "DOM_Q089",
+          "pdf_q_no": 89,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Tapered Roller Bearing",
+          "topic_hi": "टेपर्ड रोलर बियरिंग",
+          "question_en": "A tapered roller bearing:",
+          "question_hi": "एक टेपर्ड रोलर बियरिंग:",
+          "options": {
+            "A": {
+              "en": "Cannot take thrust loading",
+              "hi": "प्रणोद भार नहीं ले सकती"
+            },
+            "B": {
+              "en": "Is the same as a needle bearing",
+              "hi": "नीडल बियरिंग के समान होती है"
+            },
+            "C": {
+              "en": "Is designed such that all elements in the roller surface and raceways intersect at a common point on the bearing axis",
+              "hi": "इस प्रकार डिज़ाइन की जाती है कि रोलर सतह और रेसवे के सभी अवयव बियरिंग अक्ष पर एक उभयनिष्ठ बिंदु पर प्रतिच्छेद करते हैं"
+            },
+            "D": {
+              "en": "Cannot take radial loading",
+              "hi": "त्रिज्यीय भार नहीं ले सकती"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "To ensure pure rolling without slipping, the conical surfaces of the rollers and raceways of a tapered roller bearing converge at a single apex on the bearing axis.",
+          "explanation_hi": "बिना फिसलन के शुद्ध रोलिंग के लिए टेपर्ड रोलर बियरिंग की रोलर और रेसवे सतहें बियरिंग अक्ष पर एक ही बिंदु (Apex) पर मिलती हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 200
+        },
+        {
+          "id": "DOM_Q090",
+          "pdf_q_no": 90,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Purpose of Bearing",
+          "topic_hi": "बियरिंग का उद्देश्य",
+          "question_en": "While transmitting power through a shaft ______ is used to hold and support the shaft.",
+          "question_hi": "एक शाफ्ट के माध्यम से शक्ति अंतरण के दौरान, शाफ्ट को पकड़ने और सहारा देने के लिए ______ का उपयोग किया जाता है।",
+          "options": {
+            "A": {
+              "en": "Pulley",
+              "hi": "पुली"
+            },
+            "B": {
+              "en": "Gear",
+              "hi": "गियर"
+            },
+            "C": {
+              "en": "Bearing",
+              "hi": "बियरिंग (Bearing)"
+            },
+            "D": {
+              "en": "Belt",
+              "hi": "बेल्ट"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A bearing supports a rotating shaft, constrains its relative motion, and minimizes friction.",
+          "explanation_hi": "बियरिंग घूर्णन शाफ्ट को सहारा देने, सही स्थिति में रखने और घर्षण कम करने के काम आता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2019,
+          "exam_date": "27.09.2019",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 200
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "set_name": "Set 10 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q091",
+          "pdf_q_no": 91,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Conical Pivot Bearing Formula",
+          "topic_hi": "शंक्वाकार पिवट बियरिंग सूत्र",
+          "question_en": "Which following equation represents the frictional torque transmitted in a conical pivot bearing with radius $R$ of shaft and $\\alpha$ as the semi-angle of the cone?",
+          "question_hi": "कौन-सा समीकरण एक शंक्वाकार पिवट बियरिंग में घर्षण बलाघूर्ण का प्रतिनिधित्व करता है जिसमें शाफ्ट की त्रिज्या $R$ और $\\alpha$ शंकु का अर्द्ध-कोण है?",
+          "options": {
+            "A": {
+              "en": "$\\frac{1}{2}\\mu W R \\csc\\alpha$",
+              "hi": "$\\frac{1}{2}\\mu W R \\csc\\alpha$"
+            },
+            "B": {
+              "en": "$\\frac{2}{3}\\mu W R \\csc\\alpha$",
+              "hi": "$\\frac{2}{3}\\mu W R \\csc\\alpha$"
+            },
+            "C": {
+              "en": "$\\frac{3}{4}\\mu W R \\csc\\alpha$",
+              "hi": "$\\frac{3}{4}\\mu W R \\csc\\alpha$"
+            },
+            "D": {
+              "en": "$\\mu W R \\csc\\alpha$",
+              "hi": "$\\mu W R \\csc\\alpha$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The question does not state uniform pressure vs uniform wear. Uniform pressure gives $\\frac{2}{3}\\mu W R \\csc\\alpha$ (B) and uniform wear gives $\\frac{1}{2}\\mu W R \\csc\\alpha$ (A). The commission accepted (B) based on uniform pressure theory.",
+          "explanation_hi": "प्रश्न में समान दाब या समान घिसाव की शर्त नहीं दी गई है। समान दाब से (B) और समान घिसाव से (A) सही है। आयोग ने (B) को सही उत्तर माना है।",
+          "formula_used": "$T = \\frac{2}{3}\\mu W R \\csc\\alpha\\ (\\mathrm{UPT}),\\ T = \\frac{1}{2}\\mu W R \\csc\\alpha\\ (\\mathrm{UWT})$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "needs_manual_review",
+          "issue_note": "Both A (uniform wear) and B (uniform pressure) are correct since no assumption is specified; SSC official key chose B.",
+          "source_page": 200
+        },
+        {
+          "id": "DOM_Q092",
+          "pdf_q_no": 92,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Bearing Liner Material",
+          "topic_hi": "बियरिंग लाइनर सामग्री",
+          "question_en": "______ is used for bearing liner.",
+          "question_hi": "बियरिंग लाइनर के रूप में किसका उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Brass",
+              "hi": "पीतल"
+            },
+            "B": {
+              "en": "Bronze",
+              "hi": "कांसा"
+            },
+            "C": {
+              "en": "Gun metal",
+              "hi": "गन मेटल"
+            },
+            "D": {
+              "en": "Babbit metal",
+              "hi": "बैबिट धातु (Babbit metal)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Babbit metal (tin- or lead-based alloy) is widely used as a bearing liner because of its low friction, conformability, and embeddability.",
+          "explanation_hi": "बैबिट धातु का उपयोग बियरिंग लाइनर बनाने में किया जाता है क्योंकि इसमें कम घर्षण और अच्छी अनुरूपता होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 201
+        },
+        {
+          "id": "DOM_Q093",
+          "pdf_q_no": 93,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Light Duty Bearing Material",
+          "topic_hi": "हल्की ड्यूटी बियरिंग सामग्री",
+          "question_en": "______ is better suited for lighter duty bearings?",
+          "question_hi": "हल्की ड्यूटी बियरिंग के लिए कौन-सी सामग्री बेहतर अनुकूल है?",
+          "options": {
+            "A": {
+              "en": "Phosphor bronze",
+              "hi": "फॉस्फर ब्रॉन्ज (Phosphor bronze)"
+            },
+            "B": {
+              "en": "Plastic",
+              "hi": "प्लास्टिक"
+            },
+            "C": {
+              "en": "White metal",
+              "hi": "व्हाइट मेटल"
+            },
+            "D": {
+              "en": "Monel metal",
+              "hi": "मोनेल मेटल"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Phosphor bronze has good tensile strength, low friction, and high corrosion/wear resistance, making it suitable for light-to-medium duty bushing bearings.",
+          "explanation_hi": "फॉस्फर ब्रॉन्ज हल्की ड्यूटी बुश बियरिंग के लिए बेहतर है क्योंकि इसमें अच्छी सामर्थ्य और घिसाव प्रतिरोधकता होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 201
+        },
+        {
+          "id": "DOM_Q094",
+          "pdf_q_no": 94,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Ball Bearing Material",
+          "topic_hi": "बॉल बियरिंग सामग्री",
+          "question_en": "Ball bearings are generally made up of:",
+          "question_hi": "बॉल बियरिंग सामान्यतः किसके बनाए जाते हैं?",
+          "options": {
+            "A": {
+              "en": "Carbon steel",
+              "hi": "कार्बन स्टील"
+            },
+            "B": {
+              "en": "Carbon chrome steel",
+              "hi": "कार्बन क्रोम स्टील"
+            },
+            "C": {
+              "en": "Stainless steel",
+              "hi": "स्टेनलेस स्टील"
+            },
+            "D": {
+              "en": "Grey cast iron",
+              "hi": "ग्रे कास्ट आयरन"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Ball bearings are commonly manufactured from high-carbon chromium steel (such as AISI 52100) for high fatigue life and hardness.",
+          "explanation_hi": "बॉल बियरिंग सामान्यतः कार्बन क्रोम स्टील से बनाए जाते हैं ताकि उच्च कठोरता और फटीग आयु मिल सके।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 201
+        },
+        {
+          "id": "DOM_Q095",
+          "pdf_q_no": 95,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Ball Bearing Race Finishing",
+          "topic_hi": "बॉल बियरिंग रेस फिनिशिंग",
+          "question_en": "Ball bearing races are:",
+          "question_hi": "बॉल बियरिंग रेस (Races) कैसी होती हैं?",
+          "options": {
+            "A": {
+              "en": "Turned",
+              "hi": "टर्न्ड"
+            },
+            "B": {
+              "en": "Ground",
+              "hi": "ग्राउंड"
+            },
+            "C": {
+              "en": "Nickel plated",
+              "hi": "निकेल प्लेटेड"
+            },
+            "D": {
+              "en": "Lapped",
+              "hi": "लैप्ड (Lapped)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "To achieve ultra-smooth finish, low friction, and high dimensional accuracy, ball bearing raceways are finally lapped.",
+          "explanation_hi": "अत्यंत चिकनी सतह और कम घर्षण प्राप्त करने के लिए बॉल बियरिंग रेस की अंतिम फिनिशिंग लैपिंग (Lapping) से की जाती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 201
+        },
+        {
+          "id": "DOM_Q096",
+          "pdf_q_no": 96,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Bearing Selection Factors",
+          "topic_hi": "बियरिंग चयन कारक",
+          "question_en": "The important factor to be considered while selecting a bearing is:",
+          "question_hi": "बियरिंग का चयन करते समय किस महत्वपूर्ण कारक पर विचार किया जाना चाहिए?",
+          "options": {
+            "A": {
+              "en": "Applied load",
+              "hi": "प्रयुक्त भार"
+            },
+            "B": {
+              "en": "Operating speed range",
+              "hi": "संचालन गति सीमा"
+            },
+            "C": {
+              "en": "Required bearing capacity",
+              "hi": "आवश्यक बियरिंग क्षमता"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Proper bearing selection considers applied load (magnitude and direction), operating speed range, and required load-carrying capacity/life.",
+          "explanation_hi": "बियरिंग चुनते समय प्रयुक्त भार, संचालन गति सीमा और आवश्यक बियरिंग क्षमता—तीनों पर विचार किया जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 201
+        },
+        {
+          "id": "DOM_Q097",
+          "pdf_q_no": 97,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Effective Friction Radius",
+          "topic_hi": "प्रभावी घर्षण त्रिज्या",
+          "question_en": "What is the location of the frictional force, when the intensity of pressure is uniform in a flat pivot bearing having radius $r$?",
+          "question_hi": "जब दाब की तीव्रता $r$ त्रिज्या वाले सपाट पिवट बियरिंग में एकसमान हो, तो घर्षण बल की प्रभावी त्रिज्या क्या होगी?",
+          "options": {
+            "A": {
+              "en": "r",
+              "hi": "r"
+            },
+            "B": {
+              "en": "r/2",
+              "hi": "r/2"
+            },
+            "C": {
+              "en": "2r/3",
+              "hi": "2r/3"
+            },
+            "D": {
+              "en": "r/3",
+              "hi": "r/3"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Equating $T = \\mu W R_f$ with $T = \\frac{2}{3}\\mu W r$ under uniform pressure gives the effective friction radius $R_f = \\frac{2r}{3}$.",
+          "explanation_hi": "समान दाब सिद्धांत से $T = \\frac{2}{3}\\mu W r = \\mu W R_f$, अतः प्रभावी त्रिज्या $R_f = \\frac{2r}{3}$ होगी।",
+          "formula_used": "$R_f = \\frac{2r}{3}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 201
+        },
+        {
+          "id": "DOM_Q098",
+          "pdf_q_no": 98,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Babbit Bearing Application",
+          "topic_hi": "बैबिट बियरिंग अनुप्रयोग",
+          "question_en": "Choose the correct option in which the Babbit bearing is used:",
+          "question_hi": "सही विकल्प चुनें जिसमें बैबिट बियरिंग का उपयोग किया जाता है:",
+          "options": {
+            "A": {
+              "en": "Light work",
+              "hi": "हल्का कार्य"
+            },
+            "B": {
+              "en": "Heavy load",
+              "hi": "भारी भार (Heavy load)"
+            },
+            "C": {
+              "en": "Sealing",
+              "hi": "सीलिंग"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Babbit-lined bearings are widely used in heavy-load, high-speed machinery such as turbines, compressors, and engine main bearings.",
+          "explanation_hi": "बैबिट बियरिंग का प्रयोग भारी भार और उच्च गति वाली मशीनों (जैसे इंजन व टरबाइन) में किया जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 202
+        },
+        {
+          "id": "DOM_Q099",
+          "pdf_q_no": 99,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Railway Axle Box Bearing",
+          "topic_hi": "रेलवे एक्सल बॉक्स बियरिंग",
+          "question_en": "In railway axle boxes, the bearing used is:",
+          "question_hi": "रेलवे की धुरी पेटियों (Axle boxes) में किस प्रकार के बियरिंग का प्रयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Double row self-aligning ball bearing",
+              "hi": "दोहरी पंक्ति वाले स्व-संरेखण बॉल बियरिंग"
+            },
+            "B": {
+              "en": "Cylindrical roller bearing",
+              "hi": "बेलनाकार रोलर बियरिंग"
+            },
+            "C": {
+              "en": "Double row spherical roller bearing",
+              "hi": "दोहरी पंक्ति वाले गोलाकार रोलर बियरिंग"
+            },
+            "D": {
+              "en": "Deep groove ball bearing",
+              "hi": "गहरे खांचेदार बॉल बियरिंग"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Railway axle boxes carry very heavy radial and shock loads with slight shaft misalignment, so double row spherical roller bearings are used.",
+          "explanation_hi": "रेलवे एक्सल बॉक्स में भारी भार और हल्के मिसअलाइनमेंट को सहने के लिए दोहरी पंक्ति वाले गोलाकार रोलर बियरिंग का प्रयोग होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 202
+        },
+        {
+          "id": "DOM_Q100",
+          "pdf_q_no": 100,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Hydrostatic Bearing",
+          "topic_hi": "हाइड्रोस्टैटिक बियरिंग",
+          "question_en": "In hydrostatic bearing, pressure to lubricant is supplied by:",
+          "question_hi": "द्रवस्थैतिक (Hydrostatic) बियरिंग में स्नेहक पर दाब कैसे उपलब्ध कराया जाता है?",
+          "options": {
+            "A": {
+              "en": "External source",
+              "hi": "बाह्य स्रोत से (External source)"
+            },
+            "B": {
+              "en": "Partially external and partially from rotation of journal",
+              "hi": "आंशिक रूप से बाह्य और आंशिक रूप से जर्नल के घूर्णन से"
+            },
+            "C": {
+              "en": "Not supplied by external source",
+              "hi": "बाह्य स्रोत द्वारा उपलब्ध नहीं कराया जाता"
+            },
+            "D": {
+              "en": "Shaft driven pump",
+              "hi": "शाफ्ट चालित पंप से"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In a hydrostatic bearing, the lubricating film is maintained by pressurised oil supplied from an external pump/source.",
+          "explanation_hi": "हाइड्रोस्टैटिक बियरिंग में स्नेहक को बाह्य पंप या स्रोत से दबाव में भेजा जाता है ताकि घूर्णन गति कम या शून्य होने पर भी भार संभल सके।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 202
+        }
+      ]
+    },
+    {
+      "set_number": 11,
+      "set_name": "Set 11 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q101",
+          "pdf_q_no": 101,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Bench Vice Threads",
+          "topic_hi": "बेंच वाइस चूड़ियाँ",
+          "question_en": "A bench vice has following type of threads:",
+          "question_hi": "बेंच वाइस (Bench vice) में निम्नलिखित में से किस प्रकार की चूड़ियाँ होती हैं?",
+          "options": {
+            "A": {
+              "en": "Metric",
+              "hi": "मेट्रिक"
+            },
+            "B": {
+              "en": "Buttress",
+              "hi": "बट्रेस (Buttress)"
+            },
+            "C": {
+              "en": "Acme",
+              "hi": "एक्मे"
+            },
+            "D": {
+              "en": "Square",
+              "hi": "वर्गाकार (Square)"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Buttress threads are designed to transmit high thrust in one direction (as in a bench vice), though SSC's revised key chose Square (D).",
+          "explanation_hi": "बेंच वाइस में एक दिशा में उच्च बल सहने के लिए बट्रेस थ्रेड (B) का उपयोग होता है; हालांकि आयोग ने संशोधित उत्तर कुंजी में वर्गाकार (D) माना था।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "answer_mismatch",
+          "issue_note": "PDF explanation cites Buttress (B) while noting the commission revised key accepted Square (D).",
+          "source_page": 202
+        },
+        {
+          "id": "DOM_Q102",
+          "pdf_q_no": 102,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Friction Circle Radius",
+          "topic_hi": "घर्षण वृत्त की त्रिज्या",
+          "question_en": "A friction circle is a circle drawn when the journal rotates in a bearing. Its radius depends on the coefficient of friction and:",
+          "question_hi": "घर्षण वृत्त वह वृत्त है जो तब खींचा जाता है जब जर्नल बियरिंग में घूमता है। इसकी त्रिज्या घर्षण गुणांक और ______ पर निर्भर करती है।",
+          "options": {
+            "A": {
+              "en": "Magnitude of the forces on the journal",
+              "hi": "जर्नल पर बलों के परिमाण"
+            },
+            "B": {
+              "en": "Angular velocity of the journal",
+              "hi": "जर्नल के कोणीय वेग"
+            },
+            "C": {
+              "en": "Clearance between the journal and the bearing",
+              "hi": "जर्नल और बियरिंग के बीच क्लीयरेंस"
+            },
+            "D": {
+              "en": "Radius of the journal",
+              "hi": "जर्नल की त्रिज्या"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The radius of the friction circle is $r_f = r \\sin\\phi \\approx \\mu r$, where $r$ is the radius of the journal.",
+          "explanation_hi": "घर्षण वृत्त की त्रिज्या $r_f = \\mu r$ होती है, जो घर्षण गुणांक $\\mu$ और जर्नल की त्रिज्या $r$ पर निर्भर करती है।",
+          "formula_used": "$r_f = \\mu r$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 202
+        },
+        {
+          "id": "DOM_Q103",
+          "pdf_q_no": 103,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Hydrostatic Bearing Starting Friction",
+          "topic_hi": "हाइड्रोस्टैटिक बियरिंग प्रारंभिक घर्षण",
+          "question_en": "In hydrostatic bearing the starting friction is:",
+          "question_hi": "हाइड्रोस्टैटिक बियरिंग में प्रारंभिक घर्षण कैसा होता है?",
+          "options": {
+            "A": {
+              "en": "Very low",
+              "hi": "बहुत कम (Very low)"
+            },
+            "B": {
+              "en": "More",
+              "hi": "अधिक"
+            },
+            "C": {
+              "en": "Either more or less",
+              "hi": "कम अथवा अधिक"
+            },
+            "D": {
+              "en": "Uncertain",
+              "hi": "अनिश्चित"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Because an external pump lifts the shaft onto a pressurized oil film before rotation starts, starting friction is very low (practically zero).",
+          "explanation_hi": "बाह्य पंप द्वारा पहले से ही तेल की परत बना दिए जाने के कारण हाइड्रोस्टैटिक बियरिंग में प्रारंभिक घर्षण बहुत कम होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 203
+        },
+        {
+          "id": "DOM_Q104",
+          "pdf_q_no": 104,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Tapered Roller Bearing Load",
+          "topic_hi": "टेपर्ड रोलर बियरिंग भार",
+          "question_en": "Tapered roller bearings can take:",
+          "question_hi": "टेपर्ड रोलर बियरिंग क्या वहन कर सकते हैं?",
+          "options": {
+            "A": {
+              "en": "Radial load only",
+              "hi": "केवल त्रिज्यीय भार"
+            },
+            "B": {
+              "en": "Axial load only",
+              "hi": "केवल अक्षीय भार"
+            },
+            "C": {
+              "en": "Both radial and axial loads and the ratio of these being less than unity",
+              "hi": "त्रिज्यीय और अक्षीय भार दोनों, अनुपात 1 से कम"
+            },
+            "D": {
+              "en": "Both radial and axial loads and the ratio of these being greater than unity",
+              "hi": "त्रिज्यीय और अक्षीय भार दोनों, अनुपात 1 से अधिक"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Tapered roller bearings can carry combined radial and axial loads simultaneously.",
+          "explanation_hi": "टेपर्ड रोलर बियरिंग त्रिज्यीय (Radial) और अक्षीय (Axial) दोनों भार एक साथ ले सकते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 203
+        },
+        {
+          "id": "DOM_Q105",
+          "pdf_q_no": 105,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Disadvantage of Rolling Contact Bearing",
+          "topic_hi": "रोलर कॉन्टैक्ट बियरिंग का नुकसान",
+          "question_en": "Which of the following is a typical disadvantage of a roller contact bearing?",
+          "question_hi": "निम्नलिखित में से रोलर कॉन्टैक्ट बियरिंग का मुख्य नुकसान क्या है?",
+          "options": {
+            "A": {
+              "en": "High initial cost",
+              "hi": "उच्च आरंभिक लागत"
+            },
+            "B": {
+              "en": "More liable to shock loads",
+              "hi": "भार के झटकों के प्रति अधिक संवेदनशील"
+            },
+            "C": {
+              "en": "High precision",
+              "hi": "उच्च परिशुद्धता"
+            },
+            "D": {
+              "en": "Requires high lubrication",
+              "hi": "अधिक स्नेहन की आवश्यकता"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Rolling contact bearings have high initial manufacturing cost compared to sliding contact bearings. (PDF notes the commission's revised key chose D.)",
+          "explanation_hi": "रोलर कॉन्टैक्ट बियरिंग की मुख्य कमी उच्च आरंभिक लागत (A) है; हालांकि PDF के अनुसार आयोग ने संशोधित कुंजी में (D) माना था।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "answer_mismatch",
+          "issue_note": "PDF explanation cites High initial cost (A) while noting the commission revised key accepted (D).",
+          "source_page": 203
+        },
+        {
+          "id": "DOM_Q106",
+          "pdf_q_no": 106,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Leak-Tight Pipe Threads",
+          "topic_hi": "रिसाव-रोधी पाइप चूड़ियाँ",
+          "question_en": "For tight leakage joints, following type of thread is best suited:",
+          "question_hi": "टाइट लीकेज जोड़ों के लिए निम्नलिखित में से कौन-सी चूड़ी सबसे उपयुक्त है?",
+          "options": {
+            "A": {
+              "en": "Metric",
+              "hi": "मेट्रिक"
+            },
+            "B": {
+              "en": "Buttress",
+              "hi": "बट्रेस"
+            },
+            "C": {
+              "en": "NPT (National Pipe Threads)",
+              "hi": "एनपीटी (नेशनल पाइप थ्रेड)"
+            },
+            "D": {
+              "en": "Acme",
+              "hi": "एक्मे"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "NPT (National Pipe Threads) are tapered threads designed to deform slightly and create a tight leak-proof seal for pipe joints.",
+          "explanation_hi": "NPT (नेशनल पाइप थ्रेड) टेपर्ड होती हैं और पाइप जोड़ों में रिसाव-रोधी (Leak-tight) सील बनाने के लिए सबसे उपयुक्त हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 203
+        },
+        {
+          "id": "DOM_Q107",
+          "pdf_q_no": 107,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Antifriction Bearings",
+          "topic_hi": "घर्षण-रोधी बियरिंग",
+          "question_en": "Antifriction bearings are: A. Sleeve bearings B. Hydrodynamic bearings C. Thin lubricated bearings D. Ball and roller bearings.",
+          "question_hi": "घर्षण-रोधी बियरिंग हैं: A. स्लीव बियरिंग B. हाइड्रोडायनामिक बियरिंग C. पतली स्नेहक युक्त बियरिंग D. बॉल एंड रोलर बियरिंग।",
+          "options": {
+            "A": {
+              "en": "Only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "Only B and C",
+              "hi": "केवल B और C"
+            },
+            "C": {
+              "en": "Only C",
+              "hi": "केवल C"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Ball and roller bearings (statement D) are antifriction bearings; since 'Only D' is not listed, option D ('None of these') is correct.",
+          "explanation_hi": "केवल बॉल और रोलर बियरिंग (D) ही घर्षण-रोधी बियरिंग हैं, जो विकल्प A, B, C में नहीं है; अतः 'इनमें से कोई नहीं' (D) सही है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 203
+        },
+        {
+          "id": "DOM_Q108",
+          "pdf_q_no": 108,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Tapered Roller Raceway Angle",
+          "topic_hi": "टेपर्ड रोलर रेसवे कोण",
+          "question_en": "In standard taper roller bearings, the angle of taper of outer raceway is:",
+          "question_hi": "मानक टेपर रोलर बियरिंग में बाहरी रेसवे के टेपर का कोण क्या होता है?",
+          "options": {
+            "A": {
+              "en": "5 degrees",
+              "hi": "5 डिग्री"
+            },
+            "B": {
+              "en": "8 degrees",
+              "hi": "8 डिग्री"
+            },
+            "C": {
+              "en": "15 degrees",
+              "hi": "15 डिग्री"
+            },
+            "D": {
+              "en": "25 degrees",
+              "hi": "25 डिग्री"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "In standard taper roller bearings, the taper angle of the outer raceway is about $25^\\circ$.",
+          "explanation_hi": "मानक टेपर रोलर बियरिंग में बाहरी रेसवे के टेपर का कोण $25^\\circ$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 203
+        },
+        {
+          "id": "DOM_Q109",
+          "pdf_q_no": 109,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Self-Aligning Bearing",
+          "topic_hi": "स्व-संरेखण बियरिंग",
+          "question_en": "Which of the following is self-aligning bearing?",
+          "question_hi": "निम्नलिखित में से कौन स्व-संरेखण (Self-aligning) बियरिंग है?",
+          "options": {
+            "A": {
+              "en": "Conical",
+              "hi": "शंक्वाकार"
+            },
+            "B": {
+              "en": "Spherical",
+              "hi": "गोलाकार (Spherical)"
+            },
+            "C": {
+              "en": "Rectangular",
+              "hi": "आयताकार"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Spherical roller bearings have a spherical outer raceway that allows angular misalignment (up to about $1.5^\\circ$) to be self-aligned.",
+          "explanation_hi": "गोलाकार (Spherical) बियरिंग स्व-संरेखण बियरिंग होती है जो शाफ्ट के कोणीय मिसअलाइनमेंट को सहन कर सकती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 204
+        },
+        {
+          "id": "DOM_Q110",
+          "pdf_q_no": 110,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Trapezoidal Thread",
+          "topic_hi": "ट्रैपेज़ॉइडल थ्रेड",
+          "question_en": "Which of the following is trapezoidal thread?",
+          "question_hi": "निम्नलिखित में से कौन ट्रैपेज़ॉइडल थ्रेड है?",
+          "options": {
+            "A": {
+              "en": "Acme",
+              "hi": "एक्मे (Acme)"
+            },
+            "B": {
+              "en": "Square",
+              "hi": "वर्गाकार"
+            },
+            "C": {
+              "en": "Buttress",
+              "hi": "बट्रेस"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "The Acme thread has a trapezoidal cross-section with a $29^\\circ$ included thread angle.",
+          "explanation_hi": "एक्मे थ्रेड एक ट्रैपेज़ॉइडल थ्रेड है, जिसका कोण $29^\\circ$ होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 204
+        }
+      ]
+    },
+    {
+      "set_number": 12,
+      "set_name": "Set 12 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 8,
+      "questions": [
+        {
+          "id": "DOM_Q111",
+          "pdf_q_no": 111,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Self-Locking Screw Efficiency",
+          "topic_hi": "सेल्फ-लॉकिंग स्क्रू दक्षता",
+          "question_en": "The efficiency of self-locking screw is:",
+          "question_hi": "सेल्फ-लॉकिंग स्क्रू की दक्षता कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "More than 50%",
+              "hi": "50% से अधिक"
+            },
+            "B": {
+              "en": "Less than 50%",
+              "hi": "50% से कम (Less than 50%)"
+            },
+            "C": {
+              "en": "Equal to 50%",
+              "hi": "50% के बराबर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A power screw is self-locking when friction angle $\\phi$ exceeds helix angle $\\alpha$, which always yields efficiency $\\eta < 50\\%$.",
+          "explanation_hi": "सेल्फ-लॉकिंग स्क्रू के लिए घर्षण कोण $\\phi$, हेलिक्स कोण $\\alpha$ से अधिक होता है, जिसके कारण इसकी दक्षता हमेशा $50\\%$ से कम होती है।",
+          "formula_used": "$\\eta_{\\mathrm{self\\text{-}locking}} < 50\\%$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 204
+        },
+        {
+          "id": "DOM_Q112",
+          "pdf_q_no": 112,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Heavy Load Low Speed Bearing",
+          "topic_hi": "भारी भार व धीमी गति बियरिंग",
+          "question_en": "The most suitable bearing for carrying very heavy loads with slow speed is:",
+          "question_hi": "धीमी गति से बहुत भारी भार वहन करने के लिए सबसे उपयुक्त बियरिंग कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Hydrodynamic bearing",
+              "hi": "हाइड्रोडायनामिक बियरिंग"
+            },
+            "B": {
+              "en": "Ball bearing",
+              "hi": "बॉल बियरिंग"
+            },
+            "C": {
+              "en": "Roller bearing",
+              "hi": "रोलर बियरिंग"
+            },
+            "D": {
+              "en": "Hydrostatic bearing",
+              "hi": "हाइड्रोस्टैटिक बियरिंग (Hydrostatic bearing)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Hydrostatic bearings maintain full fluid film separation via external pressure even at zero or very slow speeds under heavy loads.",
+          "explanation_hi": "धीमी गति पर भी बाहरी दाब से पूरी तेल परत बनाए रखने के कारण भारी भार के लिए हाइड्रोस्टैटिक बियरिंग सबसे उपयुक्त है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 204
+        },
+        {
+          "id": "DOM_Q113",
+          "pdf_q_no": 113,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Thrust Load Ball Bearing",
+          "topic_hi": "प्रणोद भार बॉल बियरिंग",
+          "question_en": "Which of the following bearing can take large thrust loads?",
+          "question_hi": "निम्नलिखित में से कौन-से बियरिंग अधिक प्रणोद भार (Thrust load) उठा सकते हैं?",
+          "options": {
+            "A": {
+              "en": "Deep-groove ball bearing",
+              "hi": "डीप-ग्रूव बॉल बियरिंग"
+            },
+            "B": {
+              "en": "Filling-notch ball bearing",
+              "hi": "फिलिंग-नॉच बॉल बियरिंग"
+            },
+            "C": {
+              "en": "Self-aligning ball bearing",
+              "hi": "स्व-संरेखण बॉल बियरिंग"
+            },
+            "D": {
+              "en": "Angular-contact ball bearing",
+              "hi": "कोणीय संपर्क बॉल बियरिंग (Angular-contact ball bearing)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Angular-contact ball bearings have asymmetrical raceways designed to support large axial (thrust) loads in addition to radial loads.",
+          "explanation_hi": "कोणीय संपर्क बॉल बियरिंग अधिक अक्षीय/प्रणोद भार सहन करने के लिए डिज़ाइन किए जाते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 204
+        },
+        {
+          "id": "DOM_Q114",
+          "pdf_q_no": 114,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Flat Pivot Bearing Uniform Wear",
+          "topic_hi": "सपाट पिवट बियरिंग एकसमान घिसाव",
+          "question_en": "The friction torque transmitted in case of flat pivot bearing for uniform ratio of wear is equal to:",
+          "question_hi": "एकसमान घिसाव के लिए सपाट पिवट बियरिंग के मामले में प्रेषित घर्षण बल-आघूर्ण किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "$\\mu W R$",
+              "hi": "$\\mu W R$"
+            },
+            "B": {
+              "en": "$\\frac{2}{3}\\mu W R$",
+              "hi": "$\\frac{2}{3}\\mu W R$"
+            },
+            "C": {
+              "en": "$\\frac{1}{3}\\mu W R$",
+              "hi": "$\\frac{1}{3}\\mu W R$"
+            },
+            "D": {
+              "en": "$\\frac{1}{2}\\mu W R$",
+              "hi": "$\\frac{1}{2}\\mu W R$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Under uniform wear theory, the frictional torque for a flat pivot bearing is $T = \\frac{1}{2}\\mu W R$.",
+          "explanation_hi": "एकसमान घिसाव सिद्धांत के अंतर्गत सपाट पिवट बियरिंग का घर्षण बलाघूर्ण $T = \\frac{1}{2}\\mu W R$ होता है।",
+          "formula_used": "$T = \\frac{1}{2}\\mu W R$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2008,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 205
+        },
+        {
+          "id": "DOM_Q115",
+          "pdf_q_no": 115,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Antifriction Bearing",
+          "topic_hi": "घर्षण-रोधी बियरिंग",
+          "question_en": "Which of the following is antifriction bearing?",
+          "question_hi": "निम्नलिखित में से घर्षण-रोधी बियरिंग कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Needle bearing",
+              "hi": "नीडल बियरिंग (Needle bearing)"
+            },
+            "B": {
+              "en": "Pedestal bearing",
+              "hi": "पेडेस्टल बियरिंग"
+            },
+            "C": {
+              "en": "Collar bearing",
+              "hi": "कॉलर बियरिंग"
+            },
+            "D": {
+              "en": "Hydrostatic bearing",
+              "hi": "हाइड्रोस्टैटिक बियरिंग"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A needle bearing is a type of rolling-contact (antifriction) bearing.",
+          "explanation_hi": "नीडल बियरिंग एक घर्षण-रोधी (Antifriction) बियरिंग है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [
+            "Duplicate of DOM_Q087"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Repeated question concept from Q87 (different year).",
+          "source_page": 205
+        },
+        {
+          "id": "DOM_Q116",
+          "pdf_q_no": 116,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Hydrostatic Lubricated Bearing",
+          "topic_hi": "द्रवस्थैतिक स्नेहित बियरिंग",
+          "question_en": "A sliding bearing which can support steady loads without any relative motion between the journal and the bearing is called:",
+          "question_hi": "वह सर्पी बियरिंग जो जर्नल और बियरिंग के बीच किसी सापेक्ष गति के बिना स्थिर भार को सहारा दे सकती है, क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Zero film bearing",
+              "hi": "शून्य फिल्म बियरिंग"
+            },
+            "B": {
+              "en": "Hydrodynamic lubricated bearing",
+              "hi": "द्रवगतिक स्नेहित बियरिंग"
+            },
+            "C": {
+              "en": "Hydrostatic lubricated bearing",
+              "hi": "द्रवस्थैतिक स्नेहित बियरिंग (Hydrostatic lubricated bearing)"
+            },
+            "D": {
+              "en": "Boundary lubricated bearing",
+              "hi": "परिसीमा स्नेहित बियरिंग"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A hydrostatic bearing maintains a separating fluid film using external pressure even with zero relative motion.",
+          "explanation_hi": "हाइड्रोस्टैटिक बियरिंग बाहरी दबाव से स्नेहक परत बनाए रखती है और बिना किसी सापेक्ष गति के भी स्थिर भार सह सकती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 205
+        },
+        {
+          "id": "DOM_Q117",
+          "pdf_q_no": 117,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Pivot Bearing Cone Angle",
+          "topic_hi": "पिवट बियरिंग शंकु कोण",
+          "question_en": "The cone angle of a pivot bearing is increased by $2\\%$. The maximum load carrying capacity of the bearing will increase by:",
+          "question_hi": "पिवट बियरिंग के शंकु कोण को यदि $2\\%$ बढ़ाया जाता है, तो बियरिंग की लोड वाहक क्षमता कितनी बढ़ जाएगी?",
+          "options": {
+            "A": {
+              "en": "0.05%",
+              "hi": "0.05%"
+            },
+            "B": {
+              "en": "0.5%",
+              "hi": "0.5%"
+            },
+            "C": {
+              "en": "0%",
+              "hi": "0%"
+            },
+            "D": {
+              "en": "1%",
+              "hi": "1%"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The projected bearing area supporting vertical load is $\\pi R^2$, independent of the cone angle. Thus, the load-carrying capacity change is $0\\%$.",
+          "explanation_hi": "ऊर्ध्वाधर भार को सहारा देने वाला प्रक्षेपित क्षेत्रफल $\\pi R^2$ शंकु कोण से स्वतंत्र होता है, इसलिए भार वहन क्षमता में $0\\%$ वृद्धि होगी।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 205
+        },
+        {
+          "id": "DOM_Q118",
+          "pdf_q_no": 118,
+          "subject": "Design of Machine",
+          "chapter_en": "Power Screw and Bearing",
+          "chapter_hi": "शक्ति स्क्रू तथा बियरिंग",
+          "topic_en": "Journal Bearing Film Lubrication",
+          "topic_hi": "जर्नल बियरिंग फिल्म स्नेहन",
+          "question_en": "Regarding journal bearing under film lubrication condition, which of the following statements is correct?",
+          "question_hi": "परत (फिल्म) स्नेहन की स्थिति में जर्नल बियरिंग के संबंध में कौन-सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Independent of the area",
+              "hi": "क्षेत्रफल पर निर्भर नहीं होता"
+            },
+            "B": {
+              "en": "Inversely proportional to the viscosity of the lubricant",
+              "hi": "स्नेहक की श्यानता के व्युत्क्रमानुपाती होता है"
+            },
+            "C": {
+              "en": "Directly proportional to the pressure",
+              "hi": "सीधे दाब के समानुपाती होता है"
+            },
+            "D": {
+              "en": "Proportional to the speed of rotation",
+              "hi": "आवर्तन गति के समानुपाती होता है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Under thick-film hydrodynamic lubrication in a journal bearing, viscous friction drag is proportional to rotational speed (Petroff's law).",
+          "explanation_hi": "फिल्म स्नेहन की स्थिति में जर्नल बियरिंग में घर्षण प्रतिरोध घूर्णन गति के समानुपाती होता है।",
+          "formula_used": "$\\mu_{\\mathrm{eff}} \\propto \\frac{Z N}{p}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 205
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 7,
+    "total_questions": 68,
+    "pdf_question_numbers_covered": "Q51-Q118",
+    "chapters_covered": {
+      "Machine Parts Subjected to Combined Bending and Twisting Moment": 17,
+      "Design of Gear": 13,
+      "Power Screw and Bearing": 38
+    },
+    "types_covered": {
+      "Conceptual": 59,
+      "Numerical": 7,
+      "Statement": 2
+    },
+    "difficulty_breakdown": {
+      "Medium": 40,
+      "Advanced": 28
+    },
+    "verification_status_breakdown": {
+      "verified": 62,
+      "corrected_typo": 3,
+      "needs_manual_review": 1,
+      "answer_mismatch": 2
+    },
+    "diagram_questions": [],
+    "flagged_questions_count": 6,
+    "flagged_questions": [
+      {
+        "id": "DOM_Q082",
+        "pdf_q_no": 82,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "DOM_Q084",
+        "pdf_q_no": 84,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "DOM_Q085",
+        "pdf_q_no": 85,
+        "status": "corrected_typo",
+        "issue_note": "PDF prints exam date as 07/08/2024; corrected to 07.06.2024 per p.7 Analysis Chart."
+      },
+      {
+        "id": "DOM_Q091",
+        "pdf_q_no": 91,
+        "status": "needs_manual_review",
+        "issue_note": "Both A (uniform wear) and B (uniform pressure) are correct since no assumption is specified; SSC official key chose B."
+      },
+      {
+        "id": "DOM_Q101",
+        "pdf_q_no": 101,
+        "status": "answer_mismatch",
+        "issue_note": "PDF explanation cites Buttress (B) while noting the commission revised key accepted Square (D)."
+      },
+      {
+        "id": "DOM_Q105",
+        "pdf_q_no": 105,
+        "status": "answer_mismatch",
+        "issue_note": "PDF explanation cites High initial cost (A) while noting the commission revised key accepted (D)."
+      }
+    ],
+    "minor_notes_on_verified_count": 3,
+    "minor_notes_on_verified": [
+      {
+        "id": "DOM_Q058",
+        "pdf_q_no": 58,
+        "note": "Both (A) and (D) apply to ductile materials; PDF prints (A) as the official answer."
+      },
+      {
+        "id": "DOM_Q065",
+        "pdf_q_no": 65,
+        "note": "Repeated question concept from Q40 (different shift)."
+      },
+      {
+        "id": "DOM_Q115",
+        "pdf_q_no": 115,
+        "note": "Repeated question concept from Q87 (different year)."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [
+      "DOM_Q065 (dup of DOM_Q040)",
+      "DOM_Q115 (dup of DOM_Q087)"
+    ],
+    "remaining_pages_or_q_numbers": "None (Full chapter Q1-Q118 is now 100% complete across dom_part1_sets1_5.json and dom_part2_sets6_12.json)"
+  }
+}

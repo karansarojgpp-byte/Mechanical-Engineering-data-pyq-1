@@ -1,0 +1,2464 @@
+{
+  "metadata": {
+    "file_name": "dom_part1_sets1_5.json",
+    "version": "1.0",
+    "subject_en": "Design of Machine",
+    "subject_hi": "मशीन डिज़ाइन",
+    "batch": "Part 1 (Sets 1-5, Q1-Q50)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "181-205",
+    "pages_extracted_in_this_batch": "182-192",
+    "full_chapter_actual_count": 118,
+    "chapter_set_plan": {
+      "total_sets": 12,
+      "questions_per_set": "Sets 1-11: 10 questions each, Set 12: 8 questions",
+      "difficulty_distribution": {
+        "Basic": "Sets 1-4 (40 questions, 33.9%)",
+        "Medium": "Sets 5-9 (50 questions, 42.4%)",
+        "Advanced": "Sets 10-12 (28 questions, 23.7%)"
+      }
+    },
+    "note_on_exam_stage": "Only 06.11.2024 and 04.12.2023 are Paper-II (Mains) per p.7 Analysis Chart; all 50 questions in Part 1 are Pre."
+  },
+  "sets": [
+    {
+      "set_number": 1,
+      "set_name": "Set 1 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q001",
+          "pdf_q_no": 1,
+          "subject": "Design of Machine",
+          "chapter_en": "Introduction to Design",
+          "chapter_hi": "अभिकल्पन का परिचय",
+          "topic_en": "Factor of Safety",
+          "topic_hi": "सुरक्षा गुणांक",
+          "question_en": "Which of the following is true for factor of safety?",
+          "question_hi": "सुरक्षा गुणांक (Factor of Safety) के लिए निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "Tensile stress / Permissible stress",
+              "hi": "तनन प्रतिबल / अनुमत प्रतिबल"
+            },
+            "B": {
+              "en": "Compressive stress / Ultimate stress",
+              "hi": "संपीडन प्रतिबल / चरम प्रतिबल"
+            },
+            "C": {
+              "en": "Ultimate stress / Permissible stress",
+              "hi": "चरम प्रतिबल / अनुमत प्रतिबल"
+            },
+            "D": {
+              "en": "Ultimate stress / Shear stress",
+              "hi": "चरम प्रतिबल / अपरूपण प्रतिबल"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Factor of safety (FoS) is defined as the ratio of ultimate stress (or yield stress for ductile materials) to the working or permissible stress.",
+          "explanation_hi": "सुरक्षा गुणांक (FoS) चरम प्रतिबल (Ultimate stress) और कार्यकारी या अनुमत प्रतिबल (Permissible stress) का अनुपात होता है। इसका मान हमेशा 1 से अधिक रखा जाता है।",
+          "formula_used": "$\\mathrm{FoS} = \\frac{\\sigma_{\\mathrm{ultimate}}}{\\sigma_{\\mathrm{permissible}}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 182
+        },
+        {
+          "id": "DOM_Q002",
+          "pdf_q_no": 2,
+          "subject": "Design of Machine",
+          "chapter_en": "Introduction to Design",
+          "chapter_hi": "अभिकल्पन का परिचय",
+          "topic_en": "Design under Cyclic Loading",
+          "topic_hi": "चक्रीय भार के अंतर्गत डिज़ाइन",
+          "question_en": "What strength of the material is to be considered for design of a ductile component under cyclic load?",
+          "question_hi": "चक्रीय भार (Cyclic load) के अधीन किसी तन्य घटक (Ductile component) के डिज़ाइन के लिए पदार्थ के किस सामर्थ्य को ध्यान में रखा जाता है?",
+          "options": {
+            "A": {
+              "en": "Ultimate strength",
+              "hi": "चरम सामर्थ्य"
+            },
+            "B": {
+              "en": "Yield strength",
+              "hi": "पराभव सामर्थ्य"
+            },
+            "C": {
+              "en": "Endurance strength",
+              "hi": "सहन सामर्थ्य (Endurance strength)"
+            },
+            "D": {
+              "en": "Fracture strength",
+              "hi": "विभंजन सामर्थ्य"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Under cyclic or fluctuating loads, a ductile material can fail below its yield strength due to fatigue. Therefore, design is based on endurance strength (fatigue limit).",
+          "explanation_hi": "चक्रीय या परिवर्ती भार में तन्य पदार्थ अपनी पराभव सीमा (Yield strength) से पहले ही थकान (Fatigue) के कारण असफल हो सकता है, इसलिए डिज़ाइन में सहन सामर्थ्य (Endurance strength) लिया जाता है।",
+          "formula_used": "$\\sigma_{\\mathrm{permissible}} = \\frac{S_e}{\\mathrm{FoS}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 182
+        },
+        {
+          "id": "DOM_Q003",
+          "pdf_q_no": 3,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Foot Step Bearing Friction",
+          "topic_hi": "फुट स्टेप बियरिंग घर्षण",
+          "question_en": "What will be the power lost in friction assuming uniform pressure theory, when a vertical shaft of $100\\ \\mathrm{mm}$ diameter rotating at $150\\ \\mathrm{rpm}$ rests on a flat end foot step bearing? The coefficient of friction is $0.05$ and the shaft carries a vertical load of $15\\ \\mathrm{kN}$.",
+          "question_hi": "समान दाब सिद्धांत (Uniform pressure theory) को मानते हुए, घर्षण में शक्ति ह्रास (Power lost) क्या होगा जब $100\\ \\mathrm{mm}$ व्यास का एक ऊर्ध्वाधर शाफ्ट $150\\ \\mathrm{rpm}$ पर घूमते हुए समतल सिरे वाले फुट स्टेप बियरिंग पर टिका है? घर्षण गुणांक $0.05$ है और शाफ्ट पर $15\\ \\mathrm{kN}$ का ऊर्ध्वाधर भार है।",
+          "options": {
+            "A": {
+              "en": "392.7 W",
+              "hi": "392.7 W"
+            },
+            "B": {
+              "en": "39.27 W",
+              "hi": "39.27 W"
+            },
+            "C": {
+              "en": "392.7 kW",
+              "hi": "392.7 kW"
+            },
+            "D": {
+              "en": "39.27 kW",
+              "hi": "39.27 kW"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Given: $d = 0.1\\ \\mathrm{m}$, so $R = 0.05\\ \\mathrm{m}$, $N = 150\\ \\mathrm{rpm}$, $\\mu = 0.05$, $W = 15 \\times 10^3\\ \\mathrm{N}$. By uniform pressure theory, $T = \\frac{2}{3}\\mu W R = \\frac{2}{3}\\times 0.05 \\times 15000 \\times 0.05 = 25\\ \\mathrm{N\\cdot m}$. Power lost $P = \\frac{2\\pi N T}{60} = \\frac{2\\pi \\times 150 \\times 25}{60} = 392.7\\ \\mathrm{W}$.",
+          "explanation_hi": "दिया है: $d = 0.1\\ \\mathrm{m}$ ($R = 0.05\\ \\mathrm{m}$), $N = 150\\ \\mathrm{rpm}$, $\\mu = 0.05$, $W = 15 \\times 10^3\\ \\mathrm{N}$। समान दाब सिद्धांत से, $T = \\frac{2}{3}\\mu W R = \\frac{2}{3}\\times 0.05 \\times 15000 \\times 0.05 = 25\\ \\mathrm{N\\cdot m}$। शक्ति ह्रास $P = \\frac{2\\pi N T}{60} = \\frac{2\\pi \\times 150 \\times 25}{60} = 392.7\\ \\mathrm{W}$।",
+          "formula_used": "$T = \\frac{2}{3}\\mu W R,\\ P = \\frac{2\\pi N T}{60}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2024,
+          "exam_date": "05.06.2024",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF solution prints 0.025 in one intermediate line instead of 0.05, though final answer 392.7 W is exact.",
+          "source_page": 182
+        },
+        {
+          "id": "DOM_Q004",
+          "pdf_q_no": 4,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Threaded Fasteners",
+          "topic_hi": "चूड़ीदार फास्टनर",
+          "question_en": "A cylindrical rod threaded at both the ends is called a:",
+          "question_hi": "दोनों सिरों पर चूड़ी (Thread) बनी हुई बेलनाकार छड़ को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Bolt",
+              "hi": "बोल्ट"
+            },
+            "B": {
+              "en": "Allen bolt",
+              "hi": "एलेन बोल्ट"
+            },
+            "C": {
+              "en": "Stud",
+              "hi": "स्टड (Stud)"
+            },
+            "D": {
+              "en": "Rivet",
+              "hi": "रिवेट"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A stud is a headless cylindrical rod threaded at both ends, commonly used to join cylinder blocks and cylinder heads.",
+          "explanation_hi": "स्टड (Stud) एक बिना शीर्ष (Headless) वाली बेलनाकार छड़ होती है जिसके दोनों सिरों पर चूड़ियाँ कटी होती हैं। इसका उपयोग मुख्यतः इंजन सिलेंडर ब्लॉक और हेड जोड़ने में होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "27.10.2020",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 182
+        },
+        {
+          "id": "DOM_Q005",
+          "pdf_q_no": 5,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Surface Treatment & Fatigue",
+          "topic_hi": "सतह उपचार एवं थकान",
+          "question_en": "______ process induces compressive residual stresses on a component to nullify the tensile residual stresses within a steel structure.",
+          "question_hi": "किसी इस्पात संरचना के भीतर तनन अवशिष्ट प्रतिबलों (Tensile residual stresses) को कम करने के लिए घटक पर संपीडन अवशिष्ट प्रतिबल उत्पन्न करने वाली प्रक्रिया क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Shot peening",
+              "hi": "शॉट पीनिंग (गोलिका क्षेपण)"
+            },
+            "B": {
+              "en": "Welding",
+              "hi": "वेल्डिंग"
+            },
+            "C": {
+              "en": "Heat treatment",
+              "hi": "ऊष्मीय उपचार"
+            },
+            "D": {
+              "en": "Brazing",
+              "hi": "ब्रेजिंग"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Shot peening bombards the metal surface with small steel or ceramic shots, creating beneficial compressive residual stresses that improve fatigue life.",
+          "explanation_hi": "शॉट पीनिंग प्रक्रिया में धातु की सतह पर छोटी गोलियों की बौछार की जाती है, जिससे सतह पर संपीडन अवशिष्ट प्रतिबल उत्पन्न होते हैं और फटीग सामर्थ्य बढ़ जाती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2020,
+          "exam_date": "28.10.2020",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 182
+        },
+        {
+          "id": "DOM_Q006",
+          "pdf_q_no": 6,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Bolted Joints under Shock Load",
+          "topic_hi": "आघात भार के अंतर्गत बोल्टेड जोड़",
+          "question_en": "The shock absorbing capacity of a bolt can be increased by:",
+          "question_hi": "बोल्ट की आघात अवशोषण क्षमता (Shock absorbing capacity) को किसके द्वारा बढ़ाया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Tightening it properly",
+              "hi": "उचित प्रकार से कसकर"
+            },
+            "B": {
+              "en": "Increasing shank diameter",
+              "hi": "शैंक का व्यास बढ़ाकर"
+            },
+            "C": {
+              "en": "Grinding the shank",
+              "hi": "शैंक को ग्राइंड करके"
+            },
+            "D": {
+              "en": "Using washer",
+              "hi": "वाशर का उपयोग करके"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Grinding down (reducing) the shank diameter down to the core diameter of the threads makes stress distribution more uniform along the bolt length, increasing its resilience and shock-absorbing capacity.",
+          "explanation_hi": "बोल्ट के शैंक को ग्राइंड करके (चूड़ी के कोर व्यास तक कम करके) प्रतिबल वितरण एकसमान हो जाता है, जिससे बोल्ट की आघात अवशोषण क्षमता और लचीलापन (Resilience) बढ़ जाता है।",
+          "formula_used": "$U = \\frac{\\sigma^2}{2E} \\times V$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 183
+        },
+        {
+          "id": "DOM_Q007",
+          "pdf_q_no": 7,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Torsion of Rectangular Bar",
+          "topic_hi": "आयताकार छड़ का मरोड़",
+          "question_en": "For a long and narrow cross section (i.e., ratio of $b/t$, breadth $b$ and thickness $t$ above $10$) bar subjected to torsion $T$, the value of maximum shear stress will be:",
+          "question_hi": "किसी लंबी और संकीर्ण अनुप्रस्थ काट ($b/t > 10$, जहाँ चौड़ाई $b$ और मोटाई $t$) वाली छड़ पर मरोड़ आघूर्ण $T$ लगने पर अधिकतम अपरूपण प्रतिबल का मान होगा:",
+          "options": {
+            "A": {
+              "en": "$T / bt^2$",
+              "hi": "$T / bt^2$"
+            },
+            "B": {
+              "en": "$T / (4bt^2)$",
+              "hi": "$T / (4bt^2)$"
+            },
+            "C": {
+              "en": "$2T / bt^2$",
+              "hi": "$2T / bt^2$"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For a narrow rectangular bar ($b/t > 10$) subjected to torque $T$, the polar moment of inertia approximation gives maximum shear stress $\\tau_{\\max} = \\frac{3T}{bt^2}$, which is not listed in options A, B, or C.",
+          "explanation_hi": "लंबी संकीर्ण आयताकार छड़ ($b/t > 10$) के लिए मरोड़ आघूर्ण $T$ पर अधिकतम अपरूपण प्रतिबल $\\tau_{\\max} = \\frac{3T}{bt^2}$ होता है। यह विकल्प A, B, C में नहीं है, इसलिए उत्तर D सही है।",
+          "formula_used": "$\\tau_{\\max} = \\frac{3T}{bt^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 183
+        },
+        {
+          "id": "DOM_Q008",
+          "pdf_q_no": 8,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Resilience of Bolt",
+          "topic_hi": "बोल्ट का प्रत्यास्कंदन",
+          "question_en": "Resilience of a bolt may be increased by:",
+          "question_hi": "बोल्ट का लचीलापन (Resilience) किसके द्वारा बढ़ाया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Increasing its length",
+              "hi": "इसकी लंबाई बढ़ाकर"
+            },
+            "B": {
+              "en": "Increasing its shank diameter",
+              "hi": "इसके शैंक का व्यास बढ़ाकर"
+            },
+            "C": {
+              "en": "Increasing diameter of threaded portion",
+              "hi": "चूड़ी वाले भाग का व्यास बढ़ाकर"
+            },
+            "D": {
+              "en": "Increasing head size",
+              "hi": "शीर्ष (Head) का आकार बढ़ाकर"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Increasing the length of a bolt increases the volume of material storing strain energy under axial loading, thereby increasing its resilience.",
+          "explanation_hi": "बोल्ट की लंबाई बढ़ाने से विकृति ऊर्जा (Strain energy) संचित करने वाला आयतन बढ़ जाता है और प्रतिबल संकेन्द्रण घटता है, जिससे लचीलापन (Resilience) बढ़ता है।",
+          "formula_used": "$U = \\frac{\\sigma^2 A L}{2E}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 183
+        },
+        {
+          "id": "DOM_Q009",
+          "pdf_q_no": 9,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Screw Thread Terminology",
+          "topic_hi": "स्क्रू थ्रेड शब्दावली",
+          "question_en": "The crest diameter of a screw thread is same as:",
+          "question_hi": "पेंच की चूड़ी (Screw thread) का शीर्ष व्यास (Crest diameter) किसके समान होता है?",
+          "options": {
+            "A": {
+              "en": "Major diameter",
+              "hi": "प्रधान व्यास (Major diameter)"
+            },
+            "B": {
+              "en": "Minor diameter",
+              "hi": "लघु व्यास (Minor diameter)"
+            },
+            "C": {
+              "en": "Pitch diameter",
+              "hi": "पिच व्यास (Pitch diameter)"
+            },
+            "D": {
+              "en": "Core diameter",
+              "hi": "कोर व्यास (Core diameter)"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For an external screw thread, the crest diameter is the largest diameter, which is the major (or nominal) diameter.",
+          "explanation_hi": "बाहरी स्क्रू थ्रेड के लिए शीर्ष व्यास (Crest diameter) सबसे बड़ा व्यास होता है, जिसे प्रधान व्यास (Major diameter) या नॉमिनल व्यास भी कहते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 183
+        },
+        {
+          "id": "DOM_Q010",
+          "pdf_q_no": 10,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Function of Washer",
+          "topic_hi": "वाशर का कार्य",
+          "question_en": "The function of a washer is to:",
+          "question_hi": "वाशर (Washer) का मुख्य कार्य क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Provide cushioning effect",
+              "hi": "कुशनिंग प्रभाव प्रदान करना"
+            },
+            "B": {
+              "en": "Provide bearing area",
+              "hi": "बियरिंग क्षेत्रफल प्रदान करना"
+            },
+            "C": {
+              "en": "Absorb shocks and vibrations",
+              "hi": "झटके और कंपन अवशोषित करना"
+            },
+            "D": {
+              "en": "Provide smooth surface in place of rough surface",
+              "hi": "खुरदरी सतह की जगह चिकनी सतह प्रदान करना"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A washer increases the bearing area under the nut or bolt head, distributing the clamping load over a larger surface and preventing surface damage.",
+          "explanation_hi": "वाशर नट या बोल्ट के नीचे बियरिंग क्षेत्रफल (Bearing area) प्रदान करता है ताकि भार अधिक क्षेत्रफल पर बंट जाए और सतह खराब न हो।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 183
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "set_name": "Set 2 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q011",
+          "pdf_q_no": 11,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Allen Bolts",
+          "topic_hi": "एलेन बोल्ट",
+          "question_en": "Allen bolts are:",
+          "question_hi": "एलेन बोल्ट (Allen bolts) कैसे होते हैं?",
+          "options": {
+            "A": {
+              "en": "Self-locking bolts",
+              "hi": "सेल्फ-लॉकिंग बोल्ट"
+            },
+            "B": {
+              "en": "Designed for shock load",
+              "hi": "शॉक लोड के लिए डिज़ाइन किए गए"
+            },
+            "C": {
+              "en": "Used in aircraft application",
+              "hi": "विमान अनुप्रयोग में प्रयुक्त"
+            },
+            "D": {
+              "en": "Provided with hexagonal depression in head",
+              "hi": "शीर्ष में षट्कोणीय खांचा (Hexagonal depression) वाले"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "An Allen bolt (socket head cap screw) has a cylindrical head with a hexagonal recess (depression) driven by an Allen key.",
+          "explanation_hi": "एलेन बोल्ट के शीर्ष (Head) में एक षट्कोणीय खांचा (Hexagonal depression) बना होता है, जिसे एलेन की (Allen key) से कसा या खोला जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 184
+        },
+        {
+          "id": "DOM_Q012",
+          "pdf_q_no": 12,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Acme Threads",
+          "topic_hi": "एक्मे चूड़ियाँ",
+          "question_en": "Acme threads are generally used in:",
+          "question_hi": "एक्मे चूड़ियाँ (Acme threads) सामान्यतः किसमें प्रयुक्त होती हैं?",
+          "options": {
+            "A": {
+              "en": "Railway carriage couplings",
+              "hi": "रेलवे के डिब्बों के युग्मक"
+            },
+            "B": {
+              "en": "Spindles of bench vices",
+              "hi": "बेंच वाइस के स्पिंडल"
+            },
+            "C": {
+              "en": "Screw cutting lathes",
+              "hi": "पेंच कर्तन के खराद (Screw cutting lathes)"
+            },
+            "D": {
+              "en": "Feed mechanism of machine tools",
+              "hi": "मशीन औजारों की भरण यंत्रावली"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Acme threads (thread angle 29°) are stronger than square threads and allow easy engagement/disengagement of split nuts, making them ideal for lead screws in screw-cutting lathes.",
+          "explanation_hi": "एक्मे चूड़ियों का कोण 29° होता है। ये वर्गाकार चूड़ियों से मजबूत होती हैं और स्प्लिट नट को आसानी से जोड़ने-हटाने की सुविधा देती हैं, इसलिए खराद मशीन (Lathe) के लीड स्क्रू में प्रयुक्त होती हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 184
+        },
+        {
+          "id": "DOM_Q013",
+          "pdf_q_no": 13,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Direct and Shear Loads",
+          "chapter_hi": "मशीनी अंगों पर सीधे तथा कर्तन बल",
+          "topic_en": "Cotter Joint",
+          "topic_hi": "कॉटर जोड़",
+          "question_en": "A cotter joint is used to connect two rods which are in:",
+          "question_hi": "कॉटर जोड़ (Cotter joint) का प्रयोग ऐसी दो छड़ों को जोड़ने के लिए किया जाता है जो हों:",
+          "options": {
+            "A": {
+              "en": "Compression only",
+              "hi": "केवल संपीडन में"
+            },
+            "B": {
+              "en": "Tension and compression only",
+              "hi": "केवल तनन और संपीडन में"
+            },
+            "C": {
+              "en": "Tension only",
+              "hi": "केवल तनन में"
+            },
+            "D": {
+              "en": "Shear only",
+              "hi": "केवल अपरूपण में"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A cotter joint is a rigid temporary joint used to connect two coaxial rods subjected to axial tensile or compressive forces.",
+          "explanation_hi": "कॉटर जोड़ एक अस्थायी लेकिन दृढ़ जोड़ है, जिसका उपयोग अक्षीय तनन (Tension) और संपीडन (Compression) दोनों भार सहन करने वाली दो छड़ों को जोड़ने में होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 184
+        },
+        {
+          "id": "DOM_Q014",
+          "pdf_q_no": 14,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Single Shear Strength of Rivet",
+          "topic_hi": "रिवेट की एकल अपरूपण सामर्थ्य",
+          "question_en": "The strength equation for the rivet in the single shear is given by:",
+          "question_hi": "एकल अपरूपण (Single shear) में रिवेट के लिए सामर्थ्य का समीकरण किसके द्वारा दिया जाता है?",
+          "options": {
+            "A": {
+              "en": "$P_s = \\frac{\\pi}{4} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{4} d^2 \\tau$"
+            },
+            "B": {
+              "en": "$P_s = \\frac{\\pi}{32} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{32} d^2 \\tau$"
+            },
+            "C": {
+              "en": "$P_s = \\frac{\\pi}{16} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{16} d^2 \\tau$"
+            },
+            "D": {
+              "en": "$P_s = \\frac{\\pi}{64} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{64} d^2 \\tau$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "In single shear, only one cross-sectional area of the rivet resists shear: $P_s = \\tau \\times A = \\frac{\\pi}{4} d^2 \\tau$.",
+          "explanation_hi": "एकल अपरूपण में रिवेट का केवल एक अनुप्रस्थ काट क्षेत्रफल अपरूपण का विरोध करता है, इसलिए सामर्थ्य $P_s = \\frac{\\pi}{4} d^2 \\tau$ होती है।",
+          "formula_used": "$P_s = \\frac{\\pi}{4} d^2 \\tau$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "25.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 184
+        },
+        {
+          "id": "DOM_Q015",
+          "pdf_q_no": 15,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Tearing Strength of Plate",
+          "topic_hi": "प्लेट की तनन सामर्थ्य",
+          "question_en": "The tensile strength for the plate per pitch length of the outer row of the rivet is:",
+          "question_hi": "रिवेट की बाहरी पंक्ति की प्रति पिच लंबाई के लिए प्लेट की तनन सामर्थ्य क्या होती है?",
+          "options": {
+            "A": {
+              "en": "$P_t = \\frac{(p - d) t \\sigma_t}{2}$",
+              "hi": "$P_t = \\frac{(p - d) t \\sigma_t}{2}$"
+            },
+            "B": {
+              "en": "$P_t = 2(p - d) t \\sigma_t$",
+              "hi": "$P_t = 2(p - d) t \\sigma_t$"
+            },
+            "C": {
+              "en": "$P_t = (p - d) t \\sigma_t$",
+              "hi": "$P_t = (p - d) t \\sigma_t$"
+            },
+            "D": {
+              "en": "$P_t = (p - d)^2 t \\sigma_t$",
+              "hi": "$P_t = (p - d)^2 t \\sigma_t$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The net tearing area per pitch length is $(p - d) \\times t$. Multiplying by permissible tensile stress $\\sigma_t$ gives $P_t = (p - d) t \\sigma_t$.",
+          "explanation_hi": "प्रति पिच लंबाई में प्लेट का प्रभावी तनन क्षेत्रफल $(p - d) t$ होता है। इसे अनुमत तनन प्रतिबल $\\sigma_t$ से गुणा करने पर $P_t = (p - d) t \\sigma_t$ प्राप्त होता है।",
+          "formula_used": "$P_t = (p - d) t \\sigma_t$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 184
+        },
+        {
+          "id": "DOM_Q016",
+          "pdf_q_no": 16,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Failures in Riveted Joints",
+          "topic_hi": "रिवेट जोड़ में विफलताएँ",
+          "question_en": "The type of failure involved in the analysis of the riveted joints are: (1) Shear failure of rivet (2) Tensile failure of the plate (3) Crushing failure of the plate. Which of the following statements are correct?",
+          "question_hi": "रिवेट जोड़ों के विश्लेषण में शामिल विफलता के प्रकार हैं: (1) रिवेट की अपरूपण विफलता (2) प्लेट की तनन विफलता (3) प्लेट की संदलन (Crushing) विफलता। इनमें से कौन-से कथन सही हैं?",
+          "options": {
+            "A": {
+              "en": "(1) and (2) only",
+              "hi": "केवल (1) और (2)"
+            },
+            "B": {
+              "en": "(2) and (3) only",
+              "hi": "केवल (2) और (3)"
+            },
+            "C": {
+              "en": "(1), (2) and (3)",
+              "hi": "(1), (2) और (3)"
+            },
+            "D": {
+              "en": "(1) and (3) only",
+              "hi": "केवल (1) और (3)"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Analysis of riveted joints considers all three primary modes of failure: shearing of the rivet, tearing (tensile failure) of the plate, and crushing (bearing failure) of the plate or rivet.",
+          "explanation_hi": "रिवेट जोड़ के विश्लेषण में तीनों मुख्य विफलताएँ देखी जाती हैं—रिवेट का अपरूपण, प्लेट का फटना (तनन विफलता), और प्लेट या रिवेट का संदलन (Crushing)।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 185
+        },
+        {
+          "id": "DOM_Q017",
+          "pdf_q_no": 17,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Parts of a Rivet",
+          "topic_hi": "रिवेट के भाग",
+          "question_en": "The main part of the rivet does not involve which of the following part?",
+          "question_hi": "निम्नलिखित में से कौन-सा भाग रिवेट के मुख्य अंग में शामिल नहीं होता है?",
+          "options": {
+            "A": {
+              "en": "Head",
+              "hi": "शीर्ष (Head)"
+            },
+            "B": {
+              "en": "Shank",
+              "hi": "शैंक (Shank)"
+            },
+            "C": {
+              "en": "Thread",
+              "hi": "चूड़ी (Thread)"
+            },
+            "D": {
+              "en": "Point",
+              "hi": "बिंदु (Point)"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A rivet consists of a head, shank (body), and tail (point). It is a permanent non-threaded fastener and does not have threads.",
+          "explanation_hi": "रिवेट के मुख्य भाग शीर्ष (Head), शैंक और टेल (Point) होते हैं। यह एक स्थायी फास्टनर है और इसमें चूड़ी (Thread) नहीं होती।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 185
+        },
+        {
+          "id": "DOM_Q018",
+          "pdf_q_no": 18,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Double Shear Strength of Rivet",
+          "topic_hi": "रिवेट की दोहरी अपरूपण सामर्थ्य",
+          "question_en": "The strength equation for the rivet in the double riveted joints (double shear) is given by:",
+          "question_hi": "दोहरे रिवेट जोड़ों (दोहरा अपरूपण) में रिवेट के लिए सामर्थ्य समीकरण किसके द्वारा दिया जाता है?",
+          "options": {
+            "A": {
+              "en": "$P_s = \\frac{\\pi}{4} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{4} d^2 \\tau$"
+            },
+            "B": {
+              "en": "$P_s = \\frac{2\\pi}{32} d^2 \\tau$",
+              "hi": "$P_s = \\frac{2\\pi}{32} d^2 \\tau$"
+            },
+            "C": {
+              "en": "$P_s = \\frac{\\pi}{2} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{2} d^2 \\tau$"
+            },
+            "D": {
+              "en": "$P_s = \\frac{\\pi}{64} d^2 \\tau$",
+              "hi": "$P_s = \\frac{\\pi}{64} d^2 \\tau$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In double shear (or 2 rivets in single shear per pitch), the resisting area is twice the cross-sectional area of one rivet: $P_s = 2 \\times \\frac{\\pi}{4} d^2 \\tau = \\frac{\\pi}{2} d^2 \\tau$.",
+          "explanation_hi": "दोहरे अपरूपण में रिवेट के दो अनुप्रस्थ काट क्षेत्रफल अपरूपण का विरोध करते हैं, इसलिए $P_s = 2 \\times \\frac{\\pi}{4} d^2 \\tau = \\frac{\\pi}{2} d^2 \\tau$।",
+          "formula_used": "$P_s = \\frac{\\pi}{2} d^2 \\tau$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 185
+        },
+        {
+          "id": "DOM_Q019",
+          "pdf_q_no": 19,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Efficiency of Riveted Joint",
+          "topic_hi": "रिवेट जोड़ की दक्षता",
+          "question_en": "Which of the following correctly depicts the efficiency of the riveted joint?",
+          "question_hi": "निम्नलिखित में से कौन रिवेट जोड़ की दक्षता को सही ढंग से दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "Strength of riveted joint / Strength of unriveted solid plate",
+              "hi": "रिवेट जोड़ की सामर्थ्य / बिना रिवेट ठोस प्लेट की सामर्थ्य"
+            },
+            "B": {
+              "en": "Strength of unriveted joint / Strength of unriveted solid plate",
+              "hi": "अन-रिवेटेड जोड़ की सामर्थ्य / बिना रिवेट ठोस प्लेट की सामर्थ्य"
+            },
+            "C": {
+              "en": "Strength of riveted joint / Number of joints",
+              "hi": "रिवेट जोड़ की सामर्थ्य / जोड़ों की संख्या"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Efficiency $\\eta = \\frac{\\min(P_s, P_t, P_c)}{P_{\\mathrm{solid}}}$, where $P_{\\mathrm{solid}} = p \\cdot t \\cdot \\sigma_t$.",
+          "explanation_hi": "रिवेट जोड़ की दक्षता $\\eta$ जोड़ की न्यूनतम सामर्थ्य ($\\min(P_s, P_t, P_c)$) और बिना रिवेट की ठोस प्लेट की सामर्थ्य ($p \\cdot t \\cdot \\sigma_t$) का अनुपात होती है।",
+          "formula_used": "$\\eta = \\frac{\\min(P_s, P_t, P_c)}{p \\cdot t \\cdot \\sigma_t}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 185
+        },
+        {
+          "id": "DOM_Q020",
+          "pdf_q_no": 20,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Types of Riveted Joints",
+          "topic_hi": "रिवेट जोड़ों के प्रकार",
+          "question_en": "The type of riveted joint shown in the figure below is:",
+          "question_hi": "नीचे दी गई आकृति में दर्शाया गया रिवेट जोड़ का प्रकार कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Double riveted lap joint",
+              "hi": "दोगुना रिवेट वाला लैप जोड़"
+            },
+            "B": {
+              "en": "Double riveted butt joint",
+              "hi": "दोगुना रिवेट वाला बट जोड़"
+            },
+            "C": {
+              "en": "Quadruple riveted lap joint",
+              "hi": "चौगुना रिवेट वाला लैप जोड़"
+            },
+            "D": {
+              "en": "Quadruple riveted butt joint",
+              "hi": "चौगुना रिवेट वाला बट जोड़"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "The figure shows two plates placed edge-to-edge in the same plane with cover plates and two rows of rivets on each side of the joint, which defines a double riveted butt joint.",
+          "explanation_hi": "चित्र में दो प्लेटें एक ही तल में सटाकर रखी गई हैं और दोनों तरफ दो पंक्तियों में रिवेट लगाकर कवर प्लेट से जोड़ा गया है, इसलिए यह दोगुना रिवेट वाला बट जोड़ है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Diagram showing a double riveted butt joint with two rows of rivets.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 186
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "set_name": "Set 3 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q021",
+          "pdf_q_no": 21,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Types of Rivet Heads",
+          "topic_hi": "रिवेट शीर्ष के प्रकार",
+          "question_en": "The rivet head for boiler applications shown in the figure given below is:",
+          "question_hi": "नीचे दर्शाई गई आकृति में बॉयलर अनुप्रयोग के लिए प्रयुक्त रिवेट शीर्ष कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Snap",
+              "hi": "स्नैप (Snap)"
+            },
+            "B": {
+              "en": "Pan",
+              "hi": "पैन (Pan)"
+            },
+            "C": {
+              "en": "Conical",
+              "hi": "कोनिकल (Conical)"
+            },
+            "D": {
+              "en": "Steeple",
+              "hi": "स्टीपल (Steeple)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A steeple rivet head has a tall conical shape commonly specified for boiler applications.",
+          "explanation_hi": "चित्र में दिखाया गया ऊँचा शंक्वाकार रिवेट शीर्ष स्टीपल (Steeple) हेड है, जो बॉयलर अनुप्रयोगों में प्रयुक्त होता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Diagram showing a steeple rivet head profile.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 186
+        },
+        {
+          "id": "DOM_Q022",
+          "pdf_q_no": 22,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Applications of Riveting",
+          "topic_hi": "रिवेटिंग के अनुप्रयोग",
+          "question_en": "Aircraft body is usually fabricated by:",
+          "question_hi": "वायुयान का ढांचा (Aircraft body) सामान्यतः किसके द्वारा निर्मित किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Welding",
+              "hi": "वेल्डिंग"
+            },
+            "B": {
+              "en": "Precasting",
+              "hi": "प्रीकास्टिंग"
+            },
+            "C": {
+              "en": "Riveting",
+              "hi": "रिवेटिंग"
+            },
+            "D": {
+              "en": "Casting",
+              "hi": "कास्टिंग"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Aircraft fuselages and wings use aluminum alloys where riveting provides reliable, lightweight, vibration-resistant permanent joints without heat-affected zones from welding.",
+          "explanation_hi": "वायुयान के शरीर में हल्के एल्युमीनियम मिश्र धातु की चादरें जोड़ी जाती हैं। रिवेटिंग से बिना ऊष्मीय विकृति के मजबूत और कंपन-रोधी जोड़ मिलता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [
+            "SSC JE 04.03.2017 Shift-I"
+          ],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 186
+        },
+        {
+          "id": "DOM_Q023",
+          "pdf_q_no": 23,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Riveted Joint Pitch",
+          "topic_hi": "रिवेट जोड़ पिच",
+          "question_en": "The distance between the centres of the rivets in adjacent rows of zig-zag riveted joint is known as:",
+          "question_hi": "जिग-जैग रिवेट जोड़ की पास वाली पंक्तियों में रिवेट के केंद्रों के बीच की दूरी क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Pitch",
+              "hi": "पिच"
+            },
+            "B": {
+              "en": "Back pitch",
+              "hi": "पश्च पिच (Back pitch)"
+            },
+            "C": {
+              "en": "Diagonal pitch",
+              "hi": "विकर्ण पिच (Diagonal pitch)"
+            },
+            "D": {
+              "en": "Diametric pitch",
+              "hi": "डायमेट्रिक पिच"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "In a zig-zag riveted joint, the centre-to-centre distance between a rivet in one row and the nearest rivet in the adjacent row is called diagonal pitch ($p_d$).",
+          "explanation_hi": "जिग-जैग रिवेट जोड़ में दो निकटवर्ती पंक्तियों के रिवेटों के केंद्रों की तिर्यक दूरी को विकर्ण पिच (Diagonal pitch) कहते हैं।",
+          "formula_used": "$p_d = \\sqrt{p_b^2 + \\left(\\frac{p}{2}\\right)^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 186
+        },
+        {
+          "id": "DOM_Q024",
+          "pdf_q_no": 24,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Types of Rivet Heads",
+          "topic_hi": "रिवेट शीर्ष के प्रकार",
+          "question_en": "The rivet head for general purpose shown in the figure below is:",
+          "question_hi": "नीचे दर्शाई गई आकृति में सामान्य उद्देश्यों के लिए प्रयुक्त रिवेट शीर्ष कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Snap",
+              "hi": "स्नैप (Snap)"
+            },
+            "B": {
+              "en": "Pan",
+              "hi": "पैन (Pan)"
+            },
+            "C": {
+              "en": "Counter sunk",
+              "hi": "काउंटर संक (Counter sunk)"
+            },
+            "D": {
+              "en": "Flat",
+              "hi": "फ्लैट (Flat)"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "The figure depicts a countersunk rivet head, which sits flush with the plate surface and is used where a smooth surface is needed (e.g., ship hulls).",
+          "explanation_hi": "चित्र में काउंटर संक (Countersunk) रिवेट शीर्ष दिखाया गया है, जो प्लेट की सतह के समतल बैठता है और वहाँ प्रयोग होता है जहाँ चिकनी सतह चाहिए।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": true,
+          "diagram_note": "Diagram showing a countersunk rivet head profile.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 186
+        },
+        {
+          "id": "DOM_Q025",
+          "pdf_q_no": 25,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Modes of Failure",
+          "topic_hi": "विफलता के प्रकार",
+          "question_en": "A riveted joint may fail due to: A. Shearing of the rivet B. Shearing off the plate at an edge C. Crushing of the rivet.",
+          "question_hi": "एक रिवेटेड जोड़ किस कारण असफल हो सकता है? A. रिवेट के अपरूपण से B. छोर पर प्लेट के अपरूपण से C. रिवेट के संदलन (Crushing) से।",
+          "options": {
+            "A": {
+              "en": "Only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "Only B",
+              "hi": "केवल B"
+            },
+            "C": {
+              "en": "Only C",
+              "hi": "केवल C"
+            },
+            "D": {
+              "en": "Any of A or B or C",
+              "hi": "A, B और C में से कोई भी"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A riveted joint can fail by shearing of the rivet, shearing/margin failure of the plate at the edge, tearing of the plate, or crushing of the rivet/plate.",
+          "explanation_hi": "कोई भी रिवेट जोड़ रिवेट के अपरूपण, प्लेट के किनारे से फटने/अपरूपण या रिवेट के संदलन (Crushing) में से किसी भी कारण से विफल हो सकता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 187
+        },
+        {
+          "id": "DOM_Q026",
+          "pdf_q_no": 26,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Riveted Joint Shear Strength",
+          "topic_hi": "रिवेट जोड़ की अपरूपण सामर्थ्य",
+          "question_en": "The shearing strength of a rivet is $50\\ \\mathrm{N/mm^2}$. If the diameter of the rivet is doubled, then its shearing strength will be:",
+          "question_hi": "एक रिवेट का अपरूपण सामर्थ्य $50\\ \\mathrm{N/mm^2}$ है। यदि रिवेट का व्यास दोगुना कर दिया जाए, तो इसका अपरूपण सामर्थ्य कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$100\\ \\mathrm{N/mm^2}$",
+              "hi": "$100\\ \\mathrm{N/mm^2}$"
+            },
+            "B": {
+              "en": "$200\\ \\mathrm{N/mm^2}$",
+              "hi": "$200\\ \\mathrm{N/mm^2}$"
+            },
+            "C": {
+              "en": "$50\\ \\mathrm{N/mm^2}$",
+              "hi": "$50\\ \\mathrm{N/mm^2}$"
+            },
+            "D": {
+              "en": "$300\\ \\mathrm{N/mm^2}$",
+              "hi": "$300\\ \\mathrm{N/mm^2}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Treating the given value as shear load capacity proportional to cross-sectional area ($S \\propto d^2$), doubling $d$ multiplies the shearing strength by $2^2 = 4$, giving $4 \\times 50 = 200$.",
+          "explanation_hi": "अपरूपण सामर्थ्य (बल के रूप में) क्षेत्रफल के समानुपाती होता है ($S \\propto d^2$)। व्यास दोगुना करने पर सामर्थ्य $2^2 = 4$ गुना हो जाएगा: $4 \\times 50 = 200$।",
+          "formula_used": "$P_s = \\frac{\\pi}{4} d^2 \\tau \\implies \\frac{S_2}{S_1} = \\left(\\frac{d_2}{d_1}\\right)^2$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF prints unit as N/mm^2 (stress unit) instead of N (load/strength unit) for the expected answer 200.",
+          "source_page": 187
+        },
+        {
+          "id": "DOM_Q027",
+          "pdf_q_no": 27,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Unwin's Formula",
+          "topic_hi": "अनविन का सूत्र",
+          "question_en": "The thickness of a boiler plate is $16\\ \\mathrm{mm}$, then diameter of rivet used in the boiler joint is:",
+          "question_hi": "एक बॉयलर प्लेट की मोटाई $16\\ \\mathrm{mm}$ है। तदनुसार बॉयलर के जोड़ में प्रयुक्त रिवेट का व्यास कितना होगा?",
+          "options": {
+            "A": {
+              "en": "28 mm",
+              "hi": "28 mm"
+            },
+            "B": {
+              "en": "10 mm",
+              "hi": "10 mm"
+            },
+            "C": {
+              "en": "20 mm",
+              "hi": "20 mm"
+            },
+            "D": {
+              "en": "24 mm",
+              "hi": "24 mm"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "For plates thicker than $8\\ \\mathrm{mm}$, Unwin's formula gives $d = 6\\sqrt{t} = 6\\sqrt{16} = 6 \\times 4 = 24\\ \\mathrm{mm}$.",
+          "explanation_hi": "$8\\ \\mathrm{mm}$ से अधिक मोटाई वाली प्लेट के लिए अनविन सूत्र से $d = 6\\sqrt{t} = 6\\sqrt{16} = 6 \\times 4 = 24\\ \\mathrm{mm}$।",
+          "formula_used": "$d = 6\\sqrt{t}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 187
+        },
+        {
+          "id": "DOM_Q028",
+          "pdf_q_no": 28,
+          "subject": "Design of Machine",
+          "chapter_en": "Riveted and Welded Joints",
+          "chapter_hi": "रिवेटित तथा वेल्डित जोड़",
+          "topic_en": "Efficiency of Riveted Joint",
+          "topic_hi": "रिवेट जोड़ की दक्षता",
+          "question_en": "The shear strength, tensile strength and compressive strength of a rivet joint are $100\\ \\mathrm{N}$, $120\\ \\mathrm{N}$ and $150\\ \\mathrm{N}$ respectively. If strength of the unriveted plate is $200\\ \\mathrm{N}$, the efficiency of rivet joint is:",
+          "question_hi": "एक रिवेट जोड़ की अपरूपण सामर्थ्य, तनन सामर्थ्य तथा संपीडन सामर्थ्य क्रमशः $100\\ \\mathrm{N}$, $120\\ \\mathrm{N}$ तथा $150\\ \\mathrm{N}$ हैं। यदि बिना रिवेट की प्लेट की सामर्थ्य $200\\ \\mathrm{N}$ हो, तो रिवेट जोड़ की दक्षता कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "75%",
+              "hi": "75%"
+            },
+            "B": {
+              "en": "80%",
+              "hi": "80%"
+            },
+            "C": {
+              "en": "50%",
+              "hi": "50%"
+            },
+            "D": {
+              "en": "60%",
+              "hi": "60%"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Minimum joint strength $= \\min(100, 120, 150) = 100\\ \\mathrm{N}$. Efficiency $\\eta = \\frac{100}{200} \\times 100 = 50\\%$.",
+          "explanation_hi": "जोड़ की न्यूनतम सामर्थ्य $= \\min(100, 120, 150) = 100\\ \\mathrm{N}$। दक्षता $\\eta = \\frac{100}{200} \\times 100 = 50\\%$।",
+          "formula_used": "$\\eta = \\frac{\\min(P_s, P_t, P_c)}{P_{\\mathrm{solid}}} \\times 100$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 187
+        },
+        {
+          "id": "DOM_Q029",
+          "pdf_q_no": 29,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Bending Moment",
+          "chapter_hi": "मशीनी अंगों पर नमन घूर्ण",
+          "topic_en": "Leaf Springs",
+          "topic_hi": "पत्ती कमानी (Leaf Springs)",
+          "question_en": "Leaf springs are subjected to:",
+          "question_hi": "पत्ती कमानी (Leaf spring) किसके अधीन होती है?",
+          "options": {
+            "A": {
+              "en": "Bending stress",
+              "hi": "बंकन प्रतिबल (Bending stress)"
+            },
+            "B": {
+              "en": "Shear stress",
+              "hi": "अपरूपण प्रतिबल"
+            },
+            "C": {
+              "en": "Tensile stress",
+              "hi": "तनन प्रतिबल"
+            },
+            "D": {
+              "en": "Compressive stress",
+              "hi": "संपीडन प्रतिबल"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Leaf springs act like beams under load and are primarily subjected to bending stress.",
+          "explanation_hi": "पत्ती कमानी (Leaf spring) धरन (Beam) की तरह कार्य करती है और मुख्य रूप से बंकन प्रतिबल (Bending stress) के अधीन होती है।",
+          "formula_used": "$\\sigma_b = \\frac{M}{Z}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 187
+        },
+        {
+          "id": "DOM_Q030",
+          "pdf_q_no": 30,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Stresses in Power Shafts",
+          "topic_hi": "शक्ति शाफ्ट में प्रतिबल",
+          "question_en": "Which is the correct option for the stress experienced by the shaft when the power transmission in shaft takes place through the gears?",
+          "question_hi": "जब शाफ्ट में शक्ति संचरण गियर के माध्यम से होता है, तो शाफ्ट द्वारा अनुभव किए गए प्रतिबल के लिए सही विकल्प क्या है?",
+          "options": {
+            "A": {
+              "en": "Varying bending and constant torsional stresses",
+              "hi": "परिवर्तनीय बंकन और सतत मरोड़ प्रतिबल"
+            },
+            "B": {
+              "en": "Constant bending and varying torsional stresses",
+              "hi": "सतत झुकाव और परिवर्तनीय मरोड़ प्रतिबल"
+            },
+            "C": {
+              "en": "Torsional stress",
+              "hi": "मरोड़ प्रतिबल"
+            },
+            "D": {
+              "en": "Bending stress only",
+              "hi": "केवल नमन प्रतिबल"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "As a rotating shaft transmits constant torque through gears, the radial and tangential gear forces produce a bending moment that causes completely reversed (varying) bending stress in every rotation while the torsional stress remains constant.",
+          "explanation_hi": "गियर द्वारा स्थिर शक्ति संचरण में मरोड़ प्रतिबल सतत (Constant) रहता है, लेकिन घूर्णन के कारण प्रत्येक चक्कर में बंकन प्रतिबल परिवर्तनीय (Varying/reversed) होता है।",
+          "formula_used": "$P = T\\omega,\\ T = \\frac{\\pi}{16}\\tau d^3$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 188
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "set_name": "Set 4 (Basic)",
+      "difficulty_level": "Basic",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q031",
+          "pdf_q_no": 31,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Shaft Power Relation",
+          "topic_hi": "शाफ्ट शक्ति संबंध",
+          "question_en": "A power transmission shaft of diameter $d$ rotating at the speed of $N\\ \\mathrm{rpm}$. The power $P$ is related to diameter $d$ and $N$ as:",
+          "question_hi": "एक शक्ति पारेषित शाफ्ट का व्यास $d$ और घूर्णन गति $N\\ \\mathrm{rpm}$ है। शक्ति $P$, व्यास $d$ और $N$ से किस प्रकार संबंधित है?",
+          "options": {
+            "A": {
+              "en": "$P \\propto N d^3$",
+              "hi": "$P \\propto N d^3$"
+            },
+            "B": {
+              "en": "$P \\propto (N d^3)^{1/3}$",
+              "hi": "$P \\propto (N d^3)^{1/3}$"
+            },
+            "C": {
+              "en": "$P \\propto (N d^3)^{2/3}$",
+              "hi": "$P \\propto (N d^3)^{2/3}$"
+            },
+            "D": {
+              "en": "$P \\propto (N d^3)^{1/2}$",
+              "hi": "$P \\propto (N d^3)^{1/2}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Since $P = \\frac{2\\pi N T}{60}$ and $T = \\frac{\\pi}{16}\\tau d^3$, we get $P = \\frac{2\\pi^2}{960} \\tau N d^3$, so $P \\propto N d^3$.",
+          "explanation_hi": "चूंकि $P = \\frac{2\\pi N T}{60}$ और $T = \\frac{\\pi}{16}\\tau d^3$, अतः $P \\propto N d^3$ होता है।",
+          "formula_used": "$P = \\frac{2\\pi N}{60}\\left(\\frac{\\pi}{16}\\tau d^3\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Evening",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 188
+        },
+        {
+          "id": "DOM_Q032",
+          "pdf_q_no": 32,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Shaft Speed Relation",
+          "topic_hi": "शाफ्ट गति संबंध",
+          "question_en": "A power transmission shaft of diameter $d$ rotating at the speed of $N\\ \\mathrm{rpm}$. The speed $N$ is related to diameter $d$ and $P$ as:",
+          "question_hi": "एक शक्ति संचरण शाफ्ट जिसका व्यास $d$ है और $N\\ \\mathrm{rpm}$ की गति से घूर्णन करता है, तो गति $N$ शाफ्ट के व्यास $d$ और शक्ति $P$ से किस प्रकार संबंधित है?",
+          "options": {
+            "A": {
+              "en": "$N \\propto \\left(\\frac{P}{d^3}\\right)^2$",
+              "hi": "$N \\propto \\left(\\frac{P}{d^3}\\right)^2$"
+            },
+            "B": {
+              "en": "$N \\propto \\left(\\frac{P}{d^3}\\right)^{1/2}$",
+              "hi": "$N \\propto \\left(\\frac{P}{d^3}\\right)^{1/2}$"
+            },
+            "C": {
+              "en": "$N \\propto \\frac{P}{d^3}$",
+              "hi": "$N \\propto \\frac{P}{d^3}$"
+            },
+            "D": {
+              "en": "$N \\propto \\left(\\frac{P}{d^3}\\right)^{2/3}$",
+              "hi": "$N \\propto \\left(\\frac{P}{d^3}\\right)^{2/3}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "From $P \\propto N d^3$, rearranging for speed gives $N \\propto \\frac{P}{d^3}$.",
+          "explanation_hi": "चूंकि $P \\propto N d^3$, इसलिए गति के लिए $N \\propto \\frac{P}{d^3}$ होता है।",
+          "formula_used": "$N \\propto \\frac{P}{d^3}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Morning",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 188
+        },
+        {
+          "id": "DOM_Q033",
+          "pdf_q_no": 33,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Woodruff Key",
+          "topic_hi": "वुड-रफ कुंजी",
+          "question_en": "A key made from a cylindrical disc having segmental cross-section is known as:",
+          "question_hi": "खंड युक्त अनुप्रस्थ काट वाली बेलनाकार डिस्क से बनी कुंजी क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Woodruff key",
+              "hi": "वुड-रफ कुंजी (Woodruff key)"
+            },
+            "B": {
+              "en": "Feather key",
+              "hi": "फेदर कुंजी"
+            },
+            "C": {
+              "en": "Flat saddle key",
+              "hi": "फ्लैट सैडल कुंजी"
+            },
+            "D": {
+              "en": "Gib head key",
+              "hi": "गिब हेड कुंजी"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A Woodruff key is a semicircular disc segment that fits into a curved slot in the shaft, making it self-aligning and common in automotive and machine tool shafts.",
+          "explanation_hi": "वुड-रफ कुंजी एक अर्द्धवृत्ताकार डिस्क के आकार की होती है, जो आसानी से समायोजित हो जाती है और ऑटोमोबाइल व मशीन औजारों में प्रयुक्त होती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 188
+        },
+        {
+          "id": "DOM_Q034",
+          "pdf_q_no": 34,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Saddle Key",
+          "topic_hi": "सैडल कुंजी",
+          "question_en": "Which of the following key transmits power through frictional resistance only?",
+          "question_hi": "निम्नलिखित में से कौन-सी कुंजी (Key) केवल घर्षण प्रतिरोध से शक्ति संचरित करती है?",
+          "options": {
+            "A": {
+              "en": "Saddle key",
+              "hi": "सैडल की (Saddle key)"
+            },
+            "B": {
+              "en": "Barth key",
+              "hi": "बार्थ की"
+            },
+            "C": {
+              "en": "Kennedy key",
+              "hi": "केनेडी की"
+            },
+            "D": {
+              "en": "Tangent key",
+              "hi": "टैंजेंट की"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A saddle key sits in a keyway cut only in the hub (not in the shaft) and relies purely on friction between the shaft and key to transmit light torque.",
+          "explanation_hi": "सैडल की में की-वे (Keyway) केवल हब में होता है, शाफ्ट में नहीं। यह केवल घर्षण के माध्यम से हल्का बलाघूर्ण संचरित करती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 188
+        },
+        {
+          "id": "DOM_Q035",
+          "pdf_q_no": 35,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Failure of Keys",
+          "topic_hi": "कुंजी की विफलता",
+          "question_en": "The key will fail in which of the following manner?",
+          "question_hi": "निम्नलिखित में से किस कारण से कुंजी (Key) असफल हो जाएगी?",
+          "options": {
+            "A": {
+              "en": "Shearing",
+              "hi": "अपरूपण (Shearing)"
+            },
+            "B": {
+              "en": "Crushing",
+              "hi": "संदलन (Crushing)"
+            },
+            "C": {
+              "en": "Both crushing and shearing",
+              "hi": "संदलन और अपरूपण दोनों"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "When torque is transmitted between shaft and hub, a key can fail by shearing across its width or by crushing (bearing failure) on its side faces.",
+          "explanation_hi": "शाफ्ट और हब के बीच बलाघूर्ण संचारित करते समय कुंजी अपरूपण (Shearing) और संदलन (Crushing) दोनों कारणों से असफल हो सकती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 189
+        },
+        {
+          "id": "DOM_Q036",
+          "pdf_q_no": 36,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Feather Keys",
+          "topic_hi": "फेदर कुंजी",
+          "question_en": "Feather keys are generally:",
+          "question_hi": "फेदर की (Feather key) सामान्यतः होती है:",
+          "options": {
+            "A": {
+              "en": "Tight in shaft and loose in hub",
+              "hi": "शाफ्ट में कसी हुई और हब में ढीली"
+            },
+            "B": {
+              "en": "Loose in shaft and tight in hub",
+              "hi": "शाफ्ट में ढीली और हब में कसी हुई"
+            },
+            "C": {
+              "en": "Tight in both shaft and hub",
+              "hi": "शाफ्ट और हब दोनों में कसी हुई"
+            },
+            "D": {
+              "en": "Loose in both shaft and hub",
+              "hi": "शाफ्ट और हब दोनों में ढीली"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "A feather key is fixed tightly to the shaft (or hub) and allows relative axial sliding motion of the mating part (usually the hub) while still transmitting torque.",
+          "explanation_hi": "फेदर कुंजी सामान्यतः शाफ्ट में कसी हुई और हब में ढीली होती है ताकि गियर या पुली शाफ्ट पर अक्षीय दिशा में खिसक सके।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 189
+        },
+        {
+          "id": "DOM_Q037",
+          "pdf_q_no": 37,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Flange Coupling",
+          "topic_hi": "फ्लैंज कपलिंग",
+          "question_en": "In the flange coupling the two flanges are coupled together by means of bolts fitted in:",
+          "question_hi": "फ्लैंज युग्मन (कपलिंग) में दो फ्लैंज को किन छिद्रों में बोल्ट फिट करके एक साथ जोड़ा जाता है?",
+          "options": {
+            "A": {
+              "en": "Reamed holes",
+              "hi": "रीम्ड छिद्र (Reamed holes)"
+            },
+            "B": {
+              "en": "Machined holes",
+              "hi": "मशीनी छिद्र"
+            },
+            "C": {
+              "en": "Threaded holes",
+              "hi": "चूड़ीदार छिद्र"
+            },
+            "D": {
+              "en": "Gasketed holes",
+              "hi": "गैस्केट युक्त छिद्र"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Flange couplings use bolts fitted tightly in reamed holes to ensure accurate alignment and direct shear load sharing among the bolts.",
+          "explanation_hi": "फ्लैंज कपलिंग में दो फ्लैंज को सटीक संरेखण के लिए रीम्ड छिद्रों (Reamed holes) में बोल्ट फिट करके जोड़ा जाता है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 189
+        },
+        {
+          "id": "DOM_Q038",
+          "pdf_q_no": 38,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Sleeve / Muff Coupling",
+          "topic_hi": "स्लीव या मफ कपलिंग",
+          "question_en": "The sleeve or muff coupling is designed as a:",
+          "question_hi": "स्लीव अथवा मफ कपलिंग को किसके रूप में डिज़ाइन किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Thin vessel",
+              "hi": "पतले पात्र (Thin vessel)"
+            },
+            "B": {
+              "en": "Thick vessel",
+              "hi": "मोटे पात्र (Thick vessel)"
+            },
+            "C": {
+              "en": "Solid shaft",
+              "hi": "ठोस शाफ्ट"
+            },
+            "D": {
+              "en": "Hollow shaft",
+              "hi": "खोखले शाफ्ट (Hollow shaft)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "A sleeve or muff coupling transmits torque from one shaft to another via a cylindrical sleeve, which is designed as a hollow shaft subjected to torsion.",
+          "explanation_hi": "स्लीव या मफ कपलिंग को एक खोखले शाफ्ट (Hollow shaft) के रूप में डिज़ाइन किया जाता है, जो मरोड़ के अधीन होता है।",
+          "formula_used": "$T = \\frac{\\pi}{16}\\tau\\left(\\frac{D^4 - d^4}{D}\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 189
+        },
+        {
+          "id": "DOM_Q039",
+          "pdf_q_no": 39,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Square vs Rectangular Key",
+          "topic_hi": "वर्गाकार बनाम आयताकार कुंजी",
+          "question_en": "Which of the following steel key is usually strong in failure by shear and crushing?",
+          "question_hi": "अपरूपण (Shear) और संदलन (Crushing) की विफलता में निम्नलिखित में से कौन-सी स्टील कुंजी सामान्यतः मजबूत पाई जाती है?",
+          "options": {
+            "A": {
+              "en": "Rectangular",
+              "hi": "आयताकार"
+            },
+            "B": {
+              "en": "Flat",
+              "hi": "समतल"
+            },
+            "C": {
+              "en": "Square",
+              "hi": "वर्गाकार (Square)"
+            },
+            "D": {
+              "en": "Circular",
+              "hi": "वृत्ताकार"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "For a square key ($b = h = d/4$), if allowable crushing stress is twice the allowable shear stress ($\\sigma_c = 2\\tau$), the key is equally strong in both shear and crushing.",
+          "explanation_hi": "वर्गाकार कुंजी ($b = h = d/4$) के लिए, जब अनुमत संदलन प्रतिबल अपरूपण प्रतिबल का दोगुना हो ($\\sigma_c = 2\\tau$), तो कुंजी दोनों में समान रूप से मजबूत होती है।",
+          "formula_used": "$b = h = \\frac{d}{4}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 189
+        },
+        {
+          "id": "DOM_Q040",
+          "pdf_q_no": 40,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Compound Shaft Twisting Moment",
+          "topic_hi": "कंपाउंड शाफ्ट मरोड़ आघूर्ण",
+          "question_en": "The safe twisting moment for a compound shaft is equal to the:",
+          "question_hi": "कंपाउंड शाफ्ट का सुरक्षित मरोड़ आघूर्ण (Safe twisting moment) किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "Maximum calculated value",
+              "hi": "अधिकतम परिकलित मान"
+            },
+            "B": {
+              "en": "Minimum calculated value",
+              "hi": "न्यूनतम परिकलित मान"
+            },
+            "C": {
+              "en": "Mean value",
+              "hi": "औसत मान"
+            },
+            "D": {
+              "en": "Extreme value",
+              "hi": "चरम मान"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "In a compound shaft made of different segments, the safe twisting moment is governed by the weakest section, i.e., the minimum calculated torque value.",
+          "explanation_hi": "कंपाउंड शाफ्ट का सुरक्षित मरोड़ आघूर्ण उसके सबसे कमजोर भाग यानी न्यूनतम परिकलित मान के बराबर होता है।",
+          "formula_used": "$T_{\\mathrm{safe}} = \\min(T_1, T_2, \\dots)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "02.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Basic",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 189
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "set_name": "Set 5 (Medium)",
+      "difficulty_level": "Medium",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "DOM_Q041",
+          "pdf_q_no": 41,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Barth Key",
+          "topic_hi": "बार्थ कुंजी",
+          "question_en": "The key shown in the figure below is:",
+          "question_hi": "नीचे दर्शाई गई आकृति में कौन-सी कुंजी है?",
+          "options": {
+            "A": {
+              "en": "Lewis key",
+              "hi": "लुईस कुंजी"
+            },
+            "B": {
+              "en": "Kennedy key",
+              "hi": "केनेडी कुंजी"
+            },
+            "C": {
+              "en": "Pin key",
+              "hi": "पिन कुंजी"
+            },
+            "D": {
+              "en": "Barth key",
+              "hi": "बार्थ कुंजी (Barth key)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "The figure depicts a Barth key, which is a modification of a square key with its sides inclined so that it operates mainly in compression rather than pure shear.",
+          "explanation_hi": "चित्र में बार्थ कुंजी (Barth key) दिखाई गई है। लोडिंग के दौरान यह अपरूपण के बजाय संपीडन (Compression) के अधीन कार्य करती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": true,
+          "diagram_note": "Diagram showing shaft, hub, and Barth key cross-section.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 190
+        },
+        {
+          "id": "DOM_Q042",
+          "pdf_q_no": 42,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Barth Key",
+          "topic_hi": "बार्थ कुंजी",
+          "question_en": "Which of the following key is under compression rather than in shear when under load?",
+          "question_hi": "भार के दौरान निम्नलिखित में से कौन-सी कुंजी अपरूपण (Shear) में होने के बजाय संपीडन (Compression) में होती है?",
+          "options": {
+            "A": {
+              "en": "Saddle",
+              "hi": "सैडल"
+            },
+            "B": {
+              "en": "Barth",
+              "hi": "बार्थ (Barth)"
+            },
+            "C": {
+              "en": "Feather",
+              "hi": "फेदर"
+            },
+            "D": {
+              "en": "Kennedy",
+              "hi": "केनेडी"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "A Barth key is shaped so that the load is transmitted primarily through compression across the key cross-section rather than shear.",
+          "explanation_hi": "बार्थ कुंजी की आकृति ऐसी होती है कि लोड के दौरान यह अपरूपण के बजाय मुख्य रूप से संपीडन (Compression) में रहती है।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 190
+        },
+        {
+          "id": "DOM_Q043",
+          "pdf_q_no": 43,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Stresses on Shaft",
+          "topic_hi": "शाफ्ट पर प्रतिबल",
+          "question_en": "Shaft is subjected to which of the following stresses?",
+          "question_hi": "शाफ्ट निम्नलिखित में से किन प्रतिबलों के अधीन होता है?",
+          "options": {
+            "A": {
+              "en": "Bending",
+              "hi": "बंकन (Bending)"
+            },
+            "B": {
+              "en": "Torsional",
+              "hi": "मरोड़ (Torsional)"
+            },
+            "C": {
+              "en": "Both bending and torsional",
+              "hi": "बंकन और मरोड़ दोनों"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "A power-transmitting shaft experiences torsional shear stress due to transmitted torque and bending stress due to its self-weight and mounted components (gears, pulleys).",
+          "explanation_hi": "शक्ति संचरण के कारण शाफ्ट में मरोड़ प्रतिबल और अपने स्वयं के भार तथा गियर/पुली के भार के कारण बंकन प्रतिबल दोनों उत्पन्न होते हैं।",
+          "formula_used": "None",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 190
+        },
+        {
+          "id": "DOM_Q044",
+          "pdf_q_no": 44,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Hollow vs Solid Shaft",
+          "topic_hi": "खोखला बनाम ठोस शाफ्ट",
+          "question_en": "The outside diameter of a hollow shaft is twice its inside diameter. The ratio of its torque carrying capacity to that of a solid shaft of the same material and the same outside diameter is:",
+          "question_hi": "खोखले शाफ्ट का बाहरी व्यास, भीतरी व्यास का दोगुना है। समान सामग्री और समान बाहरी व्यास के ठोस शाफ्ट की बलाघूर्ण वहन क्षमता से इसका अनुपात क्या होगा?",
+          "options": {
+            "A": {
+              "en": "15/16",
+              "hi": "15/16"
+            },
+            "B": {
+              "en": "3/4",
+              "hi": "3/4"
+            },
+            "C": {
+              "en": "1/2",
+              "hi": "1/2"
+            },
+            "D": {
+              "en": "1/16",
+              "hi": "1/16"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "For same material and outer diameter $d_o$, $\\frac{T_h}{T_s} = \\frac{d_o^4 - d_i^4}{d_o^4} = 1 - \\left(\\frac{d_i}{d_o}\\right)^4 = 1 - \\left(\\frac{1}{2}\\right)^4 = 1 - \\frac{1}{16} = \\frac{15}{16}$.",
+          "explanation_hi": "समान सामग्री व बाहरी व्यास $d_o$ के लिए, $\\frac{T_h}{T_s} = 1 - \\left(\\frac{d_i}{d_o}\\right)^4 = 1 - \\left(\\frac{1}{2}\\right)^4 = 1 - \\frac{1}{16} = \\frac{15}{16}$।",
+          "formula_used": "$\\frac{T_h}{T_s} = 1 - \\left(\\frac{d_i}{d_o}\\right)^4$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 190
+        },
+        {
+          "id": "DOM_Q045",
+          "pdf_q_no": 45,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Brittle Material under Torsion",
+          "topic_hi": "मरोड़ में भंगुर पदार्थ",
+          "question_en": "Under torsion, brittle materials generally fail:",
+          "question_hi": "मरोड़ (Torsion) के अंतर्गत भंगुर सामग्री सामान्यतः किस प्रकार विफल होती है?",
+          "options": {
+            "A": {
+              "en": "Along a plane perpendicular to its longitudinal axis",
+              "hi": "अनुदैर्ध्य अक्ष के लंबवत तल के साथ"
+            },
+            "B": {
+              "en": "In the direction of minimum tension",
+              "hi": "न्यूनतम तनन की दिशा में"
+            },
+            "C": {
+              "en": "Along surfaces forming a $45^\\circ$ angle with the longitudinal axis",
+              "hi": "अनुदैर्ध्य अक्ष के साथ $45^\\circ$ कोण बनाने वाली सतहों पर"
+            },
+            "D": {
+              "en": "Not in any specific manner",
+              "hi": "किसी विशिष्ट शैली में नहीं"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Brittle materials are weakest in tension. Under pure torsion, the maximum principal tensile stress occurs on planes inclined at $45^\\circ$ to the longitudinal axis, causing a helical fracture.",
+          "explanation_hi": "भंगुर पदार्थ तनन में सबसे कमजोर होते हैं। शुद्ध मरोड़ में अधिकतम मुख्य तनन प्रतिबल अक्ष से $45^\\circ$ कोण पर लगता है, इसलिए वे $45^\\circ$ सतह पर विफल होते हैं।",
+          "formula_used": "$\\sigma_1 = \\tau_{\\max} \\text{ at } \\theta = 45^\\circ$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 191
+        },
+        {
+          "id": "DOM_Q046",
+          "pdf_q_no": 46,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Helical Spring Stiffness",
+          "topic_hi": "कुंडलित स्प्रिंग का कड़ापन",
+          "question_en": "In a closed helical spring subjected to an axial load, other quantities remaining the same, if the wire diameter is doubled and mean radius of the coil is also doubled, then stiffness of spring when compared to original one will become:",
+          "question_hi": "अक्षीय भार के अधीन बंद कुंडलित स्प्रिंग में अन्य राशियाँ समान रहें, और यदि तार का व्यास दोगुना तथा कॉइल की औसत त्रिज्या भी दोगुनी कर दी जाए, तो मूल स्प्रिंग की तुलना में इसका कड़ापन (Stiffness) कितना हो जाएगा?",
+          "options": {
+            "A": {
+              "en": "Twice",
+              "hi": "दोगुना"
+            },
+            "B": {
+              "en": "Four times",
+              "hi": "चार गुना"
+            },
+            "C": {
+              "en": "Eight times",
+              "hi": "आठ गुना"
+            },
+            "D": {
+              "en": "Sixteen times",
+              "hi": "सोलह गुना"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Spring stiffness $S = \\frac{G d^4}{64 R^3 N}$. Replacing $d \\to 2d$ and $R \\to 2R$ gives $S_2 = \\frac{2^4}{2^3} S_1 = \\frac{16}{8} S_1 = 2 S_1$.",
+          "explanation_hi": "स्प्रिंग का कड़ापन $S = \\frac{G d^4}{64 R^3 N}$। $d$ को $2d$ और $R$ को $2R$ करने पर $S_2 = \\frac{16}{8} S_1 = 2 S_1$, यानी दोगुना हो जाएगा।",
+          "formula_used": "$S = \\frac{G d^4}{64 R^3 N}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 191
+        },
+        {
+          "id": "DOM_Q047",
+          "pdf_q_no": 47,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Key Design",
+          "topic_hi": "कुंजी डिज़ाइन",
+          "question_en": "For a key to be equally strong in shearing and crushing, the width of the key, assuming that the allowable crushing stress is twice the allowable shear stress, should be:",
+          "question_hi": "एक कुंजी के अपरूपण और संदलन में समान रूप से मजबूत होने के लिए, यह मानते हुए कि अनुमत संदलन प्रतिबल अनुमत अपरूपण प्रतिबल का दोगुना है, कुंजी की चौड़ाई कितनी होनी चाहिए?",
+          "options": {
+            "A": {
+              "en": "2.5 times its thickness",
+              "hi": "उसकी मोटाई की 2.5 गुना"
+            },
+            "B": {
+              "en": "2 times its thickness",
+              "hi": "उसकी मोटाई की 2 गुना"
+            },
+            "C": {
+              "en": "1.5 times its thickness",
+              "hi": "उसकी मोटाई की 1.5 गुना"
+            },
+            "D": {
+              "en": "Equal to its thickness",
+              "hi": "उसकी मोटाई के बराबर"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Equating shear and crushing strength: $l \\cdot b \\cdot \\tau = l \\cdot \\frac{h}{2} \\cdot \\sigma_c$. Given $\\sigma_c = 2\\tau$, we get $b \\cdot \\tau = \\frac{h}{2} (2\\tau) \\implies b = h$.",
+          "explanation_hi": "अपरूपण बल = संदलन बल: $l b \\tau = l (h/2) \\sigma_c$। $\\sigma_c = 2\\tau$ रखने पर $b = h$, अर्थात चौड़ाई मोटाई के बराबर होगी।",
+          "formula_used": "$l b \\tau = l \\frac{h}{2} \\sigma_c$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 191
+        },
+        {
+          "id": "DOM_Q048",
+          "pdf_q_no": 48,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Assumptions of Pure Torsion",
+          "topic_hi": "शुद्ध मरोड़ की मान्यताएँ",
+          "question_en": "Which one of the following assumptions in the theory of pure torsion is false?",
+          "question_hi": "शुद्ध मरोड़ के सिद्धांत में निम्नलिखित में से कौन-सी धारणा गलत है?",
+          "options": {
+            "A": {
+              "en": "The shaft is of uniform circular section throughout",
+              "hi": "शाफ्ट पूरे एकसमान वृत्ताकार खंड का है"
+            },
+            "B": {
+              "en": "Cross-section plane before torsion remain plane after torsion",
+              "hi": "मरोड़ से पहले के अनुप्रस्थ परिच्छेद समतल, मरोड़ के बाद भी समतल रहते हैं"
+            },
+            "C": {
+              "en": "All radii get twisted due to torsion",
+              "hi": "मरोड़ के कारण सभी त्रिज्याएँ विकृत हो जाती हैं"
+            },
+            "D": {
+              "en": "The twist is uniform along the length",
+              "hi": "विकृति (Twist) लंबाई के अनुसार एकसमान होती है"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "In pure torsion theory, the angle of twist $\\theta = \\frac{T L}{G J}$ varies linearly along the length $L$ (not constant/uniform along the length), whereas all other listed assumptions hold.",
+          "explanation_hi": "शुद्ध मरोड़ सिद्धांत में मरोड़ कोण लंबाई के साथ रैखिक रूप से बढ़ता है, इसलिए यह कहना कि विकृति लंबाई के साथ एकसमान होती है, गलत है।",
+          "formula_used": "$\\frac{T}{J} = \\frac{\\tau}{r} = \\frac{G\\theta}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 191
+        },
+        {
+          "id": "DOM_Q049",
+          "pdf_q_no": 49,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Springs in Series",
+          "topic_hi": "श्रेणीक्रम में स्प्रिंग",
+          "question_en": "Two springs of stiffness $K_1$ and $K_2$ respectively are connected in series, what will be the stiffness of the composite spring?",
+          "question_hi": "क्रमशः $K_1$ व $K_2$ दृढ़ता वाली दो स्प्रिंगों को श्रेणीक्रम (Series) में जोड़ा जाता है, तो संयुक्त स्प्रिंग की दृढ़ता कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "$K = K_1 + K_2$",
+              "hi": "$K = K_1 + K_2$"
+            },
+            "B": {
+              "en": "$K = \\frac{K_1 + K_2}{K_1 K_2}$",
+              "hi": "$K = \\frac{K_1 + K_2}{K_1 K_2}$"
+            },
+            "C": {
+              "en": "$K = K_1 \\times K_2$",
+              "hi": "$K = K_1 \\times K_2$"
+            },
+            "D": {
+              "en": "$K = \\frac{K_1 K_2}{K_1 + K_2}$",
+              "hi": "$K = \\frac{K_1 K_2}{K_1 + K_2}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "In series, total deflection is $\\delta = \\delta_1 + \\delta_2$, so $\\frac{1}{K_{\\mathrm{eq}}} = \\frac{1}{K_1} + \\frac{1}{K_2} \\implies K_{\\mathrm{eq}} = \\frac{K_1 K_2}{K_1 + K_2}$.",
+          "explanation_hi": "श्रेणीक्रम में कुल विस्थापन $\\delta = \\delta_1 + \\delta_2$ होता है, अतः $\\frac{1}{K_{\\mathrm{eq}}} = \\frac{1}{K_1} + \\frac{1}{K_2} \\implies K_{\\mathrm{eq}} = \\frac{K_1 K_2}{K_1 + K_2}$।",
+          "formula_used": "$\\frac{1}{K_{\\mathrm{eq}}} = \\frac{1}{K_1} + \\frac{1}{K_2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 192
+        },
+        {
+          "id": "DOM_Q050",
+          "pdf_q_no": 50,
+          "subject": "Design of Machine",
+          "chapter_en": "Machine Parts Subjected to Twisting Moment",
+          "chapter_hi": "मशीनी अंगों पर मरोड़ घूर्ण",
+          "topic_en": "Spring Index",
+          "topic_hi": "स्प्रिंग सूचकांक",
+          "question_en": "Spring Index of a coil spring is:",
+          "question_hi": "एक कुंडलित स्प्रिंग का स्प्रिंग सूचकांक (Spring Index) क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Ratio of coil diameter to wire diameter",
+              "hi": "कुंडली व्यास एवं तार व्यास का अनुपात"
+            },
+            "B": {
+              "en": "Ratio of wire diameter to coil diameter",
+              "hi": "तार व्यास एवं कुंडली व्यास का अनुपात"
+            },
+            "C": {
+              "en": "Value of stiffness",
+              "hi": "कड़ेपन का मान"
+            },
+            "D": {
+              "en": "Value of quality of spring",
+              "hi": "स्प्रिंग की गुणवत्ता का मान"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Spring index $C = \\frac{D}{d}$, the ratio of the mean coil diameter ($D$) to the wire diameter ($d$).",
+          "explanation_hi": "स्प्रिंग सूचकांक $C = \\frac{D}{d}$ कुंडली के औसत व्यास ($D$) और तार के व्यास ($d$) का अनुपात होता है।",
+          "formula_used": "$C = \\frac{D}{d}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Medium",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 192
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "pdf_question_numbers_covered": "Q1-Q50",
+    "chapters_covered": {
+      "Introduction to Design": 2,
+      "Machine Parts Subjected to Direct and Shear Loads": 11,
+      "Riveted and Welded Joints": 15,
+      "Machine Parts Subjected to Bending Moment": 1,
+      "Machine Parts Subjected to Twisting Moment": 21
+    },
+    "types_covered": {
+      "Conceptual": 41,
+      "Numerical": 7,
+      "Statement": 2
+    },
+    "difficulty_breakdown": {
+      "Basic": 40,
+      "Medium": 10
+    },
+    "verification_status_breakdown": {
+      "verified": 50
+    },
+    "diagram_questions": [
+      "DOM_Q020",
+      "DOM_Q021",
+      "DOM_Q024",
+      "DOM_Q041"
+    ],
+    "flagged_questions_count": 0,
+    "flagged_questions": [],
+    "minor_notes_on_verified_count": 2,
+    "minor_notes_on_verified": [
+      {
+        "id": "DOM_Q003",
+        "pdf_q_no": 3,
+        "note": "PDF solution prints 0.025 in one intermediate line instead of 0.05, though final answer 392.7 W is exact."
+      },
+      {
+        "id": "DOM_Q026",
+        "pdf_q_no": 26,
+        "note": "PDF prints unit as N/mm^2 (stress unit) instead of N (load/strength unit) for the expected answer 200."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [],
+    "remaining_pages_or_q_numbers": "Pages 192-205 (Q51-Q118, 68 questions remaining for Part 2 Sets 6-10 and Part 3 Sets 11-12)"
+  }
+}
