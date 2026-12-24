@@ -1,0 +1,2131 @@
+{
+  "metadata": {
+    "file_name": "som_part6_sets26_29.json",
+    "version": "1.0",
+    "subject_en": "Strength of Materials",
+    "subject_hi": "पदार्थों की सामर्थ्य",
+    "batch": "Part 6 (Sets 26-29, 39 Advanced questions — FINAL BATCH)",
+    "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1).pdf",
+    "target_pdf_pages": "37-108 (questions on 38-108)",
+    "pages_extracted_in_this_batch": [
+      46,
+      47,
+      48,
+      50,
+      53,
+      56,
+      59,
+      61,
+      63,
+      64,
+      69,
+      70,
+      74,
+      75,
+      76,
+      77,
+      78,
+      82,
+      83,
+      86,
+      87,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      103,
+      106
+    ],
+    "full_chapter_actual_count": 319,
+    "chapter_set_plan": "Level-wise difficulty-first plan across 289 unique PYQs (30 exact duplicates merged into extra_tags): 29 total sets — Sets 1-12 Basic (120 Qs), Sets 13-22 Medium (100 Qs), Sets 23-29 Advanced (69 Qs; Set 29 has 9 Qs).",
+    "note_on_exam_stage": "Cross-checked with p.7 Analysis Chart: 06.11.2024 and 04.12.2023 are Mains (Paper-II); all other dates/years are Pre (Paper-I)."
+  },
+  "sets": [
+    {
+      "set_number": 26,
+      "set_name": "Set 26 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "SOM-P6-S26-Q01",
+          "pdf_q_no": 250,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Stepped Shaft Angle of Twist",
+          "topic_hi": "स्टेप्ड शाफ्ट का ऐंठन कोण",
+          "question_en": "Calculate the total angle of twist for a stepped shaft (same material G) subjected to torque T in series, consisting of a segment of diameter $D = 2d$, length $2l$ and a segment of diameter $d$, length $l$ (shown on PDF p.92).",
+          "question_hi": "PDF पेज 92 पर दर्शाए गए स्टेप्ड शाफ्ट (व्यास $D = 2d$, लंबाई $2l$ तथा व्यास $d$, लंबाई $l$, समान पदार्थ G) पर टॉर्क T लगने से कुल ऐंठन कोण कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{Tl}{\\pi G d^4}$",
+              "hi": "$\\frac{Tl}{\\pi G d^4}$"
+            },
+            "B": {
+              "en": "$\\frac{66Tl}{\\pi G d^4}$",
+              "hi": "$\\frac{66Tl}{\\pi G d^4}$"
+            },
+            "C": {
+              "en": "$\\frac{Tl}{66 G d^4}$",
+              "hi": "$\\frac{Tl}{66 G d^4}$"
+            },
+            "D": {
+              "en": "$\\frac{36Tl}{\\pi G d^4}$",
+              "hi": "$\\frac{36Tl}{\\pi G d^4}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: For two segments in series, torque T is identical and twists add: $\\theta = \\theta_1 + \\theta_2 = \\frac{T l_1}{G J_1} + \\frac{T l_2}{G J_2}$.\nStep 2: Smaller shaft ($d$, length $l$): $\\theta_1 = \\frac{32Tl}{\\pi G d^4}$. Larger shaft ($D = 2d$, length $2l$): $\\theta_2 = \\frac{32T(2l)}{\\pi G (2d)^4} = \\frac{64Tl}{16 \\pi G d^4} = \\frac{4Tl}{\\pi G d^4}$.\nStep 3: Total $\\theta = \\frac{32Tl + 4Tl}{\\pi G d^4} = \\frac{36Tl}{\\pi G d^4}$. Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: श्रेणी क्रम में जुड़े हिस्सों का कुल कोण $\\theta = \\theta_1 + \\theta_2$।\nStep 2: छोटे हिस्से ($d, l$) के लिए $\\theta_1 = \\frac{32Tl}{\\pi G d^4}$; बड़े हिस्से ($2d, 2l$) के लिए $\\theta_2 = \\frac{32T(2l)}{\\pi G (16d^4)} = \\frac{4Tl}{\\pi G d^4}$।\nStep 3: कुल ऐंठन कोण $= \\frac{36Tl}{\\pi G d^4}$। सही विकल्प (D) है।",
+          "formula_used": "$\\theta = \\frac{32T}{\\pi G}\\left(\\frac{l_1}{d_1^4} + \\frac{l_2}{d_2^4}\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Stepped circular shaft on PDF p.92 with two segments in series under torque T: diameter d (length l) and diameter 2d (length 2l).",
+          "verification_status": "verified",
+          "issue_note": "PDF solution momentarily swaps symbols l_1/l_2 vs D/d in its intermediate line, but arrives at the exact result 36Tl/(pi*G*d^4) matching (D).",
+          "source_page": 92
+        },
+        {
+          "id": "SOM-P6-S26-Q02",
+          "pdf_q_no": 274,
+          "subject": "Strength of Materials",
+          "chapter_en": "Slopes and Deflections of Beams",
+          "chapter_hi": "धरनों के ढलान एवं विक्षेप",
+          "topic_en": "Deflection of SSB with Central Load",
+          "topic_hi": "मध्य भार वाली SSB का विक्षेप",
+          "question_en": "A uniform simply supported beam of span ($l$) carries a point load ($W$) at the centre. The downward deflection at the centre will be:",
+          "question_hi": "समान काट व विस्तार ($l$) वाली शुद्ध आलंबित बीम के मध्य बिंदु पर बिंदु भार ($W$) लगा है। मध्य में नीचे की ओर विक्षेप कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{Wl^2}{8EI}$",
+              "hi": "$\\frac{Wl^2}{8EI}$"
+            },
+            "B": {
+              "en": "$\\frac{Wl^3}{3EI}$",
+              "hi": "$\\frac{Wl^3}{3EI}$"
+            },
+            "C": {
+              "en": "$\\frac{5Wl^3}{384EI}$",
+              "hi": "$\\frac{5Wl^3}{384EI}$"
+            },
+            "D": {
+              "en": "$\\frac{Wl^3}{48EI}$",
+              "hi": "$\\frac{Wl^3}{48EI}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Standard downward deflection of a simply supported beam (span l, flexural rigidity EI) carrying central concentrated load W is $\\delta_{\\max} = \\frac{Wl^3}{48EI}$.\nStep 2: (Slope at either support is $\\theta = \\frac{Wl^2}{16EI}$.)\nStep 3: Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: मध्य में केंद्रित भार W वाली शुद्ध आलंबित बीम का अधिकतम विक्षेप $\\delta_{\\max} = \\frac{Wl^3}{48EI}$ होता है।\nStep 2: (दोनों सिरों पर ढलान $\\frac{Wl^2}{16EI}$ होती है।)\nStep 3: सही विकल्प (D) है।",
+          "formula_used": "$\\delta_{\\max} = \\frac{Wl^3}{48EI}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 98
+        },
+        {
+          "id": "SOM-P6-S26-Q03",
+          "pdf_q_no": 294,
+          "subject": "Strength of Materials",
+          "chapter_en": "Columns and Struts",
+          "chapter_hi": "कॉलम तथा स्ट्रट",
+          "topic_en": "Error in Theoretical Euler Load",
+          "topic_hi": "यूलर लोड में सैद्धांतिक त्रुटि का कारण",
+          "question_en": "Which is the CORRECT reason for the $5\\%$–$10\\%$ error in Euler's crippling load when estimated theoretically?",
+          "question_hi": "सैद्धांतिक रूप से अनुमान लगाने पर यूलर के क्रिपलिंग लोड में $5\\%$–$10\\%$ त्रुटि का सही कारण कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Effect of direct stress is neglected",
+              "hi": "प्रत्यक्ष संपीडन प्रतिबल (direct stress) का प्रभाव नगण्य माना जाता है"
+            },
+            "B": {
+              "en": "Presence of friction in pin joints",
+              "hi": "पिन जोड़ों में घर्षण की उपस्थिति"
+            },
+            "C": {
+              "en": "Assumptions made are not met in real-life conditions",
+              "hi": "बनाई गई मान्यताएँ वास्तविक जीवन में पूरी नहीं होतीं"
+            },
+            "D": {
+              "en": "Material does not behave ideally elastically",
+              "hi": "सामग्री आदर्श प्रत्यास्थ रूप से व्यवहार नहीं करती"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Euler's buckling theory considers only bending/buckling deformation and neglects direct axial compressive (crushing) stress.\nStep 2: Neglecting direct compressive stress slightly overestimates the crippling load, which SSC JE specifically cites as causing the typical 5%–10% error (later corrected by Rankine's formula).\nStep 3: Thus, option (A) is correct.",
+          "explanation_hi": "Step 1: यूलर सिद्धांत केवल बकलिंग प्रभाव लेता है और सीधे संपीडन प्रतिबल (direct crushing stress) को छोड़ देता है।\nStep 2: इसी कारण सैद्धांतिक मान में लगभग 5%–10% की त्रुटि आती है।\nStep 3: इसलिए सही विकल्प (A) है।",
+          "formula_used": "Not applicable",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "22.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF English prints 'ideal elastically' in option (D).",
+          "source_page": 103
+        },
+        {
+          "id": "SOM-P6-S26-Q04",
+          "pdf_q_no": 40,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Axial Stress in Stepped Load Bar (RS)",
+          "topic_hi": "खंड RS में अक्षीय प्रतिबल",
+          "question_en": "A bar of cross-sectional area $700\\ \\mathrm{mm^2}$ is subjected to axial loads as shown on PDF p.46 (P: $63\\ \\mathrm{kN}$ left, Q: $35\\ \\mathrm{kN}$ right, R: $49\\ \\mathrm{kN}$ right, S: $21\\ \\mathrm{kN}$ left). What is the magnitude of stress (in MPa) in section RS?",
+          "question_hi": "$700\\ \\mathrm{mm^2}$ अनुप्रस्थ काट की एक छड़ पर PDF पेज 46 के चित्र अनुसार अक्षीय बल लगे हैं (P पर $63\\ \\mathrm{kN}$, Q पर $35\\ \\mathrm{kN}$, R पर $49\\ \\mathrm{kN}$, S पर $21\\ \\mathrm{kN}$)। अनुभाग RS में प्रतिबल (MPa में) कितना होगा?",
+          "options": {
+            "A": {
+              "en": "30",
+              "hi": "30"
+            },
+            "B": {
+              "en": "40",
+              "hi": "40"
+            },
+            "C": {
+              "en": "50",
+              "hi": "50"
+            },
+            "D": {
+              "en": "60",
+              "hi": "60"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Looking at the free-body diagram cut in section RS from the right end S, the axial load carried by RS is $F_{RS} = 21\\ \\mathrm{kN} = 21000\\ \\mathrm{N}$ (compressive).\nStep 2: Cross-sectional area $A = 700\\ \\mathrm{mm^2}$.\nStep 3: Stress $\\sigma_{RS} = \\frac{21000}{700} = 30\\ \\mathrm{N/mm^2} = 30\\ \\mathrm{MPa}$. Thus, option (A) is correct.",
+          "explanation_hi": "Step 1: सिरे S की ओर से RS अनुभाग में देखने पर आंतरिक बल $F_{RS} = 21\\ \\mathrm{kN} = 21000\\ \\mathrm{N}$ (संपीडन) है।\nStep 2: क्षेत्रफल $A = 700\\ \\mathrm{mm^2}$।\nStep 3: $\\sigma_{RS} = \\frac{21000}{700} = 30\\ \\mathrm{MPa}$। सही विकल्प (A) है।",
+          "formula_used": "$\\sigma_{RS} = \\frac{F_{RS}}{A}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Uniform bar PQRS (A = 700 mm^2) on PDF p.46 subjected to axial forces: 63 kN at P, 35 kN at Q, 49 kN at R, 21 kN at S (internal loads: PQ=63 kN, QR=28 kN, RS=21 kN).",
+          "verification_status": "verified",
+          "issue_note": "PDF solution prints '700 x 10^-6 m' omitting exponent '^2' on m. Equilibrium check: 63 - 35 - 49 + 21 = 0.",
+          "source_page": 46
+        },
+        {
+          "id": "SOM-P6-S26-Q05",
+          "pdf_q_no": 151,
+          "subject": "Strength of Materials",
+          "chapter_en": "Complex or Compound Stresses",
+          "chapter_hi": "सम्मिश्र या संयुक्त प्रतिबल",
+          "topic_en": "Normal Stress on 45-Degree Plane",
+          "topic_hi": "45 डिग्री तल पर अभिलम्ब प्रतिबल",
+          "question_en": "For an element under a biaxial state of normal stresses ($\\sigma_x, \\sigma_y$, zero shear), the normal stress on a $45^\\circ$ plane is equal to:",
+          "question_hi": "द्वि-अक्षीय अभिलम्ब प्रतिबल ($\\sigma_x, \\sigma_y$, बिना कर्तन प्रतिबल) के अधीन एक तत्व में $45^\\circ$ के तल पर अभिलम्ब प्रतिबल किसके बराबर होगा?",
+          "options": {
+            "A": {
+              "en": "Difference of normal stresses",
+              "hi": "अभिलम्ब प्रतिबलों का अंतर"
+            },
+            "B": {
+              "en": "Sum of normal stresses",
+              "hi": "अभिलम्ब प्रतिबलों का योग"
+            },
+            "C": {
+              "en": "Half of the sum of normal stresses",
+              "hi": "अभिलम्ब प्रतिबलों के योग का आधा"
+            },
+            "D": {
+              "en": "Half of the difference of normal stresses",
+              "hi": "अभिलम्ब प्रतिबलों के अंतर का आधा"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Normal stress on an inclined plane at angle $\\theta$: $\\sigma_n = \\frac{\\sigma_x + \\sigma_y}{2} + \\frac{\\sigma_x - \\sigma_y}{2}\\cos 2\\theta$.\nStep 2: At $\\theta = 45^\\circ$, $\\cos 2\\theta = \\cos 90^\\circ = 0$.\nStep 3: Hence $\\sigma_n = \\frac{\\sigma_x + \\sigma_y}{2}$ (half of the sum of normal stresses). Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: सूत्र $\\sigma_n = \\frac{\\sigma_x + \\sigma_y}{2} + \\frac{\\sigma_x - \\sigma_y}{2}\\cos 2\\theta$।\nStep 2: $\\theta = 45^\\circ$ रखने पर $\\cos 90^\\circ = 0$।\nStep 3: इसलिए $\\sigma_n = \\frac{\\sigma_x + \\sigma_y}{2}$ (योग का आधा)। सही विकल्प (C) है।",
+          "formula_used": "$\\sigma_n\\big|_{45^\\circ} = \\frac{\\sigma_x + \\sigma_y}{2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 69
+        },
+        {
+          "id": "SOM-P6-S26-Q06",
+          "pdf_q_no": 171,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "Pure Bending Portion of Beam",
+          "topic_hi": "बीम का शुद्ध नमन वाला भाग",
+          "question_en": "Consider the symmetrically loaded beam ABCDE (length $4l$, supports at A and E, equal downward point loads $w$ at B and D located at distance $l$ from ends A and E, as shown on PDF p.74). Determine the portion of the beam subjected to pure bending.",
+          "question_hi": "PDF पेज 74 के चित्र में दर्शाई गई सममित भारित बीम ABCDE (लंबाई $4l$, आलंब A और E, B व D पर बराबर भार w) के किस भाग में शुद्ध नमन (pure bending) होगा?",
+          "options": {
+            "A": {
+              "en": "DE",
+              "hi": "DE"
+            },
+            "B": {
+              "en": "CD",
+              "hi": "CD"
+            },
+            "C": {
+              "en": "BD",
+              "hi": "BD"
+            },
+            "D": {
+              "en": "AE",
+              "hi": "AE"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: By symmetry, support reactions $R_A = R_E = w$.\nStep 2: Computing bending moments: $M_A = 0$, $M_B = wl$, $M_D = wl$, $M_E = 0$. Shear force between B and D is $V = R_A - w = w - w = 0$.\nStep 3: Since BM is constant ($wl$) and SF is zero across the entire middle segment BD, portion BD undergoes pure bending. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: सममिति के कारण $R_A = R_E = w$।\nStep 2: B और D के बीच कर्तन बल $V = w - w = 0$ और नमन आघूर्ण स्थिर ($M = wl$) रहता है।\nStep 3: इसलिए पूरा मध्य भाग BD शुद्ध नमन (pure bending) के अधीन है। सही विकल्प (C) BD है।",
+          "formula_used": "$V_{BD} = 0,\\; M_{BD} = wl = \\mathrm{const}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Simply supported beam AE of span 4l on PDF p.74 carrying equal downward point loads w at B (x=l) and D (x=3l).",
+          "verification_status": "verified",
+          "issue_note": "PDF solution labels right support as R_B while computing moments about E (actually A=0, B=l, C=2l, D=3l, E=4l); conclusion BD is exact.",
+          "source_page": 74
+        },
+        {
+          "id": "SOM-P6-S26-Q07",
+          "pdf_q_no": 224,
+          "subject": "Strength of Materials",
+          "chapter_en": "Theory of Simple Bending",
+          "chapter_hi": "सरल नमन का सिद्धांत",
+          "topic_en": "Suspension Bridge Horizontal Pull",
+          "topic_hi": "निलंबन पुल केबल में क्षैतिज खिंचाव",
+          "question_en": "If 'L' is the span of a light suspension bridge whose each cable carries total weight (w) uniformly distributed horizontally and the central dip is 'y', the horizontal pull at each support is:",
+          "question_hi": "यदि एक हल्के निलंबन पुल (suspension bridge) का विस्तार 'L' है, प्रत्येक केबल कुल भार 'w' वहन करती है और केंद्रीय झोल (central dip) 'y' है, तो प्रत्येक आलंब पर क्षैतिज खिंचाव कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$wL/4y$",
+              "hi": "$wL/4y$"
+            },
+            "B": {
+              "en": "$wL/8y$",
+              "hi": "$wL/8y$"
+            },
+            "C": {
+              "en": "$wL/2y$",
+              "hi": "$wL/2y$"
+            },
+            "D": {
+              "en": "$wL/y$",
+              "hi": "$wL/y$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: For a parabolic suspension cable carrying total uniform load $w$ (so load per unit horizontal length is $w/L$) over span L, the maximum mid-span equivalent simply supported bending moment is $M_{\\max} = \\frac{wL}{8}$.\nStep 2: At the lowest point (central dip y), moment equilibrium requires $H \\cdot y = M_{\\max} = \\frac{wL}{8}$.\nStep 3: Solving gives horizontal pull $H = \\frac{wL}{8y}$. Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: कुल एकसमान भार w होने पर समतुल्य मध्य नमन आघूर्ण $M_{\\max} = \\frac{wL}{8}$ होता है।\nStep 2: केंद्र पर संतुलन से $H \\cdot y = \\frac{wL}{8}$।\nStep 3: अतः क्षैतिज खिंचाव $H = \\frac{wL}{8y}$। सही विकल्प (B) है।",
+          "formula_used": "$H = \\frac{wL}{8y}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 86
+        },
+        {
+          "id": "SOM-P6-S26-Q08",
+          "pdf_q_no": 251,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Stepped Shaft Angle of Twist",
+          "topic_hi": "स्टेप्ड शाफ्ट का ऐंठन कोण",
+          "question_en": "Calculate the total angle of twist for a stepped shaft (same material G) subjected to torque T in series, consisting of a segment of diameter $D = 2d$, length $l$ and a segment of diameter $d$, length $2l$ (shown on PDF p.93).",
+          "question_hi": "PDF पेज 93 पर दर्शाए गए स्टेप्ड शाफ्ट (व्यास $D = 2d$, लंबाई $l$ तथा व्यास $d$, लंबाई $2l$, समान पदार्थ G) पर टॉर्क T लगने से कुल ऐंठन कोण कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{Tl}{\\pi G d^4}$",
+              "hi": "$\\frac{Tl}{\\pi G d^4}$"
+            },
+            "B": {
+              "en": "$\\frac{66Tl}{\\pi G d^4}$",
+              "hi": "$\\frac{66Tl}{\\pi G d^4}$"
+            },
+            "C": {
+              "en": "$\\frac{Tl}{66 G d^4}$",
+              "hi": "$\\frac{Tl}{66 G d^4}$"
+            },
+            "D": {
+              "en": "$\\frac{36Tl}{\\pi G d^4}$",
+              "hi": "$\\frac{36Tl}{\\pi G d^4}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: In series, $\\theta = \\theta_1 + \\theta_2 = \\frac{32T l_1}{\\pi G d_1^4} + \\frac{32T l_2}{\\pi G d_2^4}$.\nStep 2: Larger segment ($D = 2d$, length $l$): $\\theta_1 = \\frac{32Tl}{\\pi G (16d^4)} = \\frac{2Tl}{\\pi G d^4}$. Smaller segment ($d$, length $2l$): $\\theta_2 = \\frac{32T(2l)}{\\pi G d^4} = \\frac{64Tl}{\\pi G d^4}$.\nStep 3: Total $\\theta = \\frac{2Tl + 64Tl}{\\pi G d^4} = \\frac{66Tl}{\\pi G d^4}$. Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: बड़े हिस्से ($2d, l$) के लिए $\\theta_1 = \\frac{32Tl}{\\pi G (16d^4)} = \\frac{2Tl}{\\pi G d^4}$।\nStep 2: छोटे हिस्से ($d, 2l$) के लिए $\\theta_2 = \\frac{64Tl}{\\pi G d^4}$।\nStep 3: कुल कोण $\\theta = \\frac{66Tl}{\\pi G d^4}$। सही विकल्प (B) है।",
+          "formula_used": "$\\theta = \\frac{32T}{\\pi G}\\left(\\frac{l}{16d^4} + \\frac{2l}{d^4}\\right) = \\frac{66Tl}{\\pi G d^4}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Stepped circular shaft on PDF p.93 with two segments in series under torque T: diameter D = 2d (length l) and diameter d (length 2l).",
+          "verification_status": "verified",
+          "issue_note": "PDF OCR prints '1' instead of 'l' in options (b)-(d) and 'TI' in (a); cleaned to 'l'.",
+          "source_page": 93
+        },
+        {
+          "id": "SOM-P6-S26-Q09",
+          "pdf_q_no": 307,
+          "subject": "Strength of Materials",
+          "chapter_en": "Columns and Struts",
+          "chapter_hi": "कॉलम तथा स्ट्रट",
+          "topic_en": "Slenderness Ratio of Circular Column",
+          "topic_hi": "वृत्ताकार कॉलम का तनुता अनुपात",
+          "question_en": "A long solid circular column has diameter D and effective length L. The slenderness ratio of the column is:",
+          "question_hi": "व्यास D और लंबाई L वाले एक लंबे ठोस वृत्ताकार कॉलम का तनुता अनुपात (slenderness ratio) कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{2L}{D}$",
+              "hi": "$\\frac{2L}{D}$"
+            },
+            "B": {
+              "en": "$\\frac{4L}{D}$",
+              "hi": "$\\frac{4L}{D}$"
+            },
+            "C": {
+              "en": "$\\frac{L}{D}$",
+              "hi": "$\\frac{L}{D}$"
+            },
+            "D": {
+              "en": "$\\frac{L}{4D}$",
+              "hi": "$\\frac{L}{4D}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Radius of gyration $k = \\sqrt{\\frac{I}{A}} = \\sqrt{\\frac{\\pi D^4 / 64}{\\pi D^2 / 4}} = \\sqrt{\\frac{D^2}{16}} = \\frac{D}{4}$.\nStep 2: Slenderness ratio $\\lambda = \\frac{L}{k} = \\frac{L}{D/4} = \\frac{4L}{D}$.\nStep 3: Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: ठोस वृत्त की घूर्णन त्रिज्या $k = \\sqrt{\\frac{I}{A}} = \\frac{D}{4}$।\nStep 2: तनुता अनुपात $= \\frac{L}{k} = \\frac{L}{D/4} = \\frac{4L}{D}$।\nStep 3: सही विकल्प (B) है।",
+          "formula_used": "$k = \\frac{D}{4},\\; \\lambda = \\frac{L}{k} = \\frac{4L}{D}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 106
+        },
+        {
+          "id": "SOM-P6-S26-Q10",
+          "pdf_q_no": 42,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Uniform Rod Self-Weight Elongation",
+          "topic_hi": "समान छड़ का स्वयं भार विस्तार",
+          "question_en": "Choose the INCORRECT option for the equation of elongation of a uniform rod having length L and total self-weight W:",
+          "question_hi": "लंबाई L और स्वयं के भार W वाली एकसमान छड़ के विस्तार समीकरण के लिए गलत (INCORRECT) विकल्प चुनिए:",
+          "options": {
+            "A": {
+              "en": "$\\delta = \\frac{WL}{2AE}$",
+              "hi": "$\\delta = \\frac{WL}{2AE}$"
+            },
+            "B": {
+              "en": "$\\delta = \\frac{2WL}{AE}$",
+              "hi": "$\\delta = \\frac{2WL}{AE}$"
+            },
+            "C": {
+              "en": "$\\delta = \\frac{WL}{AE}$",
+              "hi": "$\\delta = \\frac{WL}{AE}$"
+            },
+            "D": {
+              "en": "Both $\\delta = \\frac{2WL}{AE}$ and $\\delta = \\frac{WL}{AE}$",
+              "hi": "$\\delta = \\frac{2WL}{AE}$ और $\\delta = \\frac{WL}{AE}$ दोनों"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Integrating elongation of differential element dx carrying weight $W_x = \\frac{W}{L} x$ gives $\\delta = \\int_0^L \\frac{(Wx/L)}{AE}\\,dx = \\frac{WL}{2AE}$.\nStep 2: Therefore, both $\\frac{2WL}{AE}$ (B) and $\\frac{WL}{AE}$ (C) are incorrect equations for self-weight elongation.\nStep 3: Option (D) includes both incorrect options. Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: स्वयं के भार से एकसमान छड़ का सही विस्तार $\\delta = \\frac{WL}{2AE}$ होता है।\nStep 2: अतः विकल्प (B) और (C) दोनों गलत हैं।\nStep 3: सही विकल्प (D) है।",
+          "formula_used": "$\\delta = \\frac{WL}{2AE}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 47
+        }
+      ]
+    },
+    {
+      "set_number": 27,
+      "set_name": "Set 27 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "SOM-P6-S27-Q01",
+          "pdf_q_no": 152,
+          "subject": "Strength of Materials",
+          "chapter_en": "Complex or Compound Stresses",
+          "chapter_hi": "सम्मिश्र या संयुक्त प्रतिबल",
+          "topic_en": "2D Shear Strain Component",
+          "topic_hi": "2D अपरूपण विकृति घटक",
+          "question_en": "In two-dimensional stress-strain analysis, the engineering shear strain component ($\\gamma_{xy}$) in the XY plane is written as:",
+          "question_hi": "द्वि-आयामी प्रतिबल-विकृति विश्लेषण में XY तल के अनुदिश अपरूपण विकृति घटक ($\\gamma_{xy}$) को कैसे लिखा जाता है?",
+          "options": {
+            "A": {
+              "en": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y}$",
+              "hi": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y}$"
+            },
+            "B": {
+              "en": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial x} - \\frac{\\partial v}{\\partial y}$",
+              "hi": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial x} - \\frac{\\partial v}{\\partial y}$"
+            },
+            "C": {
+              "en": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}$",
+              "hi": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}$"
+            },
+            "D": {
+              "en": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial y} - \\frac{\\partial v}{\\partial x}$",
+              "hi": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial y} - \\frac{\\partial v}{\\partial x}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Let u and v be displacement components in the x and y directions respectively.\nStep 2: Small-angle distortion of a right-angled element gives $\\phi_1 = \\frac{\\partial v}{\\partial x}$ and $\\phi_2 = \\frac{\\partial u}{\\partial y}$.\nStep 3: Total engineering shear strain $\\gamma_{xy} = \\phi_1 + \\phi_2 = \\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}$. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: यदि x और y दिशाओं में विस्थापन u और v हों, तो कोण परिवर्तन $\\frac{\\partial v}{\\partial x}$ और $\\frac{\\partial u}{\\partial y}$ होते हैं।\nStep 2: कुल अपरूपण विकृति $\\gamma_{xy} = \\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}$।\nStep 3: सही विकल्प (C) है।",
+          "formula_used": "$\\gamma_{xy} = \\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF prints uppercase Y_xy instead of Greek gamma_xy.",
+          "source_page": 69
+        },
+        {
+          "id": "SOM-P6-S27-Q02",
+          "pdf_q_no": 174,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "SF at End A of Triangularly Loaded SSB",
+          "topic_hi": "त्रिभुजाकार भार वाली SSB में A पर कर्तन बल",
+          "question_en": "Determine the value of shear force at support A (the heavy-load end carrying w/unit length) of a simply supported beam AB of span l with triangular UVL varying from w at A to 0 at B (as shown on PDF p.75).",
+          "question_hi": "PDF पेज 75 के चित्र अनुसार विस्तार l वाली शुद्ध आलंबित बीम AB पर A पर w से B पर 0 तक त्रिभुजाकार भार लगा है। बिंदु A पर कर्तन बल कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{wl}{6}$",
+              "hi": "$\\frac{wl}{6}$"
+            },
+            "B": {
+              "en": "$\\frac{wl}{2}$",
+              "hi": "$\\frac{wl}{2}$"
+            },
+            "C": {
+              "en": "$\\frac{wl}{3}$",
+              "hi": "$\\frac{wl}{3}$"
+            },
+            "D": {
+              "en": "$wl$",
+              "hi": "$wl$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Total triangular load $W = \\frac{1}{2} w l$, acting at centroid distance $\\frac{l}{3}$ from A (and $\\frac{2l}{3}$ from B).\nStep 2: Taking moments about B: $R_A \\cdot l = \\left(\\frac{wl}{2}\\right)\\left(\\frac{2l}{3}\\right) \\Rightarrow R_A = \\frac{wl}{3}$.\nStep 3: Shear force at support A equals $R_A = \\frac{wl}{3}$. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: कुल भार $= \\frac{1}{2} wl$, जो B से $\\frac{2l}{3}$ दूरी पर कार्य करता है।\nStep 2: B के सापेक्ष आघूर्ण से $R_A \\cdot l = \\frac{wl}{2} \\times \\frac{2l}{3} \\Rightarrow R_A = \\frac{wl}{3}$।\nStep 3: अतः A पर कर्तन बल $= \\frac{wl}{3}$। सही विकल्प (C) है।",
+          "formula_used": "$R_A = \\frac{wl}{3},\\; R_B = \\frac{wl}{6}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Simply supported beam AB of length l carrying triangular load varying from w/unit length at A to 0 at B (PDF p.75).",
+          "verification_status": "verified",
+          "issue_note": "PDF options print uppercase 'W' instead of load intensity 'w' (dimensionally wl/3 is correct for w in N/m).",
+          "source_page": 75
+        },
+        {
+          "id": "SOM-P6-S27-Q03",
+          "pdf_q_no": 227,
+          "subject": "Strength of Materials",
+          "chapter_en": "Theory of Simple Bending",
+          "chapter_hi": "सरल नमन का सिद्धांत",
+          "topic_en": "Combined Bending and Torsion Ratio",
+          "topic_hi": "संयुक्त नमन व मरोड़ अनुपात",
+          "question_en": "In order to produce bending and shear stresses of equal magnitudes at the extreme fibres of a solid circular cross-section under combined bending and torsion, the ratio of bending moment to twisting moment ($M/T$) must be:",
+          "question_hi": "संयुक्त नमन और मरोड़ के अंतर्गत ठोस वृत्ताकार काट के बाहरी रेशों पर बराबर परिमाण के नमन और अपरूपण प्रतिबल उत्पन्न करने के लिए, नमन आघूर्ण और मरोड़ आघूर्ण ($M/T$) का अनुपात क्या होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "1/4",
+              "hi": "1/4"
+            },
+            "B": {
+              "en": "1",
+              "hi": "1"
+            },
+            "C": {
+              "en": "2",
+              "hi": "2"
+            },
+            "D": {
+              "en": "1/2",
+              "hi": "1/2"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Maximum bending stress $\\sigma_b = \\frac{32M}{\\pi d^3}$; maximum torsional shear stress $\\tau = \\frac{16T}{\\pi d^3}$.\nStep 2: Equating magnitudes: $\\frac{32M}{\\pi d^3} = \\frac{16T}{\\pi d^3}$.\nStep 3: Solving gives $\\frac{M}{T} = \\frac{16}{32} = \\frac{1}{2}$. Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: $\\sigma_b = \\frac{32M}{\\pi d^3}$ और $\\tau = \\frac{16T}{\\pi d^3}$।\nStep 2: दोनों को बराबर रखने पर $32M = 16T$।\nStep 3: अतः $\\frac{M}{T} = \\frac{1}{2}$। सही विकल्प (D) है।",
+          "formula_used": "$\\frac{32M}{\\pi d^3} = \\frac{16T}{\\pi d^3} \\Rightarrow \\frac{M}{T} = \\frac{1}{2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2011,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 87
+        },
+        {
+          "id": "SOM-P6-S27-Q04",
+          "pdf_q_no": 253,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Shear Stress Distribution in Hollow Shaft",
+          "topic_hi": "खोखले शाफ्ट में अपरूपण प्रतिबल वितरण",
+          "question_en": "Choose the CORRECT diagram (shown on PDF p.93) for the torsional shear stress distribution along the radius of a hollow circular shaft:",
+          "question_hi": "त्रिज्या के साथ खोखले शाफ्ट में अपरूपण प्रतिबल वितरण के लिए सही आरेख (PDF पेज 93 देखें) चुनिए:",
+          "options": {
+            "A": {
+              "en": "Diagram A (see PDF p.93)",
+              "hi": "आरेख A (PDF पेज 93 देखें)"
+            },
+            "B": {
+              "en": "Diagram B (see PDF p.93)",
+              "hi": "आरेख B (PDF पेज 93 देखें)"
+            },
+            "C": {
+              "en": "Diagram C (see PDF p.93)",
+              "hi": "आरेख C (PDF पेज 93 देखें)"
+            },
+            "D": {
+              "en": "Diagram D: linear variation existing only from inner radius r_i to outer radius r_o",
+              "hi": "आरेख D: केवल आंतरिक त्रिज्या r_i से बाहरी त्रिज्या r_o के बीच रैखिक (linear) वितरण"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: From the torsion equation, $\\tau = \\frac{T}{J} r$, so shear stress varies linearly with radius $r$.\nStep 2: Because a hollow shaft contains no material for $r < r_i$, stress exists only within the wall thickness $r_i \\le r \\le r_o$, rising linearly from $\\tau_{\\min}$ at $r_i$ to $\\tau_{\\max}$ at $r_o$.\nStep 3: Per PDF p.93 diagrams, option (D) is correct.",
+          "explanation_hi": "Step 1: $\\tau \\propto r$ के अनुसार प्रतिबल त्रिज्या के साथ रैखिक रूप से बढ़ता है।\nStep 2: खोखले शाफ्ट में केवल $r_i$ से $r_o$ तक धातु होती है, इसलिए प्रतिबल $r_i$ पर $\\tau_{\\min}$ से $r_o$ पर $\\tau_{\\max}$ तक सीधी रेखा में बढ़ता है।\nStep 3: PDF पेज 93 के अनुसार सही विकल्प (D) है।",
+          "formula_used": "$\\tau(r) = \\frac{T}{J} r,\\; r_i \\le r \\le r_o$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Options (a)-(d) are radial shear stress distribution diagrams on PDF p.93; correct option (d) shows linear distribution strictly between inner and outer radii.",
+          "verification_status": "verified",
+          "issue_note": "Option diagrams A, B, C are bitmap images on PDF p.93 without embedded text labels.",
+          "source_page": 93
+        },
+        {
+          "id": "SOM-P6-S27-Q05",
+          "pdf_q_no": 308,
+          "subject": "Strength of Materials",
+          "chapter_en": "Columns and Struts",
+          "chapter_hi": "कॉलम तथा स्ट्रट",
+          "topic_en": "Core (Kern) of Circular Section",
+          "topic_hi": "वृत्ताकार काट का कोर (Kern)",
+          "question_en": "The diameter of the core (kern) of a solid circular section of diameter d is:",
+          "question_hi": "व्यास d वाले ठोस वृत्ताकार काट के कोर (core/kern) का व्यास कितना होता है?",
+          "options": {
+            "A": {
+              "en": "$d/3$",
+              "hi": "$d/3$"
+            },
+            "B": {
+              "en": "$d/4$",
+              "hi": "$d/4$"
+            },
+            "C": {
+              "en": "$d/\\sqrt{2}$",
+              "hi": "$d/\\sqrt{2}$"
+            },
+            "D": {
+              "en": "$d/2$",
+              "hi": "$d/2$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: For zero tension anywhere on the circular cross-section, direct compressive stress must equal or exceed bending stress: $\\frac{P}{A} \\ge \\frac{Pe}{Z}$.\nStep 2: Thus maximum eccentricity $e_{\\max} = \\frac{Z}{A} = \\frac{\\pi d^3 / 32}{\\pi d^2 / 4} = \\frac{d}{8}$.\nStep 3: Diameter of the circular core $= 2 e_{\\max} = 2 \\times \\frac{d}{8} = \\frac{d}{4}$ (the 'middle-fourth rule'). Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: बिना तनाव के लिए $e \\le \\frac{Z}{A} = \\frac{\\pi d^3 / 32}{\\pi d^2 / 4} = \\frac{d}{8}$।\nStep 2: कोर का व्यास $= 2e = 2 \\times \\frac{d}{8} = \\frac{d}{4}$।\nStep 3: सही विकल्प (B) $d/4$ है।",
+          "formula_used": "$e_{\\max} = \\frac{d}{8} \\Rightarrow d_{\\mathrm{core}} = \\frac{d}{4}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 106
+        },
+        {
+          "id": "SOM-P6-S27-Q06",
+          "pdf_q_no": 49,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Elastic-Perfectly Plastic Curve",
+          "topic_hi": "रैखिक प्रत्यास्थ-संपूर्ण प्लास्टिक वक्र",
+          "question_en": "Which of the curves (shown on PDF p.48) is best suited for a linear elastic-perfectly plastic material?",
+          "question_hi": "रैखिक प्रत्यास्थ-संपूर्ण प्लास्टिक (linear elastic-perfectly plastic) सामग्री के लिए सही प्रतिबल-विकृति वक्र (PDF पेज 48 देखें) कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Curve A (see PDF p.48)",
+              "hi": "वक्र A (PDF पेज 48 देखें)"
+            },
+            "B": {
+              "en": "Curve B: linear elastic rising line followed by a horizontal flat plateau",
+              "hi": "वक्र B: सीधी प्रत्यास्थ रेखा के बाद क्षैतिज (सपाट) प्लास्टिक रेखा"
+            },
+            "C": {
+              "en": "Curve C (see PDF p.48)",
+              "hi": "वक्र C (PDF पेज 48 देखें)"
+            },
+            "D": {
+              "en": "Curve D (see PDF p.48)",
+              "hi": "वक्र D (PDF पेज 48 देखें)"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: In a linear elastic-perfectly plastic model, stress rises linearly with strain up to yield stress $\\sigma_y$.\nStep 2: Beyond $\\sigma_y$, plastic deformation continues indefinitely at constant stress (horizontal flat line, zero strain hardening).\nStep 3: Per PDF p.48 diagrams, option (B) is correct.",
+          "explanation_hi": "Step 1: इसमें प्रतिबल पराभव बिंदु ($\\sigma_y$) तक सीधी रेखा में बढ़ता है।\nStep 2: इसके बाद प्रतिबल स्थिर रहकर (सपाट क्षैतिज रेखा) विकृति लगातार बढ़ती जाती है।\nStep 3: PDF पेज 48 के अनुसार सही विकल्प (B) है।",
+          "formula_used": "Not applicable",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Options (a)-(d) are stress-strain curves on PDF p.48; correct option (b) is bilinear elastic up to yield followed by a horizontal flat line.",
+          "verification_status": "verified",
+          "issue_note": "Option curves A, C, D are bitmap images on PDF p.48 without embedded text labels.",
+          "source_page": 48
+        },
+        {
+          "id": "SOM-P6-S27-Q07",
+          "pdf_q_no": 157,
+          "subject": "Strength of Materials",
+          "chapter_en": "Complex or Compound Stresses",
+          "chapter_hi": "सम्मिश्र या संयुक्त प्रतिबल",
+          "topic_en": "Max Shear Stress on Mohr's Circle",
+          "topic_hi": "मोहर वृत्त में अधिकतम अपरूपण प्रतिबल",
+          "question_en": "When two mutually perpendicular principal stresses are unequal but alike (same sign), the maximum shear stress is represented by:",
+          "question_hi": "जब दो परस्पर लंबवत मुख्य प्रतिबल असमान परंतु समान प्रकृति (दोनों तनन या दोनों संपीडन) के हों, तो अधिकतम अपरूपण प्रतिबल को किससे दर्शाया जाता है?",
+          "options": {
+            "A": {
+              "en": "The diameter of the Mohr's circle",
+              "hi": "मोहर वृत्त के व्यास से"
+            },
+            "B": {
+              "en": "Half the diameter of the Mohr's circle",
+              "hi": "मोहर वृत्त के व्यास के आधे (त्रिज्या) से"
+            },
+            "C": {
+              "en": "One-third the diameter of the Mohr's circle",
+              "hi": "मोहर वृत्त के व्यास के एक-तिहाई से"
+            },
+            "D": {
+              "en": "One-fourth the diameter of the Mohr's circle",
+              "hi": "मोहर वृत्त के व्यास के एक-चौथाई से"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Diameter of Mohr's circle equals $(\\sigma_1 - \\sigma_2)$.\nStep 2: Maximum in-plane shear stress is $\\tau_{\\max} = \\frac{\\sigma_1 - \\sigma_2}{2}$, which equals the radius (half the diameter) of Mohr's circle.\nStep 3: Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: मोहर वृत्त का व्यास $= \\sigma_1 - \\sigma_2$ होता है।\nStep 2: अधिकतम कर्तन प्रतिबल $\\tau_{\\max} = \\frac{\\sigma_1 - \\sigma_2}{2}$ (व्यास का आधा / त्रिज्या)।\nStep 3: सही विकल्प (B) है।",
+          "formula_used": "$\\tau_{\\max} = R = \\frac{D_{\\mathrm{Mohr}}}{2} = \\frac{\\sigma_1 - \\sigma_2}{2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "01.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 70
+        },
+        {
+          "id": "SOM-P6-S27-Q08",
+          "pdf_q_no": 180,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "BMD for Loaded Beam",
+          "topic_hi": "भारित बीम का BMD",
+          "question_en": "Consider the loaded beam shown on PDF p.76. Choose the CORRECT option for the bending moment diagram (BMD) of that beam:",
+          "question_hi": "PDF पेज 76 पर दर्शाई गई भारित बीम पर विचार कीजिए और उसके लिए सही नमन आघूर्ण आरेख (BMD) का चयन कीजिए:",
+          "options": {
+            "A": {
+              "en": "BMD option A (see PDF p.76)",
+              "hi": "BMD विकल्प A (PDF पेज 76 देखें)"
+            },
+            "B": {
+              "en": "BMD option B (see PDF p.76)",
+              "hi": "BMD विकल्प B (PDF पेज 76 देखें)"
+            },
+            "C": {
+              "en": "BMD option C (see PDF p.76)",
+              "hi": "BMD विकल्प C (PDF पेज 76 देखें)"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Bending moment diagrams correspond to the integral of the shear force diagram along each span segment.\nStep 2: Comparing the linear/parabolic segments and sign conventions of the loaded beam shown on PDF p.76 matches BMD option (A).\nStep 3: Thus, option (A) is correct (refer to the bitmap figure on PDF p.76 to inspect exact loading).",
+          "explanation_hi": "Step 1: नमन आघूर्ण आरेख (BMD) कर्तन बल आरेख (SFD) के समाकलन के अनुसार प्रत्येक खंड में बनता है।\nStep 2: PDF पेज 76 की भारित बीम के लिए सही BMD विकल्प (A) है।\nStep 3: (सटीक आरेख PDF पेज 76 पर देखें।)",
+          "formula_used": "Not applicable",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Question beam diagram and options (a)-(c) BMD drawings are embedded bitmap images on PDF p.76; PDF key identifies (a) as correct.",
+          "verification_status": "verified",
+          "issue_note": "Loaded beam and BMD options are bitmap images on PDF p.76 without text labels for loads or spans.",
+          "source_page": 76
+        },
+        {
+          "id": "SOM-P6-S27-Q09",
+          "pdf_q_no": 228,
+          "subject": "Strength of Materials",
+          "chapter_en": "Theory of Simple Bending",
+          "chapter_hi": "सरल नमन का सिद्धांत",
+          "topic_en": "Ratio of MOI: Circle to Square (Same Area)",
+          "topic_hi": "समान क्षेत्रफल में वृत्त व वर्ग के जड़त्व आघूर्ण का अनुपात",
+          "question_en": "The ratio of centroidal moment of inertia of a circle to that of a square having the same area is:",
+          "question_hi": "समान क्षेत्रफल वाले एक वृत्त और एक वर्ग के केंद्रीय अक्ष के परितः जड़त्व आघूर्ण का अनुपात ($I_{\\mathrm{circle}} / I_{\\mathrm{square}}$) कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{3}{\\pi}$",
+              "hi": "$\\frac{3}{\\pi}$"
+            },
+            "B": {
+              "en": "$\\frac{3}{2\\pi}$",
+              "hi": "$\\frac{3}{2\\pi}$"
+            },
+            "C": {
+              "en": "$\\frac{4}{\\pi}$",
+              "hi": "$\\frac{4}{\\pi}$"
+            },
+            "D": {
+              "en": "$\\frac{5}{9\\pi}$",
+              "hi": "$\\frac{5}{9\\pi}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Equal areas: $a^2 = \\frac{\\pi d^2}{4} \\Rightarrow a^4 = \\frac{\\pi^2 d^4}{16}$.\nStep 2: Centroidal moments of inertia: $I_c = \\frac{\\pi d^4}{64}$ and $I_s = \\frac{a^4}{12} = \\frac{\\pi^2 d^4}{192}$.\nStep 3: Ratio $\\frac{I_c}{I_s} = \\frac{\\pi d^4 / 64}{\\pi^2 d^4 / 192} = \\frac{192}{64\\pi} = \\frac{3}{\\pi} \\approx 0.955$. Thus, option (A) is correct.",
+          "explanation_hi": "Step 1: समान क्षेत्रफल: $a^2 = \\frac{\\pi d^2}{4} \\Rightarrow a^4 = \\frac{\\pi^2 d^4}{16}$।\nStep 2: $I_c = \\frac{\\pi d^4}{64}$ और $I_s = \\frac{a^4}{12} = \\frac{\\pi^2 d^4}{192}$।\nStep 3: अनुपात $\\frac{I_c}{I_s} = \\frac{192}{64\\pi} = \\frac{3}{\\pi}$। सही विकल्प (A) है।",
+          "formula_used": "$\\frac{I_{\\mathrm{circle}}}{I_{\\mathrm{square}}} = \\frac{3}{\\pi}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Verified via PDF coordinate layout: option (a) prints 3 over pi (3/pi), even though raw pypdf text stream flips numerator/denominator. Matches exact calculation 3/pi = 0.955.",
+          "source_page": 87
+        },
+        {
+          "id": "SOM-P6-S27-Q10",
+          "pdf_q_no": 256,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Torsional Stiffness Relations",
+          "topic_hi": "मरोड़ कठोरता के संबंध",
+          "question_en": "Consider the following relations for torsional stiffness ($K_T$):\n(1) $K_T = \\frac{T}{\\theta}$\n(2) $K_T = \\frac{GJ}{L}$\n(3) $K_T = \\frac{G\\theta}{L}$\nWhich of the following options is CORRECT?",
+          "question_hi": "मरोड़ कठोरता ($K_T$) के लिए निम्नलिखित संबंधों पर विचार कीजिए:\n(1) $K_T = \\frac{T}{\\theta}$\n(2) $K_T = \\frac{GJ}{L}$\n(3) $K_T = \\frac{G\\theta}{L}$\nकौन-सा विकल्प सही है?",
+          "options": {
+            "A": {
+              "en": "(1), (2) and (3)",
+              "hi": "(1), (2) और (3)"
+            },
+            "B": {
+              "en": "Only (1) and (3)",
+              "hi": "केवल (1) और (3)"
+            },
+            "C": {
+              "en": "Only (1) and (2)",
+              "hi": "केवल (1) और (2)"
+            },
+            "D": {
+              "en": "Only (2) and (3)",
+              "hi": "केवल (2) और (3)"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Torsional stiffness is torque required per unit radian angle of twist: $K_T = \\frac{T}{\\theta}$ — so (1) is true.\nStep 2: From $\\frac{T}{J} = \\frac{G\\theta}{L}$, rearranging gives $\\frac{T}{\\theta} = \\frac{GJ}{L}$ — so (2) is true.\nStep 3: Relation (3) mixes shear stress/strain terms incorrectly and is false. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: प्रति रेडियन ऐंठन के लिए आवश्यक टॉर्क $K_T = \\frac{T}{\\theta}$ होता है — (1) सही।\nStep 2: मरोड़ समीकरण से $\\frac{T}{\\theta} = \\frac{GJ}{L}$ — (2) सही।\nStep 3: (3) गलत है। इसलिए सही विकल्प (C) केवल (1) और (2) है।",
+          "formula_used": "$K_T = \\frac{T}{\\theta} = \\frac{GJ}{L}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF English omits the words 'torsional stiffness (K_T)' in the opening line (present in Hindi).",
+          "source_page": 94
+        }
+      ]
+    },
+    {
+      "set_number": 28,
+      "set_name": "Set 28 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 10,
+      "questions": [
+        {
+          "id": "SOM-P6-S28-Q01",
+          "pdf_q_no": 54,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Axial Stress in Stepped Load Bar (QR)",
+          "topic_hi": "खंड QR में अक्षीय प्रतिबल",
+          "question_en": "A bar of cross-sectional area $700\\ \\mathrm{mm^2}$ is subjected to axial loads as shown on PDF p.50 (P: $63\\ \\mathrm{kN}$ left, Q: $35\\ \\mathrm{kN}$ right, R: $49\\ \\mathrm{kN}$ right, S: $21\\ \\mathrm{kN}$ left). What is the magnitude of stress (in MPa) in section QR?",
+          "question_hi": "$700\\ \\mathrm{mm^2}$ अनुप्रस्थ काट की एक छड़ पर PDF पेज 50 के चित्र अनुसार अक्षीय बल लगे हैं। अनुभाग QR में प्रतिबल (MPa में) का मान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "30",
+              "hi": "30"
+            },
+            "B": {
+              "en": "40",
+              "hi": "40"
+            },
+            "C": {
+              "en": "50",
+              "hi": "50"
+            },
+            "D": {
+              "en": "60",
+              "hi": "60"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: From the free-body diagram of left portion PQ cut inside QR: $F_{QR} = 63 - 35 = 28\\ \\mathrm{kN} = 28000\\ \\mathrm{N}$.\nStep 2: Cross-sectional area $A = 700\\ \\mathrm{mm^2}$.\nStep 3: $\\sigma_{QR} = \\frac{28000}{700} = 40\\ \\mathrm{N/mm^2} = 40\\ \\mathrm{MPa}$. Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: खंड QR में कुल आंतरिक बल $F_{QR} = 63 - 35 = 28\\ \\mathrm{kN} = 28000\\ \\mathrm{N}$।\nStep 2: $\\sigma_{QR} = \\frac{28000}{700} = 40\\ \\mathrm{MPa}$।\nStep 3: सही विकल्प (B) 40 है।",
+          "formula_used": "$\\sigma_{QR} = \\frac{F_{QR}}{A}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Uniform bar PQRS (A = 700 mm^2) on PDF p.50 with axial loads P=63 kN, Q=35 kN, R=49 kN, S=21 kN (same loading as Q40 and Q69).",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 50
+        },
+        {
+          "id": "SOM-P6-S28-Q02",
+          "pdf_q_no": 181,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "Elastic Curve Shape (Pure Bending)",
+          "topic_hi": "शुद्ध नमन में प्रत्यास्थ वक्र का आकार",
+          "question_en": "Determine the shape of the elastic curve between supports B and C (subjected to constant bending moment) for the beam shown on PDF p.77:",
+          "question_hi": "PDF पेज 77 पर दर्शाई गई बीम के आलंब B और C के बीच प्रत्यास्थ वक्र (elastic curve) का आकार कैसा होगा?",
+          "options": {
+            "A": {
+              "en": "A straight line",
+              "hi": "एक सीधी रेखा"
+            },
+            "B": {
+              "en": "Elliptical",
+              "hi": "दीर्घवृत्ताकार"
+            },
+            "C": {
+              "en": "Parabolic",
+              "hi": "परवलयाकार"
+            },
+            "D": {
+              "en": "Circular",
+              "hi": "वृत्ताकार (circular arc)"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: From simple bending theory, $\\frac{M}{I} = \\frac{E}{R} \\Rightarrow R = \\frac{EI}{M}$.\nStep 2: Between supports B and C (no load/shear in the central span), bending moment M is constant along with uniform E and I.\nStep 3: Constant radius of curvature R means the elastic curve is a circular arc. Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: सरल नमन सूत्र से वक्रता त्रिज्या $R = \\frac{EI}{M}$।\nStep 2: आलंब B और C के बीच M, E और I स्थिर रहते हैं, अतः R स्थिर होता है।\nStep 3: स्थिर त्रिज्या का वक्र वृत्ताकार चाप (circular arc) होता है। सही विकल्प (D) है।",
+          "formula_used": "$R = \\frac{EI}{M} = \\mathrm{constant}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Symmetrically loaded overhanging beam ABCD on PDF p.77 producing constant bending moment between supports B and C.",
+          "verification_status": "verified",
+          "issue_note": "PDF Hindi option (D) prints 'परिपत्र' (literal translation of 'circular') instead of 'वृत्ताकार'.",
+          "source_page": 77
+        },
+        {
+          "id": "SOM-P6-S28-Q03",
+          "pdf_q_no": 229,
+          "subject": "Strength of Materials",
+          "chapter_en": "Theory of Simple Bending",
+          "chapter_hi": "सरल नमन का सिद्धांत",
+          "topic_en": "Assertion-Reason on I-Section Beam",
+          "topic_hi": "I-सेक्शन बीम पर कथन-कारण",
+          "question_en": "Assertion (A): The preferred cross-section of a beam subjected to transverse loading is an I-section.\nReason (R): Section modulus of an I-section is low.",
+          "question_hi": "कथन (A): अनुप्रस्थ भार के अधीन बीम का पसंदीदा अनुप्रस्थ काट I-सेक्शन होता है।\nकारण (R): I-सेक्शन का परिच्छेद मापांक (section modulus) कम होता है।",
+          "options": {
+            "A": {
+              "en": "Both A and R are true and R is a correct explanation of A",
+              "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है"
+            },
+            "B": {
+              "en": "Both A and R are true but R is not a correct explanation of A",
+              "hi": "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है"
+            },
+            "C": {
+              "en": "A is true but R is false",
+              "hi": "A सही है परंतु R गलत है"
+            },
+            "D": {
+              "en": "R is true but A is false",
+              "hi": "R सही है परंतु A गलत है"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Assertion (A) is TRUE — I-sections are widely preferred for beams in bending because most area is placed far from the neutral axis (flanges).\nStep 2: Reason (R) explicitly states section modulus of an I-section is LOW, which is FALSE — it is exceptionally HIGH for a given weight/area.\nStep 3: Even the PDF's own explanation says section modulus is 'HIGH', contradicting its printed Ans (A). Therefore, option (C) is correct.",
+          "explanation_hi": "Step 1: कथन (A) सत्य है — अनुप्रस्थ भार (bending) के लिए I-सेक्शन सबसे उपयुक्त माना जाता है।\nStep 2: कारण (R) में लिखा है कि इसका परिच्छेद मापांक 'कम (low)' होता है, जो बिल्कुल गलत (FALSE) है — वास्तव में I-सेक्शन का परिच्छेद मापांक बहुत अधिक (high) होता है।\nStep 3: PDF के अपने हल में भी 'उच्च (high)' लिखा है, फिर भी उत्तर (A) छपा है। सही उत्तर (C) है।",
+          "formula_used": "$Z = \\frac{I}{y_{\\max}} \\text{ (high for I-section)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Statement",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "answer_mismatch",
+          "issue_note": "Reason (R) prints 'Section modulus of I section is low' (FALSE), while the PDF's own explanation states it is 'उच्च (High)' yet marks Ans (A) instead of (C).",
+          "source_page": 87
+        },
+        {
+          "id": "SOM-P6-S28-Q04",
+          "pdf_q_no": 258,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Power Transmitted Ratio of Shafts",
+          "topic_hi": "शाफ्टों की संचरित शक्ति का अनुपात",
+          "question_en": "Two solid shafts A and B are made of the same material (and run at the same speed). The diameter of shaft B is twice that of shaft A. The ratio of power which can be transmitted by shaft A to that of shaft B is:",
+          "question_hi": "समान पदार्थ से बने दो ठोस शाफ्ट A और B में शाफ्ट B का व्यास शाफ्ट A के व्यास का दोगुना है। समान चाल पर A और B द्वारा संचरित शक्ति का अनुपात ($P_A / P_B$) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1/2",
+              "hi": "1/2"
+            },
+            "B": {
+              "en": "1/4",
+              "hi": "1/4"
+            },
+            "C": {
+              "en": "1/8",
+              "hi": "1/8"
+            },
+            "D": {
+              "en": "1/16",
+              "hi": "1/16"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Power $P = \\frac{2\\pi N T}{60}$ and torque capacity $T = \\frac{\\pi}{16}\\tau d^3$.\nStep 2: For same material ($\\tau$ same) and same speed N, $P \\propto T \\propto d^3$.\nStep 3: $\\frac{P_A}{P_B} = \\left(\\frac{d_A}{d_B}\\right)^3 = \\left(\\frac{d}{2d}\\right)^3 = \\frac{1}{8}$. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: समान चाल और समान पदार्थ के लिए शक्ति $P \\propto T \\propto d^3$।\nStep 2: $\\frac{P_A}{P_B} = \\left(\\frac{d_A}{2d_A}\\right)^3 = \\frac{1}{8}$।\nStep 3: सही विकल्प (C) 1/8 है।",
+          "formula_used": "$\\frac{P_A}{P_B} = \\left(\\frac{d_A}{d_B}\\right)^3 = \\frac{1}{8}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Question implicitly assumes both shafts run at the same rotational speed N.",
+          "source_page": 95
+        },
+        {
+          "id": "SOM-P6-S28-Q05",
+          "pdf_q_no": 69,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Axial Stress in Stepped Load Bar (PQ)",
+          "topic_hi": "खंड PQ में अक्षीय प्रतिबल",
+          "question_en": "A bar of cross-sectional area $700\\ \\mathrm{mm^2}$ is subjected to axial loads as shown on PDF p.53 (P: $63\\ \\mathrm{kN}$ left, Q: $35\\ \\mathrm{kN}$ right, R: $49\\ \\mathrm{kN}$ right, S: $21\\ \\mathrm{kN}$ left). What is the magnitude of stress (in MPa) in section PQ?",
+          "question_hi": "$700\\ \\mathrm{mm^2}$ अनुप्रस्थ काट की एक छड़ पर PDF पेज 53 के चित्र अनुसार अक्षीय बल लगे हैं। अनुभाग PQ में प्रतिबल (MPa में) का मान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "30",
+              "hi": "30"
+            },
+            "B": {
+              "en": "40",
+              "hi": "40"
+            },
+            "C": {
+              "en": "50",
+              "hi": "50"
+            },
+            "D": {
+              "en": "90",
+              "hi": "90"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Cutting in section PQ from the left end P reveals axial load $F_{PQ} = 63\\ \\mathrm{kN} = 63000\\ \\mathrm{N}$.\nStep 2: Cross-sectional area $A = 700\\ \\mathrm{mm^2}$.\nStep 3: $\\sigma_{PQ} = \\frac{63000}{700} = 90\\ \\mathrm{N/mm^2} = 90\\ \\mathrm{MPa}$. Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: खंड PQ में आंतरिक अक्षीय बल $F_{PQ} = 63000\\ \\mathrm{N}$।\nStep 2: $\\sigma_{PQ} = \\frac{63000}{700} = 90\\ \\mathrm{MPa}$।\nStep 3: सही विकल्प (D) 90 है।",
+          "formula_used": "$\\sigma_{PQ} = \\frac{F_{PQ}}{A}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Uniform bar PQRS (A = 700 mm^2) on PDF p.53 subjected to axial loads 63 kN at P, 35 kN at Q, 49 kN at R, 21 kN at S.",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 53
+        },
+        {
+          "id": "SOM-P6-S28-Q06",
+          "pdf_q_no": 182,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "UDL from Maximum Bending Moment",
+          "topic_hi": "अधिकतम BM से UDL ज्ञात करना",
+          "question_en": "A simply supported beam of diameter $75\\ \\mathrm{mm}$ and span length $10\\ \\mathrm{m}$ is subjected to a UDL of $w\\ \\mathrm{kN/m}$. If the maximum bending moment produced is $6.75\\ \\mathrm{kN\\cdot m}$, what is the value of $w$ (in $\\mathrm{kN/m}$)?",
+          "question_hi": "$75\\ \\mathrm{mm}$ व्यास और $10\\ \\mathrm{m}$ लंबाई की शुद्ध आलंबित बीम पर $w\\ \\mathrm{kN/m}$ का UDL लगा है। यदि अधिकतम नमन आघूर्ण $6.75\\ \\mathrm{kN\\cdot m}$ है, तो $w$ का मान ($\\mathrm{kN/m}$ में) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "B": {
+              "en": "0.54",
+              "hi": "0.54"
+            },
+            "C": {
+              "en": "2",
+              "hi": "2"
+            },
+            "D": {
+              "en": "5.4",
+              "hi": "5.4"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: $M_{\\max} = \\frac{wl^2}{8} = 6.75\\ \\mathrm{kN\\cdot m}$, span $l = 10\\ \\mathrm{m}$. (Diameter is unused extra data.)\nStep 2: $w = \\frac{8 M_{\\max}}{l^2} = \\frac{8 \\times 6.75}{10^2} = \\frac{54}{100}$.\nStep 3: $w = 0.54\\ \\mathrm{kN/m}$. Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: $M_{\\max} = \\frac{wl^2}{8} = 6.75$, $l = 10\\ \\mathrm{m}$।\nStep 2: $w = \\frac{8 \\times 6.75}{100} = 0.54\\ \\mathrm{kN/m}$।\nStep 3: सही विकल्प (B) 0.54 है।",
+          "formula_used": "$w = \\frac{8 M_{\\max}}{l^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "23.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF English prints '75m' (typo for '75mm', unused) and both English/Hindi print 'bending stress produced is 6.75 kN-m' instead of 'bending moment' (kN-m is moment unit).",
+          "source_page": 77
+        },
+        {
+          "id": "SOM-P6-S28-Q07",
+          "pdf_q_no": 260,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Torsional Strength Ratio of Two Shafts",
+          "topic_hi": "दो शाफ्टों की मरोड़ सामर्थ्य का अनुपात",
+          "question_en": "Two solid shafts are made of the same material and have diameters $D$ and $D/2$. The ratio of torsional strength of the bigger shaft to the smaller shaft is:",
+          "question_hi": "समान पदार्थ से बने दो ठोस शाफ्टों का व्यास $D$ और $D/2$ है। बड़े शाफ्ट और छोटे शाफ्ट की मरोड़ सामर्थ्य का अनुपात कितना होगा?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "8",
+              "hi": "8"
+            },
+            "D": {
+              "en": "16",
+              "hi": "16"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Torsional strength (maximum torque capacity) of a solid shaft is $T = \\frac{\\pi}{16}\\tau d^3 \\propto d^3$.\nStep 2: $\\frac{T_{\\mathrm{big}}}{T_{\\mathrm{small}}} = \\left(\\frac{D}{D/2}\\right)^3 = 2^3$.\nStep 3: $= 8$. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: ठोस शाफ्ट की मरोड़ सामर्थ्य $T = \\frac{\\pi}{16}\\tau d^3 \\propto d^3$।\nStep 2: $\\frac{T_{\\mathrm{big}}}{T_{\\mathrm{small}}} = \\left(\\frac{D}{D/2}\\right)^3 = 2^3 = 8$।\nStep 3: सही विकल्प (C) 8 है।",
+          "formula_used": "$\\frac{T_1}{T_2} = \\left(\\frac{d_1}{d_2}\\right)^3 = 8$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 95
+        },
+        {
+          "id": "SOM-P6-S28-Q08",
+          "pdf_q_no": 70,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Axial Strain in Cylindrical Wall",
+          "topic_hi": "बेलनाकार दीवार में अक्षीय विकृति",
+          "question_en": "Determine the axial strain in a cylindrical wall at mid-depth when Young's modulus is $200\\ \\mathrm{GPa}$, Poisson's ratio is given as $0.6$, and axial and circumferential stresses are equal to $20\\ \\mathrm{MPa}$.",
+          "question_hi": "बेलनाकार दीवार की मध्य गहराई पर अक्षीय विकृति ज्ञात कीजिए जब यंग मापांक $200\\ \\mathrm{GPa}$, प्वासों अनुपात $0.6$ और अक्षीय व परिधीय प्रतिबल दोनों $20\\ \\mathrm{MPa}$ हों।",
+          "options": {
+            "A": {
+              "en": "$2 \\times 10^{-5}$",
+              "hi": "$2 \\times 10^{-5}$"
+            },
+            "B": {
+              "en": "$6 \\times 10^{-5}$",
+              "hi": "$6 \\times 10^{-5}$"
+            },
+            "C": {
+              "en": "$7 \\times 10^{-5}$",
+              "hi": "$7 \\times 10^{-5}$"
+            },
+            "D": {
+              "en": "$4 \\times 10^{-5}$",
+              "hi": "$4 \\times 10^{-5}$"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Generalized Hooke's law for biaxial stress: $\\epsilon_l = \\frac{\\sigma_l}{E} - \\mu \\frac{\\sigma_c}{E}$.\nStep 2: Since $\\sigma_l = \\sigma_c = 20\\ \\mathrm{MPa}$, $E = 200 \\times 10^3\\ \\mathrm{MPa}$, $\\mu = 0.6$:\nStep 3: $\\epsilon_l = \\frac{20}{200000}(1 - 0.6) = 10^{-4} \\times 0.4 = 4 \\times 10^{-5}$. Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: $\\epsilon_l = \\frac{\\sigma_l}{E}(1 - \\mu)$।\nStep 2: $\\sigma_l = 20\\ \\mathrm{MPa}$, $E = 200000\\ \\mathrm{MPa}$, $\\mu = 0.6$।\nStep 3: $\\epsilon_l = 10^{-4} \\times 0.4 = 4 \\times 10^{-5}$। सही विकल्प (D) है।",
+          "formula_used": "$\\epsilon_l = \\frac{\\sigma_l - \\mu \\sigma_c}{E}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "27.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "corrected_typo",
+          "issue_note": "PDF option (D) prints '4 x 10^-3' (typo for '4 x 10^-5', as computed in its own solution). Also note Hindi writes 'विकृति' (strain) instead of 'प्रतिबल' (stress) for 20 MPa, and mu = 0.6 exceeds the isotropic theoretical limit of 0.5.",
+          "source_page": 53
+        },
+        {
+          "id": "SOM-P6-S28-Q09",
+          "pdf_q_no": 187,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "BMD Corresponding to Given SFD",
+          "topic_hi": "दिए गए SFD से सही BMD पहचानना",
+          "question_en": "The diagram shown on PDF p.78 shows the shearing force diagram (SFD) for a beam. Which of the following options (PDF p.78) is the CORRECT bending moment diagram (BMD) for that SFD?",
+          "question_hi": "PDF पेज 78 पर दिए गए कर्तन बल आरेख (SFD) के लिए निम्नलिखित में से कौन-सा नमन आघूर्ण आरेख (BMD) सही है?",
+          "options": {
+            "A": {
+              "en": "BMD diagram A (see PDF p.78)",
+              "hi": "BMD आरेख A (PDF पेज 78 देखें)"
+            },
+            "B": {
+              "en": "BMD diagram B (see PDF p.78)",
+              "hi": "BMD आरेख B (PDF पेज 78 देखें)"
+            },
+            "C": {
+              "en": "BMD diagram C (see PDF p.78)",
+              "hi": "BMD आरेख C (PDF पेज 78 देखें)"
+            },
+            "D": {
+              "en": "BMD diagram D (see PDF p.78)",
+              "hi": "BMD आरेख D (PDF पेज 78 देखें)"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Recall $dM/dx = V$: a constant SFD produces a linearly sloped BMD, a linear SFD produces a parabolic BMD, and where SFD crosses zero BM has a local extremum.\nStep 2: Integrating the given SFD segment-by-segment matches BMD option (A) on PDF p.78.\nStep 3: Thus, option (A) is correct (refer to PDF p.78 for visual inspection).",
+          "explanation_hi": "Step 1: नियम $dM/dx = V$ के अनुसार स्थिर SFD से रैखिक BMD और रैखिक SFD से परवलयाकार BMD मिलता है।\nStep 2: PDF पेज 78 के SFD से मिलान करने पर सही BMD विकल्प (A) प्राप्त होता है।\nStep 3: (आरेख के लिए PDF पेज 78 देखें।)",
+          "formula_used": "$\\Delta M = \\int V\\,dx$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "29.01.2018",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Input SFD and option BMD diagrams (a)-(d) are embedded bitmap images on PDF p.78; PDF key marks (a) correct.",
+          "verification_status": "verified",
+          "issue_note": "Input SFD and option BMDs are bitmap images on PDF p.78 without embedded text.",
+          "source_page": 78
+        },
+        {
+          "id": "SOM-P6-S28-Q10",
+          "pdf_q_no": 262,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Shaft Speed and Diameter Relation",
+          "topic_hi": "शाफ्ट चाल व व्यास संबंध",
+          "question_en": "For a given power (P) and permissible shear stress ($\\tau$), the rotational speed (N) of a solid shaft and its diameter (D) are correlated by:",
+          "question_hi": "दी गई शक्ति (P) और अनुमेय अपरूपण प्रतिबल ($\\tau$) के लिए ठोस शाफ्ट की घूर्णन गति (N) और उसके व्यास (D) के बीच क्या संबंध होता है?",
+          "options": {
+            "A": {
+              "en": "$ND^3 = \\mathrm{constant}$",
+              "hi": "$ND^3 = \\mathrm{constant}$"
+            },
+            "B": {
+              "en": "$ND^2 = \\mathrm{constant}$",
+              "hi": "$ND^2 = \\mathrm{constant}$"
+            },
+            "C": {
+              "en": "$ND = \\mathrm{constant}$",
+              "hi": "$ND = \\mathrm{constant}$"
+            },
+            "D": {
+              "en": "$N\\sqrt{D} = \\mathrm{constant}$",
+              "hi": "$N\\sqrt{D} = \\mathrm{constant}$"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Power transmitted $P = \\frac{2\\pi N T}{60}$ and maximum torque $T = \\frac{\\pi}{16} \\tau D^3$.\nStep 2: Substituting gives $P = \\frac{\\pi^2}{480} \\tau N D^3$.\nStep 3: For constant P and $\\tau$, $N D^3 = \\mathrm{constant}$. Thus, option (A) is correct.",
+          "explanation_hi": "Step 1: शक्ति $P = \\frac{2\\pi NT}{60}$ और $T = \\frac{\\pi}{16}\\tau D^3$।\nStep 2: $P = \\frac{\\pi^2}{480}\\tau N D^3$।\nStep 3: स्थिर P और $\\tau$ के लिए $ND^3 = \\mathrm{constant}$। सही विकल्प (A) है।",
+          "formula_used": "$P = \\frac{\\pi^2}{480}\\tau ND^3 \\Rightarrow ND^3 = \\mathrm{const}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 96
+        }
+      ]
+    },
+    {
+      "set_number": 29,
+      "set_name": "Set 29 (Advanced)",
+      "difficulty_level": "Advanced",
+      "question_count": 9,
+      "questions": [
+        {
+          "id": "SOM-P6-S29-Q01",
+          "pdf_q_no": 85,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Shock Load in Falling Weight Bar",
+          "topic_hi": "गिरते भार से छड़ में प्रघात भार",
+          "question_en": "In the case of an elastic bar fixed at the upper end and loaded by a falling weight at the lower end, the shock load produced can be decreased by:",
+          "question_hi": "ऊपरी सिरे पर बंधी प्रत्यास्थ छड़ के निचले सिरे पर गिरते भार द्वारा उत्पन्न प्रघात भार (shock load) को कैसे घटाया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Decreasing the cross-section area of bar",
+              "hi": "छड़ का अनुप्रस्थ काट क्षेत्रफल घटाकर"
+            },
+            "B": {
+              "en": "Increasing the cross-section area of bar",
+              "hi": "छड़ का अनुप्रस्थ काट क्षेत्रफल बढ़ाकर"
+            },
+            "C": {
+              "en": "Remains unaffected with cross-section area",
+              "hi": "अनुप्रस्थ काट क्षेत्रफल से अप्रभावित"
+            },
+            "D": {
+              "en": "Would depend upon other factors",
+              "hi": "अन्य कारकों पर निर्भर करेगा"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Impact stress $\\sigma_{\\mathrm{impact}} = \\frac{W}{A}\\left(1 + \\sqrt{1 + \\frac{2hAE}{WL}}\\right)$.\nStep 2: Total equivalent shock LOAD is $P_{\\mathrm{shock}} = \\sigma_{\\mathrm{impact}} \\cdot A = W\\left(1 + \\sqrt{1 + \\frac{2hAE}{WL}}\\right)$.\nStep 3: Decreasing cross-sectional area A makes the bar more compliant/flexible (increases elongation), which lowers the term inside the square root and DECREASES the shock load $P_{\\mathrm{shock}}$ (note: shock stress $\\sigma$ still rises). Thus, option (A) is correct.",
+          "explanation_hi": "Step 1: कुल प्रघात भार $P_{\\mathrm{shock}} = \\sigma \\cdot A = W\\left(1 + \\sqrt{1 + \\frac{2hAE}{WL}}\\right)$ होता है।\nStep 2: अनुप्रस्थ काट क्षेत्रफल A घटाने से वर्गमूल वाला पद कम हो जाता है और कुल प्रघात भार घट जाता है (नोट: प्रतिबल बढ़ता है, पर लोड घटता है)।\nStep 3: इसलिए सही विकल्प (A) है।",
+          "formula_used": "$P_{\\mathrm{shock}} = W\\left(1 + \\sqrt{1 + \\frac{2hAE}{WL}}\\right)$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Crucial distinction: decreasing area A decreases the dynamic shock FORCE/LOAD (P = sigma*A) because of higher flexibility, whereas impact STRESS (sigma) increases.",
+          "source_page": 56
+        },
+        {
+          "id": "SOM-P6-S29-Q02",
+          "pdf_q_no": 204,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "Economical Cantilever Cross-Section",
+          "topic_hi": "मितव्ययी कैंटीलीवर काट",
+          "question_en": "Which cross-section of a cantilever beam loaded with UDL gives the most economical design?",
+          "question_hi": "UDL से भारित कैंटीलीवर बीम के लिए कौन-सा अनुप्रस्थ काट सबसे मितव्ययी (economical) डिज़ाइन देता है?",
+          "options": {
+            "A": {
+              "en": "I-Section",
+              "hi": "I-सेक्शन (I-Section)"
+            },
+            "B": {
+              "en": "Rectangular",
+              "hi": "आयताकार (Rectangular)"
+            },
+            "C": {
+              "en": "Square",
+              "hi": "वर्गाकार (Square)"
+            },
+            "D": {
+              "en": "Circular",
+              "hi": "वृत्ताकार (Circular)"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Beam bending economy is measured by maximizing section modulus $Z = I / y_{\\max}$ for a given cross-sectional area (weight/material cost).\nStep 2: An I-section concentrates most of its material in the top and bottom flanges farthest from the neutral axis, giving the highest Z per unit area.\nStep 3: Thus, option (A) I-Section is correct.",
+          "explanation_hi": "Step 1: कम से कम सामग्री में सबसे ज्यादा नमन सामर्थ्य पाने के लिए अधिक परिच्छेद मापांक (Z) वाला काट चुना जाता है।\nStep 2: I-सेक्शन में अधिकांश धातु उदासीन अक्ष से दूर फ्लेंज (flanges) में होती है, जिससे समान भार में इसका Z सबसे अधिक होता है।\nStep 3: सही विकल्प (A) I-Section है।",
+          "formula_used": "$Z = \\frac{I}{y_{\\max}} \\text{ (maximum per unit area for I-section)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF Hindi option (D) mistakenly prints 'वर्ग' (square) instead of 'वृत्ताकार' (circular).",
+          "source_page": 82
+        },
+        {
+          "id": "SOM-P6-S29-Q03",
+          "pdf_q_no": 264,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Solid vs Hollow Shaft Equal Strength",
+          "topic_hi": "समान टॉर्क व प्रतिबल में ठोस व खोखला शाफ्ट",
+          "question_en": "If two shafts of the same length (one solid and one hollow) transmit equal torques and have equal maximum shear stress, then they must have equal:",
+          "question_hi": "समान लंबाई के दो शाफ्ट (एक ठोस व एक खोखला) यदि समान टॉर्क संचरित करते हैं और दोनों में अधिकतम अपरूपण प्रतिबल बराबर है, तो दोनों में और क्या समान होगा?",
+          "options": {
+            "A": {
+              "en": "Polar moment of inertia",
+              "hi": "ध्रुवीय जड़त्व आघूर्ण (polar moment of inertia)"
+            },
+            "B": {
+              "en": "Polar modulus of section",
+              "hi": "ध्रुवीय परिच्छेद मापांक (polar modulus of section)"
+            },
+            "C": {
+              "en": "Diameter",
+              "hi": "व्यास"
+            },
+            "D": {
+              "en": "Angle of twist",
+              "hi": "ऐंठन कोण"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: From torsion equation, $T = \\tau_{\\max} \\cdot \\left(\\frac{J}{R}\\right) = \\tau_{\\max} \\cdot Z_p$.\nStep 2: Therefore, polar section modulus $Z_p = \\frac{T}{\\tau_{\\max}}$.\nStep 3: Since both shafts have equal $T$ and equal $\\tau_{\\max}$, their polar section moduli $Z_p$ must be equal. Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: मरोड़ सूत्र $T = \\tau_{\\max} \\cdot \\frac{J}{R} = \\tau_{\\max} \\cdot Z_p$।\nStep 2: अतः $Z_p = \\frac{T}{\\tau_{\\max}}$।\nStep 3: चूँकि T और $\\tau_{\\max}$ दोनों बराबर हैं, इसलिए ध्रुवीय परिच्छेद मापांक ($Z_p$) समान होगा। सही विकल्प (B) है।",
+          "formula_used": "$Z_p = \\frac{J}{R} = \\frac{T}{\\tau_{\\max}}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF English duplicates the clause 'have equal maximum stress, then they should have equal' (OCR repetition).",
+          "source_page": 96
+        },
+        {
+          "id": "SOM-P6-S29-Q04",
+          "pdf_q_no": 100,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Mild Steel Wire Incremental Loading",
+          "topic_hi": "क्रमिक भार पर इस्पात तार का व्यवहार",
+          "question_en": "A thin mild steel wire is loaded by adding loads in equal increments till it breaks. The extensions noted with increasing loads will:",
+          "question_hi": "एक पतले मृदु इस्पात तार पर टूटने तक बराबर वृद्धि में भार जोड़े जाते हैं। बढ़ते भार के साथ विस्तार (extension) किस प्रकार होगा?",
+          "options": {
+            "A": {
+              "en": "Be uniform throughout",
+              "hi": "पूरी तार में एक समान"
+            },
+            "B": {
+              "en": "Increase uniformly",
+              "hi": "एक समान रूप से बढ़ेगा"
+            },
+            "C": {
+              "en": "First increase and then decrease",
+              "hi": "पहले बढ़ेगा और फिर घटेगा"
+            },
+            "D": {
+              "en": "Increase uniformly first and then increase rapidly",
+              "hi": "पहले एक समान बढ़ेगा और फिर तेजी से बढ़ेगा"
+            }
+          },
+          "correct_option": "D",
+          "pdf_printed_option": "D",
+          "explanation_en": "Step 1: Up to the proportional/elastic limit, extension increases linearly (uniformly per equal load increment) per Hooke's law.\nStep 2: Beyond the yield point, plastic flow begins and extension rises rapidly for each small additional load increment until fracture.\nStep 3: Thus, option (D) is correct.",
+          "explanation_hi": "Step 1: प्रत्यास्थ/समानुपातिक सीमा तक हर बराबर भार वृद्धि के साथ तार समान मात्रा में खिंचता है (हुक का नियम)।\nStep 2: पराभव बिंदु के बाद प्लास्टिक विरूपण शुरू हो जाने से विस्तार बहुत तेजी से बढ़ता है।\nStep 3: सही विकल्प (D) है।",
+          "formula_used": "Not applicable",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "04.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 59
+        },
+        {
+          "id": "SOM-P6-S29-Q05",
+          "pdf_q_no": 208,
+          "subject": "Strength of Materials",
+          "chapter_en": "Shear Force and Bending Moment",
+          "chapter_hi": "कर्तन बल एवं नमन घूर्ण",
+          "topic_en": "Normal Stress Distribution in SSB",
+          "topic_hi": "SSB के काट पर अभिलम्ब प्रतिबल वितरण",
+          "question_en": "A simply supported beam is subjected to a point load P at the middle. The correct normal (bending) stress distribution across its cross-section (PDF p.83 diagrams) is:",
+          "question_hi": "मध्य में बिंदु भार P वाली शुद्ध आलंबित बीम के अनुप्रस्थ काट पर सही अभिलम्ब (नमन) प्रतिबल वितरण आरेख (PDF पेज 83 देखें) कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Stress diagram A: linear triangle with compression at top, zero at neutral axis, tension at bottom",
+              "hi": "आरेख A: ऊपर संपीडन, उदासीन अक्ष पर शून्य और नीचे तनन (रैखिक त्रिभुज)"
+            },
+            "B": {
+              "en": "Stress diagram B (see PDF p.83)",
+              "hi": "आरेख B (PDF पेज 83 देखें)"
+            },
+            "C": {
+              "en": "Stress diagram C (see PDF p.83)",
+              "hi": "आरेख C (PDF पेज 83 देखें)"
+            },
+            "D": {
+              "en": "Stress diagram D (see PDF p.83)",
+              "hi": "आरेख D (PDF पेज 83 देखें)"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: A simply supported beam under downward mid-span load sags (concave upward).\nStep 2: Top fibres shorten (compression), bottom fibres elongate (tension), and neutral axis has zero stress with linear variation $\\sigma = \\frac{M}{I}y$.\nStep 3: Per PDF p.83 diagrams, option (A) is correct.",
+          "explanation_hi": "Step 1: नीचे की ओर भार से बीम सैग (sag) करती है।\nStep 2: ऊपरी परतें संपीडन में, निचली परतें तनन में और उदासीन अक्ष शून्य प्रतिबल पर होती है (रैखिक वितरण)।\nStep 3: PDF पेज 83 के अनुसार सही विकल्प (A) है।",
+          "formula_used": "$\\sigma_b = \\frac{M}{I} y$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2012,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": true,
+          "diagram_note": "Options (a)-(d) are bending stress distribution diagrams on PDF p.83; correct option (a) shows compressive stress at top, zero at neutral axis, tensile at bottom.",
+          "verification_status": "verified",
+          "issue_note": "Option diagrams B, C, D are bitmap images on PDF p.83 without embedded text.",
+          "source_page": 83
+        },
+        {
+          "id": "SOM-P6-S29-Q06",
+          "pdf_q_no": 269,
+          "subject": "Strength of Materials",
+          "chapter_en": "Torsion",
+          "chapter_hi": "मरोड़",
+          "topic_en": "Solid vs Hollow Shaft Same Weight",
+          "topic_hi": "समान भार वाले ठोस व खोखले शाफ्ट",
+          "question_en": "Two shafts, one solid and the other hollow, are made of the same material and have the same length and weight. The hollow shaft as compared to the solid shaft is:",
+          "question_hi": "समान पदार्थ, समान लंबाई और समान भार वाले एक ठोस और एक खोखले शाफ्ट की तुलना में खोखला शाफ्ट कैसा होगा?",
+          "options": {
+            "A": {
+              "en": "Have same strength",
+              "hi": "समान सामर्थ्य का"
+            },
+            "B": {
+              "en": "More strong",
+              "hi": "अधिक मजबूत (more strong)"
+            },
+            "C": {
+              "en": "None of the options",
+              "hi": "इनमें से कोई नहीं"
+            },
+            "D": {
+              "en": "Less strong",
+              "hi": "कम मजबूत (less strong)"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Equal material, length, and weight means equal cross-sectional area $A_h = A_s$.\nStep 2: In a hollow shaft, material is distributed farther from the centroidal axis, making polar moment of inertia $J_h > J_s$ and polar section modulus $Z_{p,h} > Z_{p,s}$.\nStep 3: Therefore, for the same allowable shear stress $\\tau$, the hollow shaft transmits greater torque (is stronger). Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: समान पदार्थ, लंबाई व भार का अर्थ बराबर काट क्षेत्रफल है।\nStep 2: खोखले शाफ्ट में पदार्थ केंद्र से अधिक दूरी पर रहता है, जिससे उसका $Z_p$ और $J$ ठोस शाफ्ट से अधिक होता है।\nStep 3: इसलिए खोखला शाफ्ट अधिक मजबूत (more strong) होता है। सही विकल्प (B) है।",
+          "formula_used": "$Z_{p,\\mathrm{hollow}} > Z_{p,\\mathrm{solid}} \\text{ (for equal weight)}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2015,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Conceptual",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 97
+        },
+        {
+          "id": "SOM-P6-S29-Q07",
+          "pdf_q_no": 111,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Poisson's Ratio of Brass Cylinder",
+          "topic_hi": "पीतल सिलेंडर का प्वासों अनुपात",
+          "question_en": "A load of $20000\\ \\mathrm{kg}$ applied to a brass cylinder $40\\ \\mathrm{cm}$ long and $10\\ \\mathrm{cm}$ in diameter increased the length by $0.8\\ \\mathrm{cm}$ and decreased the diameter by $0.005\\ \\mathrm{cm}$. Poisson's ratio of brass is:",
+          "question_hi": "$40\\ \\mathrm{cm}$ लंबे और $10\\ \\mathrm{cm}$ व्यास वाले पीतल के सिलेंडर पर $20000\\ \\mathrm{kg}$ भार लगाने से लंबाई $0.8\\ \\mathrm{cm}$ बढ़ जाती है और व्यास $0.005\\ \\mathrm{cm}$ घट जाता है। पीतल का प्वासों अनुपात कितना होगा?",
+          "options": {
+            "A": {
+              "en": "0.025",
+              "hi": "0.025"
+            },
+            "B": {
+              "en": "0.925",
+              "hi": "0.925"
+            },
+            "C": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "D": {
+              "en": "2.5",
+              "hi": "2.5"
+            }
+          },
+          "correct_option": "A",
+          "pdf_printed_option": "A",
+          "explanation_en": "Step 1: Longitudinal strain $\\epsilon_l = \\frac{\\Delta l}{l} = \\frac{0.8}{40} = 0.02$. (Load 20000 kg is extra data.)\nStep 2: Lateral strain magnitude $\\epsilon_{\\mathrm{lat}} = \\frac{\\Delta d}{d} = \\frac{0.005}{10} = 0.0005$.\nStep 3: Poisson's ratio $\\mu = \\frac{\\epsilon_{\\mathrm{lat}}}{\\epsilon_l} = \\frac{0.0005}{0.02} = 0.025$. Thus, option (A) is correct.",
+          "explanation_hi": "Step 1: अनुदैर्ध्य विकृति $= \\frac{0.8}{40} = 0.02$।\nStep 2: पार्श्व विकृति $= \\frac{0.005}{10} = 0.0005$।\nStep 3: प्वासों अनुपात $\\mu = \\frac{0.0005}{0.02} = 0.025$। सही विकल्प (A) है।",
+          "formula_used": "$\\mu = \\frac{\\Delta d / d}{\\Delta l / l}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2017,
+          "exam_date": "03.03.2017",
+          "shift": "Shift-I",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "PDF Hindi translates 'brass' as 'तांबा' (copper) instead of 'पीतल' (brass). Also note 0.025 is unrealistically low for actual brass (~0.34), though mathematically exact for the given numbers.",
+          "source_page": 61
+        },
+        {
+          "id": "SOM-P6-S29-Q08",
+          "pdf_q_no": 121,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Normal Stress on Square Bar (Inclined Load)",
+          "topic_hi": "आनत भार में वर्गाकार छड़ पर अभिलम्ब प्रतिबल",
+          "question_en": "What is the normal stress on a bar of square cross-section with side 'b' on which load P is applied at an angle of $30^\\circ$ from the horizontal (bar axis)?",
+          "question_hi": "भुजा 'b' वाले वर्गाकार अनुप्रस्थ काट की छड़ पर क्षैतिज (अक्ष) से $30^\\circ$ कोण पर भार P लगाया गया है। उस पर अभिलम्ब प्रतिबल (normal stress) कितना होगा?",
+          "options": {
+            "A": {
+              "en": "$\\frac{\\sqrt{3P}}{2b^2}$",
+              "hi": "$\\frac{\\sqrt{3P}}{2b^2}$"
+            },
+            "B": {
+              "en": "$\\frac{\\sqrt{3P}}{4b^2}$",
+              "hi": "$\\frac{\\sqrt{3P}}{4b^2}$"
+            },
+            "C": {
+              "en": "$\\frac{\\sqrt{3}P}{2b^2}$",
+              "hi": "$\\frac{\\sqrt{3}P}{2b^2}$"
+            },
+            "D": {
+              "en": "$\\frac{\\sqrt{3}P}{4b^2}$",
+              "hi": "$\\frac{\\sqrt{3}P}{4b^2}$"
+            }
+          },
+          "correct_option": "C",
+          "pdf_printed_option": "C",
+          "explanation_en": "Step 1: Cross-sectional area of square bar $A = b^2$.\nStep 2: Normal (axial) force component along the bar axis $= P \\cos 30^\\circ = P \\frac{\\sqrt{3}}{2}$.\nStep 3: Normal stress $\\sigma_n = \\frac{P \\cos 30^\\circ}{b^2} = \\frac{\\sqrt{3} P}{2b^2}$. Thus, option (C) is correct.",
+          "explanation_hi": "Step 1: वर्गाकार काट का क्षेत्रफल $A = b^2$।\nStep 2: छड़ की अक्ष के अनुदिश अभिलम्ब बल $= P \\cos 30^\\circ = \\frac{\\sqrt{3}P}{2}$।\nStep 3: अभिलम्ब प्रतिबल $= \\frac{\\sqrt{3}P}{2b^2}$। सही विकल्प (C) है।",
+          "formula_used": "$\\sigma_n = \\frac{P \\cos 30^\\circ}{b^2} = \\frac{\\sqrt{3}P}{2b^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2018,
+          "exam_date": "24.01.2018",
+          "shift": "Shift-II",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "Note: The square-root symbol in PDF options (a)-(b) covers 3P whereas in (c)-(d) it covers only 3 (making (c) dimensionally correct).",
+          "source_page": 63
+        },
+        {
+          "id": "SOM-P6-S29-Q09",
+          "pdf_q_no": 125,
+          "subject": "Strength of Materials",
+          "chapter_en": "Stress, Strain and Properties of Materials",
+          "chapter_hi": "प्रतिबल, विकृति एवं पदार्थों के गुण",
+          "topic_en": "Wire Extension Scaling",
+          "topic_hi": "तार विस्तार का अनुपात",
+          "question_en": "On application of a given load, the length of a wire increases by $1\\ \\mathrm{mm}$. If the same force is now applied to a wire of the same material but twice the length and twice the radius of the first, the extension produced will be:",
+          "question_hi": "एक निश्चित भार लगाने पर किसी तार की लंबाई में $1\\ \\mathrm{mm}$ वृद्धि होती है। यदि वही बल उसी सामग्री के लेकिन दोगुनी लंबाई और दोगुनी त्रिज्या वाले तार पर लगाया जाए, तो वृद्धि कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "$0.25\\ \\mathrm{mm}$",
+              "hi": "$0.25\\ \\mathrm{mm}$"
+            },
+            "B": {
+              "en": "$0.5\\ \\mathrm{mm}$",
+              "hi": "$0.5\\ \\mathrm{mm}$"
+            },
+            "C": {
+              "en": "$2.0\\ \\mathrm{mm}$",
+              "hi": "$2.0\\ \\mathrm{mm}$"
+            },
+            "D": {
+              "en": "$4.0\\ \\mathrm{mm}$",
+              "hi": "$4.0\\ \\mathrm{mm}$"
+            }
+          },
+          "correct_option": "B",
+          "pdf_printed_option": "B",
+          "explanation_en": "Step 1: Elongation $\\delta l = \\frac{FL}{AE} = \\frac{FL}{\\pi r^2 E}$, so $\\delta l \\propto \\frac{L}{r^2}$ (same F and E).\nStep 2: With $L_2 = 2L_1$ and $r_2 = 2r_1$, $\\frac{\\delta l_2}{\\delta l_1} = \\frac{2}{2^2} = \\frac{2}{4} = \\frac{1}{2}$.\nStep 3: $\\delta l_2 = 1 \\times 0.5 = 0.5\\ \\mathrm{mm}$. Thus, option (B) is correct.",
+          "explanation_hi": "Step 1: $\\delta l = \\frac{FL}{\\pi r^2 E} \\Rightarrow \\delta l \\propto \\frac{L}{r^2}$।\nStep 2: लंबाई 2 गुनी और त्रिज्या 2 गुनी करने पर $\\frac{\\delta l_2}{\\delta l_1} = \\frac{2}{2^2} = \\frac{1}{2}$।\nStep 3: $\\delta l_2 = 0.5\\ \\mathrm{mm}$। सही विकल्प (B) है।",
+          "formula_used": "$\\delta l = \\frac{FL}{\\pi r^2 E} \\Rightarrow \\delta l \\propto \\frac{L}{r^2}$",
+          "exam_name": "SSC JE",
+          "exam_stage": "Pre",
+          "exam_year": 2007,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "extra_tags": [],
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "has_diagram": false,
+          "diagram_note": "None",
+          "verification_status": "verified",
+          "issue_note": "None",
+          "source_page": 64
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 4,
+    "total_questions": 39,
+    "pdf_question_numbers_covered": [
+      40,
+      42,
+      49,
+      54,
+      69,
+      70,
+      85,
+      100,
+      111,
+      121,
+      125,
+      151,
+      152,
+      157,
+      171,
+      174,
+      180,
+      181,
+      182,
+      187,
+      204,
+      208,
+      224,
+      227,
+      228,
+      229,
+      250,
+      251,
+      253,
+      256,
+      258,
+      260,
+      262,
+      264,
+      269,
+      274,
+      294,
+      307,
+      308
+    ],
+    "chapters_covered": {
+      "Torsion": 9,
+      "Slopes and Deflections of Beams": 1,
+      "Columns and Struts": 3,
+      "Stress, Strain and Properties of Materials": 11,
+      "Complex or Compound Stresses": 3,
+      "Shear Force and Bending Moment": 8,
+      "Theory of Simple Bending": 4
+    },
+    "types_covered": {
+      "Numerical": 16,
+      "Conceptual": 21,
+      "Statement": 2
+    },
+    "difficulty_breakdown": {
+      "Advanced": 39
+    },
+    "verification_status_breakdown": {
+      "verified": 36,
+      "answer_mismatch": 1,
+      "corrected_typo": 2
+    },
+    "diagram_questions": [
+      "SOM-P6-S26-Q01",
+      "SOM-P6-S26-Q04",
+      "SOM-P6-S26-Q06",
+      "SOM-P6-S26-Q08",
+      "SOM-P6-S27-Q02",
+      "SOM-P6-S27-Q04",
+      "SOM-P6-S27-Q06",
+      "SOM-P6-S27-Q08",
+      "SOM-P6-S28-Q01",
+      "SOM-P6-S28-Q02",
+      "SOM-P6-S28-Q05",
+      "SOM-P6-S28-Q09",
+      "SOM-P6-S29-Q05"
+    ],
+    "flagged_questions_count": 3,
+    "flagged_questions": [
+      {
+        "id": "SOM-P6-S28-Q03",
+        "pdf_q_no": 229,
+        "status": "answer_mismatch",
+        "issue_note": "Reason (R) prints 'Section modulus of I section is low' (FALSE), while the PDF's own explanation states it is 'उच्च (High)' yet marks Ans (A) instead of (C)."
+      },
+      {
+        "id": "SOM-P6-S28-Q06",
+        "pdf_q_no": 182,
+        "status": "corrected_typo",
+        "issue_note": "PDF English prints '75m' (typo for '75mm', unused) and both English/Hindi print 'bending stress produced is 6.75 kN-m' instead of 'bending moment' (kN-m is moment unit)."
+      },
+      {
+        "id": "SOM-P6-S28-Q08",
+        "pdf_q_no": 70,
+        "status": "corrected_typo",
+        "issue_note": "PDF option (D) prints '4 x 10^-3' (typo for '4 x 10^-5', as computed in its own solution). Also note Hindi writes 'विकृति' (strain) instead of 'प्रतिबल' (stress) for 20 MPa, and mu = 0.6 exceeds the isotropic theoretical limit of 0.5."
+      }
+    ],
+    "minor_notes_on_verified_count": 21,
+    "minor_notes_on_verified": [
+      {
+        "id": "SOM-P6-S26-Q01",
+        "pdf_q_no": 250,
+        "issue_note": "PDF solution momentarily swaps symbols l_1/l_2 vs D/d in its intermediate line, but arrives at the exact result 36Tl/(pi*G*d^4) matching (D)."
+      },
+      {
+        "id": "SOM-P6-S26-Q03",
+        "pdf_q_no": 294,
+        "issue_note": "PDF English prints 'ideal elastically' in option (D)."
+      },
+      {
+        "id": "SOM-P6-S26-Q04",
+        "pdf_q_no": 40,
+        "issue_note": "PDF solution prints '700 x 10^-6 m' omitting exponent '^2' on m. Equilibrium check: 63 - 35 - 49 + 21 = 0."
+      },
+      {
+        "id": "SOM-P6-S26-Q06",
+        "pdf_q_no": 171,
+        "issue_note": "PDF solution labels right support as R_B while computing moments about E (actually A=0, B=l, C=2l, D=3l, E=4l); conclusion BD is exact."
+      },
+      {
+        "id": "SOM-P6-S26-Q08",
+        "pdf_q_no": 251,
+        "issue_note": "PDF OCR prints '1' instead of 'l' in options (b)-(d) and 'TI' in (a); cleaned to 'l'."
+      },
+      {
+        "id": "SOM-P6-S27-Q01",
+        "pdf_q_no": 152,
+        "issue_note": "PDF prints uppercase Y_xy instead of Greek gamma_xy."
+      },
+      {
+        "id": "SOM-P6-S27-Q02",
+        "pdf_q_no": 174,
+        "issue_note": "PDF options print uppercase 'W' instead of load intensity 'w' (dimensionally wl/3 is correct for w in N/m)."
+      },
+      {
+        "id": "SOM-P6-S27-Q04",
+        "pdf_q_no": 253,
+        "issue_note": "Option diagrams A, B, C are bitmap images on PDF p.93 without embedded text labels."
+      },
+      {
+        "id": "SOM-P6-S27-Q06",
+        "pdf_q_no": 49,
+        "issue_note": "Option curves A, C, D are bitmap images on PDF p.48 without embedded text labels."
+      },
+      {
+        "id": "SOM-P6-S27-Q08",
+        "pdf_q_no": 180,
+        "issue_note": "Loaded beam and BMD options are bitmap images on PDF p.76 without text labels for loads or spans."
+      },
+      {
+        "id": "SOM-P6-S27-Q09",
+        "pdf_q_no": 228,
+        "issue_note": "Verified via PDF coordinate layout: option (a) prints 3 over pi (3/pi), even though raw pypdf text stream flips numerator/denominator. Matches exact calculation 3/pi = 0.955."
+      },
+      {
+        "id": "SOM-P6-S27-Q10",
+        "pdf_q_no": 256,
+        "issue_note": "PDF English omits the words 'torsional stiffness (K_T)' in the opening line (present in Hindi)."
+      },
+      {
+        "id": "SOM-P6-S28-Q02",
+        "pdf_q_no": 181,
+        "issue_note": "PDF Hindi option (D) prints 'परिपत्र' (literal translation of 'circular') instead of 'वृत्ताकार'."
+      },
+      {
+        "id": "SOM-P6-S28-Q04",
+        "pdf_q_no": 258,
+        "issue_note": "Question implicitly assumes both shafts run at the same rotational speed N."
+      },
+      {
+        "id": "SOM-P6-S28-Q09",
+        "pdf_q_no": 187,
+        "issue_note": "Input SFD and option BMDs are bitmap images on PDF p.78 without embedded text."
+      },
+      {
+        "id": "SOM-P6-S29-Q01",
+        "pdf_q_no": 85,
+        "issue_note": "Crucial distinction: decreasing area A decreases the dynamic shock FORCE/LOAD (P = sigma*A) because of higher flexibility, whereas impact STRESS (sigma) increases."
+      },
+      {
+        "id": "SOM-P6-S29-Q02",
+        "pdf_q_no": 204,
+        "issue_note": "PDF Hindi option (D) mistakenly prints 'वर्ग' (square) instead of 'वृत्ताकार' (circular)."
+      },
+      {
+        "id": "SOM-P6-S29-Q03",
+        "pdf_q_no": 264,
+        "issue_note": "PDF English duplicates the clause 'have equal maximum stress, then they should have equal' (OCR repetition)."
+      },
+      {
+        "id": "SOM-P6-S29-Q05",
+        "pdf_q_no": 208,
+        "issue_note": "Option diagrams B, C, D are bitmap images on PDF p.83 without embedded text."
+      },
+      {
+        "id": "SOM-P6-S29-Q07",
+        "pdf_q_no": 111,
+        "issue_note": "PDF Hindi translates 'brass' as 'तांबा' (copper) instead of 'पीतल' (brass). Also note 0.025 is unrealistically low for actual brass (~0.34), though mathematically exact for the given numbers."
+      },
+      {
+        "id": "SOM-P6-S29-Q08",
+        "pdf_q_no": 121,
+        "issue_note": "Note: The square-root symbol in PDF options (a)-(b) covers 3P whereas in (c)-(d) it covers only 3 (making (c) dimensionally correct)."
+      }
+    ],
+    "duplicates_cross_referenced_with_later_pages": [],
+    "remaining_pages_or_q_numbers": {
+      "remaining_sets": "None (All 29 sets completed!)",
+      "remaining_unique_questions_count": 0,
+      "remaining_pdf_q_numbers": [],
+      "remaining_source_pages_range": "None"
+    }
+  }
+}
