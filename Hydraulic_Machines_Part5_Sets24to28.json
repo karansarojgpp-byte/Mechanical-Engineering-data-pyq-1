@@ -1,0 +1,1440 @@
+{
+  "subject": "Hydraulic Machines (Mechanical Engineering)",
+  "part": "Part 5 (Sets 24-28 - Remaining 42 Questions)",
+  "sets": [
+    {
+      "set_number": 24,
+      "set_name": "Set 24 - Basic to Medium (Pelton, Francis, Kaplan & Reaction Turbines)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S24_Q01",
+          "question_en": "If V = absolute velocity of water jet, u = absolute bucket speed, then the theoretical condition for maximum efficiency of a Pelton wheel is obtained at:",
+          "question_hi": "यदि V = वाटर जेट का पूर्ण वेग और u = पूर्ण बकेट गति है, तो एक पेल्टन व्हील की अधिकतम हाइड्रोलिक दक्षता के लिए सैद्धांतिक स्थिति ______ पर प्राप्त होती है।",
+          "options": {
+            "A": {
+              "en": "u = 2V",
+              "hi": "u = 2V"
+            },
+            "B": {
+              "en": "u = 0.5V",
+              "hi": "u = 0.5V"
+            },
+            "C": {
+              "en": "u = V",
+              "hi": "u = V"
+            },
+            "D": {
+              "en": "V = 3u",
+              "hi": "V = 3u"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "For maximum hydraulic efficiency of a Pelton wheel, bucket speed u = V/2 = 0.5V.",
+          "explanation_hi": "पेल्टन व्हील की अधिकतम दक्षता के लिए बकेट की गति u = V/2 = 0.5V होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 12
+        },
+        {
+          "id": "HM_S24_Q02",
+          "question_en": "Maximum theoretical efficiency of Pelton wheel is obtained when the ratio of bucket speed to jet speed is:",
+          "question_hi": "पेल्टन पहिए की अधिकतम सैद्धान्तिक दक्षता उस समय प्राप्त की जा सकती है जब बकेट गति और जेट गति का अनुपात होता है:",
+          "options": {
+            "A": {
+              "en": "0.26",
+              "hi": "0.26"
+            },
+            "B": {
+              "en": "0.98",
+              "hi": "0.98"
+            },
+            "C": {
+              "en": "0.46",
+              "hi": "0.46"
+            },
+            "D": {
+              "en": "0.58",
+              "hi": "0.58"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Theoretically u/V = 0.5, and practically due to friction/windage losses it is around 0.46.",
+          "explanation_hi": "अधिकतम दक्षता के लिए सैद्धांतिक रूप से u/V = 0.5 और व्यावहारिक रूप से लगभग 0.46 होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 28
+        },
+        {
+          "id": "HM_S24_Q03",
+          "question_en": "The maximum efficiency of a Pelton wheel working under a constant head and discharge with the increase in power:",
+          "question_hi": "पेल्टन व्हील की अधिकतम दक्षता जो कि सतत हेड के नीचे काम करता है और शक्ति में वृद्धि के साथ ______।",
+          "options": {
+            "A": {
+              "en": "increases",
+              "hi": "बढ़ती है"
+            },
+            "B": {
+              "en": "decreases",
+              "hi": "कम हो जाता है"
+            },
+            "C": {
+              "en": "remains unaffected",
+              "hi": "अप्रभावित रहता है"
+            },
+            "D": {
+              "en": "initially increases and then decreases",
+              "hi": "शुरू में बढ़ जाती है और फिर घट जाती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Under constant head and discharge, as per SSC JE key, efficiency decreases with increase in power.",
+          "explanation_hi": "आयोग की उत्तर कुंजी के अनुसार सतत हेड और विसर्जन पर शक्ति में वृद्धि के साथ अधिकतम दक्षता कम हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 18
+        },
+        {
+          "id": "HM_S24_Q04",
+          "question_en": "Francis Turbine is a:",
+          "question_hi": "फ्रांसिस टरबाइन है:",
+          "options": {
+            "A": {
+              "en": "Axial flow turbine",
+              "hi": "अक्षीय प्रवाह टरबाइन"
+            },
+            "B": {
+              "en": "Radial flow turbine",
+              "hi": "त्रिज्य प्रवाह टरबाइन"
+            },
+            "C": {
+              "en": "Impulse turbine",
+              "hi": "आवेगी टरबाइन"
+            },
+            "D": {
+              "en": "Outward flow turbine",
+              "hi": "बाह्य प्रवाह टरबाइन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Francis turbine is classified as an inward radial flow (or modern mixed flow) reaction turbine.",
+          "explanation_hi": "फ्रांसिस टरबाइन एक त्रिज्य अन्तः प्रवाह (या मिश्रित प्रवाह) प्रतिक्रिया टरबाइन है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2008",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 28
+        },
+        {
+          "id": "HM_S24_Q05",
+          "question_en": "In reaction turbine:",
+          "question_hi": "प्रतिक्रिया टरबाइन में:",
+          "options": {
+            "A": {
+              "en": "kinetic energy is appreciable as the fluid leaves the runner and enters the draft tube",
+              "hi": "जब तरल रनर को छोड़ता है और ड्राफ्ट ट्यूब में प्रवेश करता है, तब गतिक ऊर्जा काफी होती है"
+            },
+            "B": {
+              "en": "the vanes are partly filled",
+              "hi": "वेन आंशिक रूप से भरे होते हैं"
+            },
+            "C": {
+              "en": "total energy of fluid is converted to kinetic energy in the runner",
+              "hi": "रनर में तरल की सम्पूर्ण ऊर्जा गतिक ऊर्जा में परिवर्तित हो जाती है"
+            },
+            "D": {
+              "en": "it is exposed to the atmosphere",
+              "hi": "वह वायुमण्डल को उद्भासित होता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "In a reaction turbine, when the fluid exits the runner and enters the draft tube, it still possesses appreciable kinetic energy which the draft tube converts into pressure energy.",
+          "explanation_hi": "प्रतिक्रिया टरबाइन में जब तरल रनर को छोड़ता है और ड्राफ्ट ट्यूब में प्रवेश करता है तब गतिज ऊर्जा काफी होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2009",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Reaction Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 28
+        },
+        {
+          "id": "HM_S24_Q06",
+          "question_en": "The unit discharge Q_u and unit speed N_u curve for a turbine is shown in figure. Curve B (decreasing slightly with N_u) is for:",
+          "question_hi": "इकाई विसर्जन Q_u तथा इकाई गति N_u का टरबाइन वक्र दिया गया है। वक्र B किसके लिए है?",
+          "options": {
+            "A": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टरबाइन"
+            },
+            "B": {
+              "en": "Kaplan turbine",
+              "hi": "कपलान टरबाइन"
+            },
+            "C": {
+              "en": "Pelton turbine",
+              "hi": "पेल्टन टरबाइन"
+            },
+            "D": {
+              "en": "Propeller turbine",
+              "hi": "प्रोपेलर टरबाइन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "In a Francis turbine, unit discharge Q_u decreases as unit speed N_u increases due to centrifugal back-pressure.",
+          "explanation_hi": "फ्रांसिस टरबाइन के लिए इकाई गति (N_u) बढ़ने पर इकाई विसर्जन (Q_u) घटता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Turbine Curves (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 29
+        },
+        {
+          "id": "HM_S24_Q07",
+          "question_en": "Any change in load is adjusted by adjusting following parameter on turbine:",
+          "question_hi": "भार में होने वाले परिवर्तन का समायोजन टरबाइन पर निम्नलिखित किस पैरामीटर को समायोजित करके किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Absolute velocity",
+              "hi": "निरपेक्ष वेग"
+            },
+            "B": {
+              "en": "Net head",
+              "hi": "शुद्ध दबोच्चता"
+            },
+            "C": {
+              "en": "Blade velocity",
+              "hi": "ब्लेड वेग"
+            },
+            "D": {
+              "en": "Flow",
+              "hi": "प्रवाह"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Load variations on a hydraulic turbine are handled by governing/adjusting the water flow rate.",
+          "explanation_hi": "भार में परिवर्तन का समायोजन टरबाइन पर प्रवाह (flow) को नियंत्रित करके किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Turbine Control (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 30
+        },
+        {
+          "id": "HM_S24_Q08",
+          "question_en": "Kaplan turbine:",
+          "question_hi": "कपलान टरबाइन:",
+          "options": {
+            "A": {
+              "en": "has poor part-load efficiency",
+              "hi": "इसमें अल्प आंशिक भार दक्षता होती है"
+            },
+            "B": {
+              "en": "has inlet adjustable guide vanes",
+              "hi": "इसमें इनलेट समायोजनीय निर्देशक फलकों का प्रयोग किया जाता है"
+            },
+            "C": {
+              "en": "is used where high head is available",
+              "hi": "इसका प्रयोग उच्च शीर्ष पर होता है"
+            },
+            "D": {
+              "en": "has adjustable runner blades",
+              "hi": "इसमें समायोजनीय रनर ब्लेड होते हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "The distinguishing feature of a Kaplan turbine is its adjustable runner blades.",
+          "explanation_hi": "कपलान टरबाइन में समायोजनीय रनर ब्लेडों का प्रयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Kaplan Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 30
+        },
+        {
+          "id": "HM_S24_Q09",
+          "question_en": "Which of the following is a medium head turbine in which water flows inwards radially?",
+          "question_hi": "निम्नलिखित में से कौन सा मध्यम हेड की टरबाइन है जिसमें जल अंदर की ओर त्रिज्यातः (रेडियली) प्रवाहित होता है?",
+          "options": {
+            "A": {
+              "en": "Pelton wheel",
+              "hi": "पेल्टन व्हील"
+            },
+            "B": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टरबाइन"
+            },
+            "C": {
+              "en": "Kaplan turbine",
+              "hi": "कपलान टरबाइन"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Francis turbine is a medium-head reaction turbine in which water enters radially inwards.",
+          "explanation_hi": "फ्रांसिस टरबाइन मध्यम शीर्ष की टरबाइन है जिसमें जल अंदर की ओर त्रिज्यातः प्रवाहित होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "HM_S24_Q10",
+          "question_en": "In an inward flow reaction turbine:",
+          "question_hi": "टरबाइन के अंतर्मुखी प्रवाह प्रतिक्रिया में क्या होता है?",
+          "options": {
+            "A": {
+              "en": "water flows parallel to axis",
+              "hi": "जल पहिये के अक्ष के समांतर प्रवाहित होता है"
+            },
+            "B": {
+              "en": "enters centre and flows to outer periphery",
+              "hi": "जल केंद्र में प्रवेश कर बाह्य परिधि की ओर जाता है"
+            },
+            "C": {
+              "en": "enters outer periphery and flows towards centre",
+              "hi": "जल बाह्य परिधि से प्रवेश कर केंद्र की ओर प्रवाहित होता है"
+            },
+            "D": {
+              "en": "flow is partly radial and partly axial",
+              "hi": "प्रवाह आंशिक त्रिज्यीय और आंशिक अक्षीय होता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In an inward flow reaction turbine, water enters at the outer periphery and flows radially inwards towards the centre.",
+          "explanation_hi": "अंतर्मुखी प्रवाह प्रतिक्रिया टरबाइन में जल बाह्य परिधि से प्रवेश करके केंद्र की ओर प्रवाहित होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Reaction Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 23
+        }
+      ]
+    },
+    {
+      "set_number": 25,
+      "set_name": "Set 25 - Basic (Turbine Selection, Draft Tube & Surge Tank)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "HM_S25_Q01",
+          "question_en": "Which of the following are typical characteristics of a Pelton wheel?",
+          "question_hi": "निम्नलिखित में से कौन सा पेल्टन व्हील का विशिष्ट लक्षण है?",
+          "options": {
+            "A": {
+              "en": "low head and large quantity of water",
+              "hi": "निम्न स्तर और जल की अधिक मात्रा"
+            },
+            "B": {
+              "en": "low head and small quantity of water",
+              "hi": "निम्न स्तर और जल की कम मात्रा"
+            },
+            "C": {
+              "en": "high head and large quantity of water",
+              "hi": "उच्च स्तर और जल की अधिक मात्रा"
+            },
+            "D": {
+              "en": "high head and small quantity of water",
+              "hi": "उच्च स्तर और जल की कम मात्रा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Pelton wheel is designed to operate under high head and small quantity of water (low discharge).",
+          "explanation_hi": "पेल्टन व्हील उच्च शीर्ष और जल की कम मात्रा पर कार्य करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "HM_S25_Q02",
+          "question_en": "Unit power is the power developed by a turbine when:",
+          "question_hi": "इकाई शक्ति वह होती है जो टरबाइन द्वारा विकसित शक्ति होती है जब:",
+          "options": {
+            "A": {
+              "en": "Head is unity and discharge is unity",
+              "hi": "हेड और डिस्चार्ज दोनों इकाई हों"
+            },
+            "B": {
+              "en": "Head = 1 m and speed is unity",
+              "hi": "हेड = 1 m और गति इकाई हो"
+            },
+            "C": {
+              "en": "Head on turbine is unity",
+              "hi": "टरबाइन में हेड इकाई हो"
+            },
+            "D": {
+              "en": "none of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Unit power P_u = P / H^(3/2) is the power developed when the working head H is unity (1 m).",
+          "explanation_hi": "इकाई शक्ति वह शक्ति है जो टरबाइन में शीर्ष (Head) इकाई (1 m) होने पर उत्पन्न होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Unit Quantities (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "HM_S25_Q03",
+          "question_en": "An impulse turbine is used for:",
+          "question_hi": "एक आवेगी टरबाइन का उपयोग ______ में होता है।",
+          "options": {
+            "A": {
+              "en": "Low head of water",
+              "hi": "जल के निम्न स्तर"
+            },
+            "B": {
+              "en": "High head of water",
+              "hi": "जल के उच्च स्तर"
+            },
+            "C": {
+              "en": "Medium head of water",
+              "hi": "जल के मध्यम स्तर"
+            },
+            "D": {
+              "en": "High discharge",
+              "hi": "उच्च निर्वहन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Impulse turbines are used for high head of water.",
+          "explanation_hi": "आवेगी टरबाइन उच्च शीर्ष (High head) के लिए प्रयोग की जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Impulse Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 24
+        },
+        {
+          "id": "HM_S25_Q04",
+          "question_en": "The cavitation in a hydraulic machine:",
+          "question_hi": "एक हाइड्रोलिक मशीन में केविटेशन:",
+          "options": {
+            "A": {
+              "en": "Causes noise and vibration",
+              "hi": "शोर और कंपन उत्पन्न करता है"
+            },
+            "B": {
+              "en": "Makes the surface rough",
+              "hi": "सतह को खुरदुरा बनाता है"
+            },
+            "C": {
+              "en": "Reduces discharge",
+              "hi": "निर्वहन में कमी लाता है"
+            },
+            "D": {
+              "en": "Causes sudden drop in power and efficiency",
+              "hi": "शक्ति व दक्षता में गिरावट लाता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "All four effects occur during cavitation; as per SSC JE official key, option (B) was selected.",
+          "explanation_hi": "कैविटेशन से ये सभी हानियाँ होती हैं; आयोग ने विकल्प (B) को सही उत्तर माना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Cavitation (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 24
+        },
+        {
+          "id": "HM_S25_Q05",
+          "question_en": "The ratio of power produced by the turbine to the energy actually supplied to the turbine is called:",
+          "question_hi": "टरबाइन द्वारा उत्पन्न शक्ति का टरबाइन की वास्तविक आपूर्तित ऊर्जा से अनुपात ______ है।",
+          "options": {
+            "A": {
+              "en": "Mechanical efficiency",
+              "hi": "यांत्रिक दक्षता"
+            },
+            "B": {
+              "en": "Hydraulic efficiency",
+              "hi": "हाइड्रोलिक दक्षता"
+            },
+            "C": {
+              "en": "Overall efficiency",
+              "hi": "कुल (ओवरआल) दक्षता"
+            },
+            "D": {
+              "en": "Turbine efficiency",
+              "hi": "टरबाइन दक्षता"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Overall efficiency η_o = Shaft Power / Water Power.",
+          "explanation_hi": "इसे सम्पूर्ण (Overall) दक्षता कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Turbine Efficiencies (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "HM_S25_Q06",
+          "question_en": "Reaction turbines are used for:",
+          "question_hi": "प्रतिक्रिया टरबाइन का उपयोग ______ के लिए होता है।",
+          "options": {
+            "A": {
+              "en": "Low head",
+              "hi": "निम्न हेड"
+            },
+            "B": {
+              "en": "High head",
+              "hi": "उच्च हेड"
+            },
+            "C": {
+              "en": "High head and low discharge",
+              "hi": "उच्च हेड और निम्न निर्वहन"
+            },
+            "D": {
+              "en": "Low head and high discharge",
+              "hi": "निम्न हेड और उच्च निर्वहन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Reaction turbines (Kaplan, Propeller, Francis) are used for low to medium head and high discharge.",
+          "explanation_hi": "प्रतिक्रिया टरबाइन का उपयोग निम्न हेड और उच्च निर्वहन (डिस्चार्ज) के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Reaction Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "HM_S25_Q07",
+          "question_en": "A draft tube is used with:",
+          "question_hi": "ड्राफ्ट ट्यूब को किसके साथ उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "impulse turbine",
+              "hi": "आवेग टरबाइन"
+            },
+            "B": {
+              "en": "Pelton wheel turbine",
+              "hi": "पेल्टन व्हील टरबाइन"
+            },
+            "C": {
+              "en": "reaction turbines",
+              "hi": "प्रतिक्रिया टरबाइन"
+            },
+            "D": {
+              "en": "axial turbine pumps",
+              "hi": "अक्षीय टरबाइन पंप"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Draft tubes are exclusively used at the exit of reaction turbines.",
+          "explanation_hi": "ड्राफ्ट ट्यूब का उपयोग प्रतिक्रिया टरबाइन के साथ किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "10 am",
+          "question_type": "Draft Tube (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "HM_S25_Q08",
+          "question_en": "Which turbine is also called as the propeller turbine?",
+          "question_hi": "कौन सा टरबाइन, नोदक (प्रोपेलर) टरबाइन भी कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Kaplan turbine",
+              "hi": "कपलान टरबाइन"
+            },
+            "B": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टरबाइन"
+            },
+            "C": {
+              "en": "Pelton wheel",
+              "hi": "पेल्टन व्हील"
+            },
+            "D": {
+              "en": "Thompson turbine",
+              "hi": "थॉम्पसन टरबाइन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Kaplan turbine is a variable-pitch propeller turbine.",
+          "explanation_hi": "कपलान टरबाइन को प्रोपेलर टरबाइन भी कहा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "10 am",
+          "question_type": "Kaplan Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 26
+        },
+        {
+          "id": "HM_S25_Q09",
+          "question_en": "High specific speed of turbine implies that it is:",
+          "question_hi": "टरबाइन की उच्च विशिष्ट गति का तात्पर्य क्या है?",
+          "options": {
+            "A": {
+              "en": "propeller turbine",
+              "hi": "प्रोपेलर टरबाइन"
+            },
+            "B": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टरबाइन"
+            },
+            "C": {
+              "en": "Impulse turbine",
+              "hi": "आवेगी टरबाइन"
+            },
+            "D": {
+              "en": "Francis or impulse turbine",
+              "hi": "फ्रांसिस या आवेग टरबाइन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "High specific speed (300–1000) corresponds to Kaplan / propeller turbines.",
+          "explanation_hi": "उच्च विशिष्ट गति का तात्पर्य प्रोपेलर / कपलान टरबाइन से है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Specific Speed (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 26
+        },
+        {
+          "id": "HM_S25_Q10",
+          "question_en": "The purpose of surge tank in a pipeline is to:",
+          "question_hi": "पाइप लाइन में सर्ज टैंक का उद्देश्य ______ होता है।",
+          "options": {
+            "A": {
+              "en": "Smoothen flow of water",
+              "hi": "जल प्रवाह सुगम बनाना"
+            },
+            "B": {
+              "en": "Compensate friction losses",
+              "hi": "घर्षण क्षतिपूर्ति करना"
+            },
+            "C": {
+              "en": "Prevent hydraulic jump",
+              "hi": "हाइड्रोलिक जम्प रोकना"
+            },
+            "D": {
+              "en": "Relieve pressure due to water hammer",
+              "hi": "वाटर हैमर के दाब को मुक्त करना"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "A surge tank relieves excessive pressure caused by water hammer when turbine gates close suddenly.",
+          "explanation_hi": "सर्ज टैंक का उद्देश्य वाटर हैमर के कारण उत्पन्न अतिरिक्त दाब को मुक्त करना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "10 am",
+          "question_type": "Surge Tank (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 27
+        }
+      ]
+    },
+    {
+      "set_number": 26,
+      "set_name": "Set 26 - Basic to Medium (Multi-stage Pumps & Impeller Vanes)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S26_Q01",
+          "question_en": "Pelton wheel turbine is:",
+          "question_hi": "पेल्टन पहिया टरबाइन होता है:",
+          "options": {
+            "A": {
+              "en": "An inward radial flow turbine",
+              "hi": "अन्तर्मुख त्रिज्य प्रवाह टरबाइन"
+            },
+            "B": {
+              "en": "A tangential flow turbine",
+              "hi": "स्पर्शीय प्रवाह टरबाइन"
+            },
+            "C": {
+              "en": "An axial flow turbine",
+              "hi": "अक्षीय प्रवाह टरबाइन"
+            },
+            "D": {
+              "en": "A mixed flow turbine",
+              "hi": "मिश्रित प्रवाह टरबाइन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Pelton wheel is a tangential flow impulse turbine.",
+          "explanation_hi": "पेल्टन टरबाइन एक स्पर्शीय प्रवाह टरबाइन है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 27
+        },
+        {
+          "id": "HM_S26_Q02",
+          "question_en": "Francis Turbine is best suited for:",
+          "question_hi": "फ्रांसिस टरबाइन किसके लिए सबसे उपयुक्त है?",
+          "options": {
+            "A": {
+              "en": "all types of heads",
+              "hi": "सभी प्रकार के शीर्षों"
+            },
+            "B": {
+              "en": "medium head 34 to 180 m",
+              "hi": "34 से 180 m मध्यम शीर्ष"
+            },
+            "C": {
+              "en": "low head up to 30 m",
+              "hi": "30 m तक निम्न शीर्ष"
+            },
+            "D": {
+              "en": "high head above 180 m",
+              "hi": "180 m से ऊपर उच्च शीर्ष"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Francis turbine operates best under medium heads.",
+          "explanation_hi": "फ्रांसिस टरबाइन मध्यम शीर्ष (34 से 180 m) के लिए सबसे उपयुक्त है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 27
+        },
+        {
+          "id": "HM_S26_Q03",
+          "question_en": "A centrifugal pump:",
+          "question_hi": "एक अपकेन्द्री पम्प:",
+          "options": {
+            "A": {
+              "en": "flow is radially outwards",
+              "hi": "प्रवाह त्रिज्यीय बाहर की ओर होता है"
+            },
+            "B": {
+              "en": "fluid gain is through constant head",
+              "hi": "तरल की प्राप्ति नियत शीर्ष पर होती है"
+            },
+            "C": {
+              "en": "flow is tangential",
+              "hi": "प्रवाह स्पर्शीय होता है"
+            },
+            "D": {
+              "en": "works on same principle as Francis turbine",
+              "hi": "फ्रांसिस टरबाइन के समान सिद्धांत पर कार्य करता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "In a centrifugal pump, fluid enters axially and flows radially outwards through the impeller.",
+          "explanation_hi": "अपकेन्द्री पम्प में प्रवाह त्रिज्यीय बाहर की ओर (radially outwards) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 36
+        },
+        {
+          "id": "HM_S26_Q04",
+          "question_en": "A centrifugal pump is operating at a flow rate and head given by intersection of its H-Q curve with load H-Q curve. If water level in sump increases, operating condition shifts to:",
+          "question_hi": "यदि सम्प में पानी का स्तर बढ़ता है जहाँ से पानी पम्प किया जा रहा है, तो संचालन स्थिति ______ में परिवर्तित हो जाएगी।",
+          "options": {
+            "A": {
+              "en": "Higher flow rate and higher head",
+              "hi": "उच्च प्रवाह दर तथा उच्च शीर्ष"
+            },
+            "B": {
+              "en": "Higher flow rate and lower head",
+              "hi": "उच्च प्रवाह दर तथा निम्न शीर्ष"
+            },
+            "C": {
+              "en": "Lower head and same flow rate",
+              "hi": "निम्न प्रवाह दर तथा समान शीर्ष"
+            },
+            "D": {
+              "en": "Higher head and lower flow rate",
+              "hi": "उच्च शीर्ष तथा निम्न प्रवाह दर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Raising the sump water level reduces the static suction lift, shifting the system curve downward and yielding a higher flow rate at a lower head.",
+          "explanation_hi": "सम्प में जल स्तर बढ़ने से स्थैतिक चूषण शीर्ष घटता है और संचालन बिंदु उच्च प्रवाह दर तथा निम्न शीर्ष पर चला जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Pump Operating Curves (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "HM_S26_Q05",
+          "question_en": "Multistage centrifugal pumps are used to obtain:",
+          "question_hi": "मल्टीस्टेज अपकेन्द्री पम्प का उपयोग ______ प्राप्त करने के लिए किया जाता है।",
+          "options": {
+            "A": {
+              "en": "high discharge",
+              "hi": "उच्च विसर्जन"
+            },
+            "B": {
+              "en": "high head",
+              "hi": "उच्च शीर्ष"
+            },
+            "C": {
+              "en": "pumping of viscous fluids",
+              "hi": "श्यान तरल की पम्पिंग"
+            },
+            "D": {
+              "en": "high head and high discharge",
+              "hi": "उच्च शीर्ष और उच्च विसर्जन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Impellers connected in series in a multistage pump produce high head.",
+          "explanation_hi": "मल्टीस्टेज अपकेन्द्री पम्प का उपयोग उच्च शीर्ष (high head) प्राप्त करने के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Multi-stage Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 41
+        },
+        {
+          "id": "HM_S26_Q06",
+          "question_en": "Why is multi-staging in centrifugal pumps used?",
+          "question_hi": "अपकेन्द्री पम्पों में बहु-स्टेजिंग क्यों इस्तेमाल किया जाता है?",
+          "options": {
+            "A": {
+              "en": "For high flow rate",
+              "hi": "उच्च प्रवाह दर के लिए"
+            },
+            "B": {
+              "en": "For high head",
+              "hi": "उच्च हेड के लिए"
+            },
+            "C": {
+              "en": "For high speed",
+              "hi": "उच्च गति के लिए"
+            },
+            "D": {
+              "en": "For high efficiency",
+              "hi": "उच्च दक्षता के लिए"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Multi-staging increases the head developed by passing fluid through multiple impellers in series.",
+          "explanation_hi": "बहु-स्टेजिंग का उपयोग उच्च हेड (शीर्ष) प्राप्त करने के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Multi-stage Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 42
+        },
+        {
+          "id": "HM_S26_Q07",
+          "question_en": "While starting the centrifugal pump:",
+          "question_hi": "अपकेन्द्री पम्प शुरू करते समय:",
+          "options": {
+            "A": {
+              "en": "delivery valve is kept wide open",
+              "hi": "डिलीवरी वाल्व पूरी तरह खुला रहता है"
+            },
+            "B": {
+              "en": "delivery valve is kept closed",
+              "hi": "डिलीवरी वाल्व बंद रखा जाता है"
+            },
+            "C": {
+              "en": "inlet valve is kept closed",
+              "hi": "इनलेट वाल्व बंद रहता है"
+            },
+            "D": {
+              "en": "delivery valve is opened slightly",
+              "hi": "वितरण वाल्व थोड़ा खुला रहता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Starting a centrifugal pump with the delivery valve closed reduces starting torque and current.",
+          "explanation_hi": "अपकेन्द्री पम्प शुरू करते समय डिलीवरी वाल्व बंद रखा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Centrifugal Pump Operation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 43
+        },
+        {
+          "id": "HM_S26_Q08",
+          "question_en": "In the centrifugal pump, maximum efficiency is obtained when the blades are:",
+          "question_hi": "अपकेन्द्री पम्प में अधिकतम दक्षता तब प्राप्त की जाती है जब ब्लेड:",
+          "options": {
+            "A": {
+              "en": "bent backward",
+              "hi": "पीछे की ओर झुकाव हो"
+            },
+            "B": {
+              "en": "bent forward",
+              "hi": "आगे की ओर झुका हो"
+            },
+            "C": {
+              "en": "straight",
+              "hi": "सीधा"
+            },
+            "D": {
+              "en": "aerofoil section",
+              "hi": "एरोफोइल अनुभाग"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Backward-curved vanes minimize shock and eddy losses, giving maximum efficiency.",
+          "explanation_hi": "पीछे की ओर झुके ब्लेड (bent backward) होने पर अधिकतम दक्षता प्राप्त होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 43
+        },
+        {
+          "id": "HM_S26_Q09",
+          "question_en": "Centrifugal pumps have which of the following advantages? 1. Low initial cost 2. Compact, occupying less floor space 3. Easy handling of highly viscous fluids",
+          "question_hi": "अपकेन्द्री पम्पों में निम्न में से कौन से लाभ हैं? 1. कम प्रारंभिक लागत 2. कॉम्पैक्ट आकार 3. अत्यधिक श्यान तरलों का आसान संचालन",
+          "options": {
+            "A": {
+              "en": "1, 2 and 3",
+              "hi": "1, 2 और 3"
+            },
+            "B": {
+              "en": "1 and 2",
+              "hi": "1 और 2"
+            },
+            "C": {
+              "en": "1 and 3",
+              "hi": "1 और 3"
+            },
+            "D": {
+              "en": "2 and 3",
+              "hi": "2 और 3"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "As per SSC JE official answer key for this question, options 1, 2 and 3 are given as correct.",
+          "explanation_hi": "आयोग की उत्तर कुंजी के अनुसार ये तीनों लाभ (1, 2 और 3) सही माने गए हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Morning",
+          "question_type": "Centrifugal Pump Basics (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 44
+        },
+        {
+          "id": "HM_S26_Q10",
+          "question_en": "The efficiency of a centrifugal pump is maximum when its blades are:",
+          "question_hi": "एक अपकेन्द्री पम्प की दक्षता तब अधिकतम होती है जब इसके ब्लेड:",
+          "options": {
+            "A": {
+              "en": "straight",
+              "hi": "सीधे"
+            },
+            "B": {
+              "en": "bent forward",
+              "hi": "आगे झुके"
+            },
+            "C": {
+              "en": "bent backward",
+              "hi": "पीछे मुड़े"
+            },
+            "D": {
+              "en": "bent forward then backward",
+              "hi": "पहले आगे फिर पीछे"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Backward-curved blades offer the highest efficiency (85–90%) in centrifugal pumps.",
+          "explanation_hi": "पीछे मुड़े (bent backward) ब्लेड पर अपकेन्द्री पम्प की दक्षता अधिकतम होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 45
+        }
+      ]
+    },
+    {
+      "set_number": 27,
+      "set_name": "Set 27 - Medium to Advanced (Pump Curves, NPSH & Design Angles)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "HM_S27_Q01",
+          "question_en": "A single impeller pump delivers the maximum head of:",
+          "question_hi": "एक एकल इम्पेलर पंप अधिकतम कितना हेड देता है?",
+          "options": {
+            "A": {
+              "en": "10 m",
+              "hi": "10 m"
+            },
+            "B": {
+              "en": "100 m",
+              "hi": "100 m"
+            },
+            "C": {
+              "en": "200 m",
+              "hi": "200 m"
+            },
+            "D": {
+              "en": "500 m",
+              "hi": "500 m"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A single-stage centrifugal pump typically delivers a maximum head up to about 100 m.",
+          "explanation_hi": "एकल इम्पेलर पम्प सामान्यतः अधिकतम 100 m तक का हेड देता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Centrifugal Pump (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 45
+        },
+        {
+          "id": "HM_S27_Q02",
+          "question_en": "In the H-Q curve for centrifugal pump impeller with different vane exit angles, for vane exit angle of 90° which curve holds?",
+          "question_hi": "विभिन्न वेन निकास कोणों के साथ H-Q वक्र में 90° निकास कोण के लिए कौन-सा वक्र मान्य है?",
+          "options": {
+            "A": {
+              "en": "Curve A",
+              "hi": "वक्र A"
+            },
+            "B": {
+              "en": "Curve B",
+              "hi": "वक्र B"
+            },
+            "C": {
+              "en": "Curve C",
+              "hi": "वक्र C"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "In the standard H-Q graph, Curve A is backward (<90°), Curve B is radial (=90°), and Curve C is forward (>90°).",
+          "explanation_hi": "90° वेन निकास कोण (त्रिज्यीय ब्लेड) के लिए मध्य वक्र B मान्य है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Pump Curves (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 46
+        },
+        {
+          "id": "HM_S27_Q03",
+          "question_en": "For forward inclined vanes (exit angle > 90°), which H-Q curve holds good?",
+          "question_hi": "अग्रानीत झुकी हुई वेनों (निकास कोण > 90°) के लिए कौन सा H-Q वक्र मान्य होगा?",
+          "options": {
+            "A": {
+              "en": "Curve A",
+              "hi": "वक्र A"
+            },
+            "B": {
+              "en": "Curve B",
+              "hi": "वक्र B"
+            },
+            "C": {
+              "en": "Curve C",
+              "hi": "वक्र C"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Forward-curved vanes (β > 90°) exhibit a rising H-Q characteristic (Curve C).",
+          "explanation_hi": "निकास कोण 90° से अधिक होने पर सबसे ऊपर वाला वक्र C मान्य होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Pump Curves (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 49
+        },
+        {
+          "id": "HM_S27_Q04",
+          "question_en": "A single speed centrifugal pump feeding a small water supply distribution system of a block of houses works at:",
+          "question_hi": "एकल गति अपकेन्द्री पम्प जो घरों के ब्लॉक की कम जल आपूर्ति प्रणाली को फीड कर रहा है, ______ पर कार्य करता है।",
+          "options": {
+            "A": {
+              "en": "Maximum efficiency",
+              "hi": "अधिकतम दक्षता"
+            },
+            "B": {
+              "en": "Minimum efficiency",
+              "hi": "न्यूनतम दक्षता"
+            },
+            "C": {
+              "en": "Reduced efficiency",
+              "hi": "कम दक्षता"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Such small domestic supply pumps operate away from the design point at reduced efficiency.",
+          "explanation_hi": "ऐसी छोटी वितरण प्रणाली में अपकेन्द्री पम्प कम दक्षता (reduced efficiency) पर कार्य करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "10 am",
+          "question_type": "Pump Performance (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 51
+        },
+        {
+          "id": "HM_S27_Q05",
+          "question_en": "The efficiency of a centrifugal pump is maximum when its blades are:",
+          "question_hi": "अपकेन्द्री पंप की दक्षता अधिकतम होती है जब इसकी ब्लेड:",
+          "options": {
+            "A": {
+              "en": "Bent forward",
+              "hi": "अग्र मुड़ा"
+            },
+            "B": {
+              "en": "Bent forward then backward",
+              "hi": "पहले अग्र फिर पश्च"
+            },
+            "C": {
+              "en": "Bent backward",
+              "hi": "पश्च मुड़ा"
+            },
+            "D": {
+              "en": "Bent backward then forward",
+              "hi": "पहले पश्च फिर अग्र"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Backward-curved blades give maximum efficiency in centrifugal pumps.",
+          "explanation_hi": "जब ब्लेड पीछे की ओर (पश्च) मुड़ी हो तो दक्षता अधिकतम होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 52
+        },
+        {
+          "id": "HM_S27_Q06",
+          "question_en": "As pump speed increases, its NPSH (Net Positive Suction Head) requirement:",
+          "question_hi": "पंप की गति में वृद्धि होने पर, उसके NPSH (कुल धनात्मक सक्शन हेड) की आवश्यकता:",
+          "options": {
+            "A": {
+              "en": "increases",
+              "hi": "बढ़ जाती है"
+            },
+            "B": {
+              "en": "decreases",
+              "hi": "कम हो जाती है"
+            },
+            "C": {
+              "en": "remains unaffected",
+              "hi": "अप्रभावित रहती है"
+            },
+            "D": {
+              "en": "may increase/decrease",
+              "hi": "कम/बढ़ सकती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Higher speed raises fluid velocity at the impeller eye, decreasing local pressure and increasing the NPSH required.",
+          "explanation_hi": "पंप की गति बढ़ने पर उसकी NPSH आवश्यकता बढ़ जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "NPSH & Cavitation (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 42
+        },
+        {
+          "id": "HM_S27_Q07",
+          "question_en": "What is the unit power relation of a hydraulic turbine?",
+          "question_hi": "एक हाइड्रोलिक टरबाइन में इकाई शक्ति का संबंध क्या है?",
+          "options": {
+            "A": {
+              "en": "P_u = P / H^(1/2)",
+              "hi": "P_u = P / H^(1/2)"
+            },
+            "B": {
+              "en": "P_u = P / H^(3/2)",
+              "hi": "P_u = P / H^(3/2)"
+            },
+            "C": {
+              "en": "P_u = P / H^(5/4)",
+              "hi": "P_u = P / H^(5/4)"
+            },
+            "D": {
+              "en": "P_u = P / H",
+              "hi": "P_u = P / H"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Unit power P_u = P / H^(3/2).",
+          "explanation_hi": "टरबाइन की इकाई शक्ति P_u = P / H^(3/2) होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Unit Quantities (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "HM_S27_Q08",
+          "question_en": "Which of the following is the formula for unit discharge Q_u of a hydraulic turbine?",
+          "question_hi": "हाइड्रोलिक टरबाइन के इकाई विसर्जन (Q_u) का सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "Q_u = Q / √H",
+              "hi": "Q_u = Q / √H"
+            },
+            "B": {
+              "en": "Q_u = Q × √H",
+              "hi": "Q_u = Q × √H"
+            },
+            "C": {
+              "en": "Q_u = Q / H^(3/2)",
+              "hi": "Q_u = Q / H^(3/2)"
+            },
+            "D": {
+              "en": "Q_u = Q / H",
+              "hi": "Q_u = Q / H"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Unit discharge Q_u = Q / √H.",
+          "explanation_hi": "इकाई विसर्जन Q_u = Q / √H होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Unit Quantities (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "HM_S27_Q09",
+          "question_en": "In a Pelton wheel, the deflection angle of the jet is approximately:",
+          "question_hi": "पेल्टन व्हील में जेट का विक्षेप कोण लगभग कितना होता है?",
+          "options": {
+            "A": {
+              "en": "90°",
+              "hi": "90°"
+            },
+            "B": {
+              "en": "120°",
+              "hi": "120°"
+            },
+            "C": {
+              "en": "165°",
+              "hi": "165°"
+            },
+            "D": {
+              "en": "180°",
+              "hi": "180°"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "To prevent the exiting jet from hitting the back of the next bucket, the deflection angle is kept around 165°.",
+          "explanation_hi": "पेल्टन व्हील में जेट का विक्षेप कोण लगभग 165° रखा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Pelton Turbine Design (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": "HM_S27_Q10",
+          "question_en": "For maximum hydraulic efficiency of a Francis turbine, the divergent angle of the conical draft tube should NOT exceed:",
+          "question_hi": "फ्रांसिस टरबाइन में प्रयुक्त शंक्वाकार ड्राफ्ट ट्यूब का अपसारी कोण किससे अधिक नहीं होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "4°",
+              "hi": "4°"
+            },
+            "B": {
+              "en": "8°",
+              "hi": "8°"
+            },
+            "C": {
+              "en": "15°",
+              "hi": "15°"
+            },
+            "D": {
+              "en": "25°",
+              "hi": "25°"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "To avoid flow separation and eddy losses inside the draft tube, its divergence angle should not exceed 8°.",
+          "explanation_hi": "प्रवाह पृथक्करण से बचने के लिए ड्राफ्ट ट्यूब का अपसारी कोण 8° से अधिक नहीं होना चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Draft Tube Design (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "set_number": 28,
+      "set_name": "Set 28 - Basic to Medium (Final 2 Remaining Questions)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S28_Q01",
+          "question_en": "In a Pelton wheel, if the jet ratio is 12, the optimum number of buckets is:",
+          "question_hi": "पेल्टन व्हील में यदि जेट अनुपात 12 हो, तो बकेट की उपयुक्त संख्या कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "18",
+              "hi": "18"
+            },
+            "B": {
+              "en": "21",
+              "hi": "21"
+            },
+            "C": {
+              "en": "24",
+              "hi": "24"
+            },
+            "D": {
+              "en": "27",
+              "hi": "27"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Z = (m/2) + 15 = (12/2) + 15 = 21.",
+          "explanation_hi": "बकेट की संख्या = (12/2) + 15 = 21।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Pelton Turbine (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "HM_S28_Q02",
+          "question_en": "In a hydraulic ram, the device operates on the principle of:",
+          "question_hi": "हाइड्रोलिक रैम किस सिद्धांत पर कार्य करता है?",
+          "options": {
+            "A": {
+              "en": "Archimedes principle",
+              "hi": "आर्किमिडीज सिद्धांत"
+            },
+            "B": {
+              "en": "Water hammer",
+              "hi": "जल-प्रघात (Water hammer)"
+            },
+            "C": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "D": {
+              "en": "Centrifugal force",
+              "hi": "अपकेंद्री बल"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A hydraulic ram uses the water hammer pressure spike to lift a portion of water to a higher head automatically.",
+          "explanation_hi": "हाइड्रोलिक रैम जल-प्रघात (water hammer) के सिद्धांत पर कार्य करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 54
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 42,
+    "types_covered": [
+      "Pelton Wheel Efficiency & Deflection Angle",
+      "Francis, Kaplan & Reaction Turbine Concepts",
+      "Draft Tube Divergence Angle & Surge Tank",
+      "Unit Power & Unit Discharge Formulas",
+      "Multi-stage Pumps & Impeller Shapes",
+      "Pump H-Q Curves & Operating Point Shifts",
+      "NPSH, Cavitation & Hydraulic Ram Principle"
+    ]
+  }
+}

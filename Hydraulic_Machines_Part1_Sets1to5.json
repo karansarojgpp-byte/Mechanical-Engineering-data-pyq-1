@@ -1,0 +1,1707 @@
+{
+  "subject": "Hydraulic Machines (Mechanical Engineering)",
+  "part": "Part 1 (Sets 1-5)",
+  "sets": [
+    {
+      "set_number": 1,
+      "set_name": "Set 1 - Basic (Turbines Fundamentals & Classification)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "HM_S1_Q01",
+          "question_en": "The overall efficiency of the turbine is given by:",
+          "question_hi": "टरबाइन की समग्र दक्षता निम्न में से किसके द्वारा दी जाती है?",
+          "options": {
+            "A": {
+              "en": "overall efficiency = mechanical efficiency² / hydraulic efficiency²",
+              "hi": "समग्र दक्षता = यांत्रिक दक्षता² / द्रवीय दक्षता²"
+            },
+            "B": {
+              "en": "overall efficiency = mechanical efficiency / hydraulic efficiency",
+              "hi": "समग्र दक्षता = यांत्रिक दक्षता / द्रवीय दक्षता"
+            },
+            "C": {
+              "en": "overall efficiency = hydraulic efficiency / mechanical efficiency",
+              "hi": "समग्र दक्षता = द्रवीय दक्षता / यांत्रिक दक्षता"
+            },
+            "D": {
+              "en": "overall efficiency = hydraulic efficiency × mechanical efficiency",
+              "hi": "समग्र दक्षता = द्रवीय दक्षता × यांत्रिक दक्षता"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Overall efficiency (η_o) = Shaft Power / Water Power = (Shaft Power / Runner Power) × (Runner Power / Water Power) = η_m × η_h.",
+          "explanation_hi": "समग्र दक्षता (η_o) = शाफ्ट पॉवर / जल पॉवर = (शाफ्ट पॉवर / रनर पॉवर) × (रनर पॉवर / जल पॉवर) = यांत्रिक दक्षता × द्रवीय दक्षता।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Turbine Efficiencies (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": "HM_S1_Q02",
+          "question_en": "In a Hydroelectric power plant, the electric power is obtained from the ______.",
+          "question_hi": "जलविद्युत संयंत्र में, विद्युत शक्ति ______ से प्राप्त की जाती है।",
+          "options": {
+            "A": {
+              "en": "chemical energy",
+              "hi": "रासायनिक ऊर्जा"
+            },
+            "B": {
+              "en": "nuclear energy",
+              "hi": "नाभिकीय ऊर्जा"
+            },
+            "C": {
+              "en": "potential energy",
+              "hi": "स्थितिज ऊर्जा"
+            },
+            "D": {
+              "en": "energy of water",
+              "hi": "जल की ऊर्जा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "In a hydroelectric power plant, electric power is obtained from the energy of water. A hydraulic turbine converts the energy of flowing water into mechanical energy, and a generator converts it into electricity.",
+          "explanation_hi": "जलविद्युत संयंत्र में विद्युत शक्ति जल की ऊर्जा से प्राप्त की जाती है। हाइड्रोलिक टर्बाइन बहते पानी की ऊर्जा को यांत्रिक ऊर्जा में और जनरेटर इसे बिजली में बदलता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Hydroelectric Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "HM_S1_Q03",
+          "question_en": "Francis turbine is an example of:",
+          "question_hi": "फ्रांसिस टर्बाइन, ______ का एक उदाहरण है।",
+          "options": {
+            "A": {
+              "en": "axial flow turbine",
+              "hi": "अक्षीय प्रवाह टर्बाइन"
+            },
+            "B": {
+              "en": "mixed flow turbine",
+              "hi": "मिश्रित प्रवाह टर्बाइन"
+            },
+            "C": {
+              "en": "impulse turbine",
+              "hi": "आवेग टर्बाइन"
+            },
+            "D": {
+              "en": "radial flow turbine",
+              "hi": "त्रिज्य प्रवाह टर्बाइन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A modern Francis turbine is a mixed-flow reaction turbine in which water enters radially and leaves axially.",
+          "explanation_hi": "फ्रांसिस टर्बाइन एक मिश्रित प्रवाह प्रतिक्रिया टर्बाइन है। इसमें पानी त्रिज्यीय रूप से प्रवेश करता है और अक्षीय रूप से बाहर निकलता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Turbine Classification (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": "HM_S1_Q04",
+          "question_en": "Which turbine is suitable where a large discharge at low head is available?",
+          "question_hi": "जहाँ निम्न दाबोच्चता पर अधिक निस्सरण उपलब्ध होता है, वहाँ कौन-सा टर्बाइन उपयुक्त होता है?",
+          "options": {
+            "A": {
+              "en": "Pelton turbine",
+              "hi": "पेल्टन टर्बाइन"
+            },
+            "B": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टर्बाइन"
+            },
+            "C": {
+              "en": "Kaplan turbine",
+              "hi": "कपलान टर्बाइन"
+            },
+            "D": {
+              "en": "Turgo turbine",
+              "hi": "टर्गो टर्बाइन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Kaplan turbine (axial flow reaction turbine) is used for low head (up to 60 m) and high discharge with specific speed 300-1000.",
+          "explanation_hi": "कपलान टर्बाइन का उपयोग कम शीर्ष (60 मीटर तक) और उच्च विसर्जन (डिस्चार्ज) के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Turbine Selection (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": "HM_S1_Q05",
+          "question_en": "A Kaplan turbine is a/an ______ turbine.",
+          "question_hi": "कपलान टरबाइन एक ______ टरबाइन है।",
+          "options": {
+            "A": {
+              "en": "tangential flow",
+              "hi": "स्पर्शरेखीय प्रवाही"
+            },
+            "B": {
+              "en": "mixed flow",
+              "hi": "मिश्रित प्रवाही"
+            },
+            "C": {
+              "en": "radial flow",
+              "hi": "त्रिज्य प्रवाही"
+            },
+            "D": {
+              "en": "axial flow",
+              "hi": "अक्षीय प्रवाही"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Kaplan turbine is an axial flow reaction turbine with adjustable runner blades.",
+          "explanation_hi": "कपलान टरबाइन एक अक्षीय प्रवाही प्रतिक्रिया टरबाइन है, जिसमें समायोज्य ब्लेड होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Turbine Classification (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": "HM_S1_Q06",
+          "question_en": "The device which transfers energy from the ______ to the ______ is known as hydraulic turbine.",
+          "question_hi": "एक युक्ति जिसमें ऊर्जा का संचरण ______ से ______ को होता है, द्रवीय टरबाइन कहलाता है।",
+          "options": {
+            "A": {
+              "en": "atmosphere; fluid",
+              "hi": "वायुमण्डलीय; तरल"
+            },
+            "B": {
+              "en": "rotor; fluid",
+              "hi": "रोटर; तरल"
+            },
+            "C": {
+              "en": "fluid; rotor",
+              "hi": "तरल; रोटर"
+            },
+            "D": {
+              "en": "fluid; atmosphere",
+              "hi": "तरल; वायुमण्डलीय"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "A hydraulic turbine transfers energy from the fluid to the rotor (converting hydraulic energy into mechanical energy).",
+          "explanation_hi": "वह युक्ति जो तरल की ऊर्जा को रोटर को स्थानान्तरित करती है, हाइड्रोलिक टरबाइन कहलाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Hydroelectric Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "HM_S1_Q07",
+          "question_en": "Pelton wheel is a/an:",
+          "question_hi": "पेल्टन व्हील है एक ______।",
+          "options": {
+            "A": {
+              "en": "outward flow radial turbine",
+              "hi": "बर्हिगामी प्रवाह त्रिज्यीय टरबाइन"
+            },
+            "B": {
+              "en": "radial flow impulse turbine",
+              "hi": "त्रिज्यीय प्रवाह आवेगी टरबाइन"
+            },
+            "C": {
+              "en": "tangential flow impulse turbine",
+              "hi": "स्पर्शीय प्रवाह आवेगी टरबाइन"
+            },
+            "D": {
+              "en": "inward flow radial turbine",
+              "hi": "अन्तःगामी प्रवाह त्रिज्यीय टरबाइन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Pelton wheel is a tangential flow impulse turbine used for high head and low discharge.",
+          "explanation_hi": "पेल्टन व्हील एक स्पर्शीय प्रवाह आवेगी टरबाइन है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": "HM_S1_Q08",
+          "question_en": "Which of the following is a part of a pelton wheel turbine?",
+          "question_hi": "निम्नलिखित में से कौन सा पेल्टन व्हील टरबाइन का हिस्सा है?",
+          "options": {
+            "A": {
+              "en": "Guide blade",
+              "hi": "गाइड ब्लेड"
+            },
+            "B": {
+              "en": "Nozzle",
+              "hi": "नोजल"
+            },
+            "C": {
+              "en": "Wicket gate",
+              "hi": "विकेट गेट"
+            },
+            "D": {
+              "en": "Draft tube",
+              "hi": "ड्राफ्ट ट्यूब"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A nozzle is a main component of a Pelton wheel turbine. Guide blades, wicket gates, and draft tubes are parts of reaction turbines.",
+          "explanation_hi": "नोजल पेल्टन टरबाइन का मुख्य भाग है, जबकि गाइड ब्लेड, विकेट गेट और ड्राफ्ट ट्यूब प्रतिक्रिया टरबाइन के भाग हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": "HM_S1_Q09",
+          "question_en": "In a hydro-power plant, the penstock:",
+          "question_hi": "जल विद्युत संयंत्र में, पेनस्टॉक ______।",
+          "options": {
+            "A": {
+              "en": "conveys water from dam to turbine",
+              "hi": "बांध से टरबाइन तक पानी पहुंचाता है"
+            },
+            "B": {
+              "en": "is a component of the governor",
+              "hi": "गवर्नर का एक अवयव है"
+            },
+            "C": {
+              "en": "is a frictionless pipe",
+              "hi": "एक घर्षण रहित पाइप है"
+            },
+            "D": {
+              "en": "serves as a short-term water storage",
+              "hi": "अल्पकालिक जल भंडारण के रूप में कार्य करता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Penstock is the conduit/pipe that carries water from the reservoir/dam to the hydraulic turbine.",
+          "explanation_hi": "हाइड्रो पावर प्लांट में जलाशय/बांध से पानी को टरबाइन तक पहुँचाने वाले पाइप को पेनस्टॉक कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Hydroelectric Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": "HM_S1_Q10",
+          "question_en": "The function of a hydraulic turbine is to convert water energy into:",
+          "question_hi": "हाइड्रोलिक टरबाइन का कार्य जलीय ऊर्जा को ______ में परिवर्तित करना है।",
+          "options": {
+            "A": {
+              "en": "heat energy",
+              "hi": "उष्ण ऊर्जा"
+            },
+            "B": {
+              "en": "electrical energy",
+              "hi": "विद्युत ऊर्जा"
+            },
+            "C": {
+              "en": "mechanical energy",
+              "hi": "यांत्रिक ऊर्जा"
+            },
+            "D": {
+              "en": "atomic energy",
+              "hi": "परमाणु ऊर्जा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "A hydraulic turbine converts the hydraulic energy of water into mechanical energy.",
+          "explanation_hi": "हाइड्रोलिक टरबाइन जल की ऊर्जा को यांत्रिक ऊर्जा में परिवर्तित करती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Hydroelectric Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 21
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "set_name": "Set 2 - Basic (Turbines Applications & Components)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "HM_S2_Q01",
+          "question_en": "An impulse turbine requires:",
+          "question_hi": "एक आवेग टरबाइन को ______ की आवश्यकता होती है।",
+          "options": {
+            "A": {
+              "en": "high head and small quantity of flow",
+              "hi": "उच्च हेड और प्रवाह की छोटी मात्रा"
+            },
+            "B": {
+              "en": "low head and small quantity of flow",
+              "hi": "निम्न हेड और प्रवाह की छोटी मात्रा"
+            },
+            "C": {
+              "en": "high head and large quantity of flow",
+              "hi": "उच्च हेड और प्रवाह की बड़ी मात्रा"
+            },
+            "D": {
+              "en": "low head and large quantity of flow",
+              "hi": "निम्न हेड और प्रवाह की बड़ी मात्रा"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Impulse turbines (like Pelton wheel) operate under high head and low discharge conditions.",
+          "explanation_hi": "आवेगी टरबाइन उच्च शीर्ष (High Head) तथा निम्न विसर्जन या प्रवाह की छोटी मात्रा के लिए प्रयुक्त होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Turbine Selection (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": "HM_S2_Q02",
+          "question_en": "Under which of the following conditions does the Francis turbine operate?",
+          "question_hi": "फ्रांसिस टरबाइन निम्नलिखित में से किस परिस्थिति में संचालित होता है?",
+          "options": {
+            "A": {
+              "en": "High head and high discharge",
+              "hi": "उच्च शीर्ष और उच्च विसर्जन"
+            },
+            "B": {
+              "en": "Medium head and medium discharge",
+              "hi": "मध्यम शीर्ष और मध्यम विसर्जन"
+            },
+            "C": {
+              "en": "Low head and high discharge",
+              "hi": "कम शीर्ष और उच्च विसर्जन"
+            },
+            "D": {
+              "en": "High head and low discharge",
+              "hi": "उच्च शीर्ष और कम विसर्जन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Francis turbine is a reaction turbine used for medium head (60 m to 250 m) and medium discharge.",
+          "explanation_hi": "फ्रांसिस टरबाइन का प्रयोग मध्यम शीर्ष (60 से 250 m) तथा मध्यम विसर्जन के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "HM_S2_Q03",
+          "question_en": "Which of the following water turbine does not require a draft tube?",
+          "question_hi": "निम्नलिखित में से कौन से पानी टरबाइनों को ड्राफ्ट ट्यूब की आवश्यकता नहीं है?",
+          "options": {
+            "A": {
+              "en": "Propeller turbine",
+              "hi": "प्रोपेलर टरबाइन"
+            },
+            "B": {
+              "en": "Pelton turbine",
+              "hi": "पेल्टन टरबाइन"
+            },
+            "C": {
+              "en": "Kaplan turbine",
+              "hi": "कपलान टरबाइन"
+            },
+            "D": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टरबाइन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Pelton turbine is an impulse turbine operating at atmospheric pressure, so it does not require a draft tube.",
+          "explanation_hi": "पेल्टन टरबाइन एक आवेगी टरबाइन है जो वायुमंडलीय दाब पर कार्य करती है, इसलिए इसमें ड्राफ्ट ट्यूब की आवश्यकता नहीं होती।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Draft Tube (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": "HM_S2_Q04",
+          "question_en": "The pressure of water in a Pelton wheel is:",
+          "question_hi": "पेल्टन व्हील में पानी का दाब होता है:",
+          "options": {
+            "A": {
+              "en": "less than atmosphere",
+              "hi": "वातावरण से कम"
+            },
+            "B": {
+              "en": "more than atmosphere",
+              "hi": "वातावरण से अधिक"
+            },
+            "C": {
+              "en": "equal to atmosphere",
+              "hi": "वातावरण के बराबर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In a Pelton wheel (impulse turbine), the entire pressure head is converted into kinetic energy in the nozzle before striking the buckets, so pressure around the wheel is atmospheric.",
+          "explanation_hi": "पेल्टन व्हील में पानी का दाब वायुमण्डलीय दाब के बराबर होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "HM_S2_Q05",
+          "question_en": "The overall efficiency of Pelton wheel is about:",
+          "question_hi": "पेल्टन व्हील की सम्पूर्ण दक्षता लगभग होती है:",
+          "options": {
+            "A": {
+              "en": "0.55",
+              "hi": "0.55"
+            },
+            "B": {
+              "en": "0.65",
+              "hi": "0.65"
+            },
+            "C": {
+              "en": "0.85",
+              "hi": "0.85"
+            },
+            "D": {
+              "en": "0.99",
+              "hi": "0.99"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "The overall efficiency of a Pelton wheel turbine is typically around 0.85 (85%).",
+          "explanation_hi": "पेल्टन व्हील की सम्पूर्ण दक्षता लगभग 0.85 (85%) होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": "HM_S2_Q06",
+          "question_en": "The type of turbine recommended for a head of 10 m is:",
+          "question_hi": "10 मीटर के हेड के लिए सिफारिश की गई टरबाइन का प्रकार है:",
+          "options": {
+            "A": {
+              "en": "Francis turbine",
+              "hi": "फ्रांसिस टरबाइन"
+            },
+            "B": {
+              "en": "Kaplan",
+              "hi": "कपलान"
+            },
+            "C": {
+              "en": "Pelton wheel",
+              "hi": "पेल्टन व्हील"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "For low heads (like 10 m, generally below 30 m or 60 m), Kaplan turbine is recommended.",
+          "explanation_hi": "10 मीटर जैसे निम्न शीर्ष के लिए कपलान टर्बाइन का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Turbine Selection (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "HM_S2_Q07",
+          "question_en": "Which type of turbine should be used if the head on the turbine is more than 300 m?",
+          "question_hi": "यदि टरबाइन पर का शीर्ष 300 m से अधिक हो तो किस प्रकार के टरबाइन का प्रयोग करना चाहिए?",
+          "options": {
+            "A": {
+              "en": "Kaplan",
+              "hi": "कपलान"
+            },
+            "B": {
+              "en": "Francis",
+              "hi": "फ्रांसिस"
+            },
+            "C": {
+              "en": "Pelton",
+              "hi": "पेल्टन"
+            },
+            "D": {
+              "en": "Propeller",
+              "hi": "प्रणोदक (प्रोपेलर)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "For high heads above 250 m - 300 m, Pelton wheel (impulse turbine) is used.",
+          "explanation_hi": "300 मीटर से अधिक उच्च शीर्ष के लिए पेल्टन टरबाइन का प्रयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Turbine Selection (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": "HM_S2_Q08",
+          "question_en": "The amount of water striking the runner of the reaction turbine is controlled by ______.",
+          "question_hi": "प्रतिक्रिया टर्बाइन के रनर से टकराने वाले जल की मात्रा ______ द्वारा नियंत्रित की जाती है।",
+          "options": {
+            "A": {
+              "en": "Casing",
+              "hi": "केसिंग"
+            },
+            "B": {
+              "en": "Spear arrangement",
+              "hi": "स्पीयर अरेंजमेंट"
+            },
+            "C": {
+              "en": "Draft tube",
+              "hi": "ड्राफ्ट ट्यूब"
+            },
+            "D": {
+              "en": "Guide mechanism",
+              "hi": "गाइड मैकेनिज्म"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "In a reaction turbine, adjustable guide vanes (guide mechanism) regulate the flow rate and direction of water entering the runner.",
+          "explanation_hi": "प्रतिक्रिया टर्बाइन में रनर से टकराने वाले जल की मात्रा गाइड मैकेनिज्म (गाइड वेन्स) द्वारा नियंत्रित की जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Reaction Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "HM_S2_Q09",
+          "question_en": "______ is closely related to working of hydraulic turbines.",
+          "question_hi": "______ हाइड्रोलिक टर्बाइनों की कार्यप्रणाली से निकटतम रूप से संबंधित है।",
+          "options": {
+            "A": {
+              "en": "Faraday's law",
+              "hi": "फैराडे के नियम"
+            },
+            "B": {
+              "en": "Bragg's law",
+              "hi": "ब्रैग के नियम"
+            },
+            "C": {
+              "en": "Charles' law",
+              "hi": "चार्ल्स के नियम"
+            },
+            "D": {
+              "en": "Newton's second law",
+              "hi": "न्यूटन का दूसरा नियम"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Hydraulic turbines operate based on the rate of change of momentum of water, which is Newton's second law of motion (F = m dv/dt).",
+          "explanation_hi": "हाइड्रोलिक टर्बाइन न्यूटन के गति के द्वितीय नियम (संवेग परिवर्तन की दर बल के समानुपाती होती है) पर आधारित होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Turbine Principles (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": "HM_S2_Q10",
+          "question_en": "The phenomenon of vapour bubble formation, and sudden collapsing of it in a turbine, is called:",
+          "question_hi": "टरबाइन में वाष्प बुलबुले का बनना और फिर अचानक से फूट जाना, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "bubbling",
+              "hi": "बबलिंग"
+            },
+            "B": {
+              "en": "priming",
+              "hi": "प्राइमिंग"
+            },
+            "C": {
+              "en": "cavitation",
+              "hi": "कैविटेशन"
+            },
+            "D": {
+              "en": "vibration",
+              "hi": "वाइब्रेशन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "When local pressure drops below the vapour pressure of water, vapour bubbles form and collapse suddenly in high-pressure regions. This is called cavitation.",
+          "explanation_hi": "टरबाइन में वाष्प बुलबुले का बनना और अचानक फूट जाना कोटरण (Cavitation) कहलाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Cavitation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "set_name": "Set 3 - Basic (Centrifugal & Reciprocating Pumps Basics)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "HM_S3_Q01",
+          "question_en": "The hydraulic machine that converts mechanical energy into hydraulic energy is called a:",
+          "question_hi": "वह हाइड्रोलिक मशीन, जो यांत्रिक ऊर्जा को हाइड्रोलिक ऊर्जा में परिवर्तित करती है, उसे ______ कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "nozzle",
+              "hi": "नोजल"
+            },
+            "B": {
+              "en": "pump",
+              "hi": "पंप"
+            },
+            "C": {
+              "en": "turbine",
+              "hi": "टरबाइन"
+            },
+            "D": {
+              "en": "boiler",
+              "hi": "बॉयलर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A pump is a work-consuming device that converts mechanical energy into hydraulic (pressure) energy of a fluid.",
+          "explanation_hi": "पंप वह युक्ति है जो यांत्रिक ऊर्जा को द्रवीय (हाइड्रोलिक) ऊर्जा में परिवर्तित करती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Pumps Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 41
+        },
+        {
+          "id": "HM_S3_Q02",
+          "question_en": "The process by which air inside a centrifugal pump is removed and filled with liquid to be pumped is called:",
+          "question_hi": "वह प्रक्रिया, जिसके द्वारा एक अपकेन्द्री पम्प के अन्दर के वायु को निकाला जाता है, तथा पम्प किए जा रहे द्रव से भरा जाता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "priming",
+              "hi": "प्राइमिंग"
+            },
+            "B": {
+              "en": "purging",
+              "hi": "पर्जिंग"
+            },
+            "C": {
+              "en": "sweeping",
+              "hi": "स्विपिंग"
+            },
+            "D": {
+              "en": "pumping",
+              "hi": "पम्पिंग"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Priming is the process of filling the suction pipe, casing, and impeller of a centrifugal pump with the liquid to remove any trapped air before starting.",
+          "explanation_hi": "पम्प के अंदर की हवा निकालकर उसमें द्रव भरने की प्रक्रिया को प्राइमिंग (Priming) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Centrifugal Pump Priming (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 37
+        },
+        {
+          "id": "HM_S3_Q03",
+          "question_en": "During the starting of a centrifugal pump, the delivery valve is:",
+          "question_hi": "एक अपकेंद्री पंप के स्टार्ट होते समय वितरण वाल्व (delivery valve) ______ होता है।",
+          "options": {
+            "A": {
+              "en": "fully open",
+              "hi": "पूरी तरह से खुला"
+            },
+            "B": {
+              "en": "half-open",
+              "hi": "आधा खुला"
+            },
+            "C": {
+              "en": "slightly open",
+              "hi": "थोड़ा खुला"
+            },
+            "D": {
+              "en": "fully closed",
+              "hi": "पूरी तरह से बंद"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "A centrifugal pump is started with the delivery valve fully closed to minimize the starting power/load on the motor.",
+          "explanation_hi": "अपकेंद्री पंप को स्टार्ट करते समय डिलीवरी वाल्व को पूरी तरह से बंद रखा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Operation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 39
+        },
+        {
+          "id": "HM_S3_Q04",
+          "question_en": "Liquid enters the centrifugal pump ______.",
+          "question_hi": "अपकेंद्री पंप में तरल ______ प्रवेश करता है।",
+          "options": {
+            "A": {
+              "en": "from the top",
+              "hi": "ऊपर से"
+            },
+            "B": {
+              "en": "from the centre",
+              "hi": "केंद्र से"
+            },
+            "C": {
+              "en": "radially",
+              "hi": "त्रिज्यीय रूप से"
+            },
+            "D": {
+              "en": "from the bottom",
+              "hi": "नीचे से"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "In a centrifugal pump, liquid enters axially at the centre (eye) of the impeller and exits radially outwards.",
+          "explanation_hi": "अपकेंद्री पंप में तरल पंप के केंद्र (eye) से प्रवेश करता है और त्रिज्यीय रूप से बाहर निकलता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 39
+        },
+        {
+          "id": "HM_S3_Q05",
+          "question_en": "Which of the following is NOT a component of a centrifugal pump?",
+          "question_hi": "निम्नलिखित में से कौन सा अपकेंद्री पंप का घटक नहीं है?",
+          "options": {
+            "A": {
+              "en": "Guide vane",
+              "hi": "गाइड वेन"
+            },
+            "B": {
+              "en": "Casing",
+              "hi": "केसिंग"
+            },
+            "C": {
+              "en": "Rotating impeller",
+              "hi": "घूर्णनशील इम्पेलर"
+            },
+            "D": {
+              "en": "Draft tube",
+              "hi": "ड्राफ्ट ट्यूब"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Draft tube is a component of reaction hydraulic turbines, not centrifugal pumps.",
+          "explanation_hi": "ड्राफ्ट ट्यूब प्रतिक्रिया टरबाइन का भाग है, अपकेंद्री पंप का नहीं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Components (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 40
+        },
+        {
+          "id": "HM_S3_Q06",
+          "question_en": "Multi-stage centrifugal pumps are employed to obtain:",
+          "question_hi": "बहुस्तरीय अपकेंद्री पंप (Multi-stage centrifugal pumps) ______ प्राप्त करने के लिए लगाये जाते हैं।",
+          "options": {
+            "A": {
+              "en": "higher head and discharge",
+              "hi": "उच्च दाबोच्चता और निस्सरण"
+            },
+            "B": {
+              "en": "higher head",
+              "hi": "उच्च दाबोच्चता"
+            },
+            "C": {
+              "en": "pumping of viscous fluids",
+              "hi": "श्यान तरल पदार्थों की पंपिंग के लिए"
+            },
+            "D": {
+              "en": "higher discharge",
+              "hi": "उच्च निस्सरण"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Multi-stage centrifugal pumps connect impellers in series on a single shaft to develop higher head.",
+          "explanation_hi": "बहु-स्तरीय अपकेंद्री पंप का उपयोग मुख्य रूप से उच्च दाब शीर्ष (High Head) प्राप्त करने के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Multi-stage Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 39
+        },
+        {
+          "id": "HM_S3_Q07",
+          "question_en": "In an axial flow pump, the liquid enters:",
+          "question_hi": "एक अक्षीय प्रवाही पंप में, द्रव ______।",
+          "options": {
+            "A": {
+              "en": "radially inwards",
+              "hi": "त्रिज्यतः अन्दर की ओर प्रवेश करता है"
+            },
+            "B": {
+              "en": "radially outwards",
+              "hi": "त्रिज्यतः बाहर की ओर प्रवेश करता है"
+            },
+            "C": {
+              "en": "enters and leaves the impeller axially",
+              "hi": "इम्पेलर में अक्षीय दिशा में प्रवेश करता है और निकलता है"
+            },
+            "D": {
+              "en": "tangentially through the sides",
+              "hi": "स्पर्शरखीय दिशा में भुजाओं के माध्यम से प्रवेश करता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In an axial flow pump, liquid enters and leaves the impeller parallel to the shaft axis (axially).",
+          "explanation_hi": "अक्षीय प्रवाही पंप में द्रव इम्पेलर में अक्षीय दिशा में प्रवेश करता है और अक्षीय दिशा में ही निकलता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Axial Flow Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 40
+        },
+        {
+          "id": "HM_S3_Q08",
+          "question_en": "For small discharge at high pressure following is preferred:",
+          "question_hi": "उच्च दाब पर कम विसर्जन के लिए कौन-सा पम्प बेहतर है?",
+          "options": {
+            "A": {
+              "en": "Mixed flow",
+              "hi": "मिश्रित प्रवाह"
+            },
+            "B": {
+              "en": "Reciprocating",
+              "hi": "प्रत्यागामी"
+            },
+            "C": {
+              "en": "Axial flow",
+              "hi": "अक्षीय प्रवाह"
+            },
+            "D": {
+              "en": "Centrifugal",
+              "hi": "अपकेंद्री"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Reciprocating pumps are positive displacement pumps ideal for high pressure/head and small discharge.",
+          "explanation_hi": "उच्च दाब तथा कम विसर्जन के लिए प्रत्यागामी (Reciprocating) पम्प बेहतर होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Reciprocating Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 52
+        },
+        {
+          "id": "HM_S3_Q09",
+          "question_en": "The discharge through a single acting reciprocating pump is [N→rpm]:",
+          "question_hi": "एकल कार्यशील प्रत्यागामी पंप से कितना विसर्जन होता है? [N→rpm]",
+          "options": {
+            "A": {
+              "en": "Q = ALN",
+              "hi": "Q = ALN"
+            },
+            "B": {
+              "en": "Q = ALN/60",
+              "hi": "Q = ALN/60"
+            },
+            "C": {
+              "en": "Q = 2ALN/60",
+              "hi": "Q = 2ALN/60"
+            },
+            "D": {
+              "en": "Q = 2ALN",
+              "hi": "Q = 2ALN"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Theoretical discharge of a single-acting reciprocating pump is Q = (A × L × N) / 60 m³/s, where A is cylinder area, L is stroke length, N is rpm.",
+          "explanation_hi": "एकल कार्यशील प्रत्यागामी पम्प का विसर्जन Q = ALN/60 m³/sec होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Reciprocating Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 52
+        },
+        {
+          "id": "HM_S3_Q10",
+          "question_en": "Which of the following is not a rotary pump?",
+          "question_hi": "निम्नलिखित में से कौन घूर्णी (रोटरी) पंप नहीं है?",
+          "options": {
+            "A": {
+              "en": "gear",
+              "hi": "गियर"
+            },
+            "B": {
+              "en": "vane",
+              "hi": "वेन"
+            },
+            "C": {
+              "en": "screw",
+              "hi": "पेच (स्क्रू)"
+            },
+            "D": {
+              "en": "axial",
+              "hi": "अक्षीय"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Gear, vane, and screw pumps are rotary positive displacement pumps, whereas an axial flow pump is a rotodynamic pump.",
+          "explanation_hi": "गियर, वेन और स्क्रू पंप घूर्णी (रोटरी) पंप हैं, जबकि अक्षीय प्रवाह पंप रोटोडायनामिक पंप है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Pump Classification (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 49
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "set_name": "Set 4 - Basic (Pump Efficiencies, Impellers & Other Machines)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "HM_S4_Q01",
+          "question_en": "The overall efficiency of a centrifugal pump is:",
+          "question_hi": "अपकेन्द्री पम्प की सम्पूर्ण दक्षता होती है:",
+          "options": {
+            "A": {
+              "en": "Ratio of manometric efficiency to mechanical efficiency",
+              "hi": "मैनोमेट्रिक दक्षता एवं यांत्रिक दक्षता का अनुपात"
+            },
+            "B": {
+              "en": "Product of manometric and hydraulic efficiencies",
+              "hi": "मैनोमेट्रिक एवं हाइड्रॉलिक दक्षताओं का गुणनफल"
+            },
+            "C": {
+              "en": "Product of manometric and mechanical efficiencies",
+              "hi": "मैनोमेट्रिक एवं यांत्रिक दक्षताओं का गुणनफल"
+            },
+            "D": {
+              "en": "Ratio of mechanical efficiency to manometric efficiency",
+              "hi": "यांत्रिक दक्षता एवं मैनोमेट्रिक दक्षता का अनुपात"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Overall efficiency (η_o) of a centrifugal pump = Manometric efficiency (η_mano) × Mechanical efficiency (η_mech).",
+          "explanation_hi": "अपकेन्द्री पम्प की सम्पूर्ण दक्षता मैनोमेट्रिक एवं यांत्रिक दक्षताओं के गुणनफल के बराबर होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Pump Efficiencies (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 38
+        },
+        {
+          "id": "HM_S4_Q02",
+          "question_en": "To achieve maximum efficiency in practice, centrifugal pump has blades that are:",
+          "question_hi": "प्रायोगिक रूप से अधिकतम दक्षता प्राप्त करने के लिए, अपकेन्द्री पम्प जो ब्लेड रखता है, वे हैं:",
+          "options": {
+            "A": {
+              "en": "bent forward",
+              "hi": "आगे की तरफ मुड़ा"
+            },
+            "B": {
+              "en": "straight",
+              "hi": "सीधा"
+            },
+            "C": {
+              "en": "bent backward",
+              "hi": "पीछे की ओर मुड़ा"
+            },
+            "D": {
+              "en": "Sine curve",
+              "hi": "ज्या वक्र"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Backward-curved vanes (β2 < 90°, typically 20°-25°) provide the highest efficiency (85-90%) in centrifugal pumps.",
+          "explanation_hi": "प्रायोगिक रूप से अधिकतम दक्षता पाने के लिए अपकेन्द्री पम्प के ब्लेड पीछे की ओर मुड़े हुए (bent backward) बनाए जाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 36
+        },
+        {
+          "id": "HM_S4_Q03",
+          "question_en": "Axial flow pump is started with its delivery valve:",
+          "question_hi": "अक्षीय प्रवाह पम्प में शुरू होने के साथ डिलवरी वाल्व ______ जाता है।",
+          "options": {
+            "A": {
+              "en": "Kept fully closed",
+              "hi": "पूरी तरह से बंद रखा"
+            },
+            "B": {
+              "en": "kept fully open",
+              "hi": "पूरी तरह से खुला रखा"
+            },
+            "C": {
+              "en": "irrespective of any position",
+              "hi": "किसी भी स्थिति के बावजूद"
+            },
+            "D": {
+              "en": "kept 50% open",
+              "hi": "50% खुला रखा जाता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Unlike centrifugal pumps, axial flow pumps require minimum power at full flow, so they are started with the delivery valve fully open.",
+          "explanation_hi": "अक्षीय प्रवाह पम्प में डिलीवरी वाल्व को पूरी तरह से खुला रखकर शुरू किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Axial Flow Pump Operation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 47
+        },
+        {
+          "id": "HM_S4_Q04",
+          "question_en": "For pumping viscous oil, which of the following pumps will be used?",
+          "question_hi": "श्यान तेल को बाहर निकालने के लिए निम्नलिखित में से किस पम्प का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Centrifugal pump",
+              "hi": "अपकेन्द्री पम्प"
+            },
+            "B": {
+              "en": "Reciprocating pump",
+              "hi": "प्रत्यागामी पम्प"
+            },
+            "C": {
+              "en": "Turbine pump",
+              "hi": "टर्बाइन पम्प"
+            },
+            "D": {
+              "en": "Screw pump",
+              "hi": "स्क्रू पम्प"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Screw pumps (rotary positive displacement) are ideal for handling high-viscosity fluids such as viscous oils.",
+          "explanation_hi": "श्यान तेल को बाहर निकालने के लिए स्क्रू पम्प का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Rotary Pumps (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 50
+        },
+        {
+          "id": "HM_S4_Q05",
+          "question_en": "Why is an air vessel used in a reciprocating pump?",
+          "question_hi": "एक वायु पात्र का उपयोग एक प्रत्यागामी पंप में क्यों किया जाता है?",
+          "options": {
+            "A": {
+              "en": "To obtain a continuous supply of water at uniform rate",
+              "hi": "एक समान दर पर पानी की सतत आपूर्ति प्राप्त करने के लिए"
+            },
+            "B": {
+              "en": "To reduce suction head",
+              "hi": "सक्शन हेड को कम करने के लिए"
+            },
+            "C": {
+              "en": "To increase the delivery head",
+              "hi": "डिलीवरी हेड को बढ़ाने के लिए"
+            },
+            "D": {
+              "en": "to reduce cavitation",
+              "hi": "केवीटेशन को कम करने के लिए"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "An air vessel acts like a damper in reciprocating pumps, absorbing excess fluid during high pressure and releasing it during low pressure to maintain a continuous, uniform flow rate.",
+          "explanation_hi": "प्रत्यागामी पम्प में एक समान दर पर पानी की सतत आपूर्ति प्राप्त करने के लिए वायु पात्र (Air vessel) का प्रयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Reciprocating Pump Air Vessel (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 47
+        },
+        {
+          "id": "HM_S4_Q06",
+          "question_en": "The duplex feed pump is:",
+          "question_hi": "द्वैध प्रभरण पंप (Duplex feed pump) किस प्रकार का होता है?",
+          "options": {
+            "A": {
+              "en": "Single-acting reciprocating pump",
+              "hi": "एकल क्रिय प्रत्यागामी पंप"
+            },
+            "B": {
+              "en": "Axial-flow pump",
+              "hi": "अक्षीय-प्रवाह पंप"
+            },
+            "C": {
+              "en": "Centrifugal pump",
+              "hi": "अपकेंद्र पंप"
+            },
+            "D": {
+              "en": "Double-acting reciprocating pump",
+              "hi": "द्विक्रिय प्रत्यागामी पंप"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "A duplex feed pump is a double-acting reciprocating pump commonly employed for medium-sized boilers.",
+          "explanation_hi": "द्विक्रिय प्रत्यागामी पंप (Double acting reciprocating pump) को द्वैध प्रभरण पंप कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Reciprocating Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 30
+        },
+        {
+          "id": "HM_S4_Q07",
+          "question_en": "Hydraulic ram is a device used:",
+          "question_hi": "हाइड्रॉलिक रैम एक उपकरण है जिसका उपयोग:",
+          "options": {
+            "A": {
+              "en": "to accelerate water flow",
+              "hi": "पानी का प्रवाह तेज करने के लिए किया जाता है"
+            },
+            "B": {
+              "en": "lift water without electric motor",
+              "hi": "बिजली की मोटर के बिना पानी खींचने के लिए किया जाता है"
+            },
+            "C": {
+              "en": "for lifting heavy load",
+              "hi": "भारी भार उठाने के लिए किया जाता है"
+            },
+            "D": {
+              "en": "beat water and lift it",
+              "hi": "जल आघात और उसे उठाने के लिए किया जाता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A hydraulic ram is an automatic pump that uses the kinetic energy/water hammer effect of flowing water to lift a portion of it to a higher elevation without any electric motor.",
+          "explanation_hi": "हाइड्रॉलिक रैम एक स्वचालित पम्प है जो बिजली की मोटर या बाह्य ऊर्जा के बिना जल-प्रघात (water hammer) के सिद्धांत से पानी ऊपर उठाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 54
+        },
+        {
+          "id": "HM_S4_Q08",
+          "question_en": "A hydraulic ram acts like:",
+          "question_hi": "हाइड्रॉलिक रैम किस रूप में कार्य करता है?",
+          "options": {
+            "A": {
+              "en": "a centrifugal pump",
+              "hi": "एक अपकेन्द्री पम्प"
+            },
+            "B": {
+              "en": "a rotary pump",
+              "hi": "एक रोटरी पम्प"
+            },
+            "C": {
+              "en": "a reciprocating pump",
+              "hi": "एक प्रत्यागामी पम्प"
+            },
+            "D": {
+              "en": "an impulse pump",
+              "hi": "एक आवेगी पम्प"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "A hydraulic ram works on the principle of water hammer, so it acts like an impulse pump.",
+          "explanation_hi": "हाइड्रॉलिक रैम एक आवेगी पम्प (impulse pump) के रूप में कार्य करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 54
+        },
+        {
+          "id": "HM_S4_Q09",
+          "question_en": "The hydraulic accumulator is fitted:",
+          "question_hi": "हाइड्रोलिक एक्युमुलेटर फिट किये जाते हैं:",
+          "options": {
+            "A": {
+              "en": "in between the pump and machine",
+              "hi": "पम्प और मशीन के बीच में"
+            },
+            "B": {
+              "en": "before the pump",
+              "hi": "पम्प के पहले"
+            },
+            "C": {
+              "en": "after the machine",
+              "hi": "मशीन के बाद"
+            },
+            "D": {
+              "en": "Cannot fitted any where",
+              "hi": "कहीं भी फिट नहीं किया जा सकता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "A hydraulic accumulator stores energy from the pump and supplies it to the hydraulic machine during peak demand, so it is fitted between the pump and the machine.",
+          "explanation_hi": "हाइड्रोलिक एक्युमुलेटर (संचायक) को पम्प और मशीन के बीच में फिट किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 55
+        },
+        {
+          "id": "HM_S4_Q10",
+          "question_en": "Cavitation is caused by:",
+          "question_hi": "कोटरण (केविटेशन) किसके कारण होता है?",
+          "options": {
+            "A": {
+              "en": "high velocity",
+              "hi": "उच्च वेग"
+            },
+            "B": {
+              "en": "high pressure",
+              "hi": "उच्च दाब"
+            },
+            "C": {
+              "en": "weak material",
+              "hi": "कमजोर सामग्री"
+            },
+            "D": {
+              "en": "low pressure",
+              "hi": "निम्न दाब"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Cavitation occurs when the local liquid pressure drops below its vapour pressure (low pressure), causing vapour bubbles to form.",
+          "explanation_hi": "कोटरण (केविटेशन) निम्न दाब के कारण होता है जब तरल का दाब उसके वाष्प दाब से कम हो जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Cavitation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 48
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "set_name": "Set 5 - Medium (Turbine Efficiencies & Specific Speed)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S5_Q01",
+          "question_en": "If the power output of a hydraulic turbine is 100 kW and overall efficiency is 50%, then what will be the power supplied at the inlet of the turbine?",
+          "question_hi": "यदि हाइड्रोलिक टर्बाइन का शक्ति (पॉवर) आउटपुट 100 kW है और समग्र दक्षता 50% है, तो टर्बाइन के इनलेट पर आपूर्ति की जाने वाली शक्ति (पॉवर) क्या होगी?",
+          "options": {
+            "A": {
+              "en": "150 kW",
+              "hi": "150 kW"
+            },
+            "B": {
+              "en": "250 kW",
+              "hi": "250 kW"
+            },
+            "C": {
+              "en": "50 kW",
+              "hi": "50 kW"
+            },
+            "D": {
+              "en": "200 kW",
+              "hi": "200 kW"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Overall efficiency (η_o) = Output Power / Input Power => 0.50 = 100 / Input Power => Input Power = 100 / 0.50 = 200 kW.",
+          "explanation_hi": "समग्र दक्षता = आउटपुट शक्ति / इनपुट शक्ति => 0.50 = 100 / इनपुट शक्ति => इनपुट शक्ति = 200 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Turbine Efficiencies (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": "HM_S5_Q02",
+          "question_en": "If the mechanical efficiency and hydraulic efficiency of a turbine are 60% and 70%, respectively, then what will be the overall efficiency of the turbine?",
+          "question_hi": "यदि टर्बाइन की यांत्रिक दक्षता और जलीय दक्षता क्रमशः 60% और 70% है, तो टर्बाइन की समग्र दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "42%",
+              "hi": "42%"
+            },
+            "B": {
+              "en": "65%",
+              "hi": "65%"
+            },
+            "C": {
+              "en": "60%",
+              "hi": "60%"
+            },
+            "D": {
+              "en": "70%",
+              "hi": "70%"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "η_o = η_m × η_h = 0.60 × 0.70 = 0.42 = 42%.",
+          "explanation_hi": "सम्पूर्ण दक्षता = यांत्रिक दक्षता × जलीय दक्षता = 0.60 × 0.70 = 0.42 = 42%।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Turbine Efficiencies (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "HM_S5_Q03",
+          "question_en": "If mechanical efficiency of a Pelton Turbine is 80% and its hydraulic efficiency is 85%, its overall efficiency will be:",
+          "question_hi": "यदि एक पेल्टन टरबाइन की यांत्रिक दक्षता 80% हो तथा इसकी द्रवीय दक्षता 85% हो, तो इसकी सम्पूर्ण दक्षता होगी:",
+          "options": {
+            "A": {
+              "en": "75%",
+              "hi": "75%"
+            },
+            "B": {
+              "en": "50%",
+              "hi": "50%"
+            },
+            "C": {
+              "en": "72%",
+              "hi": "72%"
+            },
+            "D": {
+              "en": "68%",
+              "hi": "68%"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "η_o = η_m × η_h = 0.80 × 0.85 = 0.68 = 68%.",
+          "explanation_hi": "सम्पूर्ण दक्षता = यांत्रिक दक्षता × द्रवीय दक्षता = 0.80 × 0.85 = 0.68 = 68%।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Turbine Efficiencies (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "HM_S5_Q04",
+          "question_en": "The overall efficiency of a pelton turbine is 70%. If the mechanical efficiency is 85%, what is its hydraulic efficiency?",
+          "question_hi": "पेल्टन टरबाइन की कुल दक्षता 70% है यदि यांत्रिक क्षमता 85%, तो इसकी हाइड्रोलिक दक्षता क्या है?",
+          "options": {
+            "A": {
+              "en": "0.824",
+              "hi": "0.824"
+            },
+            "B": {
+              "en": "0.595",
+              "hi": "0.595"
+            },
+            "C": {
+              "en": "0.723",
+              "hi": "0.723"
+            },
+            "D": {
+              "en": "0.815",
+              "hi": "0.815"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "η_h = η_o / η_m = 0.70 / 0.85 = 0.8235 ≈ 0.824.",
+          "explanation_hi": "हाइड्रोलिक दक्षता = कुल दक्षता / यांत्रिक दक्षता = 0.70 / 0.85 = 0.8235 ≈ 0.824।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Turbine Efficiencies (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": "HM_S5_Q05",
+          "question_en": "The equation of specific speed of the turbine is: [Where, N = speed (rpm), P = Power (kW), H = Head (m)]",
+          "question_hi": "टरबाइन की विशिष्ट गति का समीकरण ______ है। (जहाँ N = गति (rpm), P = शक्ति (kW), H = हेड (m))",
+          "options": {
+            "A": {
+              "en": "N√P / H^(3/2)",
+              "hi": "N√P / H^(3/2)"
+            },
+            "B": {
+              "en": "N√P / H^(5/4)",
+              "hi": "N√P / H^(5/4)"
+            },
+            "C": {
+              "en": "N√P / H^(5/2)",
+              "hi": "N√P / H^(5/2)"
+            },
+            "D": {
+              "en": "N√P / H",
+              "hi": "N√P / H"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Specific speed of a turbine is given by N_s = (N √P) / H^(5/4).",
+          "explanation_hi": "टरबाइन की विशिष्ट गति का सूत्र N_s = (N√P) / H^(5/4) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Specific Speed (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "HM_S5_Q06",
+          "question_en": "The unit speed of a turbine is equal to:",
+          "question_hi": "एक टरबाइन की इकाई गति ______ के बराबर होती है।",
+          "options": {
+            "A": {
+              "en": "N / √H",
+              "hi": "N / √H"
+            },
+            "B": {
+              "en": "√H / N",
+              "hi": "√H / N"
+            },
+            "C": {
+              "en": "N√H",
+              "hi": "N√H"
+            },
+            "D": {
+              "en": "2N / √H",
+              "hi": "2N / √H"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Unit speed of a turbine is the speed working under unit head (1 m): N_u = N / √H.",
+          "explanation_hi": "टरबाइन की इकाई गति N_u = N / √H होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Unit Quantities (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": "HM_S5_Q07",
+          "question_en": "The unit power of a turbine is equal to:",
+          "question_hi": "टरबाइन की इकाई शक्ति ______ के बराबर है।",
+          "options": {
+            "A": {
+              "en": "P / H^(5/2)",
+              "hi": "P / H^(5/2)"
+            },
+            "B": {
+              "en": "P / H^(1/2)",
+              "hi": "P / H^(1/2)"
+            },
+            "C": {
+              "en": "P / H^(3/2)",
+              "hi": "P / H^(3/2)"
+            },
+            "D": {
+              "en": "P / H^(2/5 - 1/2)",
+              "hi": "P / H^(2/5 - 1/2)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Unit power of a turbine is the power developed under a unit head (1 m): P_u = P / H^(3/2).",
+          "explanation_hi": "टरबाइन की इकाई शक्ति P_u = P / H^(3/2) होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Morning",
+          "question_type": "Unit Quantities (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": "HM_S5_Q08",
+          "question_en": "The hydraulic radius for a circular pipe running full is:",
+          "question_hi": "पूर्ण प्रवाह वाले एक वृत्ताकार पाइप की हाइड्रोलिक त्रिज्या क्या होती है?",
+          "options": {
+            "A": {
+              "en": "d",
+              "hi": "d"
+            },
+            "B": {
+              "en": "0.25d",
+              "hi": "0.25d"
+            },
+            "C": {
+              "en": "0.5d",
+              "hi": "0.5d"
+            },
+            "D": {
+              "en": "0.75d",
+              "hi": "0.75d"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Hydraulic radius (m) = A / P = (πd²/4) / (πd) = d/4 = 0.25d.",
+          "explanation_hi": "हाइड्रोलिक त्रिज्या m = A / P = (πd²/4) / (πd) = d/4 = 0.25d होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Fluid Flow Basics (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "HM_S5_Q09",
+          "question_en": "The jet ratio of a Pelton wheel is: [Where D = Pitch diameter of pelton wheel, d = Jet diameter]",
+          "question_hi": "एक पेल्टन व्हील का जेट अनुपात ______ होता है। (जहाँ D = पेल्टन व्हील का पिच व्यास, d = जेट का व्यास)",
+          "options": {
+            "A": {
+              "en": "D / d",
+              "hi": "D / d"
+            },
+            "B": {
+              "en": "(D / d)²",
+              "hi": "(D / d)²"
+            },
+            "C": {
+              "en": "(d / D)²",
+              "hi": "(d / D)²"
+            },
+            "D": {
+              "en": "d / D",
+              "hi": "d / D"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Jet ratio (m or Z) = Pitch diameter of Pelton wheel (D) / Diameter of jet (d).",
+          "explanation_hi": "पेल्टन व्हील का जेट अनुपात Z = D / d होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "HM_S5_Q10",
+          "question_en": "What is the number of buckets on the runner of a Pelton turbine if the jet ratio is 12?",
+          "question_hi": "पेल्टन टरबाइन के रनर पर बकेट की संख्या कितनी होगी, यदि जेट अनुपात 12 है?",
+          "options": {
+            "A": {
+              "en": "20",
+              "hi": "20"
+            },
+            "B": {
+              "en": "21",
+              "hi": "21"
+            },
+            "C": {
+              "en": "6",
+              "hi": "6"
+            },
+            "D": {
+              "en": "13",
+              "hi": "13"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Number of buckets (Z) = (D / 2d) + 15 = (m / 2) + 15 = (12 / 2) + 15 = 6 + 15 = 21.",
+          "explanation_hi": "बकेट की संख्या = (जेट अनुपात / 2) + 15 = (12 / 2) + 15 = 6 + 15 = 21।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Pelton Turbine (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 9
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Turbine Efficiencies (Theoretical & Numerical)",
+      "Hydroelectric Basics",
+      "Turbine Classification & Selection",
+      "Pelton, Francis, and Kaplan Turbines",
+      "Draft Tube & Cavitation",
+      "Centrifugal & Reciprocating Pumps Basics",
+      "Pump Priming & Operation",
+      "Pump Efficiencies & Impellers",
+      "Rotary Pumps & Other Hydraulic Machines",
+      "Specific Speed & Unit Quantities"
+    ]
+  }
+}

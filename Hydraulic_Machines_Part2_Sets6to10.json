@@ -1,0 +1,1707 @@
+{
+  "subject": "Hydraulic Machines (Mechanical Engineering)",
+  "part": "Part 2 (Sets 6-10)",
+  "sets": [
+    {
+      "set_number": 6,
+      "set_name": "Set 6 - Medium (Velocity, Speed Ratio & Pelton Design)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S6_Q01",
+          "question_en": "The speed ratio for an impulse turbine can be taken as:",
+          "question_hi": "आवेग टर्बाइन के लिए चाल अनुपात ______ के रूप में लिया जा सकता है।",
+          "options": {
+            "A": {
+              "en": "0.6",
+              "hi": "0.6"
+            },
+            "B": {
+              "en": "0.45",
+              "hi": "0.45"
+            },
+            "C": {
+              "en": "0.3",
+              "hi": "0.3"
+            },
+            "D": {
+              "en": "0.75",
+              "hi": "0.75"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "For an impulse turbine (Pelton wheel), the speed ratio (K_u = u / √(2gH)) generally lies between 0.43 and 0.48, typically taken as 0.45.",
+          "explanation_hi": "आवेग टर्बाइन के लिए चाल अनुपात सामान्यतः 0.45 लिया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Impulse Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "HM_S6_Q02",
+          "question_en": "For a Kaplan turbine, the value of speed ratio is:",
+          "question_hi": "कपलान टरबाइन के लिए, गति अनुपात का मान होता है:",
+          "options": {
+            "A": {
+              "en": "2",
+              "hi": "2"
+            },
+            "B": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "C": {
+              "en": "0.1",
+              "hi": "0.1"
+            },
+            "D": {
+              "en": "0.9",
+              "hi": "0.9"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Speed ratio ranges: Impulse (0.43-0.48), Francis (0.6-0.9), Kaplan (1.4-2.0). Hence 2 is correct.",
+          "explanation_hi": "कपलान टरबाइन के लिए गति अनुपात 1.4 से 2.0 के बीच होता है, इसलिए सही उत्तर 2 है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Kaplan Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "HM_S6_Q03",
+          "question_en": "The flow ratio for a Francis turbine varies from:",
+          "question_hi": "फ्रांसिस टरबाइन के लिए प्रवाह अनुपात परिवर्तित होता है:",
+          "options": {
+            "A": {
+              "en": "0.10 to 0.14",
+              "hi": "0.10 से 0.14"
+            },
+            "B": {
+              "en": "0.15 to 0.30",
+              "hi": "0.15 से 0.30"
+            },
+            "C": {
+              "en": "0.30 to 0.45",
+              "hi": "0.30 से 0.45"
+            },
+            "D": {
+              "en": "0.01 to 0.10",
+              "hi": "0.01 से 0.10"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "For a Francis turbine, flow ratio (K_f = V_f1 / √(2gH)) varies from 0.15 to 0.30.",
+          "explanation_hi": "फ्रांसिस टरबाइन के लिए प्रवाह अनुपात 0.15 से 0.30 के बीच होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "HM_S6_Q04",
+          "question_en": "If 'u' is the velocity of the runner and 'V' is the velocity of the jet at inlet, what is the condition for the maximum hydraulic efficiency of a Pelton wheel?",
+          "question_hi": "यदि 'u' चक्राल (रनर) का वेग है और 'V' इनलेट पर प्रधार (जेट) का वेग है, तो पेल्टन व्हील की अधिकतम हाइड्रोलिक दक्षता के लिए क्या स्थिति है?",
+          "options": {
+            "A": {
+              "en": "V = 3u",
+              "hi": "V = 3u"
+            },
+            "B": {
+              "en": "V = u/2",
+              "hi": "V = u/2"
+            },
+            "C": {
+              "en": "V = u",
+              "hi": "V = u"
+            },
+            "D": {
+              "en": "V = 2u",
+              "hi": "V = 2u"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Hydraulic efficiency η = 2u(V-u)(1+k cosφ)/V². Differentiating with respect to u and setting to 0 gives u = V/2, or V = 2u.",
+          "explanation_hi": "पेल्टन व्हील की अधिकतम हाइड्रोलिक दक्षता के लिए बकेट का वेग जेट के वेग का आधा होता है, अर्थात् u = V/2 या V = 2u।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "HM_S6_Q05",
+          "question_en": "The ratio of width of bucket for a Pelton wheel to the diameter of jet is of the order of:",
+          "question_hi": "जेट के व्यास के लिए पेल्टन व्हील के लिए बकेट की चौड़ाई का अनुपात क्रमशः है:",
+          "options": {
+            "A": {
+              "en": "2",
+              "hi": "2"
+            },
+            "B": {
+              "en": "3",
+              "hi": "3"
+            },
+            "C": {
+              "en": "4",
+              "hi": "4"
+            },
+            "D": {
+              "en": "5",
+              "hi": "5"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "For a Pelton wheel, bucket width (b) ≈ 5d, and bucket depth (t) ≈ 1.2d, where d is jet diameter.",
+          "explanation_hi": "पेल्टन व्हील के लिए बकेट की चौड़ाई और जेट के व्यास का अनुपात लगभग 5 होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Pelton Turbine Design (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": "HM_S6_Q06",
+          "question_en": "The ratio of depth of bucket for a Pelton wheel to the diameter of jet is of the order of:",
+          "question_hi": "पेल्टन व्हील में बाल्टी की गहराई का जेट के व्यास के सापेक्ष क्या अनुपात होता है?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "1.2",
+              "hi": "1.2"
+            },
+            "C": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "D": {
+              "en": "1.8",
+              "hi": "1.8"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "In a Pelton wheel design, bucket depth / jet diameter ≈ 1.2.",
+          "explanation_hi": "पेल्टन व्हील में बकेट की गहराई / जेट का व्यास = 1.2 होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Pelton Turbine Design (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 27
+        },
+        {
+          "id": "HM_S6_Q07",
+          "question_en": "In Kaplan turbine runner, the number of blades is generally of the order:",
+          "question_hi": "कपलान टरबाइन में, सामान्यतः ब्लेड्स की संख्या किस क्रम में होती है?",
+          "options": {
+            "A": {
+              "en": "2-4",
+              "hi": "2-4"
+            },
+            "B": {
+              "en": "4-8",
+              "hi": "4-8"
+            },
+            "C": {
+              "en": "8-16",
+              "hi": "8-16"
+            },
+            "D": {
+              "en": "16-24",
+              "hi": "16-24"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Kaplan turbine runner typically has 4 to 8 adjustable blades (Francis turbine has 16 to 24 vanes).",
+          "explanation_hi": "कपलान टरबाइन में सामान्यतः 4 से 8 ब्लेड होते हैं (जबकि फ्रांसिस टरबाइन में 16 से 24 ब्लेड होते हैं)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Kaplan Turbine Design (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 27
+        },
+        {
+          "id": "HM_S6_Q08",
+          "question_en": "Which of the following expressions gives the area of flow for a Kaplan turbine? Where, D = diameter, B = width of vane, D_0 = outer diameter of runner, D_b = diameter of hub.",
+          "question_hi": "निम्नलिखित में से कौन सा व्यंजक कपलान टर्बाइन के लिए प्रवाह का क्षेत्रफल प्रदान करता है? जहाँ, D = व्यास, B = फलक की चौड़ाई, D_0 = रनर का बाहरी व्यास, D_b = हब का व्यास है।",
+          "options": {
+            "A": {
+              "en": "πD²B",
+              "hi": "πD²B"
+            },
+            "B": {
+              "en": "(π/4)(D_0²)",
+              "hi": "(π/4)(D_0²)"
+            },
+            "C": {
+              "en": "πDB",
+              "hi": "πDB"
+            },
+            "D": {
+              "en": "(π/4)(D_0² - D_b²)",
+              "hi": "(π/4)(D_0² - D_b²)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Flow area through an axial flow Kaplan turbine is the annular area between the outer runner diameter (D_0) and hub diameter (D_b): A = (π/4)(D_0² - D_b²).",
+          "explanation_hi": "कपलान टर्बाइन के लिए प्रवाह का क्षेत्रफल A = (π/4)(D_0² - D_b²) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Kaplan Turbine (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "HM_S6_Q09",
+          "question_en": "The force exerted by a jet of water on a stationary vertical plate in the direction of the jet is ______ where ρ = mass density of the liquid, a = cross sectional area of the jet, v = velocity of the jet.",
+          "question_hi": "जेट की दिशा में स्थिर ऊर्ध्वाधर प्लेट पर पानी के जेट द्वारा लगाया गया बल ______ होता है। जहाँ ρ = द्रव का द्रव्यमान घनत्व, a = जेट की अनुप्रस्थ काट का क्षेत्रफल, v = जेट का वेग।",
+          "options": {
+            "A": {
+              "en": "ρa²v",
+              "hi": "ρa²v"
+            },
+            "B": {
+              "en": "ρav",
+              "hi": "ρav"
+            },
+            "C": {
+              "en": "ρav³",
+              "hi": "ρav³"
+            },
+            "D": {
+              "en": "ρav²",
+              "hi": "ρav²"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Force F_x = mass flow rate × change in velocity = (ρav) × (v - 0) = ρav².",
+          "explanation_hi": "स्थिर ऊर्ध्वाधर प्लेट पर जेट द्वारा लगाया गया बल F_x = द्रव्यमान प्रवाह दर × वेग में परिवर्तन = ρav × v = ρav²।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Impact of Jets (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "HM_S6_Q10",
+          "question_en": "The force exerted by the jet on a fixed inclined plate (at angle θ with jet) is equal to:",
+          "question_hi": "जेट के साथ θ कोण पर झुकी स्थिर प्लेट पर जेट द्वारा लगाया गया लंबवत बल कितना होगा?",
+          "options": {
+            "A": {
+              "en": "AV²sinθ",
+              "hi": "AV²sinθ"
+            },
+            "B": {
+              "en": "ρAV²sinθ",
+              "hi": "ρAV²sinθ"
+            },
+            "C": {
+              "en": "ρAV²cosθ",
+              "hi": "ρAV²cosθ"
+            },
+            "D": {
+              "en": "AV²tanθ",
+              "hi": "AV²tanθ"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Normal force exerted by a jet on a stationary inclined plate = ρAV(V sinθ - 0) = ρAV² sinθ.",
+          "explanation_hi": "झुकी स्थिर प्लेट पर जेट द्वारा लगाया गया लंबवत बल = ρAV² sinθ।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Impact of Jets (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 26
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "set_name": "Set 7 - Medium (Pump Efficiencies, Affinity Laws & Cavitation)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S7_Q01",
+          "question_en": "If the manometric efficiency and mechanical efficiency of a centrifugal pump are 70% and 80%, respectively, then the overall efficiency will be:",
+          "question_hi": "यदि एक अपकेंद्री पंप की दाबदर्शी दक्षता और यांत्रिक दक्षता क्रमशः 70% और 80% है, तो उसकी समग्र दक्षता कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "40%",
+              "hi": "40%"
+            },
+            "B": {
+              "en": "56%",
+              "hi": "56%"
+            },
+            "C": {
+              "en": "75%",
+              "hi": "75%"
+            },
+            "D": {
+              "en": "80%",
+              "hi": "80%"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "η_o = η_mano × η_mech = 0.70 × 0.80 = 0.56 = 56%.",
+          "explanation_hi": "समग्र दक्षता = दाबदर्शी दक्षता × यांत्रिक दक्षता = 0.70 × 0.80 = 0.56 = 56%।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Pump Efficiencies (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 31
+        },
+        {
+          "id": "HM_S7_Q02",
+          "question_en": "If the overall efficiency and mechanical efficiency of a centrifugal pump are 56% and 70% respectively, then what will be its manometric efficiency?",
+          "question_hi": "यदि एक अपकेंद्री पंप की समग्र दक्षता और यांत्रिक दक्षता क्रमशः 56% और 70% है, तो उसकी दाबदर्शी दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "80%",
+              "hi": "80%"
+            },
+            "B": {
+              "en": "39.2%",
+              "hi": "39.2%"
+            },
+            "C": {
+              "en": "70%",
+              "hi": "70%"
+            },
+            "D": {
+              "en": "60%",
+              "hi": "60%"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "η_mano = η_o / η_mech = 0.56 / 0.70 = 0.80 = 80%.",
+          "explanation_hi": "दाबदर्शी दक्षता = समग्र दक्षता / यांत्रिक दक्षता = 0.56 / 0.70 = 0.80 = 80%।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Pump Efficiencies (Numerical)",
+          "difficulty": "Medium",
+          "source_page": 31
+        },
+        {
+          "id": "HM_S7_Q03",
+          "question_en": "For a given impeller diameter, power of the pump is proportional to: (Where N = rotational speed in rpm)",
+          "question_hi": "किसी दिए गए प्रणोदक व्यास के लिए, पंप की शक्ति किसके समानुपाती होती है? (जहाँ N = rpm में घूर्णी चाल है)",
+          "options": {
+            "A": {
+              "en": "N²",
+              "hi": "N²"
+            },
+            "B": {
+              "en": "N³",
+              "hi": "N³"
+            },
+            "C": {
+              "en": "N",
+              "hi": "N"
+            },
+            "D": {
+              "en": "1/N",
+              "hi": "1/N"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "From pump affinity laws: P / (D^5 N^3) = constant. For constant diameter D, P ∝ N³.",
+          "explanation_hi": "पंप के मॉडल नियम के अनुसार P / (D^5 N^3) = नियतांक। अतः दिए गए व्यास के लिए P ∝ N³ होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Pump Affinity Laws (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 30
+        },
+        {
+          "id": "HM_S7_Q04",
+          "question_en": "For a given centrifugal pump, discharge varies ______ with speed.",
+          "question_hi": "एक दिये गये अपकेन्द्री पम्प के लिए, विसर्जन गति के साथ ______ परिवर्तित होता है।",
+          "options": {
+            "A": {
+              "en": "fifth power of",
+              "hi": "पाँचवी घात का"
+            },
+            "B": {
+              "en": "linearly",
+              "hi": "रेखीय"
+            },
+            "C": {
+              "en": "inversely",
+              "hi": "उत्क्रमणीय"
+            },
+            "D": {
+              "en": "square root of",
+              "hi": "वर्गमूल"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "From pump affinity laws: Q / (D³ N) = constant. For a given pump (constant D), Q ∝ N (linearly).",
+          "explanation_hi": "किसी दिए गए अपकेंद्री पंप के लिए Q ∝ N, अर्थात् विसर्जन गति के साथ रेखीय रूप से परिवर्तित होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Pump Affinity Laws (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": "HM_S7_Q05",
+          "question_en": "In case of pump the specific speed is given by:",
+          "question_hi": "पंप के मामले में विशिष्ट गति ______ द्वारा दी गई है।",
+          "options": {
+            "A": {
+              "en": "N√Q / H^(1/2)",
+              "hi": "N√Q / H^(1/2)"
+            },
+            "B": {
+              "en": "N√N / H^(3/4)",
+              "hi": "N√N / H^(3/4)"
+            },
+            "C": {
+              "en": "N√P / H^(2/3)",
+              "hi": "N√P / H^(2/3)"
+            },
+            "D": {
+              "en": "N√Q / H^(3/4)",
+              "hi": "N√Q / H^(3/4)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Specific speed of a pump is defined as N_s = (N √Q) / H^(3/4).",
+          "explanation_hi": "पंप की विशिष्ट गति का सूत्र N_s = (N√Q) / H^(3/4) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Pump Specific Speed (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 45
+        },
+        {
+          "id": "HM_S7_Q06",
+          "question_en": "Two pumps can operate independently at heads H_1, H_2 and discharges Q_1, Q_2, respectively. If the pumps are connected in parallel, then what are the resulting discharge (Q) and head (H)?",
+          "question_hi": "दो पंप क्रमशः H_1, H_2 और विसर्जन Q_1, Q_2 के हेड पर स्वतंत्र रूप से काम कर सकते हैं। यदि पंप समानांतर में जुड़े हुए हैं, तो परिणामस्वरूप विसर्जन (Q) और हेड (H) क्या है?",
+          "options": {
+            "A": {
+              "en": "Q = Q_1 + Q_2, H = H_1 + H_2",
+              "hi": "Q = Q_1 + Q_2, H = H_1 + H_2"
+            },
+            "B": {
+              "en": "Q = Q_1 - Q_2, H = H_1 - H_2",
+              "hi": "Q = Q_1 - Q_2, H = H_1 - H_2"
+            },
+            "C": {
+              "en": "Q = Q_1 = Q_2, H = H_1 = H_2",
+              "hi": "Q = Q_1 = Q_2, H = H_1 = H_2"
+            },
+            "D": {
+              "en": "Q = Q_1 + Q_2, H = H_1 = H_2",
+              "hi": "Q = Q_1 + Q_2, H = H_1 = H_2"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "When pumps are connected in parallel, discharges add up (Q = Q_1 + Q_2) while the head remains the same (H = H_1 = H_2).",
+          "explanation_hi": "जब पंप समानांतर क्रम में जुड़े होते हैं तो कुल विसर्जन Q = Q_1 + Q_2 होता है और शीर्ष (हेड) समान रहता है H = H_1 = H_2।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Pumps in Parallel (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 45
+        },
+        {
+          "id": "HM_S7_Q07",
+          "question_en": "In a centrifugal pump casing, the flow of water leaving the impeller is:",
+          "question_hi": "एक अपकेन्द्री पम्प आवरण में, इम्पेलर को छोड़ने वाले पानी का प्रवाह कैसा होता है?",
+          "options": {
+            "A": {
+              "en": "rectilinear flow",
+              "hi": "रेक्टिलिनियर प्रवाह"
+            },
+            "B": {
+              "en": "radial flow",
+              "hi": "रेडियल प्रवाह"
+            },
+            "C": {
+              "en": "free vortex motion",
+              "hi": "मुक्त वोर्टेक्स गति"
+            },
+            "D": {
+              "en": "forced vortex",
+              "hi": "बलपूर्ण वोर्टेक्स"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Inside the rotating impeller, flow is forced vortex. Once it leaves the impeller into the volute casing, no external torque acts on it, so it is a free vortex motion.",
+          "explanation_hi": "इम्पेलर को छोड़कर वोल्यूट केसिंग में जाने वाला पानी का प्रवाह मुक्त वोर्टेक्स गति (free vortex motion) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Vortex Flow in Pump (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 46
+        },
+        {
+          "id": "HM_S7_Q08",
+          "question_en": "To avoid cavitation in centrifugal pumps:",
+          "question_hi": "अपकेन्द्री पम्पों में कोटरण को रोकने के लिए:",
+          "options": {
+            "A": {
+              "en": "Suction pressure should be high",
+              "hi": "चूषण दाब अधिक होना चाहिए"
+            },
+            "B": {
+              "en": "Suction pressure should be low",
+              "hi": "चूषण दाब कम होना चाहिए"
+            },
+            "C": {
+              "en": "Delivery pressure should be low",
+              "hi": "डिलीवरी दाब कम होना चाहिए"
+            },
+            "D": {
+              "en": "Delivery pressure should be high",
+              "hi": "डिलीवरी दाब अधिक होना चाहिए"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "To prevent local pressure from falling below vapour pressure at the suction eye, the suction pressure should be kept high (low suction lift).",
+          "explanation_hi": "अपकेन्द्री पम्पों में कोटरण को रोकने के लिए चूषण दाब (Suction pressure) अधिक होना चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Pump Cavitation (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 53
+        },
+        {
+          "id": "HM_S7_Q09",
+          "question_en": "A turbine pump is basically a centrifugal pump equipped additionally with:",
+          "question_hi": "एक टरबाइन पम्प मूल रूप से एक अपकेन्द्री पम्प होता है जो कि इनमें से किसी एक के साथ अतिरिक्त सुसज्जित होता है:",
+          "options": {
+            "A": {
+              "en": "adjustable blades",
+              "hi": "समायोजन होने वाली ब्लेड"
+            },
+            "B": {
+              "en": "backward curved blades",
+              "hi": "पीछे की तरफ मुड़े हुए ब्लेड"
+            },
+            "C": {
+              "en": "vaned diffusion casing",
+              "hi": "वेन किया हुआ प्रसार आवरण"
+            },
+            "D": {
+              "en": "inlet guide blades",
+              "hi": "इनलेट गाइड ब्लेड"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "A turbine pump is a centrifugal pump equipped with a vaned diffuser casing around the impeller to convert kinetic energy into pressure energy more efficiently.",
+          "explanation_hi": "एक टरबाइन पम्प मूल रूप से एक अपकेन्द्री पम्प है जिसमें वेन किया हुआ प्रसार आवरण (vaned diffusion casing) लगा होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Centrifugal Pump Types (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 42
+        },
+        {
+          "id": "HM_S7_Q10",
+          "question_en": "The suction pressure in a reciprocating pump, to avoid separation must not exceed:",
+          "question_hi": "अलग होने से बचने के लिए एक प्रत्यागामी पम्प में चूषण दाब, अधिकतम ______ होना चाहिए।",
+          "options": {
+            "A": {
+              "en": "2.6 m of water",
+              "hi": "2.6 m पानी"
+            },
+            "B": {
+              "en": "7.7 m of water",
+              "hi": "7.7 m पानी"
+            },
+            "C": {
+              "en": "10 m of water",
+              "hi": "10 m पानी"
+            },
+            "D": {
+              "en": "3 m of water",
+              "hi": "3 m पानी"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "If the vacuum/suction pressure head reaches about 7.7 m of water (gauge) or 2.5 m absolute, vaporization occurs causing separation.",
+          "explanation_hi": "प्रत्यागामी पम्प में प्रवाह के अलगाव (separation) से बचने के लिए चूषण दाब 7.7 मीटर पानी (गेज) से अधिक नहीं होना चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Reciprocating Pump (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 42
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "set_name": "Set 8 - Advanced (Turbine Numericals)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "HM_S8_Q01",
+          "question_en": "A Kaplan turbine has an outside diameter of runner and hub diameter as 4 m and 2 m, respectively. If the velocity of flow at inlet is 8 m/s, then what will be the discharge passing through the turbine?",
+          "question_hi": "एक कपलान टर्बाइन के रनर का बाह्य व्यास और हब व्यास क्रमशः 4 m और 2 m है। यदि इनलेट पर प्रवाह का वेग 8 m/s है, तो टर्बाइन के माध्यम से होने वाला निस्सरण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "68 m³/s",
+              "hi": "68 m³/s"
+            },
+            "B": {
+              "en": "7.536 m³/s",
+              "hi": "7.536 m³/s"
+            },
+            "C": {
+              "en": "75.36 m³/s",
+              "hi": "75.36 m³/s"
+            },
+            "D": {
+              "en": "6.8 m³/s",
+              "hi": "6.8 m³/s"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Discharge Q = A × V_f = (π/4)(D_o² - D_h²) × V_f = (3.14/4)(4² - 2²) × 8 = (3.14/4)(12) × 8 = 3.14 × 24 = 75.36 m³/s.",
+          "explanation_hi": "विसर्जन Q = A × V = (π/4)(D² - d²) × 8 = (3.14/4)(16 - 4) × 8 = 3.14 × 24 = 75.36 m³/s।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Kaplan Turbine (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "HM_S8_Q02",
+          "question_en": "If a turbine develops a power of 2.515 MW at 240 rpm, then the torque developed in the turbine shaft is:",
+          "question_hi": "यदि टरबाइन 240 rpm पर 2.515 MW की शक्ति विकसित करता है, तो टरबाइन शाफ्ट में विकसित बलाघूर्ण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "200 kNm",
+              "hi": "200 kNm"
+            },
+            "B": {
+              "en": "20 kNm",
+              "hi": "20 kNm"
+            },
+            "C": {
+              "en": "100 kNm",
+              "hi": "100 kNm"
+            },
+            "D": {
+              "en": "10 kNm",
+              "hi": "10 kNm"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "ω = 2πN/60 = 2 × 3.14 × 240 / 60 = 25.12 rad/s. P = T × ω => T = (2.515 × 10³ kW) / 25.12 ≈ 100.12 kNm ≈ 100 kNm.",
+          "explanation_hi": "P = T × ω = T × (2πN/60) => T = (2.515 × 10³ × 60) / (2 × 3.14 × 240) ≈ 100 kNm।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Turbine Power & Torque (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "HM_S8_Q03",
+          "question_en": "A reaction turbine works at 420 rpm and its inlet diameter is 2 m. Determine its tangential velocity.",
+          "question_hi": "एक प्रतिक्रिया टरबाइन (रिएक्शन टरबाइन) 420 rpm पर काम करता है और इसका इनलेट व्यास 2 मी है। इसका स्पर्शरेखीय वेग (टैन्जेंशियल वेलॉसिटी) ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "44 m/s",
+              "hi": "44 m/s"
+            },
+            "B": {
+              "en": "40 m/s",
+              "hi": "40 m/s"
+            },
+            "C": {
+              "en": "28 m/s",
+              "hi": "28 m/s"
+            },
+            "D": {
+              "en": "36 m/s",
+              "hi": "36 m/s"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Tangential velocity u = πDN/60 = (22/7) × 2 × 420 / 60 = 44 m/s.",
+          "explanation_hi": "स्पर्शरेखीय वेग u = πDN/60 = (22/7) × (2 × 420) / 60 = 44 m/s।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Reaction Turbine (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "HM_S8_Q04",
+          "question_en": "A turbine develops 400 kW power under a head of 81 metres at 225 rpm. What will be the speed of the turbine under a head of 64 metres?",
+          "question_hi": "एक टर्बाइन 225 आरपीएम पर 81 मी. के शीर्ष के अंतर्गत 400 kW शक्ति विकसित करता है। 64 मी. के शीर्ष के अंतर्गत टर्बाइन की गति क्या होगी?",
+          "options": {
+            "A": {
+              "en": "160 rpm",
+              "hi": "160 rpm"
+            },
+            "B": {
+              "en": "175 rpm",
+              "hi": "175 rpm"
+            },
+            "C": {
+              "en": "150 rpm",
+              "hi": "150 rpm"
+            },
+            "D": {
+              "en": "200 rpm",
+              "hi": "200 rpm"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Since N ∝ √H, N_2 = N_1 × √(H_2 / H_1) = 225 × √(64 / 81) = 225 × (8/9) = 25 × 8 = 200 rpm.",
+          "explanation_hi": "हम जानते हैं कि N ∝ √H, अतः N_2 = 225 × √(64/81) = 225 × (8/9) = 200 rpm।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Unit Quantities (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": "HM_S8_Q05",
+          "question_en": "A turbine rotates at 600 rpm. If moment of momentum of working fluid is reduced by 15.915 kNm, then power developed in MW is:",
+          "question_hi": "एक टरबाइन 600 rpm पर घूम रहा है। यदि कार्यकारी तरल के संवेग का घूर्ण 15.915 kNm द्वारा कम किया जाता है, तो MW में उत्पादित शक्ति है:",
+          "options": {
+            "A": {
+              "en": "2.5",
+              "hi": "2.5"
+            },
+            "B": {
+              "en": "1",
+              "hi": "1"
+            },
+            "C": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Torque T = 15.915 kNm. P = 2πNT/60 = (2 × 3.1416 × 600 × 15.915) / 60 = 1000 kW ≈ 1 MW.",
+          "explanation_hi": "P = 2πNT/60 = (2 × π × 600 × 15.915) / 60 = 999.97 kW ≈ 1 MW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Turbine Power & Torque (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 8
+        },
+        {
+          "id": "HM_S8_Q06",
+          "question_en": "A Francis turbine has an overall efficiency of 83%. If it develops power of 500 kW under a net head of 3000 cm, the discharge through turbine in m³/s is:",
+          "question_hi": "एक फ्रांसिस टरबाइन 83% की सम्पूर्ण दक्षता रखता है। यदि यह 3000 cm के नेट शीर्ष के अन्दर 500 kW की शक्ति उत्पादित करता है, तो टरबाइन से विसर्जन m³/s में है:",
+          "options": {
+            "A": {
+              "en": "25.0",
+              "hi": "25.0"
+            },
+            "B": {
+              "en": "2.05",
+              "hi": "2.05"
+            },
+            "C": {
+              "en": "20.50",
+              "hi": "20.50"
+            },
+            "D": {
+              "en": "2.50",
+              "hi": "2.50"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "H = 3000 cm = 30 m. η_o = P / (ρgQH) => 0.83 = (500 × 10³) / (9810 × Q × 30) => Q = 500000 / 244269 = 2.0469 ≈ 2.05 m³/s.",
+          "explanation_hi": "H = 30 m। η_o = P / (γQH) => 0.83 = 500000 / (9810 × Q × 30) => Q ≈ 2.05 m³/s।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Francis Turbine (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 8
+        },
+        {
+          "id": "HM_S8_Q07",
+          "question_en": "The change in head across a small turbine is 10 m, the flow rate of water is 1 m³/s and the efficiency is 80%. The power developed by the turbine is approximately:",
+          "question_hi": "एक छोटी टरबाइन के हेड में 10 मी. परिवर्तन होता है, जल प्रवाह की दर 1 m³/s है और दक्षता 80% है। टरबाइन द्वारा विकसित शक्ति लगभग ______ होगी।",
+          "options": {
+            "A": {
+              "en": "1 MW",
+              "hi": "1 MW"
+            },
+            "B": {
+              "en": "78 kW",
+              "hi": "78 kW"
+            },
+            "C": {
+              "en": "100 kW",
+              "hi": "100 kW"
+            },
+            "D": {
+              "en": "50 kW",
+              "hi": "50 kW"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Power P = η × ρgQH = 0.80 × 9810 × 1 × 10 = 78480 W ≈ 78 kW.",
+          "explanation_hi": "शक्ति P = η × γQH = 0.8 × 9810 × 1 × 10 = 78480 वॉट ≈ 78 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Turbine Power (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": "HM_S8_Q08",
+          "question_en": "A Pelton wheel with single jet rotates at 600 rpm. The velocity of the jet from the nozzle is 100 m/s. If the ratio of the vane velocity to jet velocity is 0.44, what is the diameter of the Pelton wheel?",
+          "question_hi": "एक जेट के साथ एक पेल्टन व्हील 600 आरपीएम पर घूमता है। नोजल से जेट का वेग 100 m/s है। यदि वेन वेग और जेट वेग का अनुपात 0.44 है, तो पेल्टन व्हील का व्यास क्या है?",
+          "options": {
+            "A": {
+              "en": "0.7 m",
+              "hi": "0.7 m"
+            },
+            "B": {
+              "en": "1.4 m",
+              "hi": "1.4 m"
+            },
+            "C": {
+              "en": "2.1 m",
+              "hi": "2.1 m"
+            },
+            "D": {
+              "en": "2.8 m",
+              "hi": "2.8 m"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "u = 0.44 × 100 = 44 m/s. Also u = πDN/60 => 44 = (3.1416 × D × 600)/60 => D = 44 / 31.416 ≈ 1.4 m.",
+          "explanation_hi": "u = 0.44 × 100 = 44 m/s। सूत्र u = πDN/60 से, 44 = (π × D × 600)/60 => D = 1.4 m।",
+          "exam_name": "SSC JE",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Pelton Turbine (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 18
+        },
+        {
+          "id": "HM_S8_Q09",
+          "question_en": "A hydraulic turbine runs at 240 rpm under a head of 9 m. What will be the speed (in rpm) of the turbine if operating head is 16 m?",
+          "question_hi": "एक द्रवचालित टरबाइन 9 m हेड के अन्तर्गत 240 rpm पर चलता है। यदि प्रचालन हेड 16 m है, तो टरबाइन की गति (rpm) क्या होगी?",
+          "options": {
+            "A": {
+              "en": "320",
+              "hi": "320"
+            },
+            "B": {
+              "en": "426",
+              "hi": "426"
+            },
+            "C": {
+              "en": "264",
+              "hi": "264"
+            },
+            "D": {
+              "en": "230",
+              "hi": "230"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "N ∝ √H => N_2 = N_1 × √(H_2/H_1) = 240 × √(16/9) = 240 × (4/3) = 320 rpm.",
+          "explanation_hi": "N ∝ √H => N_2 = 240 × √(16/9) = 240 × (4/3) = 320 rpm।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Unit Quantities (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": "HM_S8_Q10",
+          "question_en": "What will be the maximum hydraulic efficiency in case of direct impact of a jet on a series of flat vanes mounted on the periphery of a large wheel?",
+          "question_hi": "किसी विशाल पहिए की परिधि पर आरोपित सपाट फलकों की श्रेणी पर एक जेट के प्रत्यक्ष संघट्ट के मामले में अधिकतम द्रवीय दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "33%",
+              "hi": "33%"
+            },
+            "B": {
+              "en": "50%",
+              "hi": "50%"
+            },
+            "C": {
+              "en": "66%",
+              "hi": "66%"
+            },
+            "D": {
+              "en": "Cannot be a fixed value",
+              "hi": "कोई नियत मान नहीं हो सकता"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "η = 2u(V-u)/V². Maximum efficiency occurs at u = V/2, giving η_max = 2(V/2)(V/2)/V² = 0.5 = 50%.",
+          "explanation_hi": "सपाट फलकों की श्रेणी के लिए η = 2u(V-u)/V²। u = V/2 रखने पर अधिकतम दक्षता = 50% होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2008",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Impact of Jets (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 28
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "set_name": "Set 9 - Advanced (Pump & Other Machines Numericals)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "HM_S9_Q01",
+          "question_en": "A centrifugal pump is having manometric efficiency of 80% and a manometric head of 30 m. If the tangential velocity at the outlet of the pump is 20 m/s, then what will be the velocity of the whirl at the outlet of the pump? Take g = 10 m/s².",
+          "question_hi": "एक अपकेंद्री पंप की मैनोमेट्रिक दक्षता 80% और मैनोमेट्रिक शीर्ष 30 मी. है। यदि पंप के आउटलेट पर स्पर्शरेखा वेग 20 मी./से. है, तो पंप के आउटलेट पर घूर्णन (whirl) का वेग क्या होगा? (g = 10 m/s² लें)",
+          "options": {
+            "A": {
+              "en": "16.5 m/s",
+              "hi": "16.5 m/s"
+            },
+            "B": {
+              "en": "22 m/s",
+              "hi": "22 m/s"
+            },
+            "C": {
+              "en": "17.25 m/s",
+              "hi": "17.25 m/s"
+            },
+            "D": {
+              "en": "18.75 m/s",
+              "hi": "18.75 m/s"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "η_mano = gH_m / (V_w2 × u_2) => 0.8 = (10 × 30) / (V_w2 × 20) => V_w2 = 300 / 16 = 18.75 m/s.",
+          "explanation_hi": "η_m = gH_m / (V_w2 × u_2) => 0.8 = (10 × 30) / (V_w2 × 20) => V_w2 = 18.75 m/s।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 32
+        },
+        {
+          "id": "HM_S9_Q02",
+          "question_en": "A centrifugal pump is running at the speed of 1000 rpm against a head of 40 m. If its speed is changed to 3000 rpm, then it will work against a head of:",
+          "question_hi": "एक अपकेन्द्री पंप 40 m की दाबोच्चता के विरुद्ध 1000 rpm की गति से चल रहा है। यदि इसकी चाल को बदलकर 3000 rpm कर दिया जाए, तो यह ______ की दाबोच्चता के विरुद्ध कार्य करेगा।",
+          "options": {
+            "A": {
+              "en": "360 m",
+              "hi": "360 m"
+            },
+            "B": {
+              "en": "40 m",
+              "hi": "40 m"
+            },
+            "C": {
+              "en": "80 m",
+              "hi": "80 m"
+            },
+            "D": {
+              "en": "120 m",
+              "hi": "120 m"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "H ∝ N² => H_2 = H_1 × (N_2/N_1)² = 40 × (3000/1000)² = 40 × 9 = 360 m.",
+          "explanation_hi": "H ∝ N² => H_2 = 40 × (3000/1000)² = 40 × 9 = 360 m।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Pump Affinity Laws (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 33
+        },
+        {
+          "id": "HM_S9_Q03",
+          "question_en": "The internal and external diameters of the impeller of a centrifugal pump are 200 mm and 400 mm, respectively. The pump is running at 1200 rpm. Find the velocity of flow if the vane angle at inlet is 20°. Given tan20° = 0.363",
+          "question_hi": "एक अपकेन्द्री पम्प के इम्पेलर के आन्तरिक एवं बाह्य व्यास क्रमशः 200 mm एवं 400 mm हैं। पम्प 1200 rpm पर चलता है। यदि इनलेट पर वेन एंगल 20° हो तो प्रवाह का वेग ज्ञात कीजिए। (tan20° = 0.363)",
+          "options": {
+            "A": {
+              "en": "4.57 m/s",
+              "hi": "4.57 m/s"
+            },
+            "B": {
+              "en": "6.67 m/s",
+              "hi": "6.67 m/s"
+            },
+            "C": {
+              "en": "3.34 m/s",
+              "hi": "3.34 m/s"
+            },
+            "D": {
+              "en": "7.42 m/s",
+              "hi": "7.42 m/s"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "u_1 = πD_1N/60 = (π × 0.2 × 1200)/60 = 12.566 m/s. V_f1 = u_1 × tan20° = 12.566 × 0.363 = 4.56 m/s ≈ 4.57 m/s.",
+          "explanation_hi": "u_1 = πD_1N/60 = 12.566 m/s। प्रवाह वेग V_f1 = u_1 × tan20° = 12.566 × 0.363 ≈ 4.57 m/s।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Velocity Triangle (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 38
+        },
+        {
+          "id": "HM_S9_Q04",
+          "question_en": "A centrifugal pump has the following specifications: 0.15 m diameter, 100 m long pipe with velocity of water 2.26 m/s and coefficient of friction 0.015. What is the frictional head loss?",
+          "question_hi": "एक अपकेन्द्री पम्प की निम्न विशिष्टियाँ हैं: 2.26 m/s जल के वेग के साथ पाइप 100 m लम्बा, 0.15 m व्यास तथा 0.015 घर्षण गुणांक है। घर्षण शीर्ष हानि क्या होगा?",
+          "options": {
+            "A": {
+              "en": "12.6 m",
+              "hi": "12.6 m"
+            },
+            "B": {
+              "en": "15.1 m",
+              "hi": "15.1 m"
+            },
+            "C": {
+              "en": "10.4 m",
+              "hi": "10.4 m"
+            },
+            "D": {
+              "en": "13.8 m",
+              "hi": "13.8 m"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "h_f = (4fLv²)/(2gd) = (4 × 0.015 × 100 × 2.26²) / (2 × 9.81 × 0.15) = 30.6456 / 2.943 = 10.41 m ≈ 10.4 m.",
+          "explanation_hi": "घर्षण शीर्ष हानि h_f = 4fLv²/(2gd) = (4 × 0.015 × 100 × 2.26²)/(2 × 9.81 × 0.15) ≈ 10.4 m।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Frictional Head Loss (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 38
+        },
+        {
+          "id": "HM_S9_Q05",
+          "question_en": "Manometric, total static and friction-loss heads for a centrifugal pump are 30, 19 and 10.5 m respectively. The velocity of discharge of water is:",
+          "question_hi": "एक अपकेन्द्री पम्प के लिए मैनोमेट्रिक, सम्पूर्ण स्थैतिक तथा घर्षण हानि शीर्ष क्रमशः 30, 19 तथा 10.5 m हैं। विसर्जित पानी का वेग है:",
+          "options": {
+            "A": {
+              "en": "g^0.5 m/s",
+              "hi": "g^0.5 m/s"
+            },
+            "B": {
+              "en": "5.16 m/s",
+              "hi": "5.16 m/s"
+            },
+            "C": {
+              "en": "9.81 m/s",
+              "hi": "9.81 m/s"
+            },
+            "D": {
+              "en": "30^0.5 m/s",
+              "hi": "30^0.5 m/s"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "H_m = H_static + H_friction + v_d²/(2g) => 30 = 19 + 10.5 + v_d²/(2g) => 0.5 = v_d²/(2g) => v_d² = g => v_d = g^0.5 m/s.",
+          "explanation_hi": "H_m = h_s + h_d + h_fs + h_fd + v_d²/2g => 30 = 19 + 10.5 + v_d²/2g => v_d = √g = g^0.5 m/s।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Manometric Head (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": "HM_S9_Q06",
+          "question_en": "A centrifugal pump needs 1000 W of power when operating at 1500 rpm. What is the power requirement if the speed of the pump is increased to 3000 rpm?",
+          "question_hi": "1500 आरपीएम पर काम करते समय एक अपकेन्द्री पम्प को 1000 W शक्ति की आवश्यकता होती है। अगर पंप की गति 3000 rpm तक बढ़ जाती है तो कितनी शक्ति की आवश्यकता होगी?",
+          "options": {
+            "A": {
+              "en": "1200 W",
+              "hi": "1200 W"
+            },
+            "B": {
+              "en": "4000 W",
+              "hi": "4000 W"
+            },
+            "C": {
+              "en": "6500 W",
+              "hi": "6500 W"
+            },
+            "D": {
+              "en": "8000 W",
+              "hi": "8000 W"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "P ∝ N³ => P_2 = P_1 × (N_2/N_1)³ = 1000 × (3000/1500)³ = 1000 × 2³ = 8000 W.",
+          "explanation_hi": "P ∝ N³ => P_2 = 1000 × (3000/1500)³ = 1000 × 8 = 8000 W।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Pump Affinity Laws (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 46
+        },
+        {
+          "id": "HM_S9_Q07",
+          "question_en": "A 20 cm diameter pipe 5000 metres long conveys 0.05 m³/sec of water which is to be pumped through a height of 6 metres. What is the horse power required by the pump, if its efficiency is 75%? (take f = 0.006)",
+          "question_hi": "यदि 20 से.मी. व्यास वाला 5000 मीटर लंबा पाइप 0.05 m³/sec पानी को ले जाता है, जिसे 6 मीटर की ऊँचाई से पंप किया जाना है। पंप के लिए कितनी अश्व शक्ति (हॉर्स पावर) की आवश्यकता होगी, यदि इसकी दक्षता 75% हो? (f = 0.006 लें)",
+          "options": {
+            "A": {
+              "en": "74.2 HP",
+              "hi": "74.2 HP"
+            },
+            "B": {
+              "en": "74 HP",
+              "hi": "74 HP"
+            },
+            "C": {
+              "en": "75 HP",
+              "hi": "75 HP"
+            },
+            "D": {
+              "en": "50 HP",
+              "hi": "50 HP"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "V = Q/A = 0.05 / (π/4 × 0.2²) ≈ 1.59 m/s. h_f = 4fLv²/(2gd) = (4×0.006×5000×1.6²)/(2×9.81×0.2) ≈ 78.28 m. H_m = 6 + 78.28 = 84.28 m. SP = (9810 × 0.05 × 84.28) / (0.75 × 735.5) ≈ 74.9 ≈ 75 HP.",
+          "explanation_hi": "V = 1.6 m/s, h_f = 78.28 m, H_m = 6 + 78.28 = 84.28 m। शाफ्ट शक्ति SP = (9810 × 0.05 × 84.28) / (1000 × 0.75) = 55.12 kW ≈ 75 HP।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "10 am",
+          "question_type": "Centrifugal Pump Power (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 48
+        },
+        {
+          "id": "HM_S9_Q08",
+          "question_en": "A hydraulic press has a ram of 20 cm diameter and a plunger of 3 cm diameter. It is used for lifting a weight of 30 kN. Find the force required at the plunger.",
+          "question_hi": "एक हाइड्रोलिक प्रेस जिसके रैम का व्यास 20 cm एवं प्लंजर का व्यास 3 cm है। इसका उपयोग 30 kN के भार को उठाने में किया जाता है। प्लंजर पर आवश्यक बल को ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "975 N",
+              "hi": "975 N"
+            },
+            "B": {
+              "en": "1075 N",
+              "hi": "1075 N"
+            },
+            "C": {
+              "en": "675 N",
+              "hi": "675 N"
+            },
+            "D": {
+              "en": "875 N",
+              "hi": "875 N"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "By Pascal's law: F_1/A_1 = F_2/A_2 => F_2 = F_1 × (d_2/d_1)² = 30000 × (3/20)² = 30000 × (9/400) = 675 N.",
+          "explanation_hi": "पास्कल के नियम से F_1/A_1 = F_2/A_2 => F_2 = 30000 × (3/20)² = 675 N।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Hydraulic Press (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 54
+        },
+        {
+          "id": "HM_S9_Q09",
+          "question_en": "For a centrifugal water pump if flow rate is 36000 lit/hr and head added to flow is 10 m, calculate water horse power (WHP).",
+          "question_hi": "एक अपकेन्द्री जल पंप के लिए, यदि प्रवाह दर 36000 lit/hr है और प्रवाह में जोड़ा गया हेड 10 m है, तो जल अश्वशक्ति (WHP) की गणना करें।",
+          "options": {
+            "A": {
+              "en": "9.81 HP",
+              "hi": "9.81 HP"
+            },
+            "B": {
+              "en": "0.981 HP",
+              "hi": "0.981 HP"
+            },
+            "C": {
+              "en": "98.1 HP",
+              "hi": "98.1 HP"
+            },
+            "D": {
+              "en": "981 HP",
+              "hi": "981 HP"
+            }
+          },
+          "correct_option": "None (Actual: 1.32 HP)",
+          "explanation_en": "Q = 36000 L/hr = 0.01 m³/s. P = ρgQH = 9810 × 0.01 × 10 = 981 W. In HP: 981 / 746 = 1.315 HP ≈ 1.32 HP. (Commission declared No Correct Answer).",
+          "explanation_hi": "Q = 0.01 m³/s। शक्ति P = 9810 × 0.01 × 10 = 981 W = 981/746 ≈ 1.32 HP। (आयोग ने No Correct Answer माना)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Pump Water Power (Numerical)",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": "HM_S9_Q10",
+          "question_en": "If the mechanical efficiency of a turbine is given, the ratio of overall efficiency and mechanical efficiency is called:",
+          "question_hi": "द्रवचालित टर्बाइनों के लिए, समग्र दक्षता और यांत्रिक दक्षता के अनुपात को ______ कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "cannot be predicted",
+              "hi": "अनुमान नहीं लगाया जा सकता"
+            },
+            "B": {
+              "en": "volumetric efficiency",
+              "hi": "आयतनिक दक्षता"
+            },
+            "C": {
+              "en": "hydraulic efficiency",
+              "hi": "द्रवचालित दक्षता"
+            },
+            "D": {
+              "en": "frictional power",
+              "hi": "घर्षण शक्ति"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Since η_o = η_h × η_m, the ratio η_o / η_m equals hydraulic efficiency (η_h).",
+          "explanation_hi": "चूंकि समग्र दक्षता = यांत्रिक दक्षता × द्रवचालित दक्षता, इसलिए उनका अनुपात द्रवचालित दक्षता कहलाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Turbine Efficiencies (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 5
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "set_name": "Set 10 - Advanced (Thoma's Factor, Cavitation & Complex Concepts)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "HM_S10_Q01",
+          "question_en": "Which of the following expressions gives the Thoma's cavitation factor (σ)? Where, H_a = atmospheric pressure head, H_v = vapour pressure head, H_s = suction pressure head, H = working head of turbine.",
+          "question_hi": "निम्नलिखित में से कौन सा व्यंजक थोमा कोटरन गुणक (σ) प्रदान करता है? जहाँ, H_a = वायुमंडलीय दाब शीर्ष, H_v = वाष्प दाब शीर्ष, H_s = चूषण दाब शीर्ष, H = टर्बाइन का कार्यशील शीर्ष।",
+          "options": {
+            "A": {
+              "en": "(H_a + H_v - H_s) / H",
+              "hi": "(H_a + H_v - H_s) / H"
+            },
+            "B": {
+              "en": "(H_a - H_s) / H",
+              "hi": "(H_a - H_s) / H"
+            },
+            "C": {
+              "en": "(H_v - H_s) / H",
+              "hi": "(H_v - H_s) / H"
+            },
+            "D": {
+              "en": "(H_a - H_v - H_s) / H",
+              "hi": "(H_a - H_v - H_s) / H"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Thoma's cavitation factor σ = NPSH / H = (H_a - H_v - H_s) / H.",
+          "explanation_hi": "थोमा कोटरन गुणक σ = (H_a - H_v - H_s) / H होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Cavitation Factor (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 31
+        },
+        {
+          "id": "HM_S10_Q02",
+          "question_en": "The degree of reaction of a turbine is defined as the ratio of ______ drop to total energy transfer.",
+          "question_hi": "टरबाइन की प्रतिक्रिया की डिग्री को ______ पात के कुल ऊर्जा स्थानांतरण से अनुपात के रूप में परिभाषित किया जाता है।",
+          "options": {
+            "A": {
+              "en": "dynamic energy",
+              "hi": "गतिशील ऊर्जा"
+            },
+            "B": {
+              "en": "velocity energy",
+              "hi": "वेग ऊर्जा"
+            },
+            "C": {
+              "en": "kinetic energy",
+              "hi": "गतिज ऊर्जा"
+            },
+            "D": {
+              "en": "static pressure",
+              "hi": "स्थैतिक दाब"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Degree of reaction (DOR) = Static pressure head drop in runner / Total energy drop in turbine.",
+          "explanation_hi": "प्रतिक्रिया की कोटि (DOR) स्थैतिक दाब शीर्ष पात और कुल ऊर्जा स्थानांतरण के अनुपात के रूप में परिभाषित होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Degree of Reaction (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 10
+        },
+        {
+          "id": "HM_S10_Q03",
+          "question_en": "Runaway speed of a hydraulic turbine is:",
+          "question_hi": "रनवे गति हाइड्रोलिक टरबाइन के लिए ______ होती है।",
+          "options": {
+            "A": {
+              "en": "full load speed",
+              "hi": "पूर्ण भार गति"
+            },
+            "B": {
+              "en": "the speed at which turbine runner will be damaged",
+              "hi": "वह गति जिस पर टरबाइन रनर की क्षति हो"
+            },
+            "C": {
+              "en": "the speed if the turbine runner is allowed to revolve freely without load and with the bucket gates wide open",
+              "hi": "वह गति जिस पर यदि टरबाइन रनर को भारमुक्त घूर्णन कराया जाय और बकेट गेट पूरी तरह खुले हों"
+            },
+            "D": {
+              "en": "the speed corresponding to maximum overload permissible",
+              "hi": "स्वीकृति अधिकतम अतिभार के समतुल्य गति"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Runaway speed is the maximum speed a turbine runner attains when running without any external load under full gate opening.",
+          "explanation_hi": "रनवे गति वह गति है जिस पर टरबाइन रनर को भारमुक्त (no load) और बकेट गेट पूरी तरह खुले रखकर घूर्णन कराया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "10 am",
+          "question_type": "Runaway Speed (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "HM_S10_Q04",
+          "question_en": "Select the incorrect statement about the purpose of a draft tube in a hydraulic turbine.",
+          "question_hi": "हाइड्रोलिक टरबाइन में ड्राफ्ट ट्यूब के उद्देश्य के विषय में गलत कथन का चयन करें।",
+          "options": {
+            "A": {
+              "en": "It is a divergent tube connected to a turbine exit",
+              "hi": "यह एक अपसारी नलिका (divergent tube) है जो टरबाइन के निकास से जुड़ी होती है"
+            },
+            "B": {
+              "en": "It increases the velocity of discharged water to enable proper removal of air",
+              "hi": "यह वायु के उचित निष्कासन में सक्षम बनाने के लिए निर्वहित पानी के वेग को बढ़ाता है"
+            },
+            "C": {
+              "en": "It is immersed in tailrace into which it discharges water that has done work in the turbine",
+              "hi": "इसे टेलरेस में डुबोया जाता है, जिसमें यह पानी निर्वाहित करता है"
+            },
+            "D": {
+              "en": "It increases the pressure of water from its inlet to outlet",
+              "hi": "यह इसके इनलेट से आउटलेट तक पानी के दाब को बढ़ाता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "A draft tube is divergent, so it DECREASES velocity (and converts kinetic energy into pressure energy), rather than increasing velocity.",
+          "explanation_hi": "ड्राफ्ट ट्यूब अपसारी होती है इसलिए यह पानी के वेग को घटाती है और दाब को बढ़ाती है, न कि वेग बढ़ाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Draft Tube (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 11
+        },
+        {
+          "id": "HM_S10_Q05",
+          "question_en": "Which item is not a characteristic of cavitation in a hydraulic turbine?",
+          "question_hi": "इनमें से कौन सा हाइड्रोलिक टरबाइन में गुहिकायन का अभिलक्षण नहीं है?",
+          "options": {
+            "A": {
+              "en": "Erosion of metal surfaces",
+              "hi": "धातु की सतहों का क्षरण"
+            },
+            "B": {
+              "en": "Pressure at a point falls below saturation vapour pressure",
+              "hi": "एक बिंदु पर दाब, संतृप्ति वाष्प दाब से नीचे गिर जाता है"
+            },
+            "C": {
+              "en": "Water hammer causing shock wave",
+              "hi": "वाटर हैमर आघात तरंग उत्पन्न करता है"
+            },
+            "D": {
+              "en": "Bubble move to high pressure area and collapse",
+              "hi": "बुलबुले उच्च दाब वाले क्षेत्र में जाते हैं और नष्ट हो जाते हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Water hammer is caused by sudden opening/closing of a valve in a pipeline; it is not a characteristic of cavitation.",
+          "explanation_hi": "वॉटर हैमरिंग वाल्व के अचानक बंद या खुलने से होती है, यह गुहिकायन (cavitation) का अभिलक्षण नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Cavitation (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": "HM_S10_Q06",
+          "question_en": "In a Pelton wheel, jet ratio values are:",
+          "question_hi": "एक पेल्टन व्हील में, जेट अनुपात का मान ______ होता है।",
+          "options": {
+            "A": {
+              "en": "more than 6",
+              "hi": "6 से अधिक"
+            },
+            "B": {
+              "en": "between 2 and 5",
+              "hi": "2 और 5 के बीच"
+            },
+            "C": {
+              "en": "less than 1",
+              "hi": "1 से कम"
+            },
+            "D": {
+              "en": "less than or equal to 2",
+              "hi": "2 से कम या समान"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "In a Pelton wheel, the jet diameter is much smaller than the wheel pitch diameter, so jet ratio (D/d) is more than 6 (normally 11-16).",
+          "explanation_hi": "पेल्टन व्हील में जेट अनुपात (D/d) का मान 6 से अधिक (सामान्यतः 11 से 16) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Pelton Turbine (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 7
+        },
+        {
+          "id": "HM_S10_Q07",
+          "question_en": "The maximum number of jets generally employed in impulse turbine without jet interference is:",
+          "question_hi": "आमतौर पर आवेगी टरबाइन में जेट हस्तक्षेप के बिना नियोजित की गई जेट की अधिकतम संख्या कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "6",
+              "hi": "6"
+            },
+            "C": {
+              "en": "8",
+              "hi": "8"
+            },
+            "D": {
+              "en": "12",
+              "hi": "12"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Without jet interference, the maximum number of jets used in a vertical-shaft impulse turbine is 6.",
+          "explanation_hi": "जेट हस्तक्षेप के बिना आवेगी टरबाइन में अधिकतम 6 जेट प्रयुक्त किए जा सकते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Impulse Turbine (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "HM_S10_Q08",
+          "question_en": "In a reciprocating pump the accelerating head is maximum at the:",
+          "question_hi": "एक प्रत्यागामी पम्प में तेज गति वाला हेड (accelerating head) अधिकतम किस पर होता है?",
+          "options": {
+            "A": {
+              "en": "beginning of stroke",
+              "hi": "स्ट्रोक की शुरुआत"
+            },
+            "B": {
+              "en": "end of stroke",
+              "hi": "स्ट्रोक का अंत"
+            },
+            "C": {
+              "en": "mid of stroke",
+              "hi": "स्ट्रोक के मध्य"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Accelerating head h_a = (l/g)(A/a)ω²r cosθ. It is maximum at the beginning of stroke (θ = 0°, cosθ = 1).",
+          "explanation_hi": "त्वरण शीर्ष स्ट्रोक की शुरुआत (θ = 0°) पर अधिकतम और मध्य में शून्य होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Reciprocating Pump (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "HM_S10_Q09",
+          "question_en": "Indicator diagram of a reciprocating pump is a graph between:",
+          "question_hi": "एक प्रत्यागामी पंप का संकेतक आरेख किसके बीच का एक ग्राफ होता है?",
+          "options": {
+            "A": {
+              "en": "flow vs swept volume",
+              "hi": "प्रवाह से स्वेप्ट आयतन"
+            },
+            "B": {
+              "en": "pressure in cylinder vs swept volume",
+              "hi": "सिलेंडर में दबाव से स्वेप्ट आयतन"
+            },
+            "C": {
+              "en": "flow vs speed",
+              "hi": "प्रवाह से गति"
+            },
+            "D": {
+              "en": "pressure vs speed",
+              "hi": "दबाव से गति"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "An indicator diagram of a reciprocating pump plots pressure head in the cylinder on the vertical axis against stroke length (or swept volume) on the horizontal axis.",
+          "explanation_hi": "प्रत्यागामी पंप का संकेतक आरेख सिलेंडर में दबाव और स्वेप्ट आयतन के बीच का ग्राफ होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Reciprocating Pump (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 44
+        },
+        {
+          "id": "HM_S10_Q10",
+          "question_en": "In hydraulic coupling, slip is around ______ for motors having low to moderate locked rotor torque.",
+          "question_hi": "हाइड्रोलिक युग्मन में, ऐसे मोटर जिनमें निम्न से सामान्य संवृत्त रोटर बल-आघूर्ण (locked rotor torque) होता है, का सर्पण (slip) लगभग ______ होता है।",
+          "options": {
+            "A": {
+              "en": "12-15%",
+              "hi": "12-15%"
+            },
+            "B": {
+              "en": "6-7%",
+              "hi": "6-7%"
+            },
+            "C": {
+              "en": "2-3%",
+              "hi": "2-3%"
+            },
+            "D": {
+              "en": "8-10%",
+              "hi": "8-10%"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "For motors with low to moderate locked rotor torque, slip in a hydraulic (fluid) coupling is around 2-3%.",
+          "explanation_hi": "निम्न से मध्यम संवृत्त रोटर बल-आघूर्ण वाले मोटरों के लिए हाइड्रोलिक कपलिंग में स्लिप लगभग 2-3% होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Advanced",
+          "source_page": 54
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Impulse/Kaplan/Francis Speed & Flow Ratios",
+      "Pelton Turbine Design (Bucket width, depth, jet ratio)",
+      "Impact of Jets on Vertical & Inclined Plates",
+      "Pump Efficiencies & Affinity Laws (Numerical & Theoretical)",
+      "Pumps in Parallel & Vortex Flow",
+      "Pump Cavitation & Separation Head",
+      "Turbine Numericals (Discharge, Torque, Power, Speed)",
+      "Centrifugal Pump & Hydraulic Press Numericals",
+      "Thoma's Cavitation Factor & Degree of Reaction",
+      "Runaway Speed, Accelerating Head & Indicator Diagram"
+    ]
+  }
+}

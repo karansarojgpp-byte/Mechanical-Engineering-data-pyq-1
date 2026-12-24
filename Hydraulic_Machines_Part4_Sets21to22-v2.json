@@ -1,0 +1,770 @@
+{
+  "subject": "Hydraulic Machines (Mechanical Engineering)",
+  "part": "Part 4 (Sets 21-23 - Updated with Remaining Visible Questions)",
+  "note": "Includes Sets 21–22 (20 questions) plus the newly visible questions Q262 and Q264 (Set 23) from the uploaded Hydraulic Machines PDF extract. Any further questions beyond the truncated text at Q264 (e.g., Q265–Q268) were not present in the readable extract.",
+  "sets": [
+    {
+      "set_number": 21,
+      "set_name": "Set 21 - Basic (Impellers, Pump Operation & Francis Basics)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "HM_S21_Q01",
+          "question_en": "The range of flow ratio value for a Francis turbine is:",
+          "question_hi": "फ्रांसिस टरबाइन के लिए प्रवाह अनुपात के मान की सीमा क्या है?",
+          "options": {
+            "A": {
+              "en": "0.15 to 0.25",
+              "hi": "0.15 से 0.25"
+            },
+            "B": {
+              "en": "0.10 to 0.40",
+              "hi": "0.10 से 0.40"
+            },
+            "C": {
+              "en": "0.40 to 0.75",
+              "hi": "0.40 से 0.75"
+            },
+            "D": {
+              "en": "0.75 to 1.25",
+              "hi": "0.75 से 1.25"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "For a Francis turbine, the flow ratio (V_f1 / √(2gH)) generally lies between 0.15 and 0.25 (or up to 0.30).",
+          "explanation_hi": "फ्रांसिस टरबाइन के लिए प्रवाह अनुपात के मान की सीमा 0.15 से 0.25 होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 31
+        },
+        {
+          "id": "HM_S21_Q02",
+          "question_en": "Which of the following is the correct statement for Francis turbine?",
+          "question_hi": "फ्रांसिस टरबाइन के संबंध में निम्नलिखित में से कौन सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Axial flow reaction turbine",
+              "hi": "अक्षीय प्रवाह प्रतिक्रिया टरबाइन"
+            },
+            "B": {
+              "en": "Mixed flow reaction turbine",
+              "hi": "मिश्रित प्रवाह प्रतिक्रिया टरबाइन"
+            },
+            "C": {
+              "en": "Tangential flow impulse turbine",
+              "hi": "स्पर्शीय प्रवाह आवेगी टरबाइन"
+            },
+            "D": {
+              "en": "Outward radial impulse turbine",
+              "hi": "बहिर्गामी त्रिज्य आवेगी टरबाइन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Modern Francis turbine is a mixed-flow reaction turbine operating under medium head and medium discharge.",
+          "explanation_hi": "आधुनिक फ्रांसिस टरबाइन मध्यम शीर्ष और मध्यम विसर्जन के लिए मिश्रित प्रवाह प्रतिक्रिया टरबाइन है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Francis Turbine (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "HM_S21_Q03",
+          "question_en": "A centrifugal pump used for pumping liquids containing suspended solids, such as sewage or pulp from paper mills:",
+          "question_hi": "निलंबित ठोस पदार्थ, जैसे कि सीवेज या पेपर मिल से निकलने वाले पल्प युक्त द्रव पदार्थ को पंप करने के लिए प्रयुक्त अपकेंद्री पंप:",
+          "options": {
+            "A": {
+              "en": "starts without priming",
+              "hi": "प्राइमिंग के बिना शुरू होता है"
+            },
+            "B": {
+              "en": "has an open impeller",
+              "hi": "इसमें एक खुला इम्पेलर होता है"
+            },
+            "C": {
+              "en": "needs to be operated at low rpm",
+              "hi": "इसे निम्न rpm पर संचालित करने की आवश्यकता होती है"
+            },
+            "D": {
+              "en": "has a shrouded impeller",
+              "hi": "में एक श्राउडेड इम्पेलर होता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Open or semi-open impellers are used for pumping liquids with suspended solids like sewage or paper pulp to prevent clogging.",
+          "explanation_hi": "सीवेज या पेपर पल्प जैसे निलंबित ठोस पदार्थ वाले द्रवों के लिए खुले (open) इम्पेलर वाले पम्प का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 39
+        },
+        {
+          "id": "HM_S21_Q04",
+          "question_en": "Which of the following types of impellers is used for centrifugal pumps dealing with water containing slurry and sewage?",
+          "question_hi": "कीचड़ और सीवेज वाले पानी के लिए प्रयुक्त अपकेंद्री पंपों के लिए इनमें से किस प्रकार के इम्पेलर का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Two-side shrouded impeller",
+              "hi": "दोनों ओर श्राउडेड इम्पेलर"
+            },
+            "B": {
+              "en": "Open impeller",
+              "hi": "ओपन इम्पेलर"
+            },
+            "C": {
+              "en": "One-side shrouded impeller",
+              "hi": "एक-ओर श्राउडेड इम्पेलर"
+            },
+            "D": {
+              "en": "Double suction impeller",
+              "hi": "डबल सक्शन इम्पेलर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Open impellers handle abrasive liquids, slurries, sandy water, and sewage without clogging.",
+          "explanation_hi": "कीचड़ (स्लरी) और सीवेज वाले पानी के लिए ओपन इम्पेलर का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 41
+        },
+        {
+          "id": "HM_S21_Q05",
+          "question_en": "Which of the following impellers are best suited to medium sized pumps with a small amount of soft solids?",
+          "question_hi": "थोड़ी मात्रा में नरम ठोस के साथ मध्यम आकार के पंपों के लिए निम्नलिखित में से कौन सा प्रणोदक सबसे उपयुक्त है?",
+          "options": {
+            "A": {
+              "en": "Closed impellers",
+              "hi": "संवृत प्रणोदक"
+            },
+            "B": {
+              "en": "Open impellers",
+              "hi": "विवृत प्रणोदक"
+            },
+            "C": {
+              "en": "Semi-open impellers",
+              "hi": "अर्ध-विवृत प्रणोदक"
+            },
+            "D": {
+              "en": "Semi-closed impellers",
+              "hi": "अर्ध-संवृत प्रणोदक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Semi-open impellers (plate on one side) are best suited for medium-sized pumps handling liquids with a small amount of soft solids.",
+          "explanation_hi": "थोड़ी मात्रा में नरम ठोस वाले द्रवों के लिए अर्ध-विवृत (semi-open) प्रणोदक सबसे उपयुक्त होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 34
+        },
+        {
+          "id": "HM_S21_Q06",
+          "question_en": "For starting an axial flow pump, its delivery valve should be:",
+          "question_hi": "एक अक्षीय प्रवाह पम्प शुरू करने के लिए, इसका वितरण वाल्व होना चाहिए:",
+          "options": {
+            "A": {
+              "en": "closed",
+              "hi": "बंद"
+            },
+            "B": {
+              "en": "open",
+              "hi": "खुला"
+            },
+            "C": {
+              "en": "depends on starting condition",
+              "hi": "प्रारम्भिक स्थिति पर निर्भर करता है"
+            },
+            "D": {
+              "en": "could be either open or closed",
+              "hi": "खुला अथवा बंद हो सकता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Axial flow pumps consume maximum power at shut-off (zero flow), so they must be started with the delivery valve fully open.",
+          "explanation_hi": "अक्षीय प्रवाह पम्प को शुरू करते समय इसका डिलीवरी वाल्व खुला होना चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Axial Flow Pump (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 51
+        },
+        {
+          "id": "HM_S21_Q07",
+          "question_en": "In a centrifugal pump, the liquid enters the pump from:",
+          "question_hi": "एक अपकेन्द्री पम्प में, द्रव किस तरफ से प्रवेश करता है?",
+          "options": {
+            "A": {
+              "en": "the top",
+              "hi": "ऊपर से"
+            },
+            "B": {
+              "en": "the bottom",
+              "hi": "नीचे से"
+            },
+            "C": {
+              "en": "the centre",
+              "hi": "केंद्र से"
+            },
+            "D": {
+              "en": "from sides",
+              "hi": "किनारों से"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "In a centrifugal pump, liquid enters at the eye (centre) of the impeller.",
+          "explanation_hi": "अपकेन्द्री पम्प में द्रव इम्पेलर के केंद्र (eye) से प्रवेश करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Centrifugal Pump Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 51
+        },
+        {
+          "id": "HM_S21_Q08",
+          "question_en": "Air vessels in reciprocating pump are used to:",
+          "question_hi": "प्रत्यागामी पम्प में वायु वाहिकाओं का प्रयोग किस लिए होता है?",
+          "options": {
+            "A": {
+              "en": "smoothen flow",
+              "hi": "सुगम प्रवाह के लिए"
+            },
+            "B": {
+              "en": "reduce acceleration head to minimum",
+              "hi": "त्वरण को न्यूनतम तक घटाने के लिए"
+            },
+            "C": {
+              "en": "increase pump efficiency",
+              "hi": "पंप की दक्षता को बढ़ाने के लिए"
+            },
+            "D": {
+              "en": "save pump from cavitation",
+              "hi": "केविटेशन से पंप की सुरक्षा के लिए"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "As per SSC JE official key, air vessels reduce the acceleration head to a minimum (and also smoothen flow).",
+          "explanation_hi": "प्रत्यागामी पम्प में वायु वाहिकाओं का प्रयोग त्वरण शीर्ष को न्यूनतम करने और प्रवाह को सुगम बनाने के लिए होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Reciprocating Pump Air Vessel (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 51
+        },
+        {
+          "id": "HM_S21_Q09",
+          "question_en": "Which of the following pumps is used for pumping viscous fluids?",
+          "question_hi": "श्यान (विस्कस) द्रव को पम्प करने के लिए निम्नलिखित में से किस पम्प का उपयोग होता है?",
+          "options": {
+            "A": {
+              "en": "centrifugal pump",
+              "hi": "अपकेन्द्री पंप"
+            },
+            "B": {
+              "en": "screw pump",
+              "hi": "स्क्रू पंप"
+            },
+            "C": {
+              "en": "reciprocating pump",
+              "hi": "प्रत्यागामी पम्प"
+            },
+            "D": {
+              "en": "jet pump",
+              "hi": "जेट पम्प"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Screw pumps (rotary positive displacement) are ideal for viscous fluids like heavy oil and lubricants.",
+          "explanation_hi": "श्यान (विस्कस) द्रव को पम्प करने के लिए स्क्रू पम्प का उपयोग होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Rotary Pumps (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 51
+        },
+        {
+          "id": "HM_S21_Q10",
+          "question_en": "In general, the vanes of a centrifugal pump are:",
+          "question_hi": "सामान्यतः अपकेंद्री पम्प के फलक (वेन) होते हैं:",
+          "options": {
+            "A": {
+              "en": "curved forward",
+              "hi": "आगे की ओर वक्र"
+            },
+            "B": {
+              "en": "curved backward",
+              "hi": "पीछे की ओर वक्र"
+            },
+            "C": {
+              "en": "radial",
+              "hi": "त्रिज्य"
+            },
+            "D": {
+              "en": "twisted",
+              "hi": "ऐंठित"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Centrifugal pump vanes are generally curved backward to achieve high hydraulic efficiency and non-overloading power characteristics.",
+          "explanation_hi": "सामान्यतः अपकेंद्री पम्प के फलक पीछे की ओर वक्र (curved backward) होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Centrifugal Pump Impeller (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 52
+        }
+      ]
+    },
+    {
+      "set_number": 22,
+      "set_name": "Set 22 - Basic to Medium (Cavitation, Specific Speed & Other Machines)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S22_Q01",
+          "question_en": "Air vessel is used in a reciprocating pump to obtain:",
+          "question_hi": "किसी प्रत्यागामी पम्प में वायु वाहिका को किस कार्य के लिए प्रयुक्त किया जाता है?",
+          "options": {
+            "A": {
+              "en": "reduction of suction head",
+              "hi": "चूषण दाबोच्चता में कमी"
+            },
+            "B": {
+              "en": "rise in delivery head",
+              "hi": "प्रदान दाबोच्चता में वृद्धि"
+            },
+            "C": {
+              "en": "continuous supply of water at uniform rate",
+              "hi": "एकसमान दर पर जल की सतत आपूर्ति"
+            },
+            "D": {
+              "en": "increase in supply of water",
+              "hi": "जल की आपूर्ति में वृद्धि"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "An air vessel converts pulsating flow of a reciprocating pump into a continuous, uniform supply of water.",
+          "explanation_hi": "वायु वाहिका एकसमान दर पर जल की सतत आपूर्ति प्राप्त करने के लिए प्रयुक्त होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Reciprocating Pump Air Vessel (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 52
+        },
+        {
+          "id": "HM_S22_Q02",
+          "question_en": "The delivery valve while starting centrifugal pump is kept:",
+          "question_hi": "अपकेन्द्री पम्प जब चलाने को शुरू करते हैं, तब डिलीवरी वाल्व रखा जाता है:",
+          "options": {
+            "A": {
+              "en": "Half open",
+              "hi": "आधा खुला"
+            },
+            "B": {
+              "en": "Fully open",
+              "hi": "पूरा खुला"
+            },
+            "C": {
+              "en": "Fully Close",
+              "hi": "पूरा बन्द"
+            },
+            "D": {
+              "en": "in any position",
+              "hi": "किसी भी स्थिति में"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Starting a centrifugal pump with a fully closed delivery valve minimizes starting current and motor load.",
+          "explanation_hi": "अपकेन्द्री पम्प को स्टार्ट करते समय डिलीवरी वाल्व पूरा बन्द रखा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Centrifugal Pump Operation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 48
+        },
+        {
+          "id": "HM_S22_Q03",
+          "question_en": "The causes of cavitation are:",
+          "question_hi": "गुहिकायन का कारण ______ होता है।",
+          "options": {
+            "A": {
+              "en": "high suction lift and low pump speed",
+              "hi": "उच्च सक्शन लिफ्ट और निम्न पम्प गति"
+            },
+            "B": {
+              "en": "low suction lift and high pump speed",
+              "hi": "निम्न सक्शन लिफ्ट और उच्च पम्प गति"
+            },
+            "C": {
+              "en": "high suction lift and high pump speed",
+              "hi": "उच्च सक्शन लिफ्ट और उच्च पम्प गति"
+            },
+            "D": {
+              "en": "low suction lift and low pump speed",
+              "hi": "निम्न सक्शन लिफ्ट और निम्न पम्प गति"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Both high suction lift and high pump speed reduce pressure at the impeller eye, triggering cavitation.",
+          "explanation_hi": "उच्च सक्शन लिफ्ट और उच्च पम्प गति दोनों दाब को कम करके गुहिकायन उत्पन्न करते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Pump Cavitation (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 48
+        },
+        {
+          "id": "HM_S22_Q04",
+          "question_en": "In a centrifugal pump, the flow enters the chamber along the axis of the chamber and is discharged:",
+          "question_hi": "अपकेन्द्रीय पम्प में, प्रवाह अक्ष के साथ चेम्बर में प्रवेश करता है और ______ विसर्जित होता है।",
+          "options": {
+            "A": {
+              "en": "radially",
+              "hi": "त्रिज्यातः (रेडियली)"
+            },
+            "B": {
+              "en": "axially",
+              "hi": "अक्षीय"
+            },
+            "C": {
+              "en": "at a certain angle",
+              "hi": "एक निश्चित कोण पर"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "In a centrifugal pump, fluid enters axially and is discharged radially outwards.",
+          "explanation_hi": "अपकेन्द्रीय पम्प में प्रवाह अक्ष के साथ प्रवेश करता है और त्रिज्यातः (radially) विसर्जित होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Centrifugal Pump Basics (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 49
+        },
+        {
+          "id": "HM_S22_Q05",
+          "question_en": "The specific speed of a pump is defined as the speed of a unit of such a size that:",
+          "question_hi": "पम्प की विशिष्ट गति ऐसी आकार की इकाई की गति होती है:",
+          "options": {
+            "A": {
+              "en": "it delivers unit discharge at unit head",
+              "hi": "जो इकाई हेड पर इकाई विसर्जन डिलीवर करती है"
+            },
+            "B": {
+              "en": "it delivers unit discharge at unit power",
+              "hi": "जो इकाई शक्ति पर इकाई विसर्जन डिलीवर करती है"
+            },
+            "C": {
+              "en": "it requires unit power per unit head",
+              "hi": "जिसके प्रति इकाई हेड के लिए इकाई शक्ति की आवश्यकता होती है"
+            },
+            "D": {
+              "en": "it produces unit horse power with unit head",
+              "hi": "जो इकाई शीर्ष के साथ इकाई अश्व शक्ति उत्पन्न करती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Pump specific speed is the speed of a geometrically similar pump delivering unit discharge (1 m³/s) against unit head (1 m).",
+          "explanation_hi": "पम्प की विशिष्ट गति उस समान पम्प की गति है जो इकाई हेड पर इकाई विसर्जन डिलीवर करती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Pump Specific Speed (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 49
+        },
+        {
+          "id": "HM_S22_Q06",
+          "question_en": "The cavitation in a hydraulic machine is mainly due to:",
+          "question_hi": "हाइड्रोलिक मशीन में केविटेशन सामान्यतः किसके कारण होता है?",
+          "options": {
+            "A": {
+              "en": "Low velocity",
+              "hi": "निम्न वेग"
+            },
+            "B": {
+              "en": "Low pressure",
+              "hi": "निम्न दाब"
+            },
+            "C": {
+              "en": "High velocity",
+              "hi": "उच्च वेग"
+            },
+            "D": {
+              "en": "High pressure",
+              "hi": "उच्च दाब"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Cavitation occurs whenever local pressure falls to or below the vapour pressure of the liquid.",
+          "explanation_hi": "हाइड्रोलिक मशीन में केविटेशन मुख्यतः निम्न दाब (low pressure) के कारण होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "10 am",
+          "question_type": "Cavitation (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 50
+        },
+        {
+          "id": "HM_S22_Q07",
+          "question_en": "In a centrifugal pump casing, the flow of water leaving the impeller is:",
+          "question_hi": "अपकेंद्री पम्प केसिंग के मामले में प्रणोदक से निकलने वाले पानी का प्रवाह कैसा होता है?",
+          "options": {
+            "A": {
+              "en": "Radial flow",
+              "hi": "त्रिज्य प्रवाह"
+            },
+            "B": {
+              "en": "Rectilinear flow",
+              "hi": "ऋजुरेखीय प्रवाह"
+            },
+            "C": {
+              "en": "Free vortex motion",
+              "hi": "मुक्त भ्रमिल गति"
+            },
+            "D": {
+              "en": "Forced vortex motion",
+              "hi": "प्रणोदित भ्रमिल गति"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Water leaving the impeller enters the volute casing where no external torque acts on it, forming a free vortex motion.",
+          "explanation_hi": "प्रणोदक से निकलकर केसिंग में जाने वाला पानी मुक्त भ्रमिल गति (free vortex motion) में होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Vortex Flow in Pump (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 53
+        },
+        {
+          "id": "HM_S22_Q08",
+          "question_en": "In a centrifugal pump, Q = discharge, H = head, N = speed. Then the specific speed will be:",
+          "question_hi": "एक अपकेन्द्री पम्प का निस्सरण = Q, शीर्ष = H, चाल = N है, तो इसकी विशिष्ट चाल होगी:",
+          "options": {
+            "A": {
+              "en": "N√H / Q^(3/4)",
+              "hi": "N√H / Q^(3/4)"
+            },
+            "B": {
+              "en": "N√(H^(3/4)) / Q",
+              "hi": "N√(H^(3/4)) / Q"
+            },
+            "C": {
+              "en": "H√N / Q^(3/4)",
+              "hi": "H√N / Q^(3/4)"
+            },
+            "D": {
+              "en": "N√Q / H^(3/4)",
+              "hi": "N√Q / H^(3/4)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Specific speed of a centrifugal pump is N_s = (N √Q) / H^(3/4).",
+          "explanation_hi": "अपकेन्द्री पम्प की विशिष्ट चाल N_s = N√Q / H^(3/4) होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Pump Specific Speed (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 53
+        },
+        {
+          "id": "HM_S22_Q09",
+          "question_en": "The action of a centrifugal pump is as that of a:",
+          "question_hi": "एक अपकेन्द्री पम्प की कार्रवाई इसके रूप में है:",
+          "options": {
+            "A": {
+              "en": "reaction turbine",
+              "hi": "प्रतिक्रिया टरबाइन"
+            },
+            "B": {
+              "en": "impulse turbine",
+              "hi": "आवेग टरबाइन"
+            },
+            "C": {
+              "en": "reversed reaction turbine",
+              "hi": "रिवर्स प्रतिक्रिया टरबाइन"
+            },
+            "D": {
+              "en": "hydraulic ram",
+              "hi": "हाइड्रोलिक रैम"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "A centrifugal pump acts like a reversed inward-flow reaction turbine.",
+          "explanation_hi": "अपकेन्द्री पम्प की क्रिया रिवर्स प्रतिक्रिया टरबाइन की तरह होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Centrifugal Pump Principle (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 47
+        },
+        {
+          "id": "HM_S22_Q10",
+          "question_en": "A hydraulic press is used for:",
+          "question_hi": "हाइड्रोलिक प्रेस का उपयोग किसके लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "lifting water",
+              "hi": "पानी खींचने के लिए"
+            },
+            "B": {
+              "en": "storing energy",
+              "hi": "ऊर्जा संग्रहित करने के लिए"
+            },
+            "C": {
+              "en": "to lift larger load by the application of a comparatively much smaller force",
+              "hi": "अपेक्षाकृत बहुत छोटे बल के अनुप्रयोग के द्वारा बड़ा भार उठाने के लिए"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "A hydraulic press works on Pascal's law to multiply force and lift large loads using a much smaller effort force.",
+          "explanation_hi": "हाइड्रोलिक प्रेस का प्रयोग अपेक्षाकृत बहुत छोटे बल द्वारा बड़ा भार उठाने के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Basic",
+          "source_page": 55
+        }
+      ]
+    },
+    {
+      "set_number": 23,
+      "set_name": "Set 23 - Medium (Firm Power & Pressure Intensifier)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "HM_S23_Q01",
+          "question_en": "The maximum continuous power available from a hydroelectric plant under the most adverse hydraulic conditions is known as:",
+          "question_hi": "सबसे प्रतिकूल हाइड्रोलिक परिस्थितियों के अंतर्गत एक हाइड्रोलिक संयंत्र से उपलब्ध अधिकतम निरंतर बिजली ______ कहलाती है।",
+          "options": {
+            "A": {
+              "en": "base power",
+              "hi": "आधार शक्ति"
+            },
+            "B": {
+              "en": "firm power",
+              "hi": "फर्म शक्ति"
+            },
+            "C": {
+              "en": "primary power",
+              "hi": "प्राइमरी शक्ति"
+            },
+            "D": {
+              "en": "secondary power",
+              "hi": "सेकेंडरी शक्ति"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Firm power (or primary power) is the maximum continuous power guaranteed from a hydroelectric plant even under the most adverse hydraulic conditions (like dry seasons/low water flow).",
+          "explanation_hi": "सबसे प्रतिकूल हाइड्रोलिक परिस्थितियों (जैसे सूखे के मौसम या कम जल प्रवाह) में भी एक जलविद्युत संयंत्र से उपलब्ध अधिकतम निरंतर बिजली को फर्म शक्ति (firm power) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Hydropower Plant (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 56
+        },
+        {
+          "id": "HM_S23_Q02",
+          "question_en": "Pressure intensifier increases the pressure in proportion to:",
+          "question_hi": "दाब तीव्रक (इंटेंसीफायर) दाब को ______ के समानुपात में बढ़ाता है।",
+          "options": {
+            "A": {
+              "en": "ratio of diameters",
+              "hi": "व्यास के अनुपात"
+            },
+            "B": {
+              "en": "square of ratio of diameters",
+              "hi": "व्यास के वर्ग के अनुपात"
+            },
+            "C": {
+              "en": "inverse ratio of diameters",
+              "hi": "व्यास के व्युत्क्रमानुपात"
+            },
+            "D": {
+              "en": "square root of ratio of diameters",
+              "hi": "व्यास के अनुपात के वर्गमूल"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "In a hydraulic pressure intensifier, force is balanced: p_1 × A_1 = p_2 × A_2 => p_2 / p_1 = A_1 / A_2 = (D_1 / D_2)². Thus pressure increases in proportion to the square of the ratio of diameters.",
+          "explanation_hi": "दाब तीव्रक (Hydraulic intensifier) में p_1 × A_1 = p_2 × A_2 होता है, जिससे p_2 / p_1 = (D_1 / D_2)² प्राप्त होता है। अतः दाब व्यास के वर्ग के अनुपात में बढ़ता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Other Machines (Theoretical)",
+          "difficulty": "Medium",
+          "source_page": 56
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 3,
+    "total_questions": 22,
+    "types_covered": [
+      "Francis Turbine Flow Ratio & Basics",
+      "Open, Semi-open & Backward-curved Impellers",
+      "Centrifugal & Axial Flow Pump Starting",
+      "Reciprocating Pump Air Vessel",
+      "Rotary Screw Pumps",
+      "Pump Cavitation & Specific Speed",
+      "Vortex Flow in Casing",
+      "Hydraulic Press (Pascal's Law)",
+      "Hydropower Plant (Firm Power)",
+      "Hydraulic Pressure Intensifier"
+    ]
+  }
+}
