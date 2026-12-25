@@ -1,0 +1,1716 @@
+{
+  "questions": [
+    {
+      "id": 351,
+      "set": 36,
+      "question_en": "Which stress is developed when a bar is pulled by two equal and opposite axial forces?",
+      "question_hi": "जब किसी छड़ को दो बराबर और विपरीत अक्षीय बलों से खींचा जाता है, तो कौन सा स्ट्रेस बनता है?",
+      "options": {
+        "A": {
+          "en": "Tensile stress",
+          "hi": "टेंसाइल स्ट्रेस (Tensile stress)"
+        },
+        "B": {
+          "en": "Compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस"
+        },
+        "C": {
+          "en": "Shear stress",
+          "hi": "शियर स्ट्रेस"
+        },
+        "D": {
+          "en": "Torsional stress",
+          "hi": "टॉर्शनल स्ट्रेस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Outward pulling forces elongate the member along its axis. Step 2: This develops tensile stress (sigma = P/A).",
+      "explanation_hi": "Step 1: बाहर की ओर खींचने वाले बल लंबाई बढ़ाते हैं। Step 2: इससे टेंसाइल स्ट्रेस उत्पन्न होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 352,
+      "set": 36,
+      "question_en": "What is the SI unit of modulus of rigidity (G)?",
+      "question_hi": "मॉड्यूलस ऑफ रिजिडिटी (G) का SI मात्रक क्या है?",
+      "options": {
+        "A": {
+          "en": "N/m^2 (Pascal)",
+          "hi": "N/m^2 (पास्कल)"
+        },
+        "B": {
+          "en": "Rad/s",
+          "hi": "Rad/s"
+        },
+        "C": {
+          "en": "N*m",
+          "hi": "N*m"
+        },
+        "D": {
+          "en": "Unitless",
+          "hi": "मात्रकहीन"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: G = shear stress / shear strain. Step 2: Since strain is unitless, G has the same unit as stress: N/m^2 (Pa).",
+      "explanation_hi": "Step 1: G = शियर स्ट्रेस / शियर स्ट्रेन। Step 2: इसकी इकाई N/m^2 (पास्कल) है।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Basic",
+      "source_page": 60
+    },
+    {
+      "id": 353,
+      "set": 36,
+      "question_en": "Which property represents the ability of a material to be hammered or rolled into thin sheets?",
+      "question_hi": "किसी पदार्थ के पीटकर या बेलकर पतली चादरों में बदलने के गुण को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Ductility",
+          "hi": "डक्टिलिटी"
+        },
+        "B": {
+          "en": "Malleability",
+          "hi": "मैलियेबिलिटी (Malleability)"
+        },
+        "C": {
+          "en": "Hardness",
+          "hi": "हार्डनेस"
+        },
+        "D": {
+          "en": "Stiffness",
+          "hi": "स्टिफनेस"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Malleability is the ability to undergo plastic deformation under compressive loading to form sheets.",
+      "explanation_hi": "Step 1: संपीड़न में पतली चादर बनने के गुण को मैलियेबिलिटी कहते हैं।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 18
+    },
+    {
+      "id": 354,
+      "set": 36,
+      "question_en": "A brittle material fails primarily by:",
+      "question_hi": "भंगुर पदार्थ (brittle material) मुख्यतः किस प्रकार फेल होता है?",
+      "options": {
+        "A": {
+          "en": "Large necking",
+          "hi": "अधिक नेकिंग के साथ"
+        },
+        "B": {
+          "en": "Sudden fracture with negligible plastic deformation",
+          "hi": "बिना किसी खास प्लास्टिक विकृति के अचानक टूटकर"
+        },
+        "C": {
+          "en": "Creep only",
+          "hi": "केवल क्रीप से"
+        },
+        "D": {
+          "en": "Buckling",
+          "hi": "बकलिंग से"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Brittle materials like cast iron and glass have almost no plastic region before fracture.",
+      "explanation_hi": "Step 1: भंगुर पदार्थ बिना प्लास्टिक विकृति के अचानक टूट जाते हैं।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 12
+    },
+    {
+      "id": 355,
+      "set": 36,
+      "question_en": "Which beam has both ends rigidly fixed?",
+      "question_hi": "किस बीम के दोनों सिरे दृढ़ता से फिक्स (fixed) होते हैं?",
+      "options": {
+        "A": {
+          "en": "Cantilever beam",
+          "hi": "कैंटिलीवर बीम"
+        },
+        "B": {
+          "en": "Simply supported beam",
+          "hi": "सिंपली सपोर्टेड बीम"
+        },
+        "C": {
+          "en": "Fixed beam",
+          "hi": "फिक्स्ड बीम (Fixed beam)"
+        },
+        "D": {
+          "en": "Overhanging beam",
+          "hi": "ओवरहैंगिंग बीम"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A fixed beam is restrained against both translation and rotation at both ends.",
+      "explanation_hi": "Step 1: दोनों सिरों पर फिक्स बीम को फिक्स्ड बीम कहते हैं।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 41
+    },
+    {
+      "id": 356,
+      "set": 36,
+      "question_en": "What is the bending moment at the neutral axis of a beam under pure bending?",
+      "question_hi": "शुद्ध बेंडिंग के अंतर्गत बीम के न्यूट्रल एक्सिस पर स्ट्रेस कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Maximum compressive",
+          "hi": "अधिकतम संपीड़न"
+        },
+        "B": {
+          "en": "Maximum tensile",
+          "hi": "अधिकतम तनाव"
+        },
+        "C": {
+          "en": "Zero",
+          "hi": "शून्य (Zero)"
+        },
+        "D": {
+          "en": "Equal to shear stress",
+          "hi": "शियर स्ट्रेस के बराबर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Bending stress sigma = M*y/I. Step 2: At the neutral axis y = 0, so bending stress is zero.",
+      "explanation_hi": "Step 1: न्यूट्रल एक्सिस (y = 0) पर बेंडिंग स्ट्रेस शून्य होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 34
+    },
+    {
+      "id": 357,
+      "set": 36,
+      "question_en": "Which type of spring is primarily used in railway wagons and heavy trucks?",
+      "question_hi": "रेलवे वैगन और भारी ट्रकों में मुख्यतः कौन सी स्प्रिंग उपयोग होती है?",
+      "options": {
+        "A": {
+          "en": "Spiral spring",
+          "hi": "स्पाइरल स्प्रिंग"
+        },
+        "B": {
+          "en": "Leaf spring",
+          "hi": "लीफ स्प्रिंग (Leaf spring)"
+        },
+        "C": {
+          "en": "Torsion bar",
+          "hi": "टॉर्शन बार"
+        },
+        "D": {
+          "en": "Disc spring",
+          "hi": "डिस्क स्प्रिंग"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Leaf springs handle heavy shock loads and suspension in trucks and railway wagons.",
+      "explanation_hi": "Step 1: भारी वाहनों में लीफ स्प्रिंग का उपयोग होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Basic",
+      "source_page": 70
+    },
+    {
+      "id": 358,
+      "set": 36,
+      "question_en": "In a thin cylindrical shell, circumferential stress is also called:",
+      "question_hi": "पतले सिलेंडर में परिधीय स्ट्रेस (circumferential stress) को और क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Hoop stress",
+          "hi": "हूप स्ट्रेस (Hoop stress)"
+        },
+        "B": {
+          "en": "Axial stress",
+          "hi": "अक्षीय स्ट्रेस"
+        },
+        "C": {
+          "en": "Bending stress",
+          "hi": "बेंडिंग स्ट्रेस"
+        },
+        "D": {
+          "en": "Torsional stress",
+          "hi": "टॉर्शनल स्ट्रेस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Circumferential stress around the cylinder wall is called hoop stress (pd/2t).",
+      "explanation_hi": "Step 1: इसे हूप स्ट्रेस कहते हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 71
+    },
+    {
+      "id": 359,
+      "set": 36,
+      "question_en": "Which equation gives the hoop stress in a thin spherical shell of diameter d and thickness t under pressure p?",
+      "question_hi": "d व्यास और t मोटाई के पतले गोलाकार खोल में दाब p के कारण स्ट्रेस का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "pd / 2t",
+          "hi": "pd / 2t"
+        },
+        "B": {
+          "en": "pd / 4t",
+          "hi": "pd / 4t"
+        },
+        "C": {
+          "en": "pd / t",
+          "hi": "pd / t"
+        },
+        "D": {
+          "en": "2pd / t",
+          "hi": "2pd / t"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: For a thin spherical vessel, stress sigma = pd / (4t).",
+      "explanation_hi": "Step 1: पतले गोले में स्ट्रेस pd / (4t) होता है।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 71
+    },
+    {
+      "id": 360,
+      "set": 36,
+      "question_en": "What is the strain energy stored in a spring under elastic loading?",
+      "question_hi": "इलास्टिक लोडिंग में स्प्रिंग में जमा ऊर्जा किस रूप में होती है?",
+      "options": {
+        "A": {
+          "en": "Strain energy (resilience)",
+          "hi": "स्ट्रेन एनर्जी (रेजिलिएंस)"
+        },
+        "B": {
+          "en": "Thermal energy",
+          "hi": "ऊष्मा ऊर्जा"
+        },
+        "C": {
+          "en": "Chemical energy",
+          "hi": "रासायनिक ऊर्जा"
+        },
+        "D": {
+          "en": "Magnetic energy",
+          "hi": "चुंबकीय ऊर्जा"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Elastic deformation in a spring stores recoverable strain energy (resilience).",
+      "explanation_hi": "Step 1: स्प्रिंग में ऊर्जा स्ट्रेन एनर्जी के रूप में जमा होती है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Basic",
+      "source_page": 28
+    },
+    {
+      "id": 361,
+      "set": 37,
+      "question_en": "If the axial load on a bar is doubled keeping area and length constant, elongation becomes:",
+      "question_hi": "यदि क्षेत्रफल और लंबाई समान रखते हुए अक्षीय लोड दोगुना कर दें, तो विस्तार कितना होगा?",
+      "options": {
+        "A": {
+          "en": "Half",
+          "hi": "आधा"
+        },
+        "B": {
+          "en": "Double",
+          "hi": "दोगुना"
+        },
+        "C": {
+          "en": "Four times",
+          "hi": "चार गुना"
+        },
+        "D": {
+          "en": "Unchanged",
+          "hi": "अपरिवर्तित"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: delta = PL / (AE) is directly proportional to P.",
+      "explanation_hi": "Step 1: delta, P के समानुपाती होता है, इसलिए दोगुना हो जाएगा।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 11
+    },
+    {
+      "id": 362,
+      "set": 37,
+      "question_en": "What is the equivalent length of a column with one end fixed and the other end free?",
+      "question_hi": "एक सिरा फिक्स और दूसरा मुक्त वाले कॉलम की प्रभावी लंबाई (L_e) क्या होती है?",
+      "options": {
+        "A": {
+          "en": "l / 2",
+          "hi": "l / 2"
+        },
+        "B": {
+          "en": "l",
+          "hi": "l"
+        },
+        "C": {
+          "en": "2l",
+          "hi": "2l"
+        },
+        "D": {
+          "en": "l / sqrt(2)",
+          "hi": "l / sqrt(2)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: For a cantilever column (fixed-free), effective length L_e = 2l.",
+      "explanation_hi": "Step 1: फिक्स-फ्री कॉलम के लिए प्रभावी लंबाई 2l होती है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 35
+    },
+    {
+      "id": 363,
+      "set": 37,
+      "question_en": "What is the equivalent length of a column with both ends fixed?",
+      "question_hi": "दोनों सिरों पर फिक्स कॉलम की प्रभावी लंबाई (L_e) क्या होती है?",
+      "options": {
+        "A": {
+          "en": "l / 2",
+          "hi": "l / 2"
+        },
+        "B": {
+          "en": "l",
+          "hi": "l"
+        },
+        "C": {
+          "en": "2l",
+          "hi": "2l"
+        },
+        "D": {
+          "en": "l / sqrt(2)",
+          "hi": "l / sqrt(2)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: For a fixed-fixed column, effective length L_e = l / 2.",
+      "explanation_hi": "Step 1: दोनों सिरों पर फिक्स कॉलम के लिए L_e = l / 2 होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 35
+    },
+    {
+      "id": 364,
+      "set": 37,
+      "question_en": "What is the equivalent length of a column with one end fixed and the other hinged?",
+      "question_hi": "एक सिरा फिक्स और दूसरा हिंज वाले कॉलम की प्रभावी लंबाई (L_e) क्या होती है?",
+      "options": {
+        "A": {
+          "en": "l / 2",
+          "hi": "l / 2"
+        },
+        "B": {
+          "en": "l",
+          "hi": "l"
+        },
+        "C": {
+          "en": "2l",
+          "hi": "2l"
+        },
+        "D": {
+          "en": "l / sqrt(2)",
+          "hi": "l / sqrt(2)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: For a fixed-hinged column, effective length L_e = l / sqrt(2).",
+      "explanation_hi": "Step 1: फिक्स-हिंज कॉलम के लिए L_e = l / sqrt(2) होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 35
+    },
+    {
+      "id": 365,
+      "set": 37,
+      "question_en": "For a square cross-section beam of side b, section modulus Z is:",
+      "question_hi": "b भुजा वाले वर्गाकार बीम के लिए सेक्शन मॉड्यूलस Z का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "b^3 / 6",
+          "hi": "b^3 / 6"
+        },
+        "B": {
+          "en": "b^3 / 12",
+          "hi": "b^3 / 12"
+        },
+        "C": {
+          "en": "pi * b^3 / 32",
+          "hi": "pi * b^3 / 32"
+        },
+        "D": {
+          "en": "b^4 / 12",
+          "hi": "b^4 / 12"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: I = b^4/12 and y_max = b/2. Step 2: Z = I / y_max = b^3 / 6.",
+      "explanation_hi": "Step 1: Z = (b^4/12) / (b/2) = b^3 / 6।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 34
+    },
+    {
+      "id": 366,
+      "set": 37,
+      "question_en": "For a circular cross-section beam of diameter d, section modulus Z is:",
+      "question_hi": "d व्यास वाले वृत्ताकार बीम के लिए सेक्शन मॉड्यूलस Z का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "pi * d^3 / 16",
+          "hi": "pi * d^3 / 16"
+        },
+        "B": {
+          "en": "pi * d^3 / 32",
+          "hi": "pi * d^3 / 32"
+        },
+        "C": {
+          "en": "pi * d^4 / 64",
+          "hi": "pi * d^4 / 64"
+        },
+        "D": {
+          "en": "d^3 / 6",
+          "hi": "d^3 / 6"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: I = pi*d^4/64 and y_max = d/2. Step 2: Z = pi*d^3 / 32.",
+      "explanation_hi": "Step 1: Z = pi*d^3 / 32।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 34
+    },
+    {
+      "id": 367,
+      "set": 37,
+      "question_en": "In a leaf spring, bending stress formula is (n = plates, b = width, t = thickness, L = span):",
+      "question_hi": "लीफ स्प्रिंग में बेंडिंग स्ट्रेस का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "3WL / (2 * n * b * t^2)",
+          "hi": "3WL / (2 * n * b * t^2)"
+        },
+        "B": {
+          "en": "WL / (4 * n * b * t)",
+          "hi": "WL / (4 * n * b * t)"
+        },
+        "C": {
+          "en": "6WL / (n * b * t^2)",
+          "hi": "6WL / (n * b * t^2)"
+        },
+        "D": {
+          "en": "WL^2 / (8 * n * b * t)",
+          "hi": "WL^2 / (8 * n * b * t)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: For a laminated leaf spring with central load W, sigma_b = 3WL / (2 * n * b * t^2).",
+      "explanation_hi": "Step 1: लीफ स्प्रिंग के लिए sigma_b = 3WL / (2 * n * b * t^2)।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Medium",
+      "source_page": 67
+    },
+    {
+      "id": 368,
+      "set": 37,
+      "question_en": "If a solid shaft transmits power P at speed N, torque T is given by:",
+      "question_hi": "N गति पर P पावर संचरित करने वाले शाफ्ट का टॉर्क T क्या होता है?",
+      "options": {
+        "A": {
+          "en": "60 * P / (2 * pi * N)",
+          "hi": "60 * P / (2 * pi * N)"
+        },
+        "B": {
+          "en": "2 * pi * N * P / 60",
+          "hi": "2 * pi * N * P / 60"
+        },
+        "C": {
+          "en": "P / (2 * pi * N)",
+          "hi": "P / (2 * pi * N)"
+        },
+        "D": {
+          "en": "60 * N / (2 * pi * P)",
+          "hi": "60 * N / (2 * pi * P)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: P = 2*pi*N*T / 60 => T = 60*P / (2*pi*N).",
+      "explanation_hi": "Step 1: T = 60*P / (2*pi*N)।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 56
+    },
+    {
+      "id": 369,
+      "set": 37,
+      "question_en": "For a thick cylinder under internal pressure, hoop stress at inner surface by Lame's equation is:",
+      "question_hi": "लैमे समीकरण के अनुसार आंतरिक दाब P वाले मोटे सिलेंडर की भीतरी सतह पर हूप स्ट्रेस क्या है?",
+      "options": {
+        "A": {
+          "en": "P * (R_o^2 + R_i^2) / (R_o^2 - R_i^2)",
+          "hi": "P * (R_o^2 + R_i^2) / (R_o^2 - R_i^2)"
+        },
+        "B": {
+          "en": "2 * P * R_i^2 / (R_o^2 - R_i^2)",
+          "hi": "2 * P * R_i^2 / (R_o^2 - R_i^2)"
+        },
+        "C": {
+          "en": "P * R_i / (2t)",
+          "hi": "P * R_i / (2t)"
+        },
+        "D": {
+          "en": "P * (R_o - R_i) / R_i",
+          "hi": "P * (R_o - R_i) / R_i"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: At radius r = R_i, Lame's hoop stress is P * (R_o^2 + R_i^2) / (R_o^2 - R_i^2).",
+      "explanation_hi": "Step 1: भीतरी सतह पर लैमे हूप स्ट्रेस P*(R_o^2 + R_i^2) / (R_o^2 - R_i^2) होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Medium",
+      "source_page": 73
+    },
+    {
+      "id": 370,
+      "set": 37,
+      "question_en": "For a thin cylinder under internal pressure, longitudinal stress is related to hoop stress as:",
+      "question_hi": "पतले सिलेंडर में अनुदैर्ध्य स्ट्रेस और हूप स्ट्रेस का संबंध क्या है?",
+      "options": {
+        "A": {
+          "en": "sigma_l = 2 * sigma_h",
+          "hi": "sigma_l = 2 * sigma_h"
+        },
+        "B": {
+          "en": "sigma_l = sigma_h / 2",
+          "hi": "sigma_l = sigma_h / 2"
+        },
+        "C": {
+          "en": "sigma_l = sigma_h",
+          "hi": "sigma_l = sigma_h"
+        },
+        "D": {
+          "en": "sigma_l = sigma_h / 4",
+          "hi": "sigma_l = sigma_h / 4"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: sigma_h = pd/(2t) and sigma_l = pd/(4t), so sigma_l = sigma_h / 2.",
+      "explanation_hi": "Step 1: अनुदैर्ध्य स्ट्रेस हूप स्ट्रेस का आधा होता है।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Medium",
+      "source_page": 73
+    },
+    {
+      "id": 371,
+      "set": 38,
+      "question_en": "What is the unit of 1 N/mm^2 in MPa and bar?",
+      "question_hi": "1 N/mm^2 का मान MPa और bar में कितना होता है?",
+      "options": {
+        "A": {
+          "en": "1 MPa and 10 bar",
+          "hi": "1 MPa और 10 bar"
+        },
+        "B": {
+          "en": "0.1 MPa and 1 bar",
+          "hi": "0.1 MPa और 1 bar"
+        },
+        "C": {
+          "en": "10 MPa and 1 bar",
+          "hi": "10 MPa और 1 bar"
+        },
+        "D": {
+          "en": "1 MPa and 1 bar",
+          "hi": "1 MPa और 1 bar"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: 1 N/mm^2 = 10^6 Pa = 1 MPa. Step 2: Since 1 bar = 10^5 Pa, 1 MPa = 10 bar.",
+      "explanation_hi": "Step 1: 1 N/mm^2 = 1 MPa = 10 bar।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 14
+    },
+    {
+      "id": 372,
+      "set": 38,
+      "question_en": "Poisson's ratio of cork is approximately:",
+      "question_hi": "कॉर्क (cork) का पॉइसन अनुपात लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "0",
+          "hi": "0"
+        },
+        "B": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "C": {
+          "en": "0.33",
+          "hi": "0.33"
+        },
+        "D": {
+          "en": "0.5",
+          "hi": "0.5"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Cork exhibits negligible lateral expansion under axial compression, so mu ≈ 0.",
+      "explanation_hi": "Step 1: कॉर्क के लिए पॉइसन अनुपात लगभग 0 होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2015",
+      "exam_date": "30.08.2015",
+      "shift": "Shift-III",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 26
+    },
+    {
+      "id": 373,
+      "set": 38,
+      "question_en": "Which factor affects fatigue strength the LEAST?",
+      "question_hi": "निम्नलिखित में से कौन सा कारक फटीग स्ट्रेंथ (fatigue strength) को सबसे कम प्रभावित करता है?",
+      "options": {
+        "A": {
+          "en": "Stress concentration",
+          "hi": "स्ट्रेस कंसंट्रेशन"
+        },
+        "B": {
+          "en": "Magnitude of mean stress",
+          "hi": "औसत स्ट्रेस का मान"
+        },
+        "C": {
+          "en": "Temperature",
+          "hi": "तापमान"
+        },
+        "D": {
+          "en": "Frequency",
+          "hi": "आवृत्ति (Frequency)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Frequency of cyclic loading has the least effect on fatigue strength under normal conditions.",
+      "explanation_hi": "Step 1: सामान्य परिस्थितियों में आवृत्ति (frequency) का प्रभाव सबसे कम होता है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 15
+    },
+    {
+      "id": 374,
+      "set": 38,
+      "question_en": "Hydrostatic stress is the state when tensile or compressive stress is:",
+      "question_hi": "हाइड्रोस्टैटिक स्ट्रेस वह अवस्था है जब स्ट्रेस:",
+      "options": {
+        "A": {
+          "en": "Only along one axis",
+          "hi": "केवल एक अक्ष पर हो"
+        },
+        "B": {
+          "en": "Equal in all directions",
+          "hi": "सभी दिशाओं में समान हो"
+        },
+        "C": {
+          "en": "Zero in all directions",
+          "hi": "सभी दिशाओं में शून्य हो"
+        },
+        "D": {
+          "en": "Purely shear",
+          "hi": "केवल शियर हो"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Equal normal stress in all three orthogonal directions is hydrostatic stress.",
+      "explanation_hi": "Step 1: तीनों दिशाओं में समान नॉर्मल स्ट्रेस होने पर उसे हाइड्रोस्टैटिक स्ट्रेस कहते हैं।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 15
+    },
+    {
+      "id": 375,
+      "set": 38,
+      "question_en": "Proof stress is typically defined at an offset strain of:",
+      "question_hi": "प्रूफ स्ट्रेस (proof stress) सामान्यतः कितने ऑफसेट स्ट्रेन पर परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "0.01%",
+          "hi": "0.01%"
+        },
+        "B": {
+          "en": "0.2%",
+          "hi": "0.2%"
+        },
+        "C": {
+          "en": "2.0%",
+          "hi": "2.0%"
+        },
+        "D": {
+          "en": "5.0%",
+          "hi": "5.0%"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Standard proof stress is determined using a 0.2% offset strain.",
+      "explanation_hi": "Step 1: सामान्यतः 0.2% ऑफसेट स्ट्रेन लिया जाता है।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 15
+    },
+    {
+      "id": 376,
+      "set": 38,
+      "question_en": "If a beam has no shear force in a segment, the bending moment in that segment is:",
+      "question_hi": "यदि किसी भाग में शियर फोर्स शून्य हो, तो उस भाग में बेंडिंग मोमेंट कैसा होगा?",
+      "options": {
+        "A": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "B": {
+          "en": "Constant",
+          "hi": "स्थिर (Constant)"
+        },
+        "C": {
+          "en": "Linearly varying",
+          "hi": "रैखिक रूप से बदलता"
+        },
+        "D": {
+          "en": "Parabolic",
+          "hi": "पैराबोलिक"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: dM/dx = V = 0 implies M is constant (pure bending).",
+      "explanation_hi": "Step 1: dM/dx = 0 होने से M स्थिर रहता है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 40
+    },
+    {
+      "id": 377,
+      "set": 38,
+      "question_en": "Fatigue of a component is primarily caused by:",
+      "question_hi": "किसी पुर्जे में फटीग (fatigue) मुख्यतः किस कारण होती है?",
+      "options": {
+        "A": {
+          "en": "cyclic load",
+          "hi": "चक्रीय लोड (cyclic load)"
+        },
+        "B": {
+          "en": "static load",
+          "hi": "स्थिर लोड"
+        },
+        "C": {
+          "en": "constant heating",
+          "hi": "स्थिर तापन"
+        },
+        "D": {
+          "en": "collision",
+          "hi": "टक्कर"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Repeated cyclic stresses below yield strength lead to fatigue failure.",
+      "explanation_hi": "Step 1: बार-बार लगने वाले चक्रीय लोड से फटीग होती है।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 25
+    },
+    {
+      "id": 378,
+      "set": 38,
+      "question_en": "The stress at which a material fractures under a large number of stress reversals is called:",
+      "question_hi": "अधिक संख्या में प्रतिबल उत्क्रमण पर पदार्थ जिस प्रतिबल पर टूटता है, उसे क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Creep",
+          "hi": "क्रीप"
+        },
+        "B": {
+          "en": "Endurance limit",
+          "hi": "एंड्योरेंस लिमिट"
+        },
+        "C": {
+          "en": "Residual stress",
+          "hi": "अवशिष्ट प्रतिबल"
+        },
+        "D": {
+          "en": "Ultimate strength",
+          "hi": "अल्टीमेट स्ट्रेंथ"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Endurance/fatigue limit defines cyclic stress resistance.",
+      "explanation_hi": "Step 1: इसे एंड्योरेंस लिमिट कहते हैं।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 26
+    },
+    {
+      "id": 379,
+      "set": 38,
+      "question_en": "In a stepped shaft under torque, the total angle of twist is equal to:",
+      "question_hi": "टॉर्क के अधीन स्टेप्ड शाफ्ट में कुल मरोड़ कोण किसके बराबर होता है?",
+      "options": {
+        "A": {
+          "en": "Sum of individual angles of twist",
+          "hi": "प्रत्येक भाग के मरोड़ कोणों के योग के"
+        },
+        "B": {
+          "en": "Difference of angles",
+          "hi": "अंतर के"
+        },
+        "C": {
+          "en": "Product of angles",
+          "hi": "गुणनफल के"
+        },
+        "D": {
+          "en": "Maximum single angle",
+          "hi": "अधिकतम कोण के"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Segments in series add angular deflections: theta = theta_1 + theta_2 + ...",
+      "explanation_hi": "Step 1: श्रेणीक्रम में कोण जुड़ते हैं।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 59
+    },
+    {
+      "id": 380,
+      "set": 38,
+      "question_en": "Which method is NOT used to reduce stress concentration at a stepped shaft fillet?",
+      "question_hi": "स्टेप्ड शाफ्ट के कॉर्नर पर स्ट्रेस कंसंट्रेशन घटाने के लिए कौन सी विधि नहीं अपनाई जाती?",
+      "options": {
+        "A": {
+          "en": "Providing fillet",
+          "hi": "फिलेट देना"
+        },
+        "B": {
+          "en": "Providing groove",
+          "hi": "ग्रूव देना"
+        },
+        "C": {
+          "en": "Providing washer",
+          "hi": "वाशर देना"
+        },
+        "D": {
+          "en": "Providing fastener",
+          "hi": "फास्टनर देना"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Fillets, grooves, and relieving notches reduce stress concentration; adding a fastener does not.",
+      "explanation_hi": "Step 1: फास्टनर लगाने से स्ट्रेस कंसंट्रेशन कम नहीं होता।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 381,
+      "set": 39,
+      "question_en": "A steel bar of 5 m length is heated from 15°C to 90°C and is free to expand. The bar will induce:",
+      "question_hi": "5 m लंबी स्टील छड़ को 15°C से 90°C गर्म किया जाता है और वह स्वतंत्र है। उसमें क्या होगा?",
+      "options": {
+        "A": {
+          "en": "Tensile stress",
+          "hi": "टेंसाइल स्ट्रेस"
+        },
+        "B": {
+          "en": "Shear stress",
+          "hi": "शियर स्ट्रेस"
+        },
+        "C": {
+          "en": "No stress",
+          "hi": "कोई स्ट्रेस नहीं"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Unrestrained expansion creates zero thermal stress.",
+      "explanation_hi": "Step 1: स्वतंत्र प्रसार में कोई स्ट्रेस नहीं बनता।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 24
+    },
+    {
+      "id": 382,
+      "set": 39,
+      "question_en": "The temperature stress is a function of: (1) alpha, (2) delta T, (3) E.",
+      "question_hi": "तापमान प्रतिबल (temperature stress) किसका फलन है? (1) alpha, (2) delta T, (3) E",
+      "options": {
+        "A": {
+          "en": "1 and 2 only",
+          "hi": "केवल 1 और 2"
+        },
+        "B": {
+          "en": "1 and 3 only",
+          "hi": "केवल 1 और 3"
+        },
+        "C": {
+          "en": "2 and 3 only",
+          "hi": "केवल 2 और 3"
+        },
+        "D": {
+          "en": "1, 2 and 3",
+          "hi": "1, 2 और 3 तीनों"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: sigma_th = E * alpha * delta T depends on all three.",
+      "explanation_hi": "Step 1: यह तीनों पर निर्भर करता है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 383,
+      "set": 39,
+      "question_en": "In a concrete beam, steel reinforcing bars are embedded:",
+      "question_hi": "कंक्रीट बीम में स्टील की छड़ें कहाँ लगाई जाती हैं?",
+      "options": {
+        "A": {
+          "en": "uniformly",
+          "hi": "समान रूप से"
+        },
+        "B": {
+          "en": "near bottom section",
+          "hi": "निचले भाग (तनाव क्षेत्र) के पास"
+        },
+        "C": {
+          "en": "in the centre",
+          "hi": "केंद्र में"
+        },
+        "D": {
+          "en": "near top section",
+          "hi": "ऊपरी भाग के पास"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Concrete is weak in tension, so steel bars are placed near the bottom tension zone.",
+      "explanation_hi": "Step 1: कंक्रीट तनाव में कमजोर होती है, इसलिए स्टील निचले भाग में डाला जाता है।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 384,
+      "set": 39,
+      "question_en": "If the value of Poisson's ratio is zero, it means:",
+      "question_hi": "यदि पॉइसन अनुपात शून्य हो, तो इसका अर्थ है:",
+      "options": {
+        "A": {
+          "en": "The material is rigid",
+          "hi": "पदार्थ दृढ़ है"
+        },
+        "B": {
+          "en": "No longitudinal strain",
+          "hi": "कोई अनुदैर्ध्य विकृति नहीं"
+        },
+        "C": {
+          "en": "Perfectly plastic",
+          "hi": "पूर्ण प्लास्टिक"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Zero lateral strain for non-zero longitudinal strain means no transverse deformation, not necessarily rigid.",
+      "explanation_hi": "Step 1: उत्तर कुंजी के अनुसार विकल्प D सही है।",
+      "exam_name": "Konkan Railway SSE / DMRC JE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 385,
+      "set": 39,
+      "question_en": "The property of a material enabling permanent deformation without fracture is:",
+      "question_hi": "बिना टूटे स्थायी विकृति बनाए रखने का गुण क्या कहलाता है?",
+      "options": {
+        "A": {
+          "en": "Brittleness",
+          "hi": "भंगुरता"
+        },
+        "B": {
+          "en": "Ductility",
+          "hi": "तन्यता"
+        },
+        "C": {
+          "en": "Malleability",
+          "hi": "मैलियेबिलिटी"
+        },
+        "D": {
+          "en": "Plasticity",
+          "hi": "प्लास्टिसिटी (Plasticity)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Plasticity is the retention of permanent deformation after load removal.",
+      "explanation_hi": "Step 1: स्थायी विकृति बनाए रखने के गुण को प्लास्टिसिटी कहते हैं।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 17
+    },
+    {
+      "id": 386,
+      "set": 39,
+      "question_en": "Which material has the highest lateral strain for a given longitudinal strain?",
+      "question_hi": "दिए गए अनुदैर्ध्य स्ट्रेन के लिए किस पदार्थ में सबसे अधिक लेटरल स्ट्रेन होगा?",
+      "options": {
+        "A": {
+          "en": "Iron",
+          "hi": "लोहा"
+        },
+        "B": {
+          "en": "Rubber",
+          "hi": "रबर (Rubber)"
+        },
+        "C": {
+          "en": "Copper",
+          "hi": "तांबा"
+        },
+        "D": {
+          "en": "Bronze",
+          "hi": "कांसा"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Lateral strain = mu * longitudinal strain. Rubber has the highest Poisson's ratio (~0.5).",
+      "explanation_hi": "Step 1: रबर का पॉइसन अनुपात सबसे अधिक होने से लेटरल स्ट्रेन भी सबसे अधिक होता है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 387,
+      "set": 39,
+      "question_en": "Neoprene exhibits which type of mechanical behavior?",
+      "question_hi": "नियोप्रीन (Neoprene) किस प्रकार का व्यवहार दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Steel-like",
+          "hi": "स्टील जैसा"
+        },
+        "B": {
+          "en": "Diamond-like",
+          "hi": "हीरे जैसा"
+        },
+        "C": {
+          "en": "Organic polymer",
+          "hi": "ऑर्गेनिक पॉलीमर"
+        },
+        "D": {
+          "en": "Viscoelastic behavior",
+          "hi": "विस्कोइलास्टिक व्यवहार (Viscoelastic behavior)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Elastomers like neoprene exhibit viscoelastic behavior.",
+      "explanation_hi": "Step 1: नियोप्रीन विस्कोइलास्टिक व्यवहार दर्शाता है।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 388,
+      "set": 39,
+      "question_en": "In a tensile test, the ratio of maximum load to original cross-sectional area is called:",
+      "question_hi": "टेन्साइल टेस्ट में अधिकतम भार और मूल क्षेत्रफल के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Safe stress",
+          "hi": "सेफ स्ट्रेस"
+        },
+        "B": {
+          "en": "Breaking stress",
+          "hi": "ब्रेकिंग स्ट्रेस"
+        },
+        "C": {
+          "en": "Yield stress",
+          "hi": "यील्ड स्ट्रेस"
+        },
+        "D": {
+          "en": "Ultimate stress",
+          "hi": "अल्टीमेट स्ट्रेस"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Ultimate stress = Maximum load / Original area.",
+      "explanation_hi": "Step 1: इसे अल्टीमेट स्ट्रेस कहते हैं।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 15
+    },
+    {
+      "id": 389,
+      "set": 39,
+      "question_en": "Hooke's law holds good up to:",
+      "question_hi": "हुक का नियम किस सीमा तक लागू होता है?",
+      "options": {
+        "A": {
+          "en": "breaking point",
+          "hi": "ब्रेकिंग पॉइंट"
+        },
+        "B": {
+          "en": "yield point",
+          "hi": "यील्ड पॉइंट"
+        },
+        "C": {
+          "en": "elastic limit",
+          "hi": "इलास्टिक लिमिट"
+        },
+        "D": {
+          "en": "plastic limit",
+          "hi": "प्लास्टिक लिमिट"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: As per the source key, Hooke's law holds good up to the elastic limit.",
+      "explanation_hi": "Step 1: उत्तर कुंजी के अनुसार इलास्टिक लिमिट तक।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 17
+    },
+    {
+      "id": 390,
+      "set": 39,
+      "question_en": "The property of a material to withstand bending without fracture is related to:",
+      "question_hi": "बिना टूटे झुकने (bending) सहने की पदार्थ की क्षमता किससे जुड़ी है?",
+      "options": {
+        "A": {
+          "en": "Mechanical strength",
+          "hi": "मैकेनिकल स्ट्रेंथ"
+        },
+        "B": {
+          "en": "Stiffness",
+          "hi": "स्टिफनेस"
+        },
+        "C": {
+          "en": "Toughness",
+          "hi": "टफनेस"
+        },
+        "D": {
+          "en": "Ductility",
+          "hi": "डक्टिलिटी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Source answer key selects mechanical strength.",
+      "explanation_hi": "Step 1: उत्तर कुंजी के अनुसार मैकेनिकल स्ट्रेंथ।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 17
+    },
+    {
+      "id": 391,
+      "set": 40,
+      "question_en": "A steel bar of 200 mm length stretches to 200.2 mm. Strain is:",
+      "question_hi": "200 mm लंबाई की छड़ 200.2 mm हो जाए तो विकृति (strain) क्या होगी?",
+      "options": {
+        "A": {
+          "en": "0.01",
+          "hi": "0.01"
+        },
+        "B": {
+          "en": "0.1",
+          "hi": "0.1"
+        },
+        "C": {
+          "en": "0.001",
+          "hi": "0.001"
+        },
+        "D": {
+          "en": "0.0001",
+          "hi": "0.0001"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: 0.2 / 200 = 0.001.",
+      "explanation_hi": "Step 1: 0.2 / 200 = 0.001।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24.02.2019",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 11
+    },
+    {
+      "id": 392,
+      "set": 40,
+      "question_en": "For a thin cylinder, design against internal pressure is primarily governed by:",
+      "question_hi": "पतले सिलेंडर का डिज़ाइन मुख्यतः किस स्ट्रेस के आधार पर किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Longitudinal stress",
+          "hi": "अनुदैर्ध्य स्ट्रेस"
+        },
+        "B": {
+          "en": "Hoop stress",
+          "hi": "हूप स्ट्रेस (Hoop stress)"
+        },
+        "C": {
+          "en": "Radial stress",
+          "hi": "रेडियल स्ट्रेस"
+        },
+        "D": {
+          "en": "Bending stress",
+          "hi": "बेंडिंग स्ट्रेस"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Hoop stress is twice longitudinal stress, so wall thickness is governed by hoop stress.",
+      "explanation_hi": "Step 1: हूप स्ट्रेस अधिक होने से डिज़ाइन इसी पर आधारित होता है।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 72
+    },
+    {
+      "id": 393,
+      "set": 40,
+      "question_en": "In a thin cylinder, maximum in-plane shear stress is:",
+      "question_hi": "पतले सिलेंडर में अधिकतम इन-प्लेन शियर स्ट्रेस कितना होता है?",
+      "options": {
+        "A": {
+          "en": "pd / 2t",
+          "hi": "pd / 2t"
+        },
+        "B": {
+          "en": "pd / 4t",
+          "hi": "pd / 4t"
+        },
+        "C": {
+          "en": "pd / 8t",
+          "hi": "pd / 8t"
+        },
+        "D": {
+          "en": "0",
+          "hi": "0"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: tau_max = (sigma_h - sigma_l) / 2 = (pd/2t - pd/4t) / 2 = pd / 8t.",
+      "explanation_hi": "Step 1: (pd/2t - pd/4t)/2 = pd / 8t।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 74
+    },
+    {
+      "id": 394,
+      "set": 40,
+      "question_en": "The elongation of a bar due to self-weight in terms of density rho and gravity g is:",
+      "question_hi": "घनत्व rho और g के रूप में स्वयं के भार से छड़ का विस्तार क्या है?",
+      "options": {
+        "A": {
+          "en": "rho * g * l^2 / (2E)",
+          "hi": "rho * g * l^2 / (2E)"
+        },
+        "B": {
+          "en": "rho * g * l / E",
+          "hi": "rho * g * l / E"
+        },
+        "C": {
+          "en": "rho * l^2 / (2E)",
+          "hi": "rho * l^2 / (2E)"
+        },
+        "D": {
+          "en": "2 * rho * g * l^2 / E",
+          "hi": "2 * rho * g * l^2 / E"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Specific weight gamma = rho*g, so delta = gamma*l^2/(2E) = rho*g*l^2/(2E).",
+      "explanation_hi": "Step 1: delta = rho*g*l^2 / (2E)।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 10
+    },
+    {
+      "id": 395,
+      "set": 40,
+      "question_en": "Which theory is known as the Maximum Principal Stress Theory?",
+      "question_hi": "अधिकतम मुख्य प्रतिबल सिद्धांत (Maximum Principal Stress Theory) किसके नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Rankine theory",
+          "hi": "रैंकिन सिद्धांत"
+        },
+        "B": {
+          "en": "Tresca theory",
+          "hi": "ट्रेस्का सिद्धांत"
+        },
+        "C": {
+          "en": "Haigh theory",
+          "hi": "हेग सिद्धांत"
+        },
+        "D": {
+          "en": "St. Venant theory",
+          "hi": "सेंट वेनेंट सिद्धांत"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Rankine proposed the Maximum Principal Stress Theory.",
+      "explanation_hi": "Step 1: यह रैंकिन सिद्धांत है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 28
+    },
+    {
+      "id": 396,
+      "set": 40,
+      "question_en": "Which theory is known as the Maximum Shear Stress Theory?",
+      "question_hi": "अधिकतम शियर स्ट्रेस सिद्धांत किसके नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Rankine theory",
+          "hi": "रैंकिन सिद्धांत"
+        },
+        "B": {
+          "en": "Guest & Tresca theory",
+          "hi": "गेस्ट और ट्रेस्का सिद्धांत"
+        },
+        "C": {
+          "en": "Haigh theory",
+          "hi": "हेग सिद्धांत"
+        },
+        "D": {
+          "en": "St. Venant theory",
+          "hi": "सेंट वेनेंट सिद्धांत"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Guest and Tresca formulated the Maximum Shear Stress Theory.",
+      "explanation_hi": "Step 1: यह गेस्ट और ट्रेस्का सिद्धांत है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 28
+    },
+    {
+      "id": 397,
+      "set": 40,
+      "question_en": "For a cantilever beam with UDL over span L, the bending moment at the free end is:",
+      "question_hi": "UDL लगी कैंटिलीवर बीम के मुक्त सिरे पर बेंडिंग मोमेंट कितना होता है?",
+      "options": {
+        "A": {
+          "en": "WL^2/2",
+          "hi": "WL^2/2"
+        },
+        "B": {
+          "en": "WL/2",
+          "hi": "WL/2"
+        },
+        "C": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "D": {
+          "en": "WL",
+          "hi": "WL"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: At the free end (x = 0), bending moment is always zero.",
+      "explanation_hi": "Step 1: मुक्त सिरे पर बेंडिंग मोमेंट शून्य होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 36
+    },
+    {
+      "id": 398,
+      "set": 40,
+      "question_en": "A helical spring deflection formula under axial load W is:",
+      "question_hi": "अक्षीय भार W के अधीन हेलिकल स्प्रिंग के विक्षेपण (deflection) का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "64 * W * R^3 * n / (G * d^4)",
+          "hi": "64 * W * R^3 * n / (G * d^4)"
+        },
+        "B": {
+          "en": "8 * W * D^3 * n / (G * d^4)",
+          "hi": "8 * W * D^3 * n / (G * d^4)"
+        },
+        "C": {
+          "en": "Both A and B",
+          "hi": "A और B दोनों"
+        },
+        "D": {
+          "en": "32 * W * R^2 * n / (G * d^3)",
+          "hi": "32 * W * R^2 * n / (G * d^3)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Since D = 2R, 64*R^3 = 8*D^3, so both expressions are equivalent.",
+      "explanation_hi": "Step 1: D = 2R होने से दोनों सूत्र समान हैं।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Advanced",
+      "source_page": 70
+    },
+    {
+      "id": 399,
+      "set": 40,
+      "question_en": "What is the axial stress in a rod of diameter 4 cm under 50 kN pull? (approx in MPa)",
+      "question_hi": "4 cm व्यास की छड़ पर 50 kN खिंचाव बल से स्ट्रेस (MPa में) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "39.8 MPa",
+          "hi": "39.8 MPa"
+        },
+        "B": {
+          "en": "19.9 MPa",
+          "hi": "19.9 MPa"
+        },
+        "C": {
+          "en": "79.6 MPa",
+          "hi": "79.6 MPa"
+        },
+        "D": {
+          "en": "10.0 MPa",
+          "hi": "10.0 MPa"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A = pi/4 * 40^2 = 1256.6 mm^2. Step 2: sigma = 50000 / 1256.6 = 39.79 MPa.",
+      "explanation_hi": "Step 1: sigma = 50000 / 1256.6 = 39.79 MPa।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 14
+    },
+    {
+      "id": 400,
+      "set": 40,
+      "question_en": "For a thin cylindrical shell with internal diameter d, thickness t, and pressure p, longitudinal stress is:",
+      "question_hi": "पतले सिलेंडर में अनुदैर्ध्य स्ट्रेस का मान क्या होता है?",
+      "options": {
+        "A": {
+          "en": "pd / 4t",
+          "hi": "pd / 4t"
+        },
+        "B": {
+          "en": "pd / 2t",
+          "hi": "pd / 2t"
+        },
+        "C": {
+          "en": "pd / t",
+          "hi": "pd / t"
+        },
+        "D": {
+          "en": "2pd / t",
+          "hi": "2pd / t"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Longitudinal stress sigma_l = pd / (4t).",
+      "explanation_hi": "Step 1: sigma_l = pd / (4t)।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24.02.2019",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 72
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Shear Force and Bending Moment",
+      "Simple Stress and Strain",
+      "Springs",
+      "Strain Energy",
+      "Thin Cylindrical Shell",
+      "Torsion of Shaft"
+    ]
+  }
+}

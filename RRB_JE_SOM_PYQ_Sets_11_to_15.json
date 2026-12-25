@@ -1,0 +1,1716 @@
+{
+  "questions": [
+    {
+      "id": 101,
+      "set": 11,
+      "question_en": "Which of the following is NOT considered as a basic type of strain?",
+      "question_hi": "निम्नलिखित में से किसे स्ट्रेन (strain) का मूल प्रकार नहीं माना जाता है?",
+      "options": {
+        "A": {
+          "en": "Compressive strain",
+          "hi": "कंप्रेसिव स्ट्रेन"
+        },
+        "B": {
+          "en": "Shear strain",
+          "hi": "शियर स्ट्रेन"
+        },
+        "C": {
+          "en": "Area strain",
+          "hi": "एरिया स्ट्रेन (Area strain)"
+        },
+        "D": {
+          "en": "Volume strain",
+          "hi": "वॉल्यूम स्ट्रेन"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: The two basic types of strain are normal strain (tensile, compressive, volumetric) and shear strain. Step 2: Area strain is not considered a basic type of strain.",
+      "explanation_hi": "Step 1: स्ट्रेन के दो मुख्य प्रकार हैं—नॉर्मल स्ट्रेन (टेंसाइल, कंप्रेसिव, वॉल्यूमेट्रिक) और शियर स्ट्रेन। Step 2: एरिया स्ट्रेन कोई मूल प्रकार नहीं है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 14
+    },
+    {
+      "id": 102,
+      "set": 11,
+      "question_en": "A solid can resist which of the following stresses?",
+      "question_hi": "एक ठोस (solid) इनमें से किन स्ट्रेस का विरोध कर सकता है?",
+      "options": {
+        "A": {
+          "en": "Tensile",
+          "hi": "टेंसाइल"
+        },
+        "B": {
+          "en": "Compressive",
+          "hi": "कंप्रेसिव"
+        },
+        "C": {
+          "en": "Shear",
+          "hi": "शियर"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "ये सभी (All of these)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Unlike fluids (which cannot resist static shear stress), solids can resist tensile, compressive, and shear stresses.",
+      "explanation_hi": "Step 1: ठोस पदार्थ टेंसाइल, कंप्रेसिव और शियर—तीनों प्रकार के स्ट्रेस का विरोध कर सकते हैं।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 14
+    },
+    {
+      "id": 103,
+      "set": 11,
+      "question_en": "What is the S.I. unit of Poisson's ratio?",
+      "question_hi": "पॉइसन अनुपात (Poisson's ratio) का SI मात्रक क्या होता है?",
+      "options": {
+        "A": {
+          "en": "kN/mm^2",
+          "hi": "kN/mm^2"
+        },
+        "B": {
+          "en": "N/mm^2",
+          "hi": "N/mm^2"
+        },
+        "C": {
+          "en": "mm",
+          "hi": "mm"
+        },
+        "D": {
+          "en": "Unitless",
+          "hi": "मात्रकहीन (Unitless)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Poisson's ratio is the ratio of lateral strain to longitudinal strain. Step 2: Since both strains are dimensionless, Poisson's ratio is unitless.",
+      "explanation_hi": "Step 1: पॉइसन अनुपात लेटरल स्ट्रेन और लोंगिट्यूडिनल स्ट्रेन का अनुपात है। Step 2: इसलिए यह मात्रकहीन (unitless) है।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 13
+    },
+    {
+      "id": 104,
+      "set": 11,
+      "question_en": "The value of Poisson's ratio depends on:",
+      "question_hi": "पॉइसन अनुपात का मान किस पर निर्भर करता है?",
+      "options": {
+        "A": {
+          "en": "material of the test specimen",
+          "hi": "टेस्ट स्पेसिमेन के पदार्थ (material) पर"
+        },
+        "B": {
+          "en": "magnitude of the load",
+          "hi": "लोड के परिमाण पर"
+        },
+        "C": {
+          "en": "cross section",
+          "hi": "क्रॉस-सेक्शन पर"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Poisson's ratio is an elastic material property. It depends only on the material of the specimen, not on load or cross-section.",
+      "explanation_hi": "Step 1: पॉइसन अनुपात पदार्थ का एक आंतरिक गुण है, जो केवल पदार्थ की प्रकृति पर निर्भर करता है।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 14
+    },
+    {
+      "id": 105,
+      "set": 11,
+      "question_en": "The energy stored in a body when strained within the elastic limits is known as:",
+      "question_hi": "इलास्टिक लिमिट के भीतर विकृत होने पर किसी पिंड में जमा ऊर्जा क्या कहलाती है?",
+      "options": {
+        "A": {
+          "en": "Strain energy",
+          "hi": "स्ट्रेन एनर्जी (Strain energy)"
+        },
+        "B": {
+          "en": "Modulus of resilience",
+          "hi": "मॉड्यूलस ऑफ रेजिलिएंस"
+        },
+        "C": {
+          "en": "Resilience",
+          "hi": "रेजिलिएंस"
+        },
+        "D": {
+          "en": "Proof resilience",
+          "hi": "प्रूफ रेजिलिएंस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: The energy stored in a body due to deformation within the elastic limit is called strain energy: U = (sigma^2 / 2E) * V.",
+      "explanation_hi": "Step 1: इलास्टिक लिमिट के अंदर विकृति के कारण पिंड में जमा ऊर्जा को स्ट्रेन एनर्जी कहते हैं।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "18.02.2017",
+      "shift": "8:30 AM",
+      "question_type": "Strain Energy",
+      "difficulty": "Basic",
+      "source_page": 29
+    },
+    {
+      "id": 106,
+      "set": 11,
+      "question_en": "When the spring of a watch is wound, it possesses:",
+      "question_hi": "जब घड़ी की स्प्रिंग में चाबी भरी जाती है, तो उसमें कौन सी ऊर्जा होती है?",
+      "options": {
+        "A": {
+          "en": "heat energy",
+          "hi": "ऊष्मा ऊर्जा"
+        },
+        "B": {
+          "en": "kinetic energy",
+          "hi": "गतिज ऊर्जा"
+        },
+        "C": {
+          "en": "potential energy",
+          "hi": "स्थितिज ऊर्जा (potential energy)"
+        },
+        "D": {
+          "en": "wound energy",
+          "hi": "वाउंड ऊर्जा"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Winding a watch spring stores elastic strain energy, which is a form of potential energy.",
+      "explanation_hi": "Step 1: घड़ी की स्प्रिंग में चाबी भरने पर उसमें स्थितिज ऊर्जा (potential energy) जमा हो जाती है।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Basic",
+      "source_page": 31
+    },
+    {
+      "id": 107,
+      "set": 11,
+      "question_en": "Positive bending moment is also known as:",
+      "question_hi": "पॉजिटिव (धनात्मक) बेंडिंग मोमेंट को और क्या कहा जाता है?",
+      "options": {
+        "A": {
+          "en": "hogging",
+          "hi": "हॉगिंग (hogging)"
+        },
+        "B": {
+          "en": "sagging",
+          "hi": "सैगिंग (sagging)"
+        },
+        "C": {
+          "en": "contraflexure",
+          "hi": "कॉन्ट्राफ्लेक्चर"
+        },
+        "D": {
+          "en": "some time hogging and some time sagging",
+          "hi": "कभी हॉगिंग कभी सैगिंग"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Positive bending moment bends the beam concave upwards (compression at top, tension at bottom), which is called sagging. Negative BM is called hogging.",
+      "explanation_hi": "Step 1: पॉजिटिव बेंडिंग मोमेंट को सैगिंग (sagging) और नेगेटिव बेंडिंग मोमेंट को हॉगिंग (hogging) कहते हैं।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 49
+    },
+    {
+      "id": 108,
+      "set": 11,
+      "question_en": "Bending moment at a hinge is:",
+      "question_hi": "हिंज (hinge) पर बेंडिंग मोमेंट का मान कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Zero",
+          "hi": "शून्य (Zero)"
+        },
+        "B": {
+          "en": "Maximum",
+          "hi": "अधिकतम"
+        },
+        "C": {
+          "en": "Minimum",
+          "hi": "न्यूनतम"
+        },
+        "D": {
+          "en": "Depends on the loading",
+          "hi": "लोडिंग पर निर्भर करता है"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A hinge joint allows free rotation, so it cannot resist any internal bending moment. Therefore, bending moment at a hinge is zero.",
+      "explanation_hi": "Step 1: हिंज जॉइंट घूमने के लिए स्वतंत्र होता है, इसलिए वहाँ बेंडिंग मोमेंट शून्य (Zero) होता है।",
+      "exam_name": "Konkan Railway STA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 44
+    },
+    {
+      "id": 109,
+      "set": 11,
+      "question_en": "The bending moment at the free end of a cantilever beam is:",
+      "question_hi": "कैंटिलीवर बीम के मुक्त सिरे (free end) पर बेंडिंग मोमेंट कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Zero",
+          "hi": "शून्य (Zero)"
+        },
+        "B": {
+          "en": "Minimum",
+          "hi": "न्यूनतम"
+        },
+        "C": {
+          "en": "Maximum",
+          "hi": "अधिकतम"
+        },
+        "D": {
+          "en": "Average",
+          "hi": "औसत"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: At the free end of a cantilever beam, the moment arm is zero (assuming no external couple is applied at the tip). Thus, bending moment is zero.",
+      "explanation_hi": "Step 1: कैंटिलीवर बीम के मुक्त सिरे पर दूरी शून्य होने से बेंडिंग मोमेंट शून्य होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 44
+    },
+    {
+      "id": 110,
+      "set": 11,
+      "question_en": "Normally, a spring operates within:",
+      "question_hi": "सामान्यतः एक स्प्रिंग किस सीमा के भीतर कार्य करती है?",
+      "options": {
+        "A": {
+          "en": "Elastic limits",
+          "hi": "इलास्टिक लिमिट के भीतर"
+        },
+        "B": {
+          "en": "Plastic limits",
+          "hi": "प्लास्टिक लिमिट के भीतर"
+        },
+        "C": {
+          "en": "Elastic-Plastic limits",
+          "hi": "इलास्टिक-प्लास्टिक लिमिट"
+        },
+        "D": {
+          "en": "All of the above",
+          "hi": "उपरोक्त सभी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A spring must return to its original shape after unloading, so it always operates within the elastic limit.",
+      "explanation_hi": "Step 1: लोड हटाने पर स्प्रिंग को अपनी पुरानी आकृति में लौटना होता है, इसलिए यह हमेशा इलास्टिक लिमिट के भीतर काम करती है।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Basic",
+      "source_page": 68
+    },
+    {
+      "id": 111,
+      "set": 12,
+      "question_en": "A steel bar of 10 mm x 1 mm x 1 mm is free to expand and is heated from 15°C to 25°C. What stress shall be developed?",
+      "question_hi": "10 mm x 1 mm x 1 mm की स्टील बार को 15°C से 25°C तक गर्म किया जाता है और वह फैलने के लिए स्वतंत्र है। उसमें कौन सा स्ट्रेस उत्पन्न होगा?",
+      "options": {
+        "A": {
+          "en": "Tensile stress",
+          "hi": "टेंसाइल स्ट्रेस"
+        },
+        "B": {
+          "en": "No stress",
+          "hi": "कोई स्ट्रेस नहीं (No stress)"
+        },
+        "C": {
+          "en": "Shear stress",
+          "hi": "शियर स्ट्रेस"
+        },
+        "D": {
+          "en": "Compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Since the bar is completely free to expand with no constraint, no thermal stress is developed.",
+      "explanation_hi": "Step 1: चूंकि छड़ को फैलने से रोका नहीं गया है, इसलिए कोई थर्मल स्ट्रेस उत्पन्न नहीं होगा।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 13
+    },
+    {
+      "id": 112,
+      "set": 12,
+      "question_en": "Calculate the value of modulus of elasticity (N/mm^2) if Poisson's ratio is 0.25 and modulus of rigidity is 80 N/mm^2.",
+      "question_hi": "यदि पॉइसन अनुपात 0.25 और मॉड्यूलस ऑफ रिजिडिटी 80 N/mm^2 है, तो प्रत्यास्थता मापांक E (N/mm^2 में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "100",
+          "hi": "100"
+        },
+        "B": {
+          "en": "200",
+          "hi": "200"
+        },
+        "C": {
+          "en": "250",
+          "hi": "250"
+        },
+        "D": {
+          "en": "300",
+          "hi": "300"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: E = 2G(1 + mu). Step 2: E = 2 * 80 * (1 + 0.25) = 160 * 1.25 = 200 N/mm^2.",
+      "explanation_hi": "Step 1: E = 2G(1 + mu)। Step 2: E = 2 * 80 * 1.25 = 200 N/mm^2।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 13
+    },
+    {
+      "id": 113,
+      "set": 12,
+      "question_en": "A steel rod (d = 2 cm, L = 2 m) heated from 30°C to 150°C develops thermal stress of 288 MPa when restricted (alpha = 12 x 10^-6 /°C). What is Young's modulus (GPa)?",
+      "question_hi": "एक स्टील की छड़ को 30°C से 150°C तक गर्म करने पर 288 MPa थर्मल स्ट्रेस उत्पन्न होता है (alpha = 12 x 10^-6 /°C)। यंग मापांक (GPa में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "50",
+          "hi": "50"
+        },
+        "B": {
+          "en": "100",
+          "hi": "100"
+        },
+        "C": {
+          "en": "150",
+          "hi": "150"
+        },
+        "D": {
+          "en": "200",
+          "hi": "200"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: delta_T = 150 - 30 = 120 °C. Step 2: sigma_th = alpha * E * delta_T => 288 x 10^6 = 12 x 10^-6 * E * 120. Step 3: E = 200 x 10^9 N/m^2 = 200 GPa.",
+      "explanation_hi": "Step 1: delta_T = 120 °C। Step 2: E = (288 x 10^6) / (12 x 10^-6 * 120) = 200 GPa।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 13
+    },
+    {
+      "id": 114,
+      "set": 12,
+      "question_en": "For a given material, the bulk modulus is 100 GPa and Poisson's ratio is 0.25. Find the modulus of rigidity (GPa).",
+      "question_hi": "किसी पदार्थ का बल्क मॉड्यूलस 100 GPa और पॉइसन अनुपात 0.25 है। मॉड्यूलस ऑफ रिजिडिटी (GPa में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "125",
+          "hi": "125"
+        },
+        "B": {
+          "en": "60",
+          "hi": "60"
+        },
+        "C": {
+          "en": "75",
+          "hi": "75"
+        },
+        "D": {
+          "en": "100",
+          "hi": "100"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: E = 3K(1 - 2*mu) = 3 * 100 * (1 - 0.5) = 150 GPa. Step 2: G = E / (2(1 + mu)) = 150 / (2 * 1.25) = 150 / 2.5 = 60 GPa.",
+      "explanation_hi": "Step 1: E = 3 * 100 * 0.5 = 150 GPa। Step 2: G = 150 / 2.5 = 60 GPa।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 20
+    },
+    {
+      "id": 115,
+      "set": 12,
+      "question_en": "When a load of 100 kN is suddenly applied on a rod of cross-sectional area 50 m^2, the stress acting on it is:",
+      "question_hi": "50 m^2 क्षेत्रफल वाली छड़ पर 100 kN का लोड अचानक लगाने पर उत्पन्न स्ट्रेस कितना होगा?",
+      "options": {
+        "A": {
+          "en": "4 kN/m^2",
+          "hi": "4 kN/m^2"
+        },
+        "B": {
+          "en": "2 kN/m^2",
+          "hi": "2 kN/m^2"
+        },
+        "C": {
+          "en": "8 kN/m^2",
+          "hi": "8 kN/m^2"
+        },
+        "D": {
+          "en": "10 kN/m^2",
+          "hi": "10 kN/m^2"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Stress from sudden load = 2 * (P / A). Step 2: 2 * (100 / 50) = 4 kN/m^2.",
+      "explanation_hi": "Step 1: अचानक लोड से स्ट्रेस = 2 * (P / A)। Step 2: 2 * (100 / 50) = 4 kN/m^2।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Medium",
+      "source_page": 29
+    },
+    {
+      "id": 116,
+      "set": 12,
+      "question_en": "A simply supported beam of length 3 m carries a concentrated load of 15 kN at 1 m from the left support. What is the maximum bending moment?",
+      "question_hi": "3 m लंबी सिंपली सपोर्टेड बीम पर बाएं सपोर्ट से 1 m दूरी पर 15 kN का लोड लगा है। अधिकतम बेंडिंग मोमेंट क्या होगा?",
+      "options": {
+        "A": {
+          "en": "10 kNm",
+          "hi": "10 kNm"
+        },
+        "B": {
+          "en": "5 kNm",
+          "hi": "5 kNm"
+        },
+        "C": {
+          "en": "15 kNm",
+          "hi": "15 kNm"
+        },
+        "D": {
+          "en": "40 kNm",
+          "hi": "40 kNm"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: M_max = (P * a * b) / L = (15 * 1 * 2) / 3 = 10 kNm.",
+      "explanation_hi": "Step 1: M_max = (15 * 1 * 2) / 3 = 10 kNm।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 49
+    },
+    {
+      "id": 117,
+      "set": 12,
+      "question_en": "A simply supported beam of length 1 m is subjected to a distributed load of 0.4 N/m. The maximum bending moment is:",
+      "question_hi": "1 m लंबी सिंपली सपोर्टेड बीम पर 0.4 N/m का UDL लगा है। अधिकतम बेंडिंग मोमेंट कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.05 N-m",
+          "hi": "0.05 N-m"
+        },
+        "B": {
+          "en": "0.025 N-m",
+          "hi": "0.025 N-m"
+        },
+        "C": {
+          "en": "1.0 N-m",
+          "hi": "1.0 N-m"
+        },
+        "D": {
+          "en": "0.1 N-m",
+          "hi": "0.1 N-m"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: M_max = (w * l^2) / 8 = (0.4 * 1^2) / 8 = 0.05 N-m.",
+      "explanation_hi": "Step 1: M_max = (0.4 * 1) / 8 = 0.05 N-m।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 52
+    },
+    {
+      "id": 118,
+      "set": 12,
+      "question_en": "Two shafts A and B are of the same material. Diameter of shaft B is twice that of shaft A. Find the ratio of power transmitted by A to B.",
+      "question_hi": "समान पदार्थ के दो शाफ्ट A और B में B का व्यास A का दोगुना है। उनके द्वारा संचरित पावर का अनुपात P_A / P_B क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        "B": {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        "C": {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        "D": {
+          "en": "1/16",
+          "hi": "1/16"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Power P is proportional to torque T, which is proportional to D^3. Step 2: P_A / P_B = (D_A / D_B)^3 = (1/2)^3 = 1/8.",
+      "explanation_hi": "Step 1: पावर व्यास के घन (D^3) के समानुपाती होती है। Step 2: P_A / P_B = (1/2)^3 = 1/8।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 61
+    },
+    {
+      "id": 119,
+      "set": 12,
+      "question_en": "A solid circular shaft of 40 mm diameter transmits a torque of 3200 N-m. The maximum shear stress developed (in MPa) is:",
+      "question_hi": "40 mm व्यास का ठोस वृत्ताकार शाफ्ट 3200 N-m टॉर्क संचरित करता है। अधिकतम शियर स्ट्रेस (MPa में) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "600/pi",
+          "hi": "600/pi"
+        },
+        "B": {
+          "en": "400/pi",
+          "hi": "400/pi"
+        },
+        "C": {
+          "en": "1600/pi",
+          "hi": "1600/pi"
+        },
+        "D": {
+          "en": "800/pi",
+          "hi": "800/pi"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: tau_max = (16 * T) / (pi * d^3) = (16 * 3200) / (pi * 0.04^3) = (51200) / (pi * 6.4e-5) = (800/pi) MPa.",
+      "explanation_hi": "Step 1: tau_max = (16 * 3200) / (pi * (0.04)^3) = (800/pi) MPa।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 62
+    },
+    {
+      "id": 120,
+      "set": 12,
+      "question_en": "A metal pipe is subjected to internal pressure of 20 kgf/cm^2, permissible tensile stress 200 kgf/cm^2, and diameter 5 cm. What is the wall thickness (cm)?",
+      "question_hi": "5 cm व्यास के पाइप में 20 kgf/cm^2 दाब है। यदि अनुमेय टेंसाइल स्ट्रेस 200 kgf/cm^2 है, तो दीवार की मोटाई (cm में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "B": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "C": {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        "D": {
+          "en": "2.5",
+          "hi": "2.5"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: sigma_h = (p * d) / (2 * t) => t = (20 * 5) / (2 * 200) = 100 / 400 = 0.25 cm.",
+      "explanation_hi": "Step 1: t = (20 * 5) / (2 * 200) = 0.25 cm।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Medium",
+      "source_page": 72
+    },
+    {
+      "id": 121,
+      "set": 13,
+      "question_en": "A bar of 20 mm x 20 mm carries an axial tensile load of 10 kN. If E = 250 MPa, what is the strain induced?",
+      "question_hi": "20 mm x 20 mm की छड़ पर 10 kN का तन्य लोड लगा है। यदि E = 250 MPa हो, तो उत्पन्न स्ट्रेन कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.1",
+          "hi": "0.1"
+        },
+        "B": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "C": {
+          "en": "0.2",
+          "hi": "0.2"
+        },
+        "D": {
+          "en": "10",
+          "hi": "10"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A = 400 mm^2, P = 10000 N => sigma = 10000 / 400 = 25 MPa. Step 2: Strain = sigma / E = 25 / 250 = 0.1.",
+      "explanation_hi": "Step 1: स्ट्रेस = 10000 / 400 = 25 MPa। Step 2: स्ट्रेन = 25 / 250 = 0.1।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24.02.2019",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 13
+    },
+    {
+      "id": 122,
+      "set": 13,
+      "question_en": "A 100 kg lamp is supported by a single copper cable of diameter 4 mm. What is the stress carried by the cable (take g = 9.8 m/s^2)?",
+      "question_hi": "4 mm व्यास की तांबे की तार से 100 kg का लैंप लटका है (g = 9.8 m/s^2)। तार पर कितना स्ट्रेस होगा?",
+      "options": {
+        "A": {
+          "en": "39 MPa",
+          "hi": "39 MPa"
+        },
+        "B": {
+          "en": "78 MPa",
+          "hi": "78 MPa"
+        },
+        "C": {
+          "en": "11738 MPa",
+          "hi": "11738 MPa"
+        },
+        "D": {
+          "en": "12308 MPa",
+          "hi": "12308 MPa"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Weight W = 100 * 9.8 = 980 N. Area A = (pi/4) * 4^2 = 12.566 mm^2. Step 2: Stress = 980 / 12.566 ≈ 77.98 MPa ≈ 78 MPa.",
+      "explanation_hi": "Step 1: भार W = 980 N, क्षेत्रफल A = 12.566 mm^2। Step 2: स्ट्रेस = 980 / 12.566 ≈ 78 MPa।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 21
+    },
+    {
+      "id": 123,
+      "set": 13,
+      "question_en": "A rod of length 100 cm and diameter 4 cm undergoes an axial pull of 50 kN. What is the stress (in N/mm^2)?",
+      "question_hi": "4 cm व्यास की छड़ पर 50 kN का खिंचाव बल लगा है। स्ट्रेस (N/mm^2 में) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.04",
+          "hi": "0.04"
+        },
+        "B": {
+          "en": "0.4",
+          "hi": "0.4"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "40",
+          "hi": "40"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: d = 40 mm, A = (pi/4) * 40^2 = 1256.6 mm^2. Step 2: sigma = 50000 / 1256.6 = 39.78 N/mm^2 ≈ 40 N/mm^2.",
+      "explanation_hi": "Step 1: A = 1256.6 mm^2। Step 2: स्ट्रेस = 50000 / 1256.6 = 39.78 ≈ 40 N/mm^2।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 14
+    },
+    {
+      "id": 124,
+      "set": 13,
+      "question_en": "A wire is stretched to double its original length. What is the longitudinal strain produced in it?",
+      "question_hi": "जब किसी तार को खींचकर उसकी मूल लंबाई का दोगुना कर दिया जाता है, तो उसमें उत्पन्न लोंगिट्यूडिनल स्ट्रेन कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "B": {
+          "en": "1.0",
+          "hi": "1.0"
+        },
+        "C": {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        "D": {
+          "en": "2.0",
+          "hi": "2.0"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Strain = (l_f - l_i) / l_i = (2l - l) / l = 1.0.",
+      "explanation_hi": "Step 1: स्ट्रेन = (2l - l) / l = 1.0।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 21
+    },
+    {
+      "id": 125,
+      "set": 13,
+      "question_en": "A thin cylindrical pressure vessel of 500 mm diameter is subjected to internal pressure of 20 N/mm^2. If thickness is 20 mm, what is the hoop stress?",
+      "question_hi": "500 mm व्यास और 20 mm मोटाई वाले पतले सिलेंडर में 20 N/mm^2 दाब है। हूप स्ट्रेस कितना होगा?",
+      "options": {
+        "A": {
+          "en": "250 N/mm^2",
+          "hi": "250 N/mm^2"
+        },
+        "B": {
+          "en": "25 N/mm^2",
+          "hi": "25 N/mm^2"
+        },
+        "C": {
+          "en": "125 N/mm^2",
+          "hi": "125 N/mm^2"
+        },
+        "D": {
+          "en": "12.5 N/mm^2",
+          "hi": "12.5 N/mm^2"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Hoop stress = (p * d) / (2 * t) = (20 * 500) / (2 * 20) = 250 N/mm^2.",
+      "explanation_hi": "Step 1: हूप स्ट्रेस = (20 * 500) / (2 * 20) = 250 N/mm^2।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Medium",
+      "source_page": 14
+    },
+    {
+      "id": 126,
+      "set": 13,
+      "question_en": "A solid circular shaft of 2 cm diameter sustains a permissible shear stress of 10 kN/cm^2. Find the twisting moment (kN-cm).",
+      "question_hi": "2 cm व्यास का ठोस शाफ्ट 10 kN/cm^2 शियर स्ट्रेस सहता है। ट्विस्टिंग मोमेंट (kN-cm में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "10*pi",
+          "hi": "10*pi"
+        },
+        "B": {
+          "en": "20*pi",
+          "hi": "20*pi"
+        },
+        "C": {
+          "en": "15*pi",
+          "hi": "15*pi"
+        },
+        "D": {
+          "en": "5*pi",
+          "hi": "5*pi"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: tau_max = (16 * T) / (pi * d^3) => 10 = (16 * T) / (pi * 8) => T = 5*pi kN-cm.",
+      "explanation_hi": "Step 1: T = (10 * pi * 8) / 16 = 5*pi kN-cm।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 66
+    },
+    {
+      "id": 127,
+      "set": 13,
+      "question_en": "A solid circular shaft of 30 mm diameter transmits a torque of 800 N-m. Maximum shear stress developed is approximately:",
+      "question_hi": "30 mm व्यास का शाफ्ट 800 N-m टॉर्क संचरित करता है। अधिकतम शियर स्ट्रेस लगभग कितना होगा?",
+      "options": {
+        "A": {
+          "en": "103 MPa",
+          "hi": "103 MPa"
+        },
+        "B": {
+          "en": "151 MPa",
+          "hi": "151 MPa"
+        },
+        "C": {
+          "en": "249 MPa",
+          "hi": "249 MPa"
+        },
+        "D": {
+          "en": "264 MPa",
+          "hi": "264 MPa"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: tau_max = (16 * 800) / (pi * 0.03^3) ≈ 150.9 MPa ≈ 151 MPa.",
+      "explanation_hi": "Step 1: tau_max = (16 * 800) / (pi * 0.03^3) ≈ 151 MPa।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 63
+    },
+    {
+      "id": 128,
+      "set": 13,
+      "question_en": "A hollow shaft has external diameter 10 cm and internal diameter 5 cm. What is its torsional section modulus (cm^3)?",
+      "question_hi": "10 cm बाहरी और 5 cm आंतरिक व्यास वाले खोखले शाफ्ट का टॉर्शनल सेक्शन मॉड्यूलस (cm^3 में) क्या होगा?",
+      "options": {
+        "A": {
+          "en": "375",
+          "hi": "375"
+        },
+        "B": {
+          "en": "275",
+          "hi": "275"
+        },
+        "C": {
+          "en": "184",
+          "hi": "184"
+        },
+        "D": {
+          "en": "84",
+          "hi": "84"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Z_p = pi * (d_o^4 - d_i^4) / (16 * d_o) = pi * (10000 - 625) / 160 ≈ 184 cm^3.",
+      "explanation_hi": "Step 1: Z_p = pi * (10^4 - 5^4) / (16 * 10) ≈ 184 cm^3।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 63
+    },
+    {
+      "id": 129,
+      "set": 13,
+      "question_en": "If the ratio of shear stress to max shear stress in a rectangular beam is considered, the ratio of maximum shear stress to average shear stress is:",
+      "question_hi": "एक आयताकार बीम में अधिकतम शियर स्ट्रेस और औसत शियर स्ट्रेस का अनुपात कितना होता है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        "C": {
+          "en": "3",
+          "hi": "3"
+        },
+        "D": {
+          "en": "1",
+          "hi": "1"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: For a rectangular section, tau_max = (3/2) * tau_avg = 1.5 * tau_avg.",
+      "explanation_hi": "Step 1: आयताकार सेक्शन के लिए tau_max / tau_avg = 3/2 = 1.5।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 44
+    },
+    {
+      "id": 130,
+      "set": 13,
+      "question_en": "For a solid circular section in a beam, the ratio of maximum shear stress to average shear stress is:",
+      "question_hi": "एक ठोस वृत्ताकार सेक्शन में अधिकतम शियर स्ट्रेस और औसत शियर स्ट्रेस का अनुपात कितना होता है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        "C": {
+          "en": "3",
+          "hi": "3"
+        },
+        "D": {
+          "en": "1.333",
+          "hi": "1.333"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: For a circular cross-section, tau_max = (4/3) * tau_avg = 1.333 * tau_avg.",
+      "explanation_hi": "Step 1: वृत्ताकार सेक्शन के लिए tau_max / tau_avg = 4/3 = 1.333।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 44
+    },
+    {
+      "id": 131,
+      "set": 14,
+      "question_en": "A bar of 12 mm diameter is tested on UTM. Gauge length = 200 mm, change in length = 0.2 mm, change in diameter = 0.0025 mm. Find Poisson's ratio.",
+      "question_hi": "12 mm व्यास और 200 mm गेज लंबाई वाली छड़ में लंबाई वृद्धि 0.2 mm और व्यास कमी 0.0025 mm है। पॉइसन अनुपात ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.557",
+          "hi": "0.557"
+        },
+        "B": {
+          "en": "0.208",
+          "hi": "0.208"
+        },
+        "C": {
+          "en": "0.355",
+          "hi": "0.355"
+        },
+        "D": {
+          "en": "0.456",
+          "hi": "0.456"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Lateral strain = 0.0025 / 12. Longitudinal strain = 0.2 / 200 = 0.001. Step 2: mu = (0.0025 / 12) / 0.001 = 0.208.",
+      "explanation_hi": "Step 1: mu = (0.0025/12) / (0.2/200) = 0.208।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 132,
+      "set": 14,
+      "question_en": "A large crane has a steel lifting cable of diameter 64 mm (E = 200 GPa). When lifting 22 kN, unstretched length is 20 m. Calculate extension (mm).",
+      "question_hi": "64 mm व्यास और 20 m लंबाई की स्टील केबल से 22 kN भार उठाया जाता है (E = 200 GPa)। केबल की लंबाई में वृद्धि (mm में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.68 mm",
+          "hi": "0.68 mm"
+        },
+        "B": {
+          "en": "0.57 mm",
+          "hi": "0.57 mm"
+        },
+        "C": {
+          "en": "8 mm",
+          "hi": "8 mm"
+        },
+        "D": {
+          "en": "10 mm",
+          "hi": "10 mm"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A = (pi/4) * 64^2 = 3217 mm^2. Step 2: delta = (22000 * 20) / (3217e-6 * 200e9) = 0.00068 m = 0.68 mm.",
+      "explanation_hi": "Step 1: A = 3217 mm^2। Step 2: विस्तार = 0.68 mm।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 133,
+      "set": 14,
+      "question_en": "For an engineering material, the ratio of bulk modulus to rigidity modulus (K/G) is 3. What is Poisson's ratio?",
+      "question_hi": "किसी इंजीनियरिंग पदार्थ के लिए बल्क मॉड्यूलस और रिजिडिटी मॉड्यूलस का अनुपात (K/G) = 3 है। पॉइसन अनुपात ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.31",
+          "hi": "0.31"
+        },
+        "B": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "C": {
+          "en": "0.35",
+          "hi": "0.35"
+        },
+        "D": {
+          "en": "0.33",
+          "hi": "0.33"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: K/G = [2(1 + mu)] / [3(1 - 2*mu)] = 3 => (1 + mu) / (1 - 2*mu) = 9/2. Step 2: 2 + 2*mu = 9 - 18*mu => 20*mu = 7 => mu = 0.35.",
+      "explanation_hi": "Step 1: (1 + mu) / (1 - 2*mu) = 9/2 => 20*mu = 7 => mu = 0.35।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 20
+    },
+    {
+      "id": 134,
+      "set": 14,
+      "question_en": "If Young's modulus (E) equals Bulk modulus (K), what is Poisson's ratio?",
+      "question_hi": "यदि यंग मापांक (E) और बल्क मापांक (K) बराबर हों, तो पॉइसन अनुपात क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        "B": {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        "C": {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        "D": {
+          "en": "3/4",
+          "hi": "3/4"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: E = 3K(1 - 2*mu). With E = K, 1/3 = 1 - 2*mu => 2*mu = 2/3 => mu = 1/3.",
+      "explanation_hi": "Step 1: 1/3 = 1 - 2*mu => mu = 1/3।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 20
+    },
+    {
+      "id": 135,
+      "set": 14,
+      "question_en": "A shaft of 2 m diameter transmits 120 W power at 180 rpm. Find the shear stress acting on the shaft.",
+      "question_hi": "2 m व्यास का शाफ्ट 180 rpm पर 120 W पावर संचरित करता है। शाफ्ट पर शियर स्ट्रेस (N/m^2 में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "20/pi^2 N/m^2",
+          "hi": "20/pi^2 N/m^2"
+        },
+        "B": {
+          "en": "20/pi N/m^2",
+          "hi": "20/pi N/m^2"
+        },
+        "C": {
+          "en": "40/pi N/m^2",
+          "hi": "40/pi N/m^2"
+        },
+        "D": {
+          "en": "40/pi^2 N/m^2",
+          "hi": "40/pi^2 N/m^2"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: T = (P * 60) / (2 * pi * N) = (120 * 60) / (2 * pi * 180) = 20/pi N-m. Step 2: tau = (16 * T) / (pi * d^3) = (16 * 20/pi) / (pi * 8) = 40/pi^2 N/m^2.",
+      "explanation_hi": "Step 1: T = 20/pi N-m। Step 2: tau = (16 * 20/pi) / (pi * 8) = 40/pi^2 N/m^2।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 61
+    },
+    {
+      "id": 136,
+      "set": 14,
+      "question_en": "A solid circular shaft of 4 cm diameter is subjected to shear stress of 20 kN/cm^2. Find the twisting moment (kN-cm).",
+      "question_hi": "4 cm व्यास के ठोस शाफ्ट पर 20 kN/cm^2 शियर स्ट्रेस है। ट्विस्टिंग मोमेंट (kN-cm में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "10*pi",
+          "hi": "10*pi"
+        },
+        "B": {
+          "en": "20*pi",
+          "hi": "20*pi"
+        },
+        "C": {
+          "en": "15*pi",
+          "hi": "15*pi"
+        },
+        "D": {
+          "en": "80*pi",
+          "hi": "80*pi"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: T = (tau * pi * d^3) / 16 = (20 * pi * 64) / 16 = 80*pi kN-cm.",
+      "explanation_hi": "Step 1: T = (20 * pi * 4^3) / 16 = 80*pi kN-cm।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 62
+    },
+    {
+      "id": 137,
+      "set": 14,
+      "question_en": "A solid shaft of diameter 20 mm sustains a maximum shear stress of 400 kg/cm^2. Find the torque transmitted (kg-cm).",
+      "question_hi": "20 mm व्यास का ठोस शाफ्ट 400 kg/cm^2 शियर स्ट्रेस सहता है। संचरित टॉर्क (kg-cm में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.628 kg-cm",
+          "hi": "0.628 kg-cm"
+        },
+        "B": {
+          "en": "628 kg-cm",
+          "hi": "628 kg-cm"
+        },
+        "C": {
+          "en": "62.8 kg-cm",
+          "hi": "62.8 kg-cm"
+        },
+        "D": {
+          "en": "3.14 kg-cm",
+          "hi": "3.14 kg-cm"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: d = 2 cm. T = tau * (pi * d^3 / 16) = 400 * (pi * 8 / 16) = 200*pi ≈ 628 kg-cm.",
+      "explanation_hi": "Step 1: T = 400 * (pi * 2^3 / 16) = 628 kg-cm।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 63
+    },
+    {
+      "id": 138,
+      "set": 14,
+      "question_en": "A beam of span length 10 m carries UDL w kN/m. Maximum bending moment is 6.75 kN-m (simply supported). Find w.",
+      "question_hi": "10 m लंबी सिंपली सपोर्टेड बीम पर w kN/m का UDL है। यदि अधिकतम बेंडिंग मोमेंट 6.75 kN-m हो, तो w ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        "B": {
+          "en": "0.54",
+          "hi": "0.54"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "5.4",
+          "hi": "5.4"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: M_max = (w * l^2) / 8 => 6.75 = (w * 100) / 8 => w = 54 / 100 = 0.54 kN/m.",
+      "explanation_hi": "Step 1: w = (6.75 * 8) / 100 = 0.54 kN/m।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 41
+    },
+    {
+      "id": 139,
+      "set": 14,
+      "question_en": "A UDL w (kN/m) acts over an 8 m cantilever beam. If shear force at midpoint is 12 kN, find w.",
+      "question_hi": "8 m लंबी कैंटिलीवर बीम पर UDL w लगा है। यदि मध्य बिंदु पर शियर फोर्स 12 kN है, तो w ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "5",
+          "hi": "5"
+        },
+        "B": {
+          "en": "3",
+          "hi": "3"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "6",
+          "hi": "6"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: At midpoint x = 4 m, SF = w * x => 12 = w * 4 => w = 3 kN/m.",
+      "explanation_hi": "Step 1: 12 = w * 4 => w = 3 kN/m।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 48
+    },
+    {
+      "id": 140,
+      "set": 14,
+      "question_en": "A simply supported beam AB of 9 m carries 10 N/m UDL for 6 m from end A. What are reactions at A and B?",
+      "question_hi": "9 m लंबी सिंपली सपोर्टेड बीम AB पर सिरे A से 6 m तक 10 N/m का UDL है। A और B पर प्रतिक्रियाएं क्या होंगी?",
+      "options": {
+        "A": {
+          "en": "40 N and 20 N",
+          "hi": "40 N और 20 N"
+        },
+        "B": {
+          "en": "60 N and 20 N",
+          "hi": "60 N और 20 N"
+        },
+        "C": {
+          "en": "20 N and 60 N",
+          "hi": "20 N और 60 N"
+        },
+        "D": {
+          "en": "30 N and 15 N",
+          "hi": "30 N और 15 N"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: R_B * 9 = 60 * 3 = 180 => R_B = 20 N. Step 2: R_A = 60 - 20 = 40 N.",
+      "explanation_hi": "Step 1: R_B = 20 N और R_A = 40 N।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 51
+    },
+    {
+      "id": 141,
+      "set": 15,
+      "question_en": "Two closely coiled helical springs A & B have equal coils and wire diameter. Mean diameter of A is half of B. Find ratio of deflection of A to B under same load.",
+      "question_hi": "दो हेलिकल स्प्रिंग A और B में कॉइल संख्या व तार का व्यास समान है। A का औसत व्यास B का आधा है। समान लोड पर उनके विक्षेपण (deflection) का अनुपात क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1/8",
+          "hi": "1/8"
+        },
+        "B": {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "8",
+          "hi": "8"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Deflection delta is proportional to D^3. Step 2: delta_A / delta_B = (D_A / D_B)^3 = (1/2)^3 = 1/8.",
+      "explanation_hi": "Step 1: विक्षेपण D^3 के समानुपाती होता है। Step 2: (1/2)^3 = 1/8।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Advanced",
+      "source_page": 68
+    },
+    {
+      "id": 142,
+      "set": 15,
+      "question_en": "What is the normal stress on a bar of square cross-section with side 'b' on which load P is applied at an angle of 30° from the horizontal?",
+      "question_hi": "b भुजा वाले वर्गाकार क्रॉस-सेक्शन की छड़ पर क्षैतिज से 30° के कोण पर बल P लगा है। नॉर्मल स्ट्रेस कितना होगा?",
+      "options": {
+        "A": {
+          "en": "sqrt(3P) / (2b^2)",
+          "hi": "sqrt(3P) / (2b^2)"
+        },
+        "B": {
+          "en": "sqrt(3P) / (4b^2)",
+          "hi": "sqrt(3P) / (4b^2)"
+        },
+        "C": {
+          "en": "sqrt(3)*P / (2b^2)",
+          "hi": "sqrt(3)*P / (2b^2)"
+        },
+        "D": {
+          "en": "sqrt(3)*P / (4b^2)",
+          "hi": "sqrt(3)*P / (4b^2)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Normal force F = P * cos(30°) = P * sqrt(3)/2. Step 2: Normal stress = F / b^2 = sqrt(3)*P / (2b^2).",
+      "explanation_hi": "Step 1: नॉर्मल बल = P*cos(30°) = P*sqrt(3)/2। Step 2: स्ट्रेस = sqrt(3)*P / (2b^2)।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 143,
+      "set": 15,
+      "question_en": "Two shafts of same material (one hollow, one solid) have equal outer diameter. Inner diameter of hollow shaft is half of outer. Find ratio of torque (hollow to solid).",
+      "question_hi": "समान पदार्थ और समान बाहरी व्यास के एक खोखले व एक ठोस शाफ्ट में खोखले शाफ्ट का आंतरिक व्यास बाहरी का आधा है। उनके टॉर्क का अनुपात (hollow/solid) क्या होगा?",
+      "options": {
+        "A": {
+          "en": "15/16",
+          "hi": "15/16"
+        },
+        "B": {
+          "en": "1/16",
+          "hi": "1/16"
+        },
+        "C": {
+          "en": "1/4",
+          "hi": "1/4"
+        },
+        "D": {
+          "en": "1/32",
+          "hi": "1/32"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: k = d/D = 1/2. T_h / T_s = 1 - k^4 = 1 - 1/16 = 15/16.",
+      "explanation_hi": "Step 1: T_h / T_s = 1 - (1/2)^4 = 15/16।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24.02.2019",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 57
+    },
+    {
+      "id": 144,
+      "set": 15,
+      "question_en": "For a material with Poisson's ratio 0.25, what is the ratio of modulus of rigidity (G) to modulus of elasticity (E)?",
+      "question_hi": "0.25 पॉइसन अनुपात वाले पदार्थ के लिए G और E का अनुपात (G/E) क्या होगा?",
+      "options": {
+        "A": {
+          "en": "0.4",
+          "hi": "0.4"
+        },
+        "B": {
+          "en": "1.2",
+          "hi": "1.2"
+        },
+        "C": {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        "D": {
+          "en": "3.6",
+          "hi": "3.6"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: E/G = 2(1 + 0.25) = 2.5. Step 2: G/E = 1 / 2.5 = 0.4.",
+      "explanation_hi": "Step 1: E/G = 2.5। Step 2: G/E = 1 / 2.5 = 0.4।",
+      "exam_name": "RRB Chandigarh SSE / RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 145,
+      "set": 15,
+      "question_en": "A material has elastic modulus of 120 GPa and shear modulus of 50 GPa. Find Poisson's ratio.",
+      "question_hi": "एक पदार्थ का E = 120 GPa और G = 50 GPa है। पॉइसन अनुपात ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.1",
+          "hi": "0.1"
+        },
+        "B": {
+          "en": "0.2",
+          "hi": "0.2"
+        },
+        "C": {
+          "en": "0.3",
+          "hi": "0.3"
+        },
+        "D": {
+          "en": "0.33",
+          "hi": "0.33"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: E = 2G(1 + mu) => 120 = 100(1 + mu) => 1 + mu = 1.2 => mu = 0.2.",
+      "explanation_hi": "Step 1: 120 = 100(1 + mu) => mu = 0.2।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 146,
+      "set": 15,
+      "question_en": "Elongation of a prismatic bar under self-weight is delta. If all dimensions are doubled while material remains same, what is the new elongation?",
+      "question_hi": "स्वयं के भार से प्रिज्मैटिक बार का विस्तार delta है। यदि सभी विमाएँ दोगुनी कर दी जाएं, तो नया विस्तार क्या होगा?",
+      "options": {
+        "A": {
+          "en": "2*delta",
+          "hi": "2*delta"
+        },
+        "B": {
+          "en": "delta",
+          "hi": "delta"
+        },
+        "C": {
+          "en": "3*delta",
+          "hi": "3*delta"
+        },
+        "D": {
+          "en": "4*delta",
+          "hi": "4*delta"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Elongation due to self weight delta = (w * l^2) / (2E). Step 2: Doubling l gives (2l)^2 = 4*l^2 => new elongation = 4*delta.",
+      "explanation_hi": "Step 1: विस्तार l^2 के समानुपाती होता है। Step 2: लंबाई दोगुनी करने पर विस्तार 4 गुना (4*delta) हो जाएगा।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 147,
+      "set": 15,
+      "question_en": "The elongation in a steel bar (40 mm x 40 mm, 4 m long, E = 250 GPa) is 2.5 mm under compressive load P (kN). Find P.",
+      "question_hi": "40 mm x 40 mm और 4 m लंबी छड़ (E = 250 GPa) में 2.5 mm संपीड़न के लिए लोड P (kN में) ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "100",
+          "hi": "100"
+        },
+        "B": {
+          "en": "150",
+          "hi": "150"
+        },
+        "C": {
+          "en": "200",
+          "hi": "200"
+        },
+        "D": {
+          "en": "250",
+          "hi": "250"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: P = (A * E * delta_l) / L = (1600 * 250e3 * 2.5) / 4000 = 250000 N = 250 kN.",
+      "explanation_hi": "Step 1: P = (1600 * 250000 * 2.5) / 4000 = 250 kN।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 148,
+      "set": 15,
+      "question_en": "For a cantilever beam of 3 m length with UDL w, if shear force at midpoint is 6 kN, find w (kN/m).",
+      "question_hi": "3 m लंबी कैंटिलीवर बीम पर UDL w लगा है। यदि मध्य बिंदु पर शियर फोर्स 6 kN हो, तो w ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "2 kN/m",
+          "hi": "2 kN/m"
+        },
+        "B": {
+          "en": "3 kN/m",
+          "hi": "3 kN/m"
+        },
+        "C": {
+          "en": "4 kN/m",
+          "hi": "4 kN/m"
+        },
+        "D": {
+          "en": "5 kN/m",
+          "hi": "5 kN/m"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: At midpoint x = 1.5 m, SF = w * 1.5 => 6 = w * 1.5 => w = 4 kN/m.",
+      "explanation_hi": "Step 1: w = 6 / 1.5 = 4 kN/m।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 50
+    },
+    {
+      "id": 149,
+      "set": 15,
+      "question_en": "A load of 20,000 kg applied to a brass cylinder (40 cm long, 10 cm dia) increases length by 0.8 cm and decreases dia by 0.005 cm. Find Poisson's ratio.",
+      "question_hi": "40 cm लंबे व 10 cm व्यास के पीतल सिलेंडर में लंबाई 0.8 cm बढ़ती है और व्यास 0.005 cm घटता है। पॉइसन अनुपात ज्ञात करें।",
+      "options": {
+        "A": {
+          "en": "0.025",
+          "hi": "0.025"
+        },
+        "B": {
+          "en": "0.925",
+          "hi": "0.925"
+        },
+        "C": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "D": {
+          "en": "2.5",
+          "hi": "2.5"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Lateral strain = 0.005 / 10 = 0.0005. Longitudinal strain = 0.8 / 40 = 0.02. Step 2: mu = 0.0005 / 0.02 = 0.025.",
+      "explanation_hi": "Step 1: mu = (0.005/10) / (0.8/40) = 0.0005 / 0.02 = 0.025।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 150,
+      "set": 15,
+      "question_en": "The ratio of torsional strength of a bigger solid shaft (dia D) to a smaller one (dia D/2) of the same material is:",
+      "question_hi": "समान पदार्थ के दो ठोस शाफ्ट (व्यास D और D/2) में बड़े और छोटे शाफ्ट की टॉर्शनल स्ट्रेंथ का अनुपात क्या होगा?",
+      "options": {
+        "A": {
+          "en": "4",
+          "hi": "4"
+        },
+        "B": {
+          "en": "2",
+          "hi": "2"
+        },
+        "C": {
+          "en": "8",
+          "hi": "8"
+        },
+        "D": {
+          "en": "16",
+          "hi": "16"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Torsional strength T is proportional to D^3. Step 2: Ratio = (D / (D/2))^3 = 2^3 = 8.",
+      "explanation_hi": "Step 1: टॉर्शनल स्ट्रेंथ D^3 के समानुपाती होती है। Step 2: (2)^3 = 8।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 61
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Shear Force and Bending Moment",
+      "Simple Stress and Strain",
+      "Springs",
+      "Strain Energy",
+      "Thin Cylindrical Shell",
+      "Torsion of Shaft"
+    ]
+  }
+}

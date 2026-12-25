@@ -1,0 +1,1033 @@
+{
+  "questions": [
+    {
+      "id": 321,
+      "set": 33,
+      "question_en": "A hollow shaft of the same cross-sectional area as a solid shaft transmits:",
+      "question_hi": "समान क्रॉस-सेक्शनल क्षेत्रफल वाले ठोस शाफ्ट की तुलना में खोखला शाफ्ट कितना टॉर्क संचरित करता है?",
+      "options": {
+        "A": {
+          "en": "Same torque",
+          "hi": "समान टॉर्क"
+        },
+        "B": {
+          "en": "Less torque",
+          "hi": "कम टॉर्क"
+        },
+        "C": {
+          "en": "More torque",
+          "hi": "अधिक टॉर्क (More torque)"
+        },
+        "D": {
+          "en": "Unpredictable",
+          "hi": "अनिश्चित"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: For equal cross-sectional area, a hollow shaft has a larger outer radius and higher polar moment of inertia (J). Step 2: Therefore, it transmits more torque.",
+      "explanation_hi": "Step 1: समान क्षेत्रफल के लिए खोखले शाफ्ट का पोलर मोमेंट ऑफ इनर्शिया (J) अधिक होता है। Step 2: इसलिए यह अधिक टॉर्क संचरित करता है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Basic",
+      "source_page": 58
+    },
+    {
+      "id": 322,
+      "set": 33,
+      "question_en": "The ratio of lateral strain to longitudinal strain is called:",
+      "question_hi": "लेटरल स्ट्रेन (lateral strain) और लोंगिट्यूडिनल स्ट्रेन के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Axial strain",
+          "hi": "एक्सियल स्ट्रेन"
+        },
+        "B": {
+          "en": "Shear strain",
+          "hi": "शियर स्ट्रेन"
+        },
+        "C": {
+          "en": "Poisson's ratio",
+          "hi": "पॉइसन अनुपात (Poisson's ratio)"
+        },
+        "D": {
+          "en": "Volumetric strain",
+          "hi": "वॉल्यूमेट्रिक स्ट्रेन"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: By definition, Poisson's ratio mu = -(lateral strain / longitudinal strain).",
+      "explanation_hi": "Step 1: परिभाषा के अनुसार लेटरल स्ट्रेन और लोंगिट्यूडिनल स्ट्रेन का अनुपात पॉइसन अनुपात कहलाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2015",
+      "exam_date": "27.08.2015",
+      "shift": "Shift-I",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 14
+    },
+    {
+      "id": 323,
+      "set": 33,
+      "question_en": "The negative ratio of transverse to axial strain is called:",
+      "question_hi": "अनुप्रस्थ (transverse) और अक्षीय (axial) स्ट्रेन के ऋणात्मक अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Young's modulus",
+          "hi": "यंग मापांक"
+        },
+        "B": {
+          "en": "Shear modulus",
+          "hi": "शियर मापांक"
+        },
+        "C": {
+          "en": "Poisson's ratio",
+          "hi": "पॉइसन अनुपात (Poisson's ratio)"
+        },
+        "D": {
+          "en": "Bulk modulus of elasticity",
+          "hi": "बल्क मापांक"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: mu = -epsilon_transverse / epsilon_axial is Poisson's ratio.",
+      "explanation_hi": "Step 1: इसे पॉइसन अनुपात कहते हैं।",
+      "exam_name": "RRB SSE",
+      "exam_year": "2015",
+      "exam_date": "01.09.2015",
+      "shift": "Shift-III",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 27
+    },
+    {
+      "id": 324,
+      "set": 33,
+      "question_en": "The ratio of transverse deformation to longitudinal deformation is called:",
+      "question_hi": "अनुप्रस्थ विकृति और अनुदैर्ध्य विकृति के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Poisson's ratio",
+          "hi": "पॉइसन अनुपात"
+        },
+        "B": {
+          "en": "Bulk modulus",
+          "hi": "बल्क मापांक"
+        },
+        "C": {
+          "en": "Young's modulus",
+          "hi": "यंग मापांक"
+        },
+        "D": {
+          "en": "Modulus of rigidity",
+          "hi": "मॉड्यूलस ऑफ रिजिडिटी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: It represents Poisson's ratio (mu).",
+      "explanation_hi": "Step 1: यह पॉइसन अनुपात (mu) कहलाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2015",
+      "exam_date": "30.08.2015",
+      "shift": "Shift-III",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 26
+    },
+    {
+      "id": 325,
+      "set": 33,
+      "question_en": "Deformation per unit length in the direction of force is known as:",
+      "question_hi": "बल की दिशा में प्रति इकाई लंबाई विकृति को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Linear strain",
+          "hi": "रेखीय विकृति (Linear strain)"
+        },
+        "B": {
+          "en": "Lateral strain",
+          "hi": "लेटरल स्ट्रेन"
+        },
+        "C": {
+          "en": "Stress",
+          "hi": "स्ट्रेस"
+        },
+        "D": {
+          "en": "Modulus of elasticity",
+          "hi": "प्रत्यास्थता मापांक"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Linear (longitudinal) strain = delta L / L in the direction of applied force.",
+      "explanation_hi": "Step 1: बल की दिशा में विकृति को रेखीय विकृति (linear strain) कहते हैं।",
+      "exam_name": "RRB Bhubaneswar JE II / RRB Chandigarh SSE",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 25
+    },
+    {
+      "id": 326,
+      "set": 33,
+      "question_en": "Whenever a material is loaded within the elastic limit, stress is .......... strain:",
+      "question_hi": "जब किसी पदार्थ को इलास्टिक लिमिट के अंदर लोड किया जाता है, तो स्ट्रेस, स्ट्रेन के:",
+      "options": {
+        "A": {
+          "en": "Equal to",
+          "hi": "बराबर होता है"
+        },
+        "B": {
+          "en": "Directly proportional to",
+          "hi": "सीधे समानुपाती होता है"
+        },
+        "C": {
+          "en": "Inversely proportional to",
+          "hi": "व्युत्क्रमानुपाती होता है"
+        },
+        "D": {
+          "en": "Not equal",
+          "hi": "बराबर नहीं होता"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Hooke's law states sigma is directly proportional to strain within the elastic/proportional limit.",
+      "explanation_hi": "Step 1: हुक के नियम से स्ट्रेस, स्ट्रेन के सीधे समानुपाती होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 15
+    },
+    {
+      "id": 327,
+      "set": 33,
+      "question_en": "The stress due to unit strain is:",
+      "question_hi": "इकाई विकृति (unit strain) के कारण उत्पन्न स्ट्रेस को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Modulus of elasticity",
+          "hi": "प्रत्यास्थता मापांक (Modulus of elasticity)"
+        },
+        "B": {
+          "en": "Modulus of rigidity",
+          "hi": "मॉड्यूलस ऑफ रिजिडिटी"
+        },
+        "C": {
+          "en": "Principal stress",
+          "hi": "प्रिंसिपल स्ट्रेस"
+        },
+        "D": {
+          "en": "Normal stress",
+          "hi": "नॉर्मल स्ट्रेस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: E = sigma / strain; when strain = 1, E = sigma.",
+      "explanation_hi": "Step 1: strain = 1 होने पर E = sigma।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 15
+    },
+    {
+      "id": 328,
+      "set": 33,
+      "question_en": "The intensity of stress that causes unit strain is called:",
+      "question_hi": "इकाई विकृति उत्पन्न करने वाले स्ट्रेस की तीव्रता को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Modulus of Elasticity",
+          "hi": "प्रत्यास्थता मापांक"
+        },
+        "B": {
+          "en": "Bulk Modulus",
+          "hi": "बल्क मॉड्यूलस"
+        },
+        "C": {
+          "en": "Modulus of Rigidity",
+          "hi": "मॉड्यूलस ऑफ रिजिडिटी"
+        },
+        "D": {
+          "en": "Unit Stress",
+          "hi": "यूनिट स्ट्रेस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Modulus of elasticity E = stress / strain.",
+      "explanation_hi": "Step 1: इसे यंग मापांक (Modulus of Elasticity) कहते हैं।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 19
+    },
+    {
+      "id": 329,
+      "set": 33,
+      "question_en": "When a metal regains its original shape and size after removing stress, it exhibits:",
+      "question_hi": "स्ट्रेस हटाने पर अपनी मूल आकृति और आकार वापस पाने का गुण क्या कहलाता है?",
+      "options": {
+        "A": {
+          "en": "Ductility",
+          "hi": "डक्टिलिटी"
+        },
+        "B": {
+          "en": "Plasticity",
+          "hi": "प्लास्टिसिटी"
+        },
+        "C": {
+          "en": "Malleability",
+          "hi": "मैलियेबिलिटी"
+        },
+        "D": {
+          "en": "Elasticity",
+          "hi": "इलास्टिसिटी (Elasticity)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Elasticity is the recovery of original dimensions after unloading.",
+      "explanation_hi": "Step 1: इस गुण को प्रत्यास्थता (Elasticity) कहते हैं।",
+      "exam_name": "RRB Jammu SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 19
+    },
+    {
+      "id": 330,
+      "set": 33,
+      "question_en": "Fibrous fracture occurs in:",
+      "question_hi": "फाइबरस फ्रैक्चर (fibrous fracture) किस प्रकार के पदार्थ में होता है?",
+      "options": {
+        "A": {
+          "en": "ductile material",
+          "hi": "तन्य पदार्थ (ductile material)"
+        },
+        "B": {
+          "en": "brittle material",
+          "hi": "भंगुर पदार्थ"
+        },
+        "C": {
+          "en": "elastic material",
+          "hi": "प्रत्यास्थ पदार्थ"
+        },
+        "D": {
+          "en": "hard material",
+          "hi": "कठोर पदार्थ"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Ductile materials undergo necking and shear/fibrous fracture.",
+      "explanation_hi": "Step 1: तन्य पदार्थों में नेकिंग के बाद फाइबरस फ्रैक्चर होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 19
+    },
+    {
+      "id": 331,
+      "set": 34,
+      "question_en": "True stress represents the ratio of:",
+      "question_hi": "ट्रू स्ट्रेस (true stress) किसका अनुपात दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Average load and average area",
+          "hi": "औसत भार और औसत क्षेत्रफल"
+        },
+        "B": {
+          "en": "Average load and maximum area",
+          "hi": "औसत भार और अधिकतम क्षेत्रफल"
+        },
+        "C": {
+          "en": "Maximum load and maximum area",
+          "hi": "अधिकतम भार और अधिकतम क्षेत्रफल"
+        },
+        "D": {
+          "en": "Instantaneous load and instantaneous area",
+          "hi": "तात्कालिक भार और तात्कालिक क्षेत्रफल"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: True stress sigma_t = F / A_i = sigma*(1 + e).",
+      "explanation_hi": "Step 1: ट्रू स्ट्रेस तात्कालिक भार और तात्कालिक क्षेत्रफल का अनुपात होता है।",
+      "exam_name": "RRB Bhubaneswar JE-II / RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 332,
+      "set": 34,
+      "question_en": "Tensile test performed on a Universal Testing Machine (UTM) actually measures:",
+      "question_hi": "UTM पर किया गया टेन्साइल टेस्ट वास्तव में क्या मापता है?",
+      "options": {
+        "A": {
+          "en": "Young's Modulus and Poisson's ratio",
+          "hi": "यंग मापांक और पॉइसन अनुपात"
+        },
+        "B": {
+          "en": "True Stress and True Strain",
+          "hi": "ट्रू स्ट्रेस और ट्रू स्ट्रेन"
+        },
+        "C": {
+          "en": "Engineering Stress and Engineering Strain",
+          "hi": "इंजीनियरिंग स्ट्रेस और स्ट्रेन"
+        },
+        "D": {
+          "en": "Load and Elongation",
+          "hi": "लोड और एलॉन्गेशन (Load and Elongation)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: UTM directly records applied load and corresponding extension/elongation.",
+      "explanation_hi": "Step 1: UTM सीधे लोड और लंबाई में वृद्धि (elongation) को मापती है।",
+      "exam_name": "Konkan Railway STA / RRB Chandigarh SSE",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 333,
+      "set": 34,
+      "question_en": "A 50 mm x 10 mm x 4 mm copper bar, free to expand, is heated from 20°C to 50°C. What stress develops?",
+      "question_hi": "स्वतंत्र रूप से फैलने वाली तांबे की छड़ को 20°C से 50°C गर्म करने पर कौन सा स्ट्रेस उत्पन्न होगा?",
+      "options": {
+        "A": {
+          "en": "compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस"
+        },
+        "B": {
+          "en": "tensile stress",
+          "hi": "टेंसाइल स्ट्रेस"
+        },
+        "C": {
+          "en": "no stress",
+          "hi": "कोई स्ट्रेस नहीं (no stress)"
+        },
+        "D": {
+          "en": "shear stress",
+          "hi": "शियर स्ट्रेस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Free thermal expansion produces zero thermal stress.",
+      "explanation_hi": "Step 1: स्वतंत्र प्रसार में कोई थर्मल स्ट्रेस नहीं बनता।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 20
+    },
+    {
+      "id": 334,
+      "set": 34,
+      "question_en": "To express stress-strain relations for a linearly elastic, homogeneous, isotropic material, minimum constants needed are:",
+      "question_hi": "रैखिक प्रत्यास्थ, समरूप और समदैशिक पदार्थ के लिए न्यूनतम कितने इलास्टिक स्थिरांक चाहिए?",
+      "options": {
+        "A": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "B": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "C": {
+          "en": "Four",
+          "hi": "चार (जैसा कि PDF में दिया गया है)"
+        },
+        "D": {
+          "en": "One",
+          "hi": "एक"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Note that in standard textbooks isotropic elasticity needs 2 independent constants, while the source key lists 4 (E, G, mu, K).",
+      "explanation_hi": "Step 1: प्रश्न पत्र की उत्तर कुंजी के अनुसार 4 (E, G, mu, K) दिया गया है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 20
+    },
+    {
+      "id": 335,
+      "set": 34,
+      "question_en": "A tension member with cross-sectional area 30 mm^2 resists 60 kN. Normal stress on plane of max shear stress is:",
+      "question_hi": "30 mm^2 क्षेत्रफल की छड़ 60 kN लोड सहती है। अधिकतम शियर तल पर नॉर्मल स्ट्रेस कितना होगा?",
+      "options": {
+        "A": {
+          "en": "2 kN/mm^2",
+          "hi": "2 kN/mm^2"
+        },
+        "B": {
+          "en": "1 kN/mm^2",
+          "hi": "1 kN/mm^2"
+        },
+        "C": {
+          "en": "4 kN/mm^2",
+          "hi": "4 kN/mm^2"
+        },
+        "D": {
+          "en": "3 kN/mm^2",
+          "hi": "3 kN/mm^2"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: sigma = P / A = 60 / 30 = 2 kN/mm^2.",
+      "explanation_hi": "Step 1: sigma = 60 / 30 = 2 kN/mm^2।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 20
+    },
+    {
+      "id": 336,
+      "set": 34,
+      "question_en": "One end of a metallic rod is fixed rigidly and its temperature is raised. It experiences:",
+      "question_hi": "धातु की छड़ का केवल एक सिरा फिक्स है और तापमान बढ़ाया गया है। उसमें कौन सा स्ट्रेस आएगा?",
+      "options": {
+        "A": {
+          "en": "zero stress",
+          "hi": "शून्य स्ट्रेस (zero stress)"
+        },
+        "B": {
+          "en": "tensile stress",
+          "hi": "टेंसाइल स्ट्रेस"
+        },
+        "C": {
+          "en": "compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: With only one end fixed, the free end can expand freely, so thermal stress is zero.",
+      "explanation_hi": "Step 1: दूसरा सिरा स्वतंत्र होने से कोई थर्मल स्ट्रेस नहीं बनता।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 21
+    },
+    {
+      "id": 337,
+      "set": 34,
+      "question_en": "When a nut is tightened with a washer below it, the bolt is subjected to:",
+      "question_hi": "वाशर लगाकर नट कसने पर बोल्ट किस स्ट्रेस के अधीन होता है?",
+      "options": {
+        "A": {
+          "en": "Tensile stress",
+          "hi": "टेंसाइल स्ट्रेस (Tensile stress)"
+        },
+        "B": {
+          "en": "Compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस"
+        },
+        "C": {
+          "en": "Shear stress",
+          "hi": "शियर स्ट्रेस"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Tightening stretches the bolt shank, inducing tensile stress.",
+      "explanation_hi": "Step 1: नट कसने से बोल्ट में खिंचाव (tensile stress) आता है।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 21
+    },
+    {
+      "id": 338,
+      "set": 34,
+      "question_en": "Young's modulus (Y) can also be written as:",
+      "question_hi": "यंग मापांक (Y) को अन्य किस रूप में लिखा जा सकता है?",
+      "options": {
+        "A": {
+          "en": "(Force * Area) / Strain",
+          "hi": "(Force * Area) / Strain"
+        },
+        "B": {
+          "en": "(Force * Area) / Area",
+          "hi": "(Force * Area) / Area"
+        },
+        "C": {
+          "en": "Force / (Strain * Area)",
+          "hi": "Force / (Strain * Area)"
+        },
+        "D": {
+          "en": "Force * Strain * Area",
+          "hi": "Force * Strain * Area"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Y = stress / strain = (Force / Area) / strain = Force / (Strain * Area).",
+      "explanation_hi": "Step 1: Y = Force / (Strain * Area)।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 21
+    },
+    {
+      "id": 339,
+      "set": 34,
+      "question_en": "Toughness indicates .......... of a material:",
+      "question_hi": "टफनेस (toughness) पदार्थ के किस गुण को दर्शाती है?",
+      "options": {
+        "A": {
+          "en": "impact strength",
+          "hi": "इम्पैक्ट स्ट्रेंथ"
+        },
+        "B": {
+          "en": "fatigue strength",
+          "hi": "फटीग स्ट्रेंथ"
+        },
+        "C": {
+          "en": "tensile strength",
+          "hi": "टेन्साइल स्ट्रेंथ"
+        },
+        "D": {
+          "en": "shear strength",
+          "hi": "शियर स्ट्रेंथ"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Toughness is measured by impact tests and reflects impact strength.",
+      "explanation_hi": "Step 1: टफनेस इम्पैक्ट स्ट्रेंथ को दर्शाती है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 22
+    },
+    {
+      "id": 340,
+      "set": 34,
+      "question_en": "Which of the following statements about stress and strain is correct?",
+      "question_hi": "स्ट्रेस और स्ट्रेन के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "en": "Stress is proportional to strain",
+          "hi": "स्ट्रेस, स्ट्रेन के समानुपाती है"
+        },
+        "B": {
+          "en": "Stress is force per unit area",
+          "hi": "स्ट्रेस प्रति इकाई क्षेत्रफल बल है"
+        },
+        "C": {
+          "en": "Within elastic limit, ratio is Young's modulus",
+          "hi": "इलास्टिक लिमिट में अनुपात यंग मापांक है"
+        },
+        "D": {
+          "en": "All of the above",
+          "hi": "उपरोक्त सभी"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: All three statements are valid under Hooke's law within the elastic limit.",
+      "explanation_hi": "Step 1: सभी कथन सही हैं।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 23
+    },
+    {
+      "id": 341,
+      "set": 35,
+      "question_en": "Stress due to change in temperature developed in a restrained bar depends upon:",
+      "question_hi": "रोकी गई छड़ में तापमान परिवर्तन से उत्पन्न स्ट्रेस किस पर निर्भर करता है?",
+      "options": {
+        "A": {
+          "en": "coefficient of thermal expansion",
+          "hi": "थर्मल एक्सपेंशन गुणांक"
+        },
+        "B": {
+          "en": "thermal conductivity",
+          "hi": "थर्मल कंडक्टिविटी"
+        },
+        "C": {
+          "en": "density",
+          "hi": "घनत्व"
+        },
+        "D": {
+          "en": "Poisson's ratio",
+          "hi": "पॉइसन अनुपात"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: sigma_th = E * alpha * delta_T.",
+      "explanation_hi": "Step 1: sigma_th = E * alpha * delta_T।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 23
+    },
+    {
+      "id": 342,
+      "set": 35,
+      "question_en": "The area under the stress-strain plot represents:",
+      "question_hi": "स्ट्रेस-स्ट्रेन ग्राफ के नीचे का क्षेत्रफल क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Hardness of the material",
+          "hi": "कठोरता"
+        },
+        "B": {
+          "en": "Energy required to cause failure",
+          "hi": "टूटने के लिए आवश्यक ऊर्जा"
+        },
+        "C": {
+          "en": "Rigidity of the material",
+          "hi": "दृढ़ता"
+        },
+        "D": {
+          "en": "Flexibility of the material",
+          "hi": "लचीलापन"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Total area under stress-strain curve represents energy absorbed per unit volume up to fracture.",
+      "explanation_hi": "Step 1: यह प्रति इकाई आयतन अवशोषित ऊर्जा को दर्शाता है।",
+      "exam_name": "RRB SSE (Shift-II)",
+      "exam_year": "2015",
+      "exam_date": "02.09.2015",
+      "shift": "Shift-II",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 343,
+      "set": 35,
+      "question_en": "The number of strain readings (using strain gauges) needed on a plane surface to determine principal strains and directions is:",
+      "question_hi": "समतल सतह पर मुख्य विकृतियों और उनकी दिशाओं को ज्ञात करने के लिए स्ट्रेन गेज की कितनी रीडिंग आवश्यक हैं?",
+      "options": {
+        "A": {
+          "en": "1",
+          "hi": "1"
+        },
+        "B": {
+          "en": "2",
+          "hi": "2"
+        },
+        "C": {
+          "en": "3",
+          "hi": "3"
+        },
+        "D": {
+          "en": "4",
+          "hi": "4"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Strain rosette analysis requires 3 strain readings at known angles.",
+      "explanation_hi": "Step 1: स्ट्रेन रोज़ेट के लिए 3 रीडिंग आवश्यक होती हैं।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 344,
+      "set": 35,
+      "question_en": "The ultimate tensile stress of mild steel compared to ultimate compressive stress is:",
+      "question_hi": "माइल्ड स्टील का अल्टीमेट टेन्साइल स्ट्रेस, अल्टीमेट कंप्रेसिव स्ट्रेस की तुलना में कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "same",
+          "hi": "समान"
+        },
+        "B": {
+          "en": "more",
+          "hi": "अधिक"
+        },
+        "C": {
+          "en": "less",
+          "hi": "कम"
+        },
+        "D": {
+          "en": "depends on other factors",
+          "hi": "अन्य कारकों पर निर्भर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Source answer key indicates more for mild steel's ultimate tensile stress compared to compressive stress.",
+      "explanation_hi": "Step 1: उत्तर कुंजी के अनुसार यह अधिक (more) दिया गया है।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 345,
+      "set": 35,
+      "question_en": "A bar of length L, area A, and moment of inertia I under pull P has strain energy:",
+      "question_hi": "L लंबाई, A क्षेत्रफल वाली छड़ पर खिंचाव बल P लगने पर स्ट्रेन एनर्जी क्या होगी?",
+      "options": {
+        "A": {
+          "en": "P^2 * L / (2AE)",
+          "hi": "P^2 * L / (2AE)"
+        },
+        "B": {
+          "en": "P * L^2 / (2EI)",
+          "hi": "P * L^2 / (2EI)"
+        },
+        "C": {
+          "en": "P * L^2 / (AE)",
+          "hi": "P * L^2 / (AE)"
+        },
+        "D": {
+          "en": "P^2 * L / (AE)",
+          "hi": "P^2 * L / (AE)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: U = (1/2) * P * delta = (1/2) * P * (PL/AE) = P^2 * L / (2AE).",
+      "explanation_hi": "Step 1: U = P^2 * L / (2AE)।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 28
+    },
+    {
+      "id": 346,
+      "set": 35,
+      "question_en": "In a perfect elastic collision, the coefficient of restitution is:",
+      "question_hi": "पूर्ण प्रत्यास्थ संघट्ट (perfect elastic collision) में प्रत्यावस्थान गुणांक (coefficient of restitution) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "1.0",
+          "hi": "1.0"
+        },
+        "B": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "C": {
+          "en": "Less than 1.0",
+          "hi": "1.0 से कम"
+        },
+        "D": {
+          "en": "Zero",
+          "hi": "शून्य"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: For perfectly elastic collision, e = 1.0.",
+      "explanation_hi": "Step 1: पूर्ण प्रत्यास्थ संघट्ट में e = 1.0 होता है।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 28
+    },
+    {
+      "id": 347,
+      "set": 35,
+      "question_en": "Proof resilience in a member is stored strain energy:",
+      "question_hi": "किसी मेंबर में प्रूफ रेजिलिएंस (proof resilience) किस रूप में जमा स्ट्रेन एनर्जी है?",
+      "options": {
+        "A": {
+          "en": "per unit volume",
+          "hi": "प्रति इकाई आयतन"
+        },
+        "B": {
+          "en": "in whole volume",
+          "hi": "पूरे आयतन में (in whole volume)"
+        },
+        "C": {
+          "en": "per unit area",
+          "hi": "प्रति इकाई क्षेत्रफल"
+        },
+        "D": {
+          "en": "per unit length",
+          "hi": "प्रति इकाई लंबाई"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Proof resilience is maximum strain energy stored in the whole volume up to the elastic limit.",
+      "explanation_hi": "Step 1: प्रूफ रेजिलिएंस पूरे आयतन में जमा अधिकतम स्ट्रेन एनर्जी है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 29
+    },
+    {
+      "id": 348,
+      "set": 35,
+      "question_en": "Modulus of resilience under simple tension is:",
+      "question_hi": "सरल तनन (simple tension) के अंतर्गत मॉड्यूलस ऑफ रेजिलिएंस का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "2 * sigma_e^2 / E",
+          "hi": "2 * sigma_e^2 / E"
+        },
+        "B": {
+          "en": "sigma_e^2 / (2E)",
+          "hi": "sigma_e^2 / (2E)"
+        },
+        "C": {
+          "en": "sigma_e^2 / E",
+          "hi": "sigma_e^2 / E"
+        },
+        "D": {
+          "en": "sigma_e^2 / (4E)",
+          "hi": "sigma_e^2 / (4E)"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: MOR = sigma_e^2 / (2E).",
+      "explanation_hi": "Step 1: MOR = sigma_e^2 / (2E)।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 30
+    },
+    {
+      "id": 349,
+      "set": 35,
+      "question_en": "What is the strain energy stored in a body of volume V with stress sigma due to gradual load?",
+      "question_hi": "धीरे-धीरे लगे लोड से V आयतन के पिंड में जमा स्ट्रेन एनर्जी का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "sigma^2 * V / (2E)",
+          "hi": "sigma^2 * V / (2E)"
+        },
+        "B": {
+          "en": "sigma^2 * V / E",
+          "hi": "sigma^2 * V / E"
+        },
+        "C": {
+          "en": "sigma^2 * V / (4E)",
+          "hi": "sigma^2 * V / (4E)"
+        },
+        "D": {
+          "en": "sigma * V / E",
+          "hi": "sigma * V / E"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: U = (sigma^2 / 2E) * V.",
+      "explanation_hi": "Step 1: U = sigma^2 * V / (2E)।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 29
+    },
+    {
+      "id": 350,
+      "set": 35,
+      "question_en": "When stress sigma and elasticity E are constant, energy absorption capacity of dynamic forces is a function of:",
+      "question_hi": "जब स्ट्रेस और E स्थिर हों, तो ऊर्जा अवशोषण क्षमता किस पर निर्भर करती है?",
+      "options": {
+        "A": {
+          "en": "width",
+          "hi": "चौड़ाई"
+        },
+        "B": {
+          "en": "length",
+          "hi": "लंबाई"
+        },
+        "C": {
+          "en": "cross-section",
+          "hi": "क्रॉस-सेक्शन"
+        },
+        "D": {
+          "en": "volume",
+          "hi": "आयतन (volume)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: U = (sigma^2 / 2E) * V, so for constant sigma and E, U depends on volume V.",
+      "explanation_hi": "Step 1: U = (sigma^2 / 2E) * V होने से यह आयतन (volume) पर निर्भर करती है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 27
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 3,
+    "total_questions": 30,
+    "types_covered": [
+      "Simple Stress and Strain",
+      "Strain Energy",
+      "Torsion of Shaft"
+    ]
+  }
+}

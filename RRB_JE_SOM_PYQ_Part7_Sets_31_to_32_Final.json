@@ -1,0 +1,693 @@
+{
+  "questions": [
+    {
+      "id": 301,
+      "set": 31,
+      "question_en": "Which of the following is the correct expression for axial stress in a bar under tension?",
+      "question_hi": "तन्य बल के अधीन छड़ में अक्षीय स्ट्रेस (axial stress) का सही सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "P / A",
+          "hi": "P / A"
+        },
+        "B": {
+          "en": "P * A",
+          "hi": "P * A"
+        },
+        "C": {
+          "en": "A / P",
+          "hi": "A / P"
+        },
+        "D": {
+          "en": "P / (2*A)",
+          "hi": "P / (2*A)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Axial stress is defined as axial load P divided by cross-sectional area A. Step 2: Therefore, sigma = P / A.",
+      "explanation_hi": "Step 1: अक्षीय स्ट्रेस = अक्षीय बल (P) / क्रॉस-सेक्शनल क्षेत्रफल (A)। Step 2: अतः सही उत्तर P / A है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 302,
+      "set": 31,
+      "question_en": "What is the SI unit of stress?",
+      "question_hi": "स्ट्रेस (प्रतिबल) का SI मात्रक क्या है?",
+      "options": {
+        "A": {
+          "en": "N/m^2 (Pascal)",
+          "hi": "N/m^2 (पास्कल)"
+        },
+        "B": {
+          "en": "N*m",
+          "hi": "N*m"
+        },
+        "C": {
+          "en": "kg/m^3",
+          "hi": "kg/m^3"
+        },
+        "D": {
+          "en": "J/m",
+          "hi": "J/m"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Stress = Force / Area. Step 2: SI unit of force is Newton (N) and area is m^2, so unit is N/m^2 or Pascal.",
+      "explanation_hi": "Step 1: स्ट्रेस = बल / क्षेत्रफल। Step 2: SI मात्रक N/m^2 (पास्कल) है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 14
+    },
+    {
+      "id": 303,
+      "set": 31,
+      "question_en": "Which material is generally considered most elastic among engineering metals?",
+      "question_hi": "इंजीनियरिंग धातुओं में सामान्यतः सबसे अधिक प्रत्यास्थ (most elastic) किसे माना जाता है?",
+      "options": {
+        "A": {
+          "en": "Rubber",
+          "hi": "रबर"
+        },
+        "B": {
+          "en": "Brass",
+          "hi": "पीतल"
+        },
+        "C": {
+          "en": "Steel",
+          "hi": "स्टील (Steel)"
+        },
+        "D": {
+          "en": "Glass",
+          "hi": "कांच"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Elasticity is measured by Young's modulus (E = stress/strain). Step 2: Steel has a much higher E than rubber, so it is more elastic.",
+      "explanation_hi": "Step 1: प्रत्यास्थता यंग मापांक (E) से तय होती है। Step 2: स्टील का E रबर से बहुत अधिक होता है, इसलिए यह अधिक प्रत्यास्थ है।",
+      "exam_name": "RRB Jammu SSE / RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 9
+    },
+    {
+      "id": 304,
+      "set": 31,
+      "question_en": "What is the effect on Young's modulus of a wire if its radius is doubled under load P?",
+      "question_hi": "यदि लोड P के अधीन तार की त्रिज्या दोगुनी कर दी जाए, तो उसके यंग मापांक (Young's modulus) पर क्या प्रभाव पड़ेगा?",
+      "options": {
+        "A": {
+          "en": "Doubled",
+          "hi": "दोगुना हो जाएगा"
+        },
+        "B": {
+          "en": "Halved",
+          "hi": "आधा हो जाएगा"
+        },
+        "C": {
+          "en": "Becomes one-fourth",
+          "hi": "एक-चौथाई हो जाएगा"
+        },
+        "D": {
+          "en": "Remains unaffected",
+          "hi": "अप्रभावित रहेगा (Remains unaffected)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Young's modulus is an intrinsic property of the material. Step 2: It does not depend on dimensions like radius or length.",
+      "explanation_hi": "Step 1: यंग मापांक पदार्थ का आंतरिक गुण है। Step 2: यह त्रिज्या या लंबाई पर निर्भर नहीं करता।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 10
+    },
+    {
+      "id": 305,
+      "set": 31,
+      "question_en": "If the radius of a wire stretched by a load is halved, its Young's modulus will be:",
+      "question_hi": "यदि खींचे गए तार की त्रिज्या आधी कर दी जाए, तो उसका यंग मापांक कैसा होगा?",
+      "options": {
+        "A": {
+          "en": "Half",
+          "hi": "आधा"
+        },
+        "B": {
+          "en": "Unaffected",
+          "hi": "अप्रभावित (unaffected)"
+        },
+        "C": {
+          "en": "Doubled",
+          "hi": "दोगुना"
+        },
+        "D": {
+          "en": "Four times",
+          "hi": "चार गुना"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Young's modulus depends on material composition and temperature, not on geometry.",
+      "explanation_hi": "Step 1: यंग मापांक ज्यामिति बदलने से अप्रभावित रहता है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 26
+    },
+    {
+      "id": 306,
+      "set": 31,
+      "question_en": "The maximum strain energy that can be stored within the elastic limit in a body is known as:",
+      "question_hi": "इलास्टिक लिमिट के अंदर किसी पिंड में जमा होने वाली अधिकतम स्ट्रेन एनर्जी को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "modulus of resilience",
+          "hi": "मॉड्यूलस ऑफ रेजिलिएंस"
+        },
+        "B": {
+          "en": "impact energy",
+          "hi": "इम्पैक्ट एनर्जी"
+        },
+        "C": {
+          "en": "resilience",
+          "hi": "रेजिलिएंस"
+        },
+        "D": {
+          "en": "proof resilience",
+          "hi": "प्रूफ रेजिलिएंस (proof resilience)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Total maximum strain energy stored up to elastic limit is proof resilience.",
+      "explanation_hi": "Step 1: इलास्टिक लिमिट तक कुल अधिकतम स्ट्रेन एनर्जी को प्रूफ रेजिलिएंस कहते हैं।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Basic",
+      "source_page": 26
+    },
+    {
+      "id": 307,
+      "set": 31,
+      "question_en": "The maximum energy that can be absorbed up to the elastic limit without permanent distortion is called:",
+      "question_hi": "बिना स्थायी विकृति के इलास्टिक लिमिट तक अवशोषित अधिकतम ऊर्जा को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Proof resilience",
+          "hi": "प्रूफ रेजिलिएंस"
+        },
+        "B": {
+          "en": "Modulus of resilience",
+          "hi": "मॉड्यूलस ऑफ रेजिलिएंस"
+        },
+        "C": {
+          "en": "Toughness",
+          "hi": "टफनेस"
+        },
+        "D": {
+          "en": "Flexural rigidity",
+          "hi": "फ्लेक्सुरल रिजिडिटी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Proof resilience is the maximum elastic energy absorbed without permanent deformation.",
+      "explanation_hi": "Step 1: सही उत्तर प्रूफ रेजिलिएंस है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Basic",
+      "source_page": 27
+    },
+    {
+      "id": 308,
+      "set": 31,
+      "question_en": "What is the bending moment at the support of a simply supported beam?",
+      "question_hi": "सिंपली सपोर्टेड बीम के सपोर्ट पर बेंडिंग मोमेंट कितना होता है?",
+      "options": {
+        "A": {
+          "en": "1 kNm",
+          "hi": "1 kNm"
+        },
+        "B": {
+          "en": "0 kNm",
+          "hi": "0 kNm"
+        },
+        "C": {
+          "en": "WL/4",
+          "hi": "WL/4"
+        },
+        "D": {
+          "en": "WL^2/8",
+          "hi": "WL^2/8"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Hinged and roller supports do not transfer moment, so bending moment is zero at supports.",
+      "explanation_hi": "Step 1: सिंपली सपोर्टेड बीम के सपोर्ट पर बेंडिंग मोमेंट शून्य होता है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 52
+    },
+    {
+      "id": 309,
+      "set": 31,
+      "question_en": "The Poisson's ratio for rubber is:",
+      "question_hi": "रबर के लिए पॉइसन अनुपात (Poisson's ratio) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "0.4",
+          "hi": "0.4"
+        },
+        "B": {
+          "en": "0",
+          "hi": "0"
+        },
+        "C": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "D": {
+          "en": "0.2",
+          "hi": "0.2"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Rubber is nearly incompressible in volume, so its Poisson's ratio is 0.5.",
+      "explanation_hi": "Step 1: रबर के लिए पॉइसन अनुपात 0.5 होता है।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 8
+    },
+    {
+      "id": 310,
+      "set": 31,
+      "question_en": "The ability of a material to absorb energy when elastically deformed is:",
+      "question_hi": "इलास्टिक रूप से विकृत होने पर ऊर्जा अवशोषित करने की क्षमता क्या कहलाती है?",
+      "options": {
+        "A": {
+          "en": "Resilience",
+          "hi": "रेजिलिएंस (Resilience)"
+        },
+        "B": {
+          "en": "Ductility",
+          "hi": "डक्टिलिटी"
+        },
+        "C": {
+          "en": "Toughness",
+          "hi": "टफनेस"
+        },
+        "D": {
+          "en": "Yield stress",
+          "hi": "यील्ड स्ट्रेस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Resilience is the capacity to absorb energy elastically and recover it upon unloading.",
+      "explanation_hi": "Step 1: इलास्टिक रूप से ऊर्जा सोखने और छोड़ने की क्षमता रेजिलिएंस कहलाती है।",
+      "exam_name": "RRB Jammu SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 8
+    },
+    {
+      "id": 311,
+      "set": 32,
+      "question_en": "Compressive strength of cast iron compared to its tensile strength is:",
+      "question_hi": "कास्ट आयरन की संपीड़न सामर्थ्य (compressive strength), तन्य सामर्थ्य की तुलना में कैसी होती है?",
+      "options": {
+        "A": {
+          "en": "More",
+          "hi": "अधिक (More)"
+        },
+        "B": {
+          "en": "Less",
+          "hi": "कम"
+        },
+        "C": {
+          "en": "Same",
+          "hi": "समान"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Cast iron is a brittle material and its compressive strength is much higher than its tensile strength.",
+      "explanation_hi": "Step 1: कास्ट आयरन की संपीड़न सामर्थ्य तन्य सामर्थ्य से अधिक होती है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 16
+    },
+    {
+      "id": 312,
+      "set": 32,
+      "question_en": "The material having the same elastic properties in all directions is called:",
+      "question_hi": "सभी दिशाओं में समान प्रत्यास्थ गुण रखने वाले पदार्थ को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Ideal materials",
+          "hi": "आदर्श पदार्थ"
+        },
+        "B": {
+          "en": "Uniform materials",
+          "hi": "एकसमान पदार्थ"
+        },
+        "C": {
+          "en": "Isotropic materials",
+          "hi": "आइसोट्रोपिक पदार्थ (Isotropic materials)"
+        },
+        "D": {
+          "en": "Elastic materials",
+          "hi": "प्रत्यास्थ पदार्थ"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Isotropic materials show identical elastic properties in all directions.",
+      "explanation_hi": "Step 1: सभी दिशाओं में समान गुण वाले पदार्थ को आइसोट्रोपिक कहते हैं।",
+      "exam_name": "RRB Mumbai C&G SSE / Konkan Railway SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 16
+    },
+    {
+      "id": 313,
+      "set": 32,
+      "question_en": "The ultimate tensile strength (UTS) is:",
+      "question_hi": "अल्टीमेट टेन्साइल स्ट्रेंथ (UTS) क्या है?",
+      "options": {
+        "A": {
+          "en": "maximum load divided by original cross-sectional area",
+          "hi": "अधिकतम भार / मूल क्रॉस-सेक्शनल क्षेत्रफल"
+        },
+        "B": {
+          "en": "maximum load plus original area",
+          "hi": "अधिकतम भार + मूल क्षेत्रफल"
+        },
+        "C": {
+          "en": "maximum load sustained",
+          "hi": "केवल अधिकतम भार"
+        },
+        "D": {
+          "en": "square of load times area",
+          "hi": "भार और क्षेत्रफल का वर्ग"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: UTS = Maximum load / Original cross-sectional area.",
+      "explanation_hi": "Step 1: UTS = अधिकतम भार / मूल क्षेत्रफल।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 22
+    },
+    {
+      "id": 314,
+      "set": 32,
+      "question_en": "Flow stress corresponds to:",
+      "question_hi": "फ्लो स्ट्रेस (flow stress) किससे संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Fluid in motion",
+          "hi": "गतिशील द्रव"
+        },
+        "B": {
+          "en": "Breaking point",
+          "hi": "ब्रेकिंग पॉइंट"
+        },
+        "C": {
+          "en": "Plastic deformation of solids",
+          "hi": "ठोसों का प्लास्टिक विरूपण"
+        },
+        "D": {
+          "en": "Rupture stress",
+          "hi": "रप्चर स्ट्रेस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Flow stress is the instantaneous stress required to continue plastic deformation of a solid.",
+      "explanation_hi": "Step 1: फ्लो स्ट्रेस ठोस के प्लास्टिक विरूपण से जुड़ा है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 23
+    },
+    {
+      "id": 315,
+      "set": 32,
+      "question_en": "What strength is considered for a ductile material under cyclic load?",
+      "question_hi": "चक्रीय लोड (cyclic load) के अंतर्गत तन्य पदार्थ के लिए कौन सी सामर्थ्य मानी जाती है?",
+      "options": {
+        "A": {
+          "en": "Ultimate strength",
+          "hi": "अल्टीमेट स्ट्रेंथ"
+        },
+        "B": {
+          "en": "Yield strength",
+          "hi": "यील्ड स्ट्रेंथ"
+        },
+        "C": {
+          "en": "Endurance strength",
+          "hi": "एंड्योरेंस स्ट्रेंथ (Endurance strength)"
+        },
+        "D": {
+          "en": "Fracture strength",
+          "hi": "फ्रैक्चर स्ट्रेंथ"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Cyclic loading causes fatigue, so endurance strength is considered.",
+      "explanation_hi": "Step 1: चक्रीय लोड में एंड्योरेंस स्ट्रेंथ देखी जाती है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 24
+    },
+    {
+      "id": 316,
+      "set": 32,
+      "question_en": "The value of Poisson's ratio for any material cannot exceed:",
+      "question_hi": "किसी भी पदार्थ के लिए पॉइसन अनुपात का मान किससे अधिक नहीं हो सकता?",
+      "options": {
+        "A": {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        "B": {
+          "en": "1.414",
+          "hi": "1.414"
+        },
+        "C": {
+          "en": "1.0",
+          "hi": "1.0"
+        },
+        "D": {
+          "en": "0.5",
+          "hi": "0.5"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: From volumetric strain e_v = (sigma_x / E)*(1 - 2*mu) >= 0, mu <= 0.5.",
+      "explanation_hi": "Step 1: आयतन विकृति के नियम से mu का अधिकतम मान 0.5 होता है।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 24
+    },
+    {
+      "id": 317,
+      "set": 32,
+      "question_en": "Thermal expansion of a solid is employed in:",
+      "question_hi": "ठोस के थर्मल एक्सपेंशन का उपयोग इनमें से किसमें किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Thermocouple",
+          "hi": "थर्मोकपल"
+        },
+        "B": {
+          "en": "Resistance thermometer",
+          "hi": "रेजिस्टेंस थर्मामीटर"
+        },
+        "C": {
+          "en": "Bulb temperature",
+          "hi": "बल्ब टेम्परेचर"
+        },
+        "D": {
+          "en": "Bimetal element",
+          "hi": "बाइमेटल एलिमेंट (Bimetal element)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Bimetal strips bend due to differential thermal expansion of two bonded metals.",
+      "explanation_hi": "Step 1: बाइमेटल एलिमेंट में थर्मल एक्सपेंशन का उपयोग होता है।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 24
+    },
+    {
+      "id": 318,
+      "set": 32,
+      "question_en": "If the modulus of elasticity is zero, the material is said to be:",
+      "question_hi": "यदि प्रत्यास्थता मापांक (E) शून्य हो, तो पदार्थ को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Rigid",
+          "hi": "दृढ़"
+        },
+        "B": {
+          "en": "Elastic",
+          "hi": "प्रत्यास्थ"
+        },
+        "C": {
+          "en": "Flexible",
+          "hi": "लचीला"
+        },
+        "D": {
+          "en": "Plastic",
+          "hi": "प्लास्टिक (Plastic)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Zero slope on stress-strain diagram corresponds to an ideally plastic material.",
+      "explanation_hi": "Step 1: E = 0 होने पर पदार्थ प्लास्टिक माना जाता है।",
+      "exam_name": "RRB JE Bhopal Paper II",
+      "exam_year": "2015",
+      "exam_date": "26.08.2015",
+      "shift": "Shift-II",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 25
+    },
+    {
+      "id": 319,
+      "set": 32,
+      "question_en": "Bending, compressive, and tensile stresses respectively are calculated based on:",
+      "question_hi": "बेंडिंग, संपीड़न और तन्य स्ट्रेस क्रमशः किस क्षेत्रफल के आधार पर निकाले जाते हैं?",
+      "options": {
+        "A": {
+          "en": "Net area and gross area",
+          "hi": "नेट एरिया और ग्रॉस एरिया"
+        },
+        "B": {
+          "en": "Gross area and net area",
+          "hi": "ग्रॉस एरिया और नेट एरिया"
+        },
+        "C": {
+          "en": "Net area in both cases",
+          "hi": "दोनों में नेट एरिया"
+        },
+        "D": {
+          "en": "Gross area in both cases",
+          "hi": "दोनों में ग्रॉस एरिया"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Bending and compression use gross area; tension uses net area.",
+      "explanation_hi": "Step 1: बेंडिंग/संपीड़न के लिए ग्रॉस एरिया और तन्य के लिए नेट एरिया लिया जाता है।",
+      "exam_name": "RRB JE Bhopal Paper II",
+      "exam_year": "2015",
+      "exam_date": "26.08.2015",
+      "shift": "Shift-II",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 27
+    },
+    {
+      "id": 320,
+      "set": 32,
+      "question_en": "Resilience is best described as:",
+      "question_hi": "रेजिलिएंस (Resilience) को सबसे सही किस रूप में परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Maximum strain energy",
+          "hi": "अधिकतम स्ट्रेन एनर्जी"
+        },
+        "B": {
+          "en": "Recoverable strain energy",
+          "hi": "पुनः प्राप्त करने योग्य स्ट्रेन एनर्जी"
+        },
+        "C": {
+          "en": "Total potential energy",
+          "hi": "कुल स्थितिज ऊर्जा"
+        },
+        "D": {
+          "en": "Shear strain energy beyond Hooke's law",
+          "hi": "हुक के नियम से आगे शियर ऊर्जा"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Elastic strain energy recovered upon unloading is resilience.",
+      "explanation_hi": "Step 1: लोड हटाने पर वापस मिलने वाली स्ट्रेन एनर्जी रेजिलिएंस कहलाती है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Medium",
+      "source_page": 30
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 2,
+    "total_questions": 20,
+    "types_covered": [
+      "Shear Force and Bending Moment",
+      "Simple Stress and Strain",
+      "Strain Energy"
+    ]
+  }
+}

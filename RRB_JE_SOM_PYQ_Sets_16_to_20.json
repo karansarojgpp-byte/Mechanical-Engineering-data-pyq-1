@@ -1,0 +1,1716 @@
+{
+  "questions": [
+    {
+      "id": 151,
+      "set": 16,
+      "question_en": "Which of the following is the unit of strain?",
+      "question_hi": "निम्नलिखित में से कौन सी स्ट्रेन (विकृति) की इकाई है?",
+      "options": {
+        "A": {
+          "en": "Centimetre",
+          "hi": "सेंटीमीटर"
+        },
+        "B": {
+          "en": "Millimetre",
+          "hi": "मिलीमीटर"
+        },
+        "C": {
+          "en": "Micron",
+          "hi": "माइक्रोन"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Strain = Change in length / Original length. Step 2: Since both numerator and denominator have units of length, strain is a dimensionless (unitless) quantity.",
+      "explanation_hi": "Step 1: स्ट्रेन = लंबाई में परिवर्तन / मूल लंबाई। Step 2: दोनों राशियों की इकाई लंबाई होने के कारण यह मात्रकहीन (unitless) राशि है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 23
+    },
+    {
+      "id": 152,
+      "set": 16,
+      "question_en": "Slow plastic deformation of metals under a constant stress at high temperature is known as:",
+      "question_hi": "उच्च तापमान पर स्थिर प्रतिबल (constant stress) के अंतर्गत धातुओं के धीमे प्लास्टिक विरूपण को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Fatigue",
+          "hi": "फटीग"
+        },
+        "B": {
+          "en": "Plastic deformation",
+          "hi": "प्लास्टिक विरूपण"
+        },
+        "C": {
+          "en": "Creep",
+          "hi": "क्रीप (Creep)"
+        },
+        "D": {
+          "en": "Endurance",
+          "hi": "एंड्योरेंस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Creep is the slow, progressive plastic deformation of a material under constant stress over a long period, typically at elevated temperatures (e.g., boilers, turbines, IC engines).",
+      "explanation_hi": "Step 1: उच्च तापमान पर स्थिर लोड के तहत लंबे समय में होने वाले धीमे प्लास्टिक विरूपण को क्रीप (Creep) कहते हैं।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 23
+    },
+    {
+      "id": 153,
+      "set": 16,
+      "question_en": "Necking phenomenon in stress-strain curve is observed for:",
+      "question_hi": "स्ट्रेस-स्ट्रेन कर्व में नेकिंग (necking) की घटना किस पदार्थ में देखी जाती है?",
+      "options": {
+        "A": {
+          "en": "Brittle materials",
+          "hi": "भंगुर पदार्थों (Brittle materials) में"
+        },
+        "B": {
+          "en": "Ductile materials",
+          "hi": "तन्य पदार्थों (Ductile materials) में"
+        },
+        "C": {
+          "en": "Both brittle as well as ductile materials",
+          "hi": "भंगुर और तन्य दोनों में"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "उपरोक्त में से कोई नहीं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: In ductile materials (like mild steel), after reaching the ultimate tensile stress, the cross-sectional area reduces locally before fracture. This is called necking.",
+      "explanation_hi": "Step 1: तन्य पदार्थों (ductile materials) में अल्टीमेट स्ट्रेस के बाद टूटने से पहले क्रॉस-सेक्शन का क्षेत्रफल अचानक कम होने लगता है, जिसे नेकिंग कहते हैं।",
+      "exam_name": "Konkan Railway STA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 24
+    },
+    {
+      "id": 154,
+      "set": 16,
+      "question_en": "The property of a material which enables it to be drawn into wires with the application of tensile force is called:",
+      "question_hi": "किसी पदार्थ का वह गुण जिसके कारण उसे तन्य बल लगाकर तारों के रूप में खींचा जा सकता है, क्या कहलाता है?",
+      "options": {
+        "A": {
+          "en": "Plasticity",
+          "hi": "प्लास्टिसिटी"
+        },
+        "B": {
+          "en": "Elasticity",
+          "hi": "इलास्टिसिटी"
+        },
+        "C": {
+          "en": "Ductility",
+          "hi": "डक्टिलिटी (तन्यता)"
+        },
+        "D": {
+          "en": "Malleability",
+          "hi": "मैलियेबिलिटी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Ductility allows metals (like gold, silver, copper) to be drawn into thin wires without fracturing.",
+      "explanation_hi": "Step 1: डक्टिलिटी (तन्यता) के कारण धातुओं को बिना टूटे पतले तारों में खींचा जा सकता है।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 18
+    },
+    {
+      "id": 155,
+      "set": 16,
+      "question_en": "If a part is constrained to move and heated, it will develop:",
+      "question_hi": "यदि किसी पुर्जे को फैलने से रोककर गर्म किया जाए, तो उसमें कौन सा स्ट्रेस उत्पन्न होगा?",
+      "options": {
+        "A": {
+          "en": "Principal stress",
+          "hi": "प्रिंसिपल स्ट्रेस"
+        },
+        "B": {
+          "en": "Tensile stress",
+          "hi": "टेंसाइल स्ट्रेस"
+        },
+        "C": {
+          "en": "Compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस (संपीड़न प्रतिबल)"
+        },
+        "D": {
+          "en": "Shear stress",
+          "hi": "शियर स्ट्रेस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Heating causes a material to expand. Step 2: If rigid supports prevent this expansion, compressive thermal stress is induced: sigma_T = -E * alpha * delta_T.",
+      "explanation_hi": "Step 1: गर्म करने पर पदार्थ फैलने का प्रयास करता है। Step 2: यदि उसे फैलने से रोका जाए तो उसमें कंप्रेसिव थर्मल स्ट्रेस उत्पन्न होता है।",
+      "exam_name": "RRB Bhubaneswar JE-II / DMRC JE / BMRCL JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 18
+    },
+    {
+      "id": 156,
+      "set": 16,
+      "question_en": "The fatigue life of a part can be improved by:",
+      "question_hi": "किसी पुर्जे की फटीग लाइफ (fatigue life) को इनमें से किस प्रक्रिया से सुधारा जा सकता है?",
+      "options": {
+        "A": {
+          "en": "Electroplating",
+          "hi": "इलेक्ट्रोप्लेटिंग"
+        },
+        "B": {
+          "en": "Polishing",
+          "hi": "पॉलिशिंग"
+        },
+        "C": {
+          "en": "Shot peening",
+          "hi": "शॉट पीनिंग (Shot peening)"
+        },
+        "D": {
+          "en": "Heat treating",
+          "hi": "हीट ट्रीटमेंट"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Shot peening is a cold-working process that induces compressive residual stresses on the surface, which helps prevent crack initiation and improves fatigue life.",
+      "explanation_hi": "Step 1: शॉट पीनिंग से सतह पर कंप्रेसिव रेजिडुअल स्ट्रेस उत्पन्न होता है, जिससे दरारें नहीं फैलतीं और फटीग लाइफ बढ़ जाती है।",
+      "exam_name": "RRB Allahabad JE / DMRC JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 25
+    },
+    {
+      "id": 157,
+      "set": 16,
+      "question_en": "The longitudinal joint of a boiler shell is always a:",
+      "question_hi": "बॉयलर शेल का अनुदैर्ध्य जोड़ (longitudinal joint) हमेशा किस प्रकार का होता है?",
+      "options": {
+        "A": {
+          "en": "Lap joint",
+          "hi": "लैप जॉइंट"
+        },
+        "B": {
+          "en": "Butt joint",
+          "hi": "बट जॉइंट (Butt joint)"
+        },
+        "C": {
+          "en": "Lozenge joint",
+          "hi": "लोजेंज जॉइंट"
+        },
+        "D": {
+          "en": "Diamond joint",
+          "hi": "डायमंड जॉइंट"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: The longitudinal joint resists hoop stress, which is twice the longitudinal stress. Step 2: Therefore, a double-cover plate butt joint is always used for the longitudinal joint of a boiler shell.",
+      "explanation_hi": "Step 1: अनुदैर्ध्य जोड़ हूप स्ट्रेस को सहता है जो कि लोंगिट्यूडिनल स्ट्रेस का दोगुना होता है। Step 2: इसलिए इसमें हमेशा डबल कवर प्लेट बट जॉइंट का उपयोग किया जाता है।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 74
+    },
+    {
+      "id": 158,
+      "set": 16,
+      "question_en": "The maximum shear stress in a thin spherical shell subjected to internal pressure is:",
+      "question_hi": "आंतरिक दाब वाले पतले गोलाकार खोल (thin spherical shell) में अधिकतम इन-प्लेन शियर स्ट्रेस कितना होता है?",
+      "options": {
+        "A": {
+          "en": "pd/4t",
+          "hi": "pd/4t"
+        },
+        "B": {
+          "en": "pd/8t",
+          "hi": "pd/8t"
+        },
+        "C": {
+          "en": "0",
+          "hi": "0 (शून्य)"
+        },
+        "D": {
+          "en": "pd/2t",
+          "hi": "pd/2t"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a thin spherical shell, sigma_1 = sigma_2 = pd / (4t). Step 2: In-plane maximum shear stress tau_max = (sigma_1 - sigma_2) / 2 = 0.",
+      "explanation_hi": "Step 1: पतले गोले में sigma_1 = sigma_2 = pd / (4t)। Step 2: इसलिए इन-प्लेन शियर स्ट्रेस (sigma_1 - sigma_2)/2 = 0 होता है।",
+      "exam_name": "RRB Jammu SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 71
+    },
+    {
+      "id": 159,
+      "set": 16,
+      "question_en": "The most economical section of a beam to bear maximum bending moment is:",
+      "question_hi": "अधिकतम बेंडिंग मोमेंट सहने के लिए बीम का सबसे किफायती (economical) सेक्शन कौन सा है?",
+      "options": {
+        "A": {
+          "en": "Square",
+          "hi": "वर्गाकार"
+        },
+        "B": {
+          "en": "Rectangular",
+          "hi": "आयताकार"
+        },
+        "C": {
+          "en": "Circular",
+          "hi": "वृत्ताकार"
+        },
+        "D": {
+          "en": "I-section",
+          "hi": "I-सेक्शन (I-section)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Moment capacity M = sigma_max * Z. Step 2: For the same cross-sectional area, an I-section has the highest section modulus (Z), making it the most economical.",
+      "explanation_hi": "Step 1: मोमेंट क्षमता M = sigma_max * Z। Step 2: समान क्षेत्रफल के लिए I-सेक्शन का सेक्शन मॉड्यूलस (Z) सबसे अधिक होता है।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 52
+    },
+    {
+      "id": 160,
+      "set": 16,
+      "question_en": "In a cantilever beam loaded with a point load at the free end, failure will occur:",
+      "question_hi": "मुक्त सिरे पर पॉइंट लोड लगी कैंटिलीवर बीम में लोड बढ़ाने पर विफलता (failure) कहाँ होगी?",
+      "options": {
+        "A": {
+          "en": "in the middle",
+          "hi": "मध्य में"
+        },
+        "B": {
+          "en": "at the tip below the load",
+          "hi": "लोड के नीचे मुक्त सिरे पर"
+        },
+        "C": {
+          "en": "at the support (fixed end)",
+          "hi": "सपोर्ट (फिक्स्ड सिरे) पर"
+        },
+        "D": {
+          "en": "anywhere",
+          "hi": "कहीं भी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a cantilever beam, the bending moment is maximum at the fixed support (M = wL). Step 2: Therefore, failure occurs at the fixed end.",
+      "explanation_hi": "Step 1: कैंटिलीवर बीम में अधिकतम बेंडिंग मोमेंट फिक्स्ड सिरे पर होता है। Step 2: इसलिए बीम फिक्स्ड सिरे पर ही टूटती है।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 37
+    },
+    {
+      "id": 161,
+      "set": 17,
+      "question_en": "Hooke's law is valid up to:",
+      "question_hi": "हुक का नियम (Hooke's law) कहाँ तक मान्य होता है?",
+      "options": {
+        "A": {
+          "en": "Ultimate stress",
+          "hi": "अल्टीमेट स्ट्रेस"
+        },
+        "B": {
+          "en": "Breaking point",
+          "hi": "ब्रेकिंग पॉइंट"
+        },
+        "C": {
+          "en": "Elastic limit",
+          "hi": "इलास्टिक लिमिट"
+        },
+        "D": {
+          "en": "Limit of proportionality",
+          "hi": "प्रोपोर्शनल लिमिट (Limit of proportionality)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Stress is directly proportional to strain strictly up to the proportional limit (limit of proportionality).",
+      "explanation_hi": "Step 1: स्ट्रेस, स्ट्रेन के ठीक समानुपाती केवल प्रोपोर्शनल लिमिट (limit of proportionality) तक होता है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 13
+    },
+    {
+      "id": 162,
+      "set": 17,
+      "question_en": "The Charpy test is conducted to measure:",
+      "question_hi": "चार्पी टेस्ट (Charpy test) किस गुण को मापने के लिए किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Toughness",
+          "hi": "टफनेस (Toughness)"
+        },
+        "B": {
+          "en": "Creep strength",
+          "hi": "क्रीप स्ट्रेंथ"
+        },
+        "C": {
+          "en": "Fatigue strength",
+          "hi": "फटीग स्ट्रेंथ"
+        },
+        "D": {
+          "en": "Elastic strength of a material",
+          "hi": "इलास्टिक स्ट्रेंथ"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Both Izod and Charpy impact testing machines are used to measure the impact toughness of a material.",
+      "explanation_hi": "Step 1: इजोड और चार्पी इम्पैक्ट टेस्टिंग मशीनों का उपयोग टफनेस मापने के लिए किया जाता है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 16
+    },
+    {
+      "id": 163,
+      "set": 17,
+      "question_en": "If a material shows different properties in different directions, then it is called:",
+      "question_hi": "यदि कोई पदार्थ अलग-अलग दिशाओं में अलग-अलग गुण दर्शाता है, तो उसे क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Isotropic",
+          "hi": "आइसोट्रोपिक"
+        },
+        "B": {
+          "en": "Homogeneous",
+          "hi": "होमोजीनियस"
+        },
+        "C": {
+          "en": "Anisotropic",
+          "hi": "एनआइसोट्रोपिक (Anisotropic)"
+        },
+        "D": {
+          "en": "Heterogeneous",
+          "hi": "हेटेरोजीनियस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Anisotropic materials exhibit direction-dependent elastic properties (e.g., wood and composites).",
+      "explanation_hi": "Step 1: जो पदार्थ अलग-अलग दिशाओं में भिन्न-भिन्न गुण रखते हैं, उन्हें एनआइसोट्रोपिक (Anisotropic) कहते हैं।",
+      "exam_name": "RRB SSE (Shift-II)",
+      "exam_year": "2015",
+      "exam_date": "02.09.2015",
+      "shift": "Shift-II",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Basic",
+      "source_page": 16
+    },
+    {
+      "id": 164,
+      "set": 17,
+      "question_en": "Autofrettage is the method of:",
+      "question_hi": "ऑटोफ्रेटेज (Autofrettage) किसकी एक विधि है?",
+      "options": {
+        "A": {
+          "en": "Joining thick cylinders",
+          "hi": "मोटे सिलेंडरों को जोड़ने की"
+        },
+        "B": {
+          "en": "Calculating stresses in thick cylinders",
+          "hi": "मोटे सिलेंडरों में स्ट्रेस निकालने की"
+        },
+        "C": {
+          "en": "Prestressing thick cylinders",
+          "hi": "मोटे सिलेंडरों को प्रीस्ट्रेस (prestressing) करने की"
+        },
+        "D": {
+          "en": "Increasing the life of thick cylinders",
+          "hi": "मोटे सिलेंडरों की आयु बढ़ाने की"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Autofrettage prestresses thick cylinders by applying internal pressure to induce compressive residual stresses at the bore, increasing load capacity.",
+      "explanation_hi": "Step 1: ऑटोफ्रेटेज मोटे सिलेंडरों को प्रीस्ट्रेस करने की विधि है, जिससे उनकी दाब सहने की क्षमता बढ़ जाती है।",
+      "exam_name": "Konkan Railway STA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 73
+    },
+    {
+      "id": 165,
+      "set": 17,
+      "question_en": "Which equation is used to determine the thickness of a thick cylindrical shell with closed ends made of brittle material?",
+      "question_hi": "भंगुर पदार्थ (brittle material) से बने बंद सिरों वाले मोटे बेलनाकार खोल की मोटाई ज्ञात करने के लिए किस समीकरण का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Lame's equation",
+          "hi": "लैमे का समीकरण (Lame's equation)"
+        },
+        "B": {
+          "en": "Clavarino's equation",
+          "hi": "क्लावारिनो का समीकरण"
+        },
+        "C": {
+          "en": "Birnie's equation",
+          "hi": "बर्नी का समीकरण"
+        },
+        "D": {
+          "en": "Barlow's equation",
+          "hi": "बार्लो का समीकरण"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Lame's equation (based on Maximum Principal Stress Theory) is used for thick cylinders made of brittle materials.",
+      "explanation_hi": "Step 1: भंगुर पदार्थों के लिए मोटे सिलेंडर की मोटाई निकालने हेतु लैमे के समीकरण (Lame's equation) का प्रयोग होता है।",
+      "exam_name": "DMRC JE / Konkan Railway SSE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 73
+    },
+    {
+      "id": 166,
+      "set": 17,
+      "question_en": "In a thick cylinder pressurized from inside, the hoop stress is maximum at:",
+      "question_hi": "अंदर से दाब वाले एक मोटे सिलेंडर में हूप स्ट्रेस कहाँ अधिकतम होता है?",
+      "options": {
+        "A": {
+          "en": "the centre of the wall thickness",
+          "hi": "दीवार की मोटाई के केंद्र पर"
+        },
+        "B": {
+          "en": "the outer radius",
+          "hi": "बाहरी त्रिज्या पर"
+        },
+        "C": {
+          "en": "the inner radius",
+          "hi": "आंतरिक त्रिज्या (inner radius) पर"
+        },
+        "D": {
+          "en": "both the inner and the outer radii",
+          "hi": "आंतरिक और बाहरी दोनों त्रिज्याओं पर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: From Lame's equation, hoop stress is maximum at the inner radius and minimum at the outer radius.",
+      "explanation_hi": "Step 1: लैमे समीकरण के अनुसार आंतरिक दाब पर हूप स्ट्रेस आंतरिक त्रिज्या पर अधिकतम होता है।",
+      "exam_name": "RRB Bhubaneswar JE-II / RRB Chennai Technical",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 74
+    },
+    {
+      "id": 167,
+      "set": 17,
+      "question_en": "The ratio of longitudinal stress to hoop stress in a thin cylinder is:",
+      "question_hi": "एक पतले सिलेंडर में अनुदैर्ध्य स्ट्रेस (longitudinal stress) और हूप स्ट्रेस का अनुपात क्या होता है?",
+      "options": {
+        "A": {
+          "en": "1:2",
+          "hi": "1:2"
+        },
+        "B": {
+          "en": "2:1",
+          "hi": "2:1"
+        },
+        "C": {
+          "en": "1:1",
+          "hi": "1:1"
+        },
+        "D": {
+          "en": "1:4",
+          "hi": "1:4"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Longitudinal stress = pd/(4t) and hoop stress = pd/(2t). Step 2: Ratio = (pd/4t) / (pd/2t) = 1/2.",
+      "explanation_hi": "Step 1: अनुदैर्ध्य स्ट्रेस = pd/4t, हूप स्ट्रेस = pd/2t। Step 2: अनुपात = 1:2।",
+      "exam_name": "RRB Jammu SSE / RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 74
+    },
+    {
+      "id": 168,
+      "set": 17,
+      "question_en": "Which of the following is the correct definition of modulus of resilience?",
+      "question_hi": "मॉड्यूलस ऑफ रेजिलिएंस (modulus of resilience) की सही परिभाषा क्या है?",
+      "options": {
+        "A": {
+          "en": "Strain energy",
+          "hi": "स्ट्रेन एनर्जी"
+        },
+        "B": {
+          "en": "Strain energy per unit mass",
+          "hi": "प्रति इकाई द्रव्यमान स्ट्रेन एनर्जी"
+        },
+        "C": {
+          "en": "Strain energy per unit volume",
+          "hi": "प्रति इकाई आयतन प्रूफ रेजिलिएंस (Strain energy per unit volume)"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Modulus of resilience is defined as the proof resilience (maximum elastic strain energy) per unit volume of a material.",
+      "explanation_hi": "Step 1: किसी पदार्थ के प्रति इकाई आयतन में जमा अधिकतम इलास्टिक स्ट्रेन एनर्जी को मॉड्यूलस ऑफ रेजिलिएंस कहते हैं।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Basic",
+      "source_page": 30
+    },
+    {
+      "id": 169,
+      "set": 17,
+      "question_en": "The bending moment diagram for a simply supported beam with a central point load is:",
+      "question_hi": "केंद्र पर पॉइंट लोड लगी सिंपली सपोर्टेड बीम का बेंडिंग मोमेंट डायग्राम कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Parabola",
+          "hi": "पैराबोला"
+        },
+        "B": {
+          "en": "Hyperbola",
+          "hi": "हाइपरबोला"
+        },
+        "C": {
+          "en": "Rectangle",
+          "hi": "आयत"
+        },
+        "D": {
+          "en": "Triangle",
+          "hi": "त्रिभुज (Triangle)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: For a central point load W, BM increases linearly from 0 at supports to WL/4 at the centre, forming an isosceles triangle.",
+      "explanation_hi": "Step 1: बेंडिंग मोमेंट सिरों पर 0 से केंद्र पर WL/4 तक रैखिक रूप से बढ़ता है, इसलिए BMD एक त्रिभुज होता है।",
+      "exam_name": "DMRC JE / RRB Chandigarh SSE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 49
+    },
+    {
+      "id": 170,
+      "set": 17,
+      "question_en": "Concentric helical springs should be:",
+      "question_hi": "संकेंद्रित हेलिकल स्प्रिंग (concentric helical springs) को कैसे लपेटा जाना चाहिए?",
+      "options": {
+        "A": {
+          "en": "wound in same direction",
+          "hi": "समान दिशा में"
+        },
+        "B": {
+          "en": "wound with opposite hand helices",
+          "hi": "विपरीत दिशा के हेलिक्स (opposite hand helices) में"
+        },
+        "C": {
+          "en": "could be wound in any direction",
+          "hi": "किसी भी दिशा में"
+        },
+        "D": {
+          "en": "direction depends on load",
+          "hi": "लोड पर निर्भर करता है"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Winding concentric helical springs in opposite directions prevents the coils from locking into each other under load.",
+      "explanation_hi": "Step 1: इन्हें विपरीत दिशा में लपेटा जाता है ताकि लोड लगने पर कॉइल आपस में न फँसें।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Basic",
+      "source_page": 31
+    },
+    {
+      "id": 171,
+      "set": 18,
+      "question_en": "If a composite bar of copper and aluminium is heated (alpha_Al > alpha_Cu), the stresses developed in copper and aluminium will be:",
+      "question_hi": "यदि तांबे और एल्यूमीनियम की एक कंपोजिट बार को गर्म किया जाए (alpha_Al > alpha_Cu), तो तांबे और एल्यूमीनियम में उत्पन्न स्ट्रेस क्रमशः क्या होंगे?",
+      "options": {
+        "A": {
+          "en": "Compressive and tensile",
+          "hi": "कंप्रेसिव और टेंसाइल"
+        },
+        "B": {
+          "en": "Tensile and bending",
+          "hi": "टेंसाइल और बेंडिंग"
+        },
+        "C": {
+          "en": "Shearing and bending",
+          "hi": "शियरिंग और बेंडिंग"
+        },
+        "D": {
+          "en": "Tensile and compressive",
+          "hi": "टेंसाइल और कंप्रेसिव (Tensile and compressive)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Since alpha_Al > alpha_Cu, aluminium tries to expand more than copper. Step 2: Copper restricts aluminium (putting aluminium in compression), while aluminium pulls copper (putting copper in tension).",
+      "explanation_hi": "Step 1: alpha_Al > alpha_Cu होने से एल्यूमीनियम अधिक फैलना चाहता है। Step 2: अतः तांबे में टेंसाइल और एल्यूमीनियम में कंप्रेसिव स्ट्रेस उत्पन्न होता है।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 22
+    },
+    {
+      "id": 172,
+      "set": 18,
+      "question_en": "The percentage reduction in area in case of cast iron when subjected to tensile test is of the order of:",
+      "question_hi": "टेन्साइल टेस्ट में कास्ट आयरन के क्षेत्रफल में प्रतिशत कमी लगभग कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "10%",
+          "hi": "10%"
+        },
+        "B": {
+          "en": "0%",
+          "hi": "0%"
+        },
+        "C": {
+          "en": "20%",
+          "hi": "20%"
+        },
+        "D": {
+          "en": "25%",
+          "hi": "25%"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Cast iron is a brittle material and fractures suddenly without plastic deformation or necking. Thus, percentage reduction in area is ~0%.",
+      "explanation_hi": "Step 1: कास्ट आयरन भंगुर पदार्थ है और बिना प्लास्टिक विरूपण के टूट जाता है, इसलिए क्षेत्रफल में कमी लगभग 0% होती है।",
+      "exam_name": "RRB Chandigarh SSE / DMRC JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 173,
+      "set": 18,
+      "question_en": "The ratio of stress produced by a suddenly applied load to that produced by the same load when gradually applied is:",
+      "question_hi": "अचानक लगाए गए लोड (sudden load) से उत्पन्न स्ट्रेस और धीरे-धीरे लगाए गए लोड (gradual load) से उत्पन्न स्ट्रेस का अनुपात कितना होता है?",
+      "options": {
+        "A": {
+          "en": "4",
+          "hi": "4"
+        },
+        "B": {
+          "en": "2",
+          "hi": "2"
+        },
+        "C": {
+          "en": "1",
+          "hi": "1"
+        },
+        "D": {
+          "en": "1/2",
+          "hi": "1/2"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: sigma_sudden = 2 * P/A, while sigma_gradual = P/A. Step 2: Ratio = 2.",
+      "explanation_hi": "Step 1: अचानक लोड से उत्पन्न स्ट्रेस, धीरे-धीरे लगाए गए लोड के स्ट्रेस का 2 गुना होता है।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 18
+    },
+    {
+      "id": 174,
+      "set": 18,
+      "question_en": "For steel, the ultimate strength in shear as compared to tension is nearly:",
+      "question_hi": "स्टील के लिए शियर में अल्टीमेट स्ट्रेंथ, टेंशन की तुलना में लगभग कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "Same",
+          "hi": "समान"
+        },
+        "B": {
+          "en": "Half",
+          "hi": "आधी"
+        },
+        "C": {
+          "en": "One-third",
+          "hi": "एक-तिहाई"
+        },
+        "D": {
+          "en": "Two-third",
+          "hi": "दो-तिहाई (Two-third)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: For steel, tau_u / sigma_u ≈ 2/3.",
+      "explanation_hi": "Step 1: स्टील के लिए शियर में अल्टीमेट स्ट्रेंथ, टेंशन का लगभग 2/3 भाग होती है।",
+      "exam_name": "RRB Bhopal TM SSE / RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 16
+    },
+    {
+      "id": 175,
+      "set": 18,
+      "question_en": "The torsional rigidity of a shaft is expressed by the:",
+      "question_hi": "किसी शाफ्ट की टॉर्शनल रिजिडिटी (torsional rigidity) को किसके द्वारा व्यक्त किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Fastest speed it can run",
+          "hi": "अधिकतम गति"
+        },
+        "B": {
+          "en": "Maximum torque it can transmit",
+          "hi": "अधिकतम टॉर्क"
+        },
+        "C": {
+          "en": "Maximum power at fastest speed",
+          "hi": "अधिकतम पावर"
+        },
+        "D": {
+          "en": "Torque required to produce a twist of one radian per unit length",
+          "hi": "इकाई लंबाई में एक रेडियन मरोड़ पैदा करने वाला टॉर्क"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: From T/J = G*theta/l, torsional rigidity GJ = (T * l) / theta. Step 2: When theta = 1 rad and l = 1, T = GJ.",
+      "explanation_hi": "Step 1: टॉर्शनल रिजिडिटी GJ = (T * l) / theta, यानी इकाई लंबाई में 1 रेडियन ट्विस्ट के लिए आवश्यक टॉर्क।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "1st Shift",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 55
+    },
+    {
+      "id": 176,
+      "set": 18,
+      "question_en": "Magnitude of shear stress induced in a shaft due to applied torque varies from:",
+      "question_hi": "टॉर्क के कारण शाफ्ट में उत्पन्न शियर स्ट्रेस का मान कैसे बदलता है?",
+      "options": {
+        "A": {
+          "en": "maximum at centre to zero at circumference",
+          "hi": "केंद्र पर अधिकतम, परिधि पर शून्य"
+        },
+        "B": {
+          "en": "maximum at centre to minimum at circumference",
+          "hi": "केंद्र पर अधिकतम, परिधि पर न्यूनतम"
+        },
+        "C": {
+          "en": "zero at centre to maximum at circumference",
+          "hi": "केंद्र पर शून्य, परिधि पर अधिकतम"
+        },
+        "D": {
+          "en": "minimum at centre to maximum at circumference",
+          "hi": "केंद्र पर न्यूनतम, परिधि पर अधिकतम"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: From torsion equation, tau is directly proportional to radius r. Step 2: At centre (r = 0), tau = 0; at circumference (r = R), tau is maximum.",
+      "explanation_hi": "Step 1: tau, त्रिज्या r के समानुपाती होता है। Step 2: केंद्र पर शून्य और बाहरी परिधि पर अधिकतम होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 56
+    },
+    {
+      "id": 177,
+      "set": 18,
+      "question_en": "For the same cross-sectional area (or weight), .......... shafts have higher strength and rigidity than .......... shafts.",
+      "question_hi": "समान क्रॉस-सेक्शनल क्षेत्रफल (या वजन) के लिए .......... शाफ्ट की स्ट्रेंथ और रिजिडिटी .......... शाफ्ट से अधिक होती है।",
+      "options": {
+        "A": {
+          "en": "solid, hollow",
+          "hi": "ठोस, खोखले"
+        },
+        "B": {
+          "en": "hollow, solid",
+          "hi": "खोखले, ठोस (hollow, solid)"
+        },
+        "C": {
+          "en": "Both are equal",
+          "hi": "दोनों बराबर"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: For the same weight and length, a hollow shaft has a higher polar section modulus (Z_p) than a solid shaft, giving it greater strength and rigidity.",
+      "explanation_hi": "Step 1: समान वजन और लंबाई के लिए खोखले शाफ्ट का पोलर सेक्शन मॉड्यूलस ठोस शाफ्ट से अधिक होता है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 56
+    },
+    {
+      "id": 178,
+      "set": 18,
+      "question_en": "Two shafts A and B are of the same material. Diameter of shaft B is thrice of A. What is the ratio of power transmitted by A to B?",
+      "question_hi": "समान पदार्थ के दो शाफ्ट A और B में B का व्यास A का 3 गुना है। उनके द्वारा संचरित पावर का अनुपात (P_A / P_B) क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        "B": {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        "C": {
+          "en": "1/27",
+          "hi": "1/27"
+        },
+        "D": {
+          "en": "1/81",
+          "hi": "1/81"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Power P is proportional to D^3. Step 2: P_A / P_B = (D_A / D_B)^3 = (1/3)^3 = 1/27.",
+      "explanation_hi": "Step 1: P_A / P_B = (1/3)^3 = 1/27।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 57
+    },
+    {
+      "id": 179,
+      "set": 18,
+      "question_en": "The ratio of the polar moment of inertia to the maximum radius of a shaft section is called:",
+      "question_hi": "शाफ्ट के पोलर मोमेंट ऑफ इनर्शिया और अधिकतम त्रिज्या के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "moment of resistance",
+          "hi": "मोमेंट ऑफ रेजिस्टेंस"
+        },
+        "B": {
+          "en": "modulus of rigidity",
+          "hi": "मॉड्यूलस ऑफ रिजिडिटी"
+        },
+        "C": {
+          "en": "polar modulus",
+          "hi": "पोलर मॉड्यूलस (Polar modulus)"
+        },
+        "D": {
+          "en": "sectional modulus",
+          "hi": "सेक्शनल मॉड्यूलस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Polar modulus Z_p = J / r_max. It is a direct measure of the torsional strength of a shaft.",
+      "explanation_hi": "Step 1: पोलर मॉड्यूलस Z_p = J / r_max होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 57
+    },
+    {
+      "id": 180,
+      "set": 18,
+      "question_en": "When a shaft is subjected to a bending moment M and a twisting moment T, the equivalent twisting moment is equal to:",
+      "question_hi": "जब किसी शाफ्ट पर बेंडिंग मोमेंट M और ट्विस्टिंग मोमेंट T एक साथ लगते हैं, तो तुल्य ट्विस्टिंग मोमेंट (equivalent torque) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "M + T",
+          "hi": "M + T"
+        },
+        "B": {
+          "en": "M^2 + T^2",
+          "hi": "M^2 + T^2"
+        },
+        "C": {
+          "en": "sqrt(M^2 + T^2)",
+          "hi": "sqrt(M^2 + T^2)"
+        },
+        "D": {
+          "en": "sqrt(M^2 - T^2)",
+          "hi": "sqrt(M^2 - T^2)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Equivalent twisting moment T_e = sqrt(M^2 + T^2).",
+      "explanation_hi": "Step 1: तुल्य ट्विस्टिंग मोमेंट T_e = sqrt(M^2 + T^2) होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 58
+    },
+    {
+      "id": 181,
+      "set": 19,
+      "question_en": "A uniform straight rod is subjected to axial load. Which of the following statements is correct?",
+      "question_hi": "एक सीधी छड़ पर अक्षीय लोड लगा है। इनमें से कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "en": "Maximum shear stress on transverse plane",
+          "hi": "अधिकतम शियर स्ट्रेस अनुप्रस्थ तल पर"
+        },
+        "B": {
+          "en": "Maximum normal stress at 45° plane",
+          "hi": "अधिकतम नॉर्मल स्ट्रेस 45° तल पर"
+        },
+        "C": {
+          "en": "Maximum shear stress on the plane inclined at 45° to axis of rod",
+          "hi": "अधिकतम शियर स्ट्रेस अक्ष से 45° झुके तल पर"
+        },
+        "D": {
+          "en": "Zero shear stress on any inclined plane",
+          "hi": "किसी भी झुके तल पर शून्य शियर स्ट्रेस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: tau = (sigma / 2) * sin(2*theta). Step 2: Shear stress is maximum when sin(2*theta) = 1, i.e., theta = 45°.",
+      "explanation_hi": "Step 1: tau = (sigma/2) * sin(2*theta)। Step 2: theta = 45° पर शियर स्ट्रेस अधिकतम (sigma/2) होता है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 7
+    },
+    {
+      "id": 182,
+      "set": 19,
+      "question_en": "The elongation produced in a uniform bar of length L due to its self-weight W is given by:",
+      "question_hi": "स्वयं के भार W के कारण L लंबाई की एकसमान छड़ में उत्पन्न विस्तार (elongation) का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "WL / (2AE)",
+          "hi": "WL / (2AE)"
+        },
+        "B": {
+          "en": "2WL / (AE)",
+          "hi": "2WL / (AE)"
+        },
+        "C": {
+          "en": "WL / (AE)",
+          "hi": "WL / (AE)"
+        },
+        "D": {
+          "en": "WL / (4AE)",
+          "hi": "WL / (4AE)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Elongation due to self-weight is half of that caused by the same load applied at the free end: delta = WL / (2AE).",
+      "explanation_hi": "Step 1: स्वयं के भार से विस्तार delta = WL / (2AE) होता है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 183,
+      "set": 19,
+      "question_en": "Which formula correctly depicts the elongation in a tapered rod of diameters d_1 and d_2 under axial load P?",
+      "question_hi": "d_1 और d_2 व्यास वाली टेपर्ड छड़ (tapered rod) में अक्षीय लोड P के कारण विस्तार का सही सूत्र कौन सा है?",
+      "options": {
+        "A": {
+          "en": "PL / (AE)",
+          "hi": "PL / (AE)"
+        },
+        "B": {
+          "en": "WL / (AE)",
+          "hi": "WL / (AE)"
+        },
+        "C": {
+          "en": "WL^2 / (2AE)",
+          "hi": "WL^2 / (2AE)"
+        },
+        "D": {
+          "en": "4PL / (pi * d_1 * d_2 * E)",
+          "hi": "4PL / (pi * d_1 * d_2 * E)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Standard formula for elongation of a circular tapered bar is delta = 4PL / (pi * E * d_1 * d_2).",
+      "explanation_hi": "Step 1: टेपर्ड छड़ के विस्तार का सूत्र delta = 4PL / (pi * E * d_1 * d_2) होता है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 11
+    },
+    {
+      "id": 184,
+      "set": 19,
+      "question_en": "The maximum stress produced in a bar of tapering section is at:",
+      "question_hi": "टेपरिंग सेक्शन की छड़ में अधिकतम स्ट्रेस कहाँ उत्पन्न होता है?",
+      "options": {
+        "A": {
+          "en": "smaller end",
+          "hi": "छोटे सिरे (smaller end) पर"
+        },
+        "B": {
+          "en": "larger end",
+          "hi": "बड़े सिरे पर"
+        },
+        "C": {
+          "en": "middle",
+          "hi": "मध्य में"
+        },
+        "D": {
+          "en": "anywhere",
+          "hi": "कहीं भी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Stress sigma = F / A. Step 2: Since the smaller end has the minimum cross-sectional area, stress is maximum there.",
+      "explanation_hi": "Step 1: क्षेत्रफल कम होने से छोटे सिरे पर स्ट्रेस अधिकतम होता है।",
+      "exam_name": "RRB JE (Green Paper) / RRB Malda SSE",
+      "exam_year": "2014",
+      "exam_date": "14.12.2014",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 17
+    },
+    {
+      "id": 185,
+      "set": 19,
+      "question_en": "If a load W is applied instantaneously on a bar of cross-section A, the stress induced in the worst case is:",
+      "question_hi": "यदि A क्षेत्रफल वाली छड़ पर लोड W अचानक लगाया जाए, तो उत्पन्न अधिकतम स्ट्रेस कितना होगा?",
+      "options": {
+        "A": {
+          "en": "W/A",
+          "hi": "W/A"
+        },
+        "B": {
+          "en": "W/2A",
+          "hi": "W/2A"
+        },
+        "C": {
+          "en": "2W/A",
+          "hi": "2W/A"
+        },
+        "D": {
+          "en": "(2W/A) * factor > 1",
+          "hi": "(2W/A) * factor > 1"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Impact stress = (W/A) * (1 + sqrt(1 + 2h/delta_l)). Step 2: For suddenly applied load, h = 0, so sigma = 2W/A.",
+      "explanation_hi": "Step 1: अचानक लोड (h = 0) के लिए स्ट्रेस sigma = 2W/A होता है।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Simple Stress and Strain",
+      "difficulty": "Medium",
+      "source_page": 17
+    },
+    {
+      "id": 186,
+      "set": 19,
+      "question_en": "For pure shear stress tau, the shear strain energy stored per unit volume is:",
+      "question_hi": "शुद्ध शियर स्ट्रेस tau के लिए प्रति इकाई आयतन जमा शियर स्ट्रेन एनर्जी कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "tau^2 * (1 + mu) / E",
+          "hi": "tau^2 * (1 + mu) / E"
+        },
+        "B": {
+          "en": "tau^2 * (1 + mu) / (2E)",
+          "hi": "tau^2 * (1 + mu) / (2E)"
+        },
+        "C": {
+          "en": "2 * tau^2 * (1 + mu) / E",
+          "hi": "2 * tau^2 * (1 + mu) / E"
+        },
+        "D": {
+          "en": "tau^2 * (2 + mu) / (2E)",
+          "hi": "tau^2 * (2 + mu) / (2E)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Shear strain energy per unit volume U = tau^2 / (2G). Step 2: Since E = 2G(1 + mu), 2G = E / (1 + mu). Step 3: U = tau^2 * (1 + mu) / E.",
+      "explanation_hi": "Step 1: U = tau^2 / (2G) और 2G = E / (1 + mu)। Step 2: U = tau^2 * (1 + mu) / E।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Medium",
+      "source_page": 20
+    },
+    {
+      "id": 187,
+      "set": 19,
+      "question_en": "The effective length 'L' of a column hinged at both ends compared to its actual length 'l' is:",
+      "question_hi": "दोनों सिरों पर हिंज (hinged) किए गए कॉलम की प्रभावी लंबाई 'L' उसकी वास्तविक लंबाई 'l' की तुलना में कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "L = l/2",
+          "hi": "L = l/2"
+        },
+        "B": {
+          "en": "L = l",
+          "hi": "L = l"
+        },
+        "C": {
+          "en": "L = 2l^2",
+          "hi": "L = 2l^2"
+        },
+        "D": {
+          "en": "L = 2l",
+          "hi": "L = 2l"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: For a column with both ends hinged/pinned, effective length L_e = l.",
+      "explanation_hi": "Step 1: दोनों सिरों पर हिंज किए गए कॉलम के लिए L_e = l होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 35
+    },
+    {
+      "id": 188,
+      "set": 19,
+      "question_en": "In a simply supported beam carrying a uniformly distributed load, the upper layer of the beam will be in:",
+      "question_hi": "UDL वाली सिंपली सपोर्टेड बीम की ऊपरी परत किस अवस्था में होती है?",
+      "options": {
+        "A": {
+          "en": "Tension",
+          "hi": "तनाव (Tension)"
+        },
+        "B": {
+          "en": "Compression",
+          "hi": "संपीड़न (Compression)"
+        },
+        "C": {
+          "en": "Both",
+          "hi": "दोनों"
+        },
+        "D": {
+          "en": "Either (a) or (b)",
+          "hi": "A या B"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Under downward load, a simply supported beam sags. The top layers experience compression and bottom layers experience tension.",
+      "explanation_hi": "Step 1: नीचे की ओर झुकने (sagging) से ऊपरी परत में संपीड़न (compression) होता है।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 45
+    },
+    {
+      "id": 189,
+      "set": 19,
+      "question_en": "Which of the following beams is classified as a statically indeterminate beam?",
+      "question_hi": "निम्नलिखित में से कौन सी बीम स्टैटिकली इनडिटरमिनेट (statically indeterminate) बीम है?",
+      "options": {
+        "A": {
+          "en": "Simply supported beam",
+          "hi": "सिंपली सपोर्टेड बीम"
+        },
+        "B": {
+          "en": "Overhanging beam",
+          "hi": "ओवरहैंगिंग बीम"
+        },
+        "C": {
+          "en": "Fixed beam",
+          "hi": "फिक्स्ड बीम (Fixed beam)"
+        },
+        "D": {
+          "en": "Cantilever beam",
+          "hi": "कैंटिलीवर बीम"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A fixed beam has more unknown reactions than available static equilibrium equations, so it is statically indeterminate.",
+      "explanation_hi": "Step 1: फिक्स्ड बीम में अज्ञात प्रतिक्रियाओं की संख्या संतुलन समीकरणों से अधिक होती है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "9:00 AM-11:00 AM",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 33
+    },
+    {
+      "id": 190,
+      "set": 19,
+      "question_en": "Which condition is TRUE for shafts connected in parallel to each other?",
+      "question_hi": "समानांतर क्रम (parallel) में जुड़े शाफ्ट के लिए कौन सी शर्त सही है?",
+      "options": {
+        "A": {
+          "en": "theta_1 = theta_2",
+          "hi": "theta_1 = theta_2"
+        },
+        "B": {
+          "en": "T = T_1 + T_2",
+          "hi": "T = T_1 + T_2"
+        },
+        "C": {
+          "en": "theta = theta_1 + theta_2",
+          "hi": "theta = theta_1 + theta_2"
+        },
+        "D": {
+          "en": "Both theta_1 = theta_2 and T = T_1 + T_2",
+          "hi": "theta_1 = theta_2 और T = T_1 + T_2 दोनों"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: For shafts connected in parallel, the angle of twist is equal (theta_1 = theta_2) and total torque is the sum (T = T_1 + T_2).",
+      "explanation_hi": "Step 1: समानांतर शाफ्ट में मरोड़ कोण समान होता है और कुल टॉर्क दोनों का योग होता है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 59
+    },
+    {
+      "id": 191,
+      "set": 20,
+      "question_en": "Which of the following represents the polar modulus of a hollow shaft (D_o = external dia, D_i = internal dia)?",
+      "question_hi": "एक खोखले शाफ्ट का पोलर मॉड्यूलस (polar modulus) क्या होता है?",
+      "options": {
+        "A": {
+          "en": "[16*pi / D_o] * (D_o^4 - D_i^4)",
+          "hi": "[16*pi / D_o] * (D_o^4 - D_i^4)"
+        },
+        "B": {
+          "en": "[pi / (16*D_o)] * (D_o^4 - D_i^4)",
+          "hi": "[pi / (16*D_o)] * (D_o^4 - D_i^4)"
+        },
+        "C": {
+          "en": "[pi / (16*D_o)] * (D_o^3 - D_i^3)",
+          "hi": "[pi / (16*D_o)] * (D_o^3 - D_i^3)"
+        },
+        "D": {
+          "en": "[16 / (pi*D_o)] * (D_o^4 - D_i^4)",
+          "hi": "[16 / (pi*D_o)] * (D_o^4 - D_i^4)"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Z_p = J / (D_o / 2) = [(pi / 32) * (D_o^4 - D_i^4)] / (D_o / 2) = [pi / (16*D_o)] * (D_o^4 - D_i^4).",
+      "explanation_hi": "Step 1: Z_p = J / R = [pi / (16*D_o)] * (D_o^4 - D_i^4)।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "2:30-4:30 PM",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 55
+    },
+    {
+      "id": 192,
+      "set": 20,
+      "question_en": "For a thin cylindrical pressure vessel with inside radius R, thickness t, and pressure P, what is the longitudinal stress?",
+      "question_hi": "R आंतरिक त्रिज्या, t मोटाई और P आंतरिक दाब वाले पतले सिलेंडर में अनुदैर्ध्य स्ट्रेस (longitudinal stress) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "2PR / t",
+          "hi": "2PR / t"
+        },
+        "B": {
+          "en": "PR / (2t)",
+          "hi": "PR / (2t)"
+        },
+        "C": {
+          "en": "PR / t",
+          "hi": "PR / t"
+        },
+        "D": {
+          "en": "3PR / (2t)",
+          "hi": "3PR / (2t)"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: sigma_l = Pd / (4t). Step 2: Substitute d = 2R => sigma_l = P(2R) / (4t) = PR / (2t).",
+      "explanation_hi": "Step 1: sigma_l = Pd / (4t) = P(2R) / (4t) = PR / (2t)।",
+      "exam_name": "RRB JE (Re-Exam)",
+      "exam_year": "2025",
+      "exam_date": "04.06.2025",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 70
+    },
+    {
+      "id": 193,
+      "set": 20,
+      "question_en": "If the area under the shear force diagram between two specified points is P, then the difference in bending moments at those points is:",
+      "question_hi": "यदि दो बिंदुओं के बीच शियर फोर्स डायग्राम का क्षेत्रफल P है, तो उन बिंदुओं पर बेंडिंग मोमेंट का अंतर कितना होगा?",
+      "options": {
+        "A": {
+          "en": "P/2",
+          "hi": "P/2"
+        },
+        "B": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "C": {
+          "en": "2P",
+          "hi": "2P"
+        },
+        "D": {
+          "en": "P",
+          "hi": "P"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Since dM/dx = V, integrating gives M_B - M_A = area under SFD between A and B = P.",
+      "explanation_hi": "Step 1: दो बिंदुओं के बीच बेंडिंग मोमेंट का अंतर उनके बीच SFD के क्षेत्रफल के बराबर होता है, यानी P।",
+      "exam_name": "RRB JE (Re-Exam)",
+      "exam_year": "2025",
+      "exam_date": "04.06.2025",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 32
+    },
+    {
+      "id": 194,
+      "set": 20,
+      "question_en": "The maximum bending moment at the centre of a laminated (leaf) spring of span L due to central load W is:",
+      "question_hi": "L स्पैन और केंद्रीय लोड W वाली लैमिनेटेड (लीफ) स्प्रिंग के केंद्र पर अधिकतम बेंडिंग मोमेंट कितना होता है?",
+      "options": {
+        "A": {
+          "en": "WL/4",
+          "hi": "WL/4"
+        },
+        "B": {
+          "en": "WL/6",
+          "hi": "WL/6"
+        },
+        "C": {
+          "en": "WL",
+          "hi": "WL"
+        },
+        "D": {
+          "en": "WL/2",
+          "hi": "WL/2"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A leaf spring acts like a simply supported beam with central load W. Step 2: Maximum bending moment at centre = WL/4.",
+      "explanation_hi": "Step 1: लीफ स्प्रिंग एक सिंपली सपोर्टेड बीम की तरह कार्य करती है, इसलिए अधिकतम बेंडिंग मोमेंट = WL/4।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Advanced",
+      "source_page": 67
+    },
+    {
+      "id": 195,
+      "set": 20,
+      "question_en": "Given wire diameter d, mean coil radius R, active coils n, and modulus of rigidity G, what is the stiffness of a close-coiled helical spring?",
+      "question_hi": "क्लोज्ड कॉइल्ड हेलिकल स्प्रिंग की स्टिफनेस (stiffness) का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "Gd^4 / (64R^3 n)",
+          "hi": "Gd^4 / (64R^3 n)"
+        },
+        "B": {
+          "en": "Gd^3 / (64R^3 n)",
+          "hi": "Gd^3 / (64R^3 n)"
+        },
+        "C": {
+          "en": "Gd^4 / (32R^3 n)",
+          "hi": "Gd^4 / (32R^3 n)"
+        },
+        "D": {
+          "en": "Gd^4 / (64R^2 n)",
+          "hi": "Gd^4 / (64R^2 n)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Deflection delta = (64 * W * R^3 * n) / (G * d^4). Step 2: Stiffness K = W / delta = Gd^4 / (64R^3 n).",
+      "explanation_hi": "Step 1: स्टिफनेस K = W / delta = Gd^4 / (64R^3 n)।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Advanced",
+      "source_page": 70
+    },
+    {
+      "id": 196,
+      "set": 20,
+      "question_en": "The diameter d of a solid shaft transmitting torque T with allowable shear stress tau is:",
+      "question_hi": "टॉर्क T संचरित करने वाले और अनुमेय शियर स्ट्रेस tau वाले ठोस शाफ्ट का व्यास d कितना होगा?",
+      "options": {
+        "A": {
+          "en": "(16T / pi*tau)^(1/3)",
+          "hi": "(16T / pi*tau)^(1/3)"
+        },
+        "B": {
+          "en": "(32T / pi*tau)^(1/3)",
+          "hi": "(32T / pi*tau)^(1/3)"
+        },
+        "C": {
+          "en": "(4T / pi*tau)^(1/3)",
+          "hi": "(4T / pi*tau)^(1/3)"
+        },
+        "D": {
+          "en": "(64T / pi*tau)^(1/3)",
+          "hi": "(64T / pi*tau)^(1/3)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: T = (pi/16) * d^3 * tau. Step 2: d^3 = 16T / (pi*tau) => d = (16T / pi*tau)^(1/3).",
+      "explanation_hi": "Step 1: d = (16T / pi*tau)^(1/3)।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 64
+    },
+    {
+      "id": 197,
+      "set": 20,
+      "question_en": "The ratio of average shear stress to maximum shear stress in a beam with square cross-section is:",
+      "question_hi": "वर्गाकार क्रॉस-सेक्शन वाली बीम में औसत शियर स्ट्रेस और अधिकतम शियर स्ट्रेस का अनुपात कितना होता है?",
+      "options": {
+        "A": {
+          "en": "1",
+          "hi": "1"
+        },
+        "B": {
+          "en": "2/3",
+          "hi": "2/3"
+        },
+        "C": {
+          "en": "3/2",
+          "hi": "3/2"
+        },
+        "D": {
+          "en": "2",
+          "hi": "2"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: For square/rectangular section, tau_max = (3/2) * tau_avg. Step 2: Therefore, tau_avg / tau_max = 2/3.",
+      "explanation_hi": "Step 1: tau_avg / tau_max = 2/3।",
+      "exam_name": "Konkan Railway STA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 44
+    },
+    {
+      "id": 198,
+      "set": 20,
+      "question_en": "The distribution of stresses in a thick spherical shell is:",
+      "question_hi": "एक मोटे गोलाकार खोल (thick spherical shell) में स्ट्रेस का वितरण कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Parabolic in nature",
+          "hi": "परवलयिक"
+        },
+        "B": {
+          "en": "Uniform in nature",
+          "hi": "एकसमान"
+        },
+        "C": {
+          "en": "Cubic in nature",
+          "hi": "क्यूबिक (Cubic in nature)"
+        },
+        "D": {
+          "en": "Hyperbolic in nature",
+          "hi": "हाइपरबोलिक"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a thick spherical shell, stress varies inversely as the cube of radius (1/r^3), so it is cubic in nature.",
+      "explanation_hi": "Step 1: मोटे गोले में स्ट्रेस त्रिज्या के घन के व्युत्क्रमानुपाती होता है, इसलिए इसका वितरण क्यूबिक होता है।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 74
+    },
+    {
+      "id": 199,
+      "set": 20,
+      "question_en": "If the degree of the shear force diagram is x, then:",
+      "question_hi": "यदि शियर फोर्स डायग्राम (SFD) की डिग्री x है, तो:",
+      "options": {
+        "A": {
+          "en": "degree of loading curve is x + 1",
+          "hi": "लोडिंग कर्व की डिग्री x + 1 होगी"
+        },
+        "B": {
+          "en": "degree of BMD is x - 1",
+          "hi": "BMD की डिग्री x - 1 होगी"
+        },
+        "C": {
+          "en": "degree of BMD is x + 1",
+          "hi": "BMD की डिग्री x + 1 होगी"
+        },
+        "D": {
+          "en": "degree of loading curve is x",
+          "hi": "लोडिंग कर्व की डिग्री x होगी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Since dM/dx = V, integrating V raises the degree by 1. Therefore, degree of BMD = x + 1.",
+      "explanation_hi": "Step 1: dM/dx = V होने के कारण BMD की डिग्री SFD से 1 अधिक (x + 1) होती है।",
+      "exam_name": "RRB JE (Re-Exam)",
+      "exam_year": "2025",
+      "exam_date": "04.06.2025",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 32
+    },
+    {
+      "id": 200,
+      "set": 20,
+      "question_en": "The cross-section of a member is subjected to uniform shear stress tau. The strain energy stored per unit volume is (G = modulus of rigidity):",
+      "question_hi": "एकसमान शियर स्ट्रेस tau लगने पर प्रति इकाई आयतन जमा स्ट्रेन एनर्जी कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "2*tau^2 / G",
+          "hi": "2*tau^2 / G"
+        },
+        "B": {
+          "en": "tau^2 / G",
+          "hi": "tau^2 / G"
+        },
+        "C": {
+          "en": "tau^2 / (2G)",
+          "hi": "tau^2 / (2G)"
+        },
+        "D": {
+          "en": "2G / tau^2",
+          "hi": "2G / tau^2"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Modulus of resilience under pure shear = tau^2 / (2G).",
+      "explanation_hi": "Step 1: शुद्ध शियर के अंतर्गत प्रति इकाई आयतन स्ट्रेन एनर्जी = tau^2 / (2G) होती है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 31
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Shear Force and Bending Moment",
+      "Simple Stress and Strain",
+      "Springs",
+      "Strain Energy",
+      "Thin Cylindrical Shell",
+      "Torsion of Shaft"
+    ]
+  }
+}

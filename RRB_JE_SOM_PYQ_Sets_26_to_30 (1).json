@@ -1,0 +1,1715 @@
+{
+  "questions": [
+    {
+      "id": 251,
+      "set": 26,
+      "question_en": "The slope of the bending moment diagram at any section of a loaded beam equals:",
+      "question_hi": "लोड लगी बीम के किसी सेक्शन पर बेंडिंग मोमेंट डायग्राम का स्लोप (ढाल) किसके बराबर होता है?",
+      "options": {
+        "A": {
+          "en": "Maximum shear force in the beam",
+          "hi": "बीम में अधिकतम शियर फोर्स"
+        },
+        "B": {
+          "en": "Maximum bending moment on the beam",
+          "hi": "बीम पर अधिकतम बेंडिंग मोमेंट"
+        },
+        "C": {
+          "en": "Intensity of shear force at that section",
+          "hi": "उस सेक्शन पर शियर फोर्स की तीव्रता"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: By beam differential relations, dM/dx = V (shear force). Step 2: Therefore, the slope of the bending moment diagram equals the shear force intensity at that section.",
+      "explanation_hi": "Step 1: बीम के नियम के अनुसार dM/dx = V होता है। Step 2: इसलिए BMD का स्लोप उस सेक्शन के शियर फोर्स के बराबर होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 43
+    },
+    {
+      "id": 252,
+      "set": 26,
+      "question_en": "The point of contra-flexure in a bending moment diagram represents:",
+      "question_hi": "बेंडिंग मोमेंट डायग्राम में पॉइंट ऑफ कॉन्ट्राफ्लेक्चर (point of contra-flexure) क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Maximum bending moment",
+          "hi": "अधिकतम बेंडिंग मोमेंट"
+        },
+        "B": {
+          "en": "Minimum bending moment",
+          "hi": "न्यूनतम बेंडिंग मोमेंट"
+        },
+        "C": {
+          "en": "Minimum shear force",
+          "hi": "न्यूनतम शियर फोर्स"
+        },
+        "D": {
+          "en": "Change of sign in the bending moment",
+          "hi": "बेंडिंग मोमेंट के चिन्ह में बदलाव"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: A point of contraflexure is where bending moment crosses zero and changes sign from positive to negative or vice versa.",
+      "explanation_hi": "Step 1: जहाँ बेंडिंग मोमेंट शून्य होकर अपना चिन्ह बदलता है, उसे पॉइंट ऑफ कॉन्ट्राफ्लेक्चर कहते हैं।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 46
+    },
+    {
+      "id": 253,
+      "set": 26,
+      "question_en": "Which of the following loads does not act over a considerable length of the beam?",
+      "question_hi": "निम्नलिखित में से कौन सा लोड बीम की काफी लंबाई पर नहीं लगता है?",
+      "options": {
+        "A": {
+          "en": "Uniformly distributed",
+          "hi": "यूनिफॉर्मली डिस्ट्रीब्यूटेड"
+        },
+        "B": {
+          "en": "Triangular",
+          "hi": "त्रिकोणीय"
+        },
+        "C": {
+          "en": "Point",
+          "hi": "पॉइंट (Point) लोड"
+        },
+        "D": {
+          "en": "Uniformly varying",
+          "hi": "यूनिफॉर्मली वेरिंग"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: UDL, triangular, and UVL act over a span/length. Step 2: A point (concentrated) load acts at a single point.",
+      "explanation_hi": "Step 1: पॉइंट लोड एक ही बिंदु पर लगता है, लंबाई पर नहीं।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 46
+    },
+    {
+      "id": 254,
+      "set": 26,
+      "question_en": "The beam is loaded with the same load rate per unit length. Identify the distribution:",
+      "question_hi": "यदि बीम पर प्रति इकाई लंबाई समान दर से लोड लगा हो, तो उस वितरण को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Point load",
+          "hi": "पॉइंट लोड"
+        },
+        "B": {
+          "en": "UVL",
+          "hi": "UVL"
+        },
+        "C": {
+          "en": "UDL",
+          "hi": "UDL"
+        },
+        "D": {
+          "en": "End load",
+          "hi": "एंड लोड"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Constant load per unit length is called Uniformly Distributed Load (UDL).",
+      "explanation_hi": "Step 1: प्रति इकाई लंबाई समान भार को UDL कहते हैं।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 47
+    },
+    {
+      "id": 255,
+      "set": 26,
+      "question_en": "For a simply supported beam, the bending moment at the support is:",
+      "question_hi": "सिंपली सपोर्टेड बीम के सपोर्ट पर बेंडिंग मोमेंट कितना होता है?",
+      "options": {
+        "A": {
+          "en": "1 kNm",
+          "hi": "1 kNm"
+        },
+        "B": {
+          "en": "0 kNm",
+          "hi": "0 kNm"
+        },
+        "C": {
+          "en": "< 1 kNm",
+          "hi": "< 1 kNm"
+        },
+        "D": {
+          "en": "> 1 kNm",
+          "hi": "> 1 kNm"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Simple supports (hinge/roller) cannot resist moment, so bending moment at the ends is zero.",
+      "explanation_hi": "Step 1: सिंपली सपोर्टेड बीम के सिरों पर बेंडिंग मोमेंट शून्य होता है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 52
+    },
+    {
+      "id": 256,
+      "set": 26,
+      "question_en": "The point of contraflexure is a point where:",
+      "question_hi": "पॉइंट ऑफ कॉन्ट्राफ्लेक्चर वह बिंदु है जहाँ:",
+      "options": {
+        "A": {
+          "en": "shear force changes sign",
+          "hi": "शियर फोर्स चिन्ह बदलता है"
+        },
+        "B": {
+          "en": "bending moment changes sign",
+          "hi": "बेंडिंग मोमेंट चिन्ह बदलता है"
+        },
+        "C": {
+          "en": "shear force is maximum",
+          "hi": "शियर फोर्स अधिकतम है"
+        },
+        "D": {
+          "en": "bending moment is maximum",
+          "hi": "बेंडिंग मोमेंट अधिकतम है"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Point of contraflexure is where bending moment equals zero and changes sign.",
+      "explanation_hi": "Step 1: जहाँ बेंडिंग मोमेंट अपना चिन्ह बदलता है, उसे पॉइंट ऑफ कॉन्ट्राफ्लेक्चर कहते हैं।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 54
+    },
+    {
+      "id": 257,
+      "set": 26,
+      "question_en": "The stiffness is the ability of a material to resist:",
+      "question_hi": "स्टिफनेस (stiffness) किसी पदार्थ की किसका विरोध करने की क्षमता है?",
+      "options": {
+        "A": {
+          "en": "Deformation under stress",
+          "hi": "स्ट्रेस के अंतर्गत विकृति (deformation)"
+        },
+        "B": {
+          "en": "Externally applied forces with breakdown",
+          "hi": "टूटने के साथ बाहरी बल"
+        },
+        "C": {
+          "en": "Fracture due to high impact loads",
+          "hi": "इम्पैक्ट लोड से फ्रैक्चर"
+        },
+        "D": {
+          "en": "To relieve internal stress",
+          "hi": "आंतरिक स्ट्रेस कम करना"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Stiffness K = W / delta measures resistance to elastic deformation under load.",
+      "explanation_hi": "Step 1: स्टिफनेस लोड के तहत विकृति का विरोध करती है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Basic",
+      "source_page": 66
+    },
+    {
+      "id": 258,
+      "set": 26,
+      "question_en": "Spring stiffness is:",
+      "question_hi": "स्प्रिंग स्टिफनेस (spring stiffness) किसे कहते हैं?",
+      "options": {
+        "A": {
+          "en": "ratio of coil diameter to wire diameter",
+          "hi": "कॉइल और तार व्यास का अनुपात"
+        },
+        "B": {
+          "en": "load required to produce unit deflection",
+          "hi": "इकाई विक्षेपण के लिए आवश्यक लोड"
+        },
+        "C": {
+          "en": "its capacity of storing energy",
+          "hi": "ऊर्जा जमा करने की क्षमता"
+        },
+        "D": {
+          "en": "its ability to absorb shocks",
+          "hi": "झटके सोखने की क्षमता"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Spring stiffness k = F / x, i.e., load per unit deflection.",
+      "explanation_hi": "Step 1: इकाई विक्षेपण के लिए आवश्यक लोड को स्प्रिंग स्टिफनेस कहते हैं।",
+      "exam_name": "RRB Malda SSE / RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Basic",
+      "source_page": 68
+    },
+    {
+      "id": 259,
+      "set": 26,
+      "question_en": "A thin cylindrical shell of thickness t and diameter d under internal pressure p has hoop stress equal to:",
+      "question_hi": "t मोटाई और d व्यास के पतले सिलेंडर में आंतरिक दाब p के कारण हूप स्ट्रेस कितना होता है?",
+      "options": {
+        "A": {
+          "en": "pd / 2t",
+          "hi": "pd / 2t"
+        },
+        "B": {
+          "en": "pd / 4t",
+          "hi": "pd / 4t"
+        },
+        "C": {
+          "en": "pd / 6t",
+          "hi": "pd / 6t"
+        },
+        "D": {
+          "en": "pd / t",
+          "hi": "pd / t"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Circumferential (hoop) stress sigma_h = pd / (2t).",
+      "explanation_hi": "Step 1: पतले सिलेंडर में हूप स्ट्रेस pd / (2t) होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29.08.2019",
+      "shift": "1st Shift",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Basic",
+      "source_page": 74
+    },
+    {
+      "id": 260,
+      "set": 26,
+      "question_en": "Due to torque in a shaft, every cross-section is subjected to:",
+      "question_hi": "शाफ्ट में टॉर्क के कारण प्रत्येक क्रॉस-सेक्शन किस स्ट्रेस के अधीन होता है?",
+      "options": {
+        "A": {
+          "en": "tensile stress",
+          "hi": "टेंसाइल स्ट्रेस"
+        },
+        "B": {
+          "en": "compressive stress",
+          "hi": "कंप्रेसिव स्ट्रेस"
+        },
+        "C": {
+          "en": "shear stress",
+          "hi": "शियर स्ट्रेस"
+        },
+        "D": {
+          "en": "bending stress",
+          "hi": "बेंडिंग स्ट्रेस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Twisting moment (torque) induces shear stress across every cross-section.",
+      "explanation_hi": "Step 1: टॉर्क से शाफ्ट में शियर स्ट्रेस उत्पन्न होता है।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Basic",
+      "source_page": 64
+    },
+    {
+      "id": 261,
+      "set": 27,
+      "question_en": "A simply supported beam carries UDL W over span L. What is the shear force at the centre?",
+      "question_hi": "L स्पैन वाली सिंपली सपोर्टेड बीम पर पूरे स्पैन में UDL W लगा है। केंद्र पर शियर फोर्स कितना होगा?",
+      "options": {
+        "A": {
+          "en": "WL / 2",
+          "hi": "WL / 2"
+        },
+        "B": {
+          "en": "WL^2 / 8",
+          "hi": "WL^2 / 8"
+        },
+        "C": {
+          "en": "WL / 8",
+          "hi": "WL / 8"
+        },
+        "D": {
+          "en": "zero",
+          "hi": "शून्य (zero)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Support reactions are WL/2 each. Step 2: At mid-span (L/2), SF = WL/2 - W*(L/2) = 0.",
+      "explanation_hi": "Step 1: केंद्र पर SF = WL/2 - W*(L/2) = 0।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 53
+    },
+    {
+      "id": 262,
+      "set": 27,
+      "question_en": "The reaction at the two supports of a simply supported beam carrying UDL w per unit length over span l is:",
+      "question_hi": "l स्पैन और w प्रति इकाई लंबाई UDL वाली सिंपली सपोर्टेड बीम के दोनों सपोर्ट पर प्रतिक्रिया क्या होगी?",
+      "options": {
+        "A": {
+          "en": "w/2, w/2",
+          "hi": "w/2, w/2"
+        },
+        "B": {
+          "en": "wl/4, wl/4",
+          "hi": "wl/4, wl/4"
+        },
+        "C": {
+          "en": "wl, wl/2",
+          "hi": "wl, wl/2"
+        },
+        "D": {
+          "en": "wl/2, wl/2",
+          "hi": "wl/2, wl/2"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Total load = wl. Step 2: By symmetry, each reaction = wl/2.",
+      "explanation_hi": "Step 1: कुल भार wl है, इसलिए प्रत्येक सपोर्ट पर प्रतिक्रिया wl/2 होगी।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 48
+    },
+    {
+      "id": 263,
+      "set": 27,
+      "question_en": "If a beam is loaded with uniformly distributed load, what is the shape of the bending moment diagram?",
+      "question_hi": "यदि बीम पर UDL लगा हो, तो बेंडिंग मोमेंट डायग्राम का आकार कैसा होगा?",
+      "options": {
+        "A": {
+          "en": "Cubic curve",
+          "hi": "क्यूबिक"
+        },
+        "B": {
+          "en": "Straight line",
+          "hi": "सीधी रेखा"
+        },
+        "C": {
+          "en": "Parabolic curve",
+          "hi": "पैराबोलिक (parabolic)"
+        },
+        "D": {
+          "en": "Exponential curve",
+          "hi": "एक्सपोनेंशियल"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Loading degree 0 => SFD degree 1 (linear) => BMD degree 2 (parabolic).",
+      "explanation_hi": "Step 1: UDL के लिए BMD पैराबोलिक (2nd degree) होता है।",
+      "exam_name": "RRB Mumbai JE / DMRC JE / Konkan Railway STA",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 47
+    },
+    {
+      "id": 264,
+      "set": 27,
+      "question_en": "What is the relation between bending moment (M) and shear force (F)?",
+      "question_hi": "बेंडिंग मोमेंट (M) और शियर फोर्स (F) के बीच सही संबंध क्या है?",
+      "options": {
+        "A": {
+          "en": "F = d^2M / dx^2",
+          "hi": "F = d^2M / dx^2"
+        },
+        "B": {
+          "en": "M = d^2F / dx^2",
+          "hi": "M = d^2F / dx^2"
+        },
+        "C": {
+          "en": "M = dF / dx",
+          "hi": "M = dF / dx"
+        },
+        "D": {
+          "en": "F = dM / dx",
+          "hi": "F = dM / dx"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Shear force is the first derivative of bending moment with respect to x: F = dM / dx.",
+      "explanation_hi": "Step 1: F = dM / dx।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 48
+    },
+    {
+      "id": 265,
+      "set": 27,
+      "question_en": "The bending moment diagram for a cantilever beam carrying a concentrated load at the end is a:",
+      "question_hi": "सिरे पर केंद्रित भार लगी कैंटिलीवर बीम का बेंडिंग मोमेंट डायग्राम कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "rectangle",
+          "hi": "आयत"
+        },
+        "B": {
+          "en": "cubic parabola",
+          "hi": "क्यूबिक पैराबोला"
+        },
+        "C": {
+          "en": "triangle",
+          "hi": "त्रिभुज (triangle)"
+        },
+        "D": {
+          "en": "parabola",
+          "hi": "पैराबोला"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: M_x = -W*x varies linearly from 0 at free end to -W*L at fixed end, forming a triangle.",
+      "explanation_hi": "Step 1: रैखिक परिवर्तन के कारण BMD त्रिभुजाकार होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 51
+    },
+    {
+      "id": 266,
+      "set": 27,
+      "question_en": "When a point load W acts at the free end of a cantilever, what is the shape of the shear force diagram?",
+      "question_hi": "कैंटिलीवर बीम के मुक्त सिरे पर पॉइंट लोड W होने पर शियर फोर्स डायग्राम का आकार कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Triangular",
+          "hi": "त्रिभुजाकार"
+        },
+        "B": {
+          "en": "Elliptical",
+          "hi": "दीर्घवृत्ताकार"
+        },
+        "C": {
+          "en": "Parabolic",
+          "hi": "पैराबोलिक"
+        },
+        "D": {
+          "en": "Rectangular",
+          "hi": "आयताकार (Rectangular)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Shear force is constant (= W) along the entire length, so SFD is rectangular.",
+      "explanation_hi": "Step 1: स्थिर शियर फोर्स के कारण SFD आयताकार होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 49
+    },
+    {
+      "id": 267,
+      "set": 27,
+      "question_en": "The bending moment on a section is maximum where shear force is:",
+      "question_hi": "किसी सेक्शन पर बेंडिंग मोमेंट तब अधिकतम होता है जब शियर फोर्स:",
+      "options": {
+        "A": {
+          "en": "minimum",
+          "hi": "न्यूनतम हो"
+        },
+        "B": {
+          "en": "maximum",
+          "hi": "अधिकतम हो"
+        },
+        "C": {
+          "en": "changing sign",
+          "hi": "चिन्ह बदल रहा हो"
+        },
+        "D": {
+          "en": "zero",
+          "hi": "शून्य हो"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Maximum bending moment occurs at the section where shear force changes sign (crosses zero).",
+      "explanation_hi": "Step 1: जहाँ शियर फोर्स अपना चिन्ह बदलता है, वहाँ बेंडिंग मोमेंट अधिकतम होता है।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Basic",
+      "source_page": 52
+    },
+    {
+      "id": 268,
+      "set": 27,
+      "question_en": "The polar modulus of a shaft is given by:",
+      "question_hi": "शाफ्ट का पोलर मॉड्यूलस (polar modulus) कैसे दिया जाता है?",
+      "options": {
+        "A": {
+          "en": "Polar moment of inertia / (maximum radius)^3",
+          "hi": "J / R^3"
+        },
+        "B": {
+          "en": "Polar moment of inertia / (maximum radius)^2",
+          "hi": "J / R^2"
+        },
+        "C": {
+          "en": "(maximum radius) / Polar moment of inertia",
+          "hi": "R / J"
+        },
+        "D": {
+          "en": "Polar moment of inertia / (maximum radius)",
+          "hi": "J / R"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Z_p = J / r_max.",
+      "explanation_hi": "Step 1: पोलर मॉड्यूलस Z_p = J / r_max होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Basic",
+      "source_page": 57
+    },
+    {
+      "id": 269,
+      "set": 27,
+      "question_en": "The ratio of the polar moment of inertia to the radius of the shaft is known as:",
+      "question_hi": "पोलर मोमेंट ऑफ इनर्शिया और शाफ्ट की त्रिज्या के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Shaft stiffness",
+          "hi": "शाफ्ट स्टिफनेस"
+        },
+        "B": {
+          "en": "Flexural rigidity",
+          "hi": "फ्लेक्सुरल रिजिडिटी"
+        },
+        "C": {
+          "en": "Torsional rigidity",
+          "hi": "टॉर्शनल रिजिडिटी"
+        },
+        "D": {
+          "en": "Torsional section modulus",
+          "hi": "टॉर्शनल सेक्शन मॉड्यूलस"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: J / R is also called polar section modulus or torsional section modulus.",
+      "explanation_hi": "Step 1: J/R को टॉर्शनल सेक्शन मॉड्यूलस कहते हैं।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Basic",
+      "source_page": 60
+    },
+    {
+      "id": 270,
+      "set": 27,
+      "question_en": "A circular shaft is subjected to torque. Torsional rigidity is defined as:",
+      "question_hi": "टॉर्क के अधीन वृत्ताकार शाफ्ट की टॉर्शनल रिजिडिटी क्या होती है?",
+      "options": {
+        "A": {
+          "en": "ratio of torque and polar moment of inertia",
+          "hi": "T / J"
+        },
+        "B": {
+          "en": "product of polar moment of inertia and modulus of rigidity",
+          "hi": "G * J"
+        },
+        "C": {
+          "en": "sum of polar moment of inertia and modulus of rigidity",
+          "hi": "G + J"
+        },
+        "D": {
+          "en": "product of torque and length",
+          "hi": "T * L"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Torsional rigidity = G * J.",
+      "explanation_hi": "Step 1: टॉर्शनल रिजिडिटी = G * J।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Basic",
+      "source_page": 62
+    },
+    {
+      "id": 271,
+      "set": 28,
+      "question_en": "In the torsion equation T/J = tau/R = G*theta/L, the terms G and theta are respectively:",
+      "question_hi": "टॉर्शन समीकरण में G और theta क्रमशः क्या हैं?",
+      "options": {
+        "A": {
+          "en": "Young's modulus, angle of twist",
+          "hi": "यंग मापांक, मरोड़ कोण"
+        },
+        "B": {
+          "en": "Bulk modulus, angle of contact",
+          "hi": "बल्क मापांक, संपर्क कोण"
+        },
+        "C": {
+          "en": "Modulus of rigidity, angular deflection of shaft",
+          "hi": "मॉड्यूलस ऑफ रिजिडिटी, शाफ्ट का कोणीय विक्षेपण"
+        },
+        "D": {
+          "en": "Shear stress, angle of contact",
+          "hi": "शियर स्ट्रेस, संपर्क कोण"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: G = modulus of rigidity (shear modulus) and theta = angle of twist (angular deflection).",
+      "explanation_hi": "Step 1: G मॉड्यूलस ऑफ रिजिडिटी और theta कोणीय विक्षेपण है।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24.02.2019",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 58
+    },
+    {
+      "id": 272,
+      "set": 28,
+      "question_en": "Which condition is INCORRECT for shafts connected in series?",
+      "question_hi": "श्रेणीक्रम (series) में जुड़े शाफ्ट के लिए कौन सी शर्त गलत है?",
+      "options": {
+        "A": {
+          "en": "theta = theta_1 + theta_2",
+          "hi": "theta = theta_1 + theta_2"
+        },
+        "B": {
+          "en": "T = T_1 = T_2",
+          "hi": "T = T_1 = T_2"
+        },
+        "C": {
+          "en": "T_1 = T_2",
+          "hi": "T_1 = T_2"
+        },
+        "D": {
+          "en": "T = T_1 + T_2 and theta_1 = theta_2 both",
+          "hi": "T = T_1 + T_2 और theta_1 = theta_2 दोनों"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: In series, torque is equal (T = T_1 = T_2) and angles add (theta = theta_1 + theta_2). Option D is incorrect.",
+      "explanation_hi": "Step 1: श्रेणीक्रम में टॉर्क समान और कोण जुड़ते हैं; विकल्प D गलत है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 59
+    },
+    {
+      "id": 273,
+      "set": 28,
+      "question_en": "Polar modulus for a solid shaft of diameter d under shear stress tau is:",
+      "question_hi": "d व्यास के ठोस शाफ्ट के लिए टॉर्क क्षमता (tau * Z_p) का सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "(pi / 4) * d^2 * tau",
+          "hi": "(pi / 4) * d^2 * tau"
+        },
+        "B": {
+          "en": "(pi / 16) * d^3 * tau",
+          "hi": "(pi / 16) * d^3 * tau"
+        },
+        "C": {
+          "en": "(pi / 32) * d^3 * tau",
+          "hi": "(pi / 32) * d^3 * tau"
+        },
+        "D": {
+          "en": "(pi / 64) * d^4 * tau",
+          "hi": "(pi / 64) * d^4 * tau"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Z_p = pi*d^3/16, so T = tau * Z_p = (pi/16) * d^3 * tau.",
+      "explanation_hi": "Step 1: T = (pi/16) * d^3 * tau।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 60
+    },
+    {
+      "id": 274,
+      "set": 28,
+      "question_en": "For a solid shaft subjected to torque T, the shear stress developed is proportional to:",
+      "question_hi": "टॉर्क T के अधीन ठोस शाफ्ट में उत्पन्न शियर स्ट्रेस किसके समानुपाती होता है?",
+      "options": {
+        "A": {
+          "en": "radius R",
+          "hi": "त्रिज्या R"
+        },
+        "B": {
+          "en": "angle of twist",
+          "hi": "मरोड़ कोण"
+        },
+        "C": {
+          "en": "length of shaft",
+          "hi": "शाफ्ट की लंबाई"
+        },
+        "D": {
+          "en": "modulus of rigidity",
+          "hi": "मॉड्यूलस ऑफ रिजिडिटी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: From T/J = tau/r, tau is directly proportional to radial distance r.",
+      "explanation_hi": "Step 1: tau, त्रिज्या r के समानुपाती होता है।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 64
+    },
+    {
+      "id": 275,
+      "set": 28,
+      "question_en": "The average shear stress in a hollow shaft (same cross-sectional area as solid shaft) is:",
+      "question_hi": "समान क्रॉस-सेक्शनल क्षेत्रफल वाले ठोस शाफ्ट की तुलना में खोखले शाफ्ट में औसत शियर स्ट्रेस कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "equal to that in solid shaft",
+          "hi": "समान"
+        },
+        "B": {
+          "en": "more than that in solid shaft",
+          "hi": "अधिक"
+        },
+        "C": {
+          "en": "smaller than that in solid shaft",
+          "hi": "कम (smaller)"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: For equal area, outer diameter of hollow shaft is larger, so shear stress is smaller than in the solid shaft.",
+      "explanation_hi": "Step 1: समान क्षेत्रफल के लिए खोखले शाफ्ट का शियर स्ट्रेस कम होता है।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 65
+    },
+    {
+      "id": 276,
+      "set": 28,
+      "question_en": "Two shafts (one solid, one hollow) of same material, length, and weight. The hollow shaft compared to solid is:",
+      "question_hi": "समान पदार्थ, लंबाई और वजन के खोखले और ठोस शाफ्ट में खोखला शाफ्ट:",
+      "options": {
+        "A": {
+          "en": "Have same strength",
+          "hi": "समान सामर्थ्य रखता है"
+        },
+        "B": {
+          "en": "More strong",
+          "hi": "अधिक मजबूत (More strong) होता है"
+        },
+        "C": {
+          "en": "None of the options",
+          "hi": "कोई नहीं"
+        },
+        "D": {
+          "en": "Less strong",
+          "hi": "कम मजबूत"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Hollow shaft has greater polar section modulus for the same weight, so it is stronger in torsion.",
+      "explanation_hi": "Step 1: समान वजन पर खोखला शाफ्ट अधिक मजबूत होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 65
+    },
+    {
+      "id": 277,
+      "set": 28,
+      "question_en": "Torsion in parallel shafts occurs when:",
+      "question_hi": "समानांतर शाफ्ट में टॉर्शन की स्थिति तब होती है जब:",
+      "options": {
+        "A": {
+          "en": "same torque acts on each",
+          "hi": "प्रत्येक पर समान टॉर्क हो"
+        },
+        "B": {
+          "en": "they have equal angle of twist",
+          "hi": "उनका मरोड़ कोण समान हो"
+        },
+        "C": {
+          "en": "are not possible",
+          "hi": "संभव नहीं है"
+        },
+        "D": {
+          "en": "ends are connected together",
+          "hi": "सिरे जुड़े हों"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Parallel shaft compatibility condition is equal angle of twist (theta_1 = theta_2).",
+      "explanation_hi": "Step 1: समानांतर शाफ्ट में मरोड़ कोण समान होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "1st Shift",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 66
+    },
+    {
+      "id": 278,
+      "set": 28,
+      "question_en": "Two springs of stiffness K_1 and K_2 in series have equivalent stiffness:",
+      "question_hi": "K_1 और K_2 स्टिफनेस वाले दो स्प्रिंग श्रेणीक्रम में हों, तो तुल्य स्टिफनेस क्या होगी?",
+      "options": {
+        "A": {
+          "en": "K_1 + K_2",
+          "hi": "K_1 + K_2"
+        },
+        "B": {
+          "en": "(K_1 + K_2) / (K_1 * K_2)",
+          "hi": "(K_1 + K_2) / (K_1 * K_2)"
+        },
+        "C": {
+          "en": "K_1 * K_2",
+          "hi": "K_1 * K_2"
+        },
+        "D": {
+          "en": "(K_1 * K_2) / (K_1 + K_2)",
+          "hi": "(K_1 * K_2) / (K_1 + K_2)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: 1/K = 1/K_1 + 1/K_2 => K = (K_1 * K_2) / (K_1 + K_2).",
+      "explanation_hi": "Step 1: K = (K_1 * K_2) / (K_1 + K_2)।",
+      "exam_name": "RRB Mumbai JE / RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Medium",
+      "source_page": 69
+    },
+    {
+      "id": 279,
+      "set": 28,
+      "question_en": "A cantilever beam of span L carries a uniform moment of intensity M Nm/m. What is the shear force throughout the length?",
+      "question_hi": "L स्पैन की कैंटिलीवर बीम पर M N-m/m का एकसमान मोमेंट है। पूरी लंबाई में शियर फोर्स क्या होगा?",
+      "options": {
+        "A": {
+          "en": "M / L",
+          "hi": "M / L"
+        },
+        "B": {
+          "en": "zero",
+          "hi": "शून्य (zero)"
+        },
+        "C": {
+          "en": "ML / 2",
+          "hi": "ML / 2"
+        },
+        "D": {
+          "en": "ML",
+          "hi": "ML"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Shear force V = dM/dx = 0 for uniform moment.",
+      "explanation_hi": "Step 1: एकसमान मोमेंट के लिए शियर फोर्स शून्य होता है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "9:00 AM-11:00 AM",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 33
+    },
+    {
+      "id": 280,
+      "set": 28,
+      "question_en": "The bending moment at a section of a beam will have its local maximum where the shear force is:",
+      "question_hi": "बीम के किसी सेक्शन पर बेंडिंग मोमेंट का स्थानीय अधिकतम मान वहाँ होता है जहाँ शियर फोर्स:",
+      "options": {
+        "A": {
+          "en": "Maximum",
+          "hi": "अधिकतम हो"
+        },
+        "B": {
+          "en": "Unity",
+          "hi": "1 हो"
+        },
+        "C": {
+          "en": "Zero",
+          "hi": "शून्य (Zero) हो"
+        },
+        "D": {
+          "en": "Minimum",
+          "hi": "न्यूनतम हो"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: dM/dx = V = 0 is the condition for local extrema of bending moment.",
+      "explanation_hi": "Step 1: dM/dx = V = 0।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 34
+    },
+    {
+      "id": 281,
+      "set": 29,
+      "question_en": "If two shafts of the same length (one hollow) transmit equal torques and have equal max stress, they must have equal:",
+      "question_hi": "समान लंबाई के दो शाफ्ट (एक खोखला) समान टॉर्क और समान अधिकतम स्ट्रेस पर हों, तो उनमें क्या समान होना चाहिए?",
+      "options": {
+        "A": {
+          "en": "polar moment of inertia",
+          "hi": "पोलर मोमेंट ऑफ इनर्शिया"
+        },
+        "B": {
+          "en": "polar modulus of section",
+          "hi": "पोलर मॉड्यूलस ऑफ सेक्शन"
+        },
+        "C": {
+          "en": "diameter",
+          "hi": "व्यास"
+        },
+        "D": {
+          "en": "angle of twist",
+          "hi": "मरोड़ कोण"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: T = tau_max * Z_p. For equal T and tau_max, polar section modulus Z_p must be equal.",
+      "explanation_hi": "Step 1: T = tau_max * Z_p से Z_p समान होना चाहिए।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 64
+    },
+    {
+      "id": 282,
+      "set": 29,
+      "question_en": "A circular shaft takes torque T with radius r. Maximum shear stress is:",
+      "question_hi": "d व्यास और त्रिज्या r वाले वृत्ताकार शाफ्ट पर टॉर्क T लगने पर अधिकतम शियर स्ट्रेस कितना होता है?",
+      "options": {
+        "A": {
+          "en": "64T / (pi * d^3)",
+          "hi": "64T / (pi * d^3)"
+        },
+        "B": {
+          "en": "32T / (pi * d^3)",
+          "hi": "32T / (pi * d^3)"
+        },
+        "C": {
+          "en": "16T / (pi * d^3)",
+          "hi": "16T / (pi * d^3)"
+        },
+        "D": {
+          "en": "8T / (pi * d^3)",
+          "hi": "8T / (pi * d^3)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: tau_max = (T * d/2) / (pi * d^4 / 32) = 16T / (pi * d^3).",
+      "explanation_hi": "Step 1: tau_max = 16T / (pi * d^3)।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 63
+    },
+    {
+      "id": 283,
+      "set": 29,
+      "question_en": "Outside diameter of a hollow shaft is twice its inside diameter. Ratio of torque capacity to solid shaft of same outside diameter is:",
+      "question_hi": "खोखले शाफ्ट का बाहरी व्यास आंतरिक का दोगुना है। समान बाहरी व्यास वाले ठोस शाफ्ट से इसकी टॉर्क क्षमता का अनुपात क्या होगा?",
+      "options": {
+        "A": {
+          "en": "3/4",
+          "hi": "3/4"
+        },
+        "B": {
+          "en": "15/16",
+          "hi": "15/16"
+        },
+        "C": {
+          "en": "1/2",
+          "hi": "1/2"
+        },
+        "D": {
+          "en": "1/6",
+          "hi": "1/6"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: k = 1/2. Ratio = 1 - k^4 = 1 - 1/16 = 15/16.",
+      "explanation_hi": "Step 1: 1 - (1/2)^4 = 15/16।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 63
+    },
+    {
+      "id": 284,
+      "set": 29,
+      "question_en": "The outside diameter of a hollow shaft is thrice its inside diameter. Ratio of torque carrying capacity to solid shaft is:",
+      "question_hi": "खोखले शाफ्ट का बाहरी व्यास आंतरिक का 3 गुना है। इसकी टॉर्क क्षमता का अनुपात क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1/81",
+          "hi": "1/81"
+        },
+        "B": {
+          "en": "1/9",
+          "hi": "1/9"
+        },
+        "C": {
+          "en": "80/81",
+          "hi": "80/81"
+        },
+        "D": {
+          "en": "8/9",
+          "hi": "8/9"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: k = 1/3. Ratio = 1 - (1/3)^4 = 80/81.",
+      "explanation_hi": "Step 1: 1 - 1/81 = 80/81।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Medium",
+      "source_page": 62
+    },
+    {
+      "id": 285,
+      "set": 29,
+      "question_en": "A simply supported beam of length 4 m carries a concentrated load of 8 kN at mid-span. Maximum bending moment is:",
+      "question_hi": "4 m लंबी सिंपली सपोर्टेड बीम के मध्य में 8 kN का लोड लगा है। अधिकतम बेंडिंग मोमेंट क्या होगा?",
+      "options": {
+        "A": {
+          "en": "8 kN.m",
+          "hi": "8 kN.m"
+        },
+        "B": {
+          "en": "16 kN.m",
+          "hi": "16 kN.m"
+        },
+        "C": {
+          "en": "32 kN.m",
+          "hi": "32 kN.m"
+        },
+        "D": {
+          "en": "128 kN.m",
+          "hi": "128 kN.m"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: M_max = W*l / 4 = (8 * 4) / 4 = 8 kN.m.",
+      "explanation_hi": "Step 1: M_max = (8 * 4) / 4 = 8 kN.m।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 37
+    },
+    {
+      "id": 286,
+      "set": 29,
+      "question_en": "For a centrally supported uniform beam of 10 m with 5 kN load at 3 m from left, F_1 and F_2 are:",
+      "question_hi": "दिए गए चित्र के अनुसार संतुलन में F_1 और F_2 के मान क्रमशः क्या होंगे?",
+      "options": {
+        "A": {
+          "en": "3.5 kN, 1.5 kN",
+          "hi": "3.5 kN, 1.5 kN"
+        },
+        "B": {
+          "en": "1.5 kN, 3.5 kN",
+          "hi": "1.5 kN, 3.5 kN"
+        },
+        "C": {
+          "en": "2.5 kN, 2.5 kN",
+          "hi": "2.5 kN, 2.5 kN"
+        },
+        "D": {
+          "en": "7 kN, 3 kN",
+          "hi": "7 kN, 3 kN"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: F_1 + F_2 = 5 kN. Step 2: Taking moment about right end: F_1 * 10 = 5 * 7 => F_1 = 3.5 kN, F_2 = 1.5 kN.",
+      "explanation_hi": "Step 1: F_1 * 10 = 35 => F_1 = 3.5 kN, F_2 = 1.5 kN।",
+      "exam_name": "Not mentioned",
+      "exam_year": "Not mentioned",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 37
+    },
+    {
+      "id": 287,
+      "set": 29,
+      "question_en": "A simply supported beam is loaded with 2W at centre and W at quarter spans. Maximum shear force is:",
+      "question_hi": "दिए गए चित्र के अनुसार सिंपली सपोर्टेड बीम पर अधिकतम शियर फोर्स कितना होगा?",
+      "options": {
+        "A": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "B": {
+          "en": "W",
+          "hi": "W"
+        },
+        "C": {
+          "en": "2W",
+          "hi": "2W"
+        },
+        "D": {
+          "en": "4W",
+          "hi": "4W"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Total load = 4W, so reactions R_A = R_B = 2W. Step 2: Maximum shear force = 2W.",
+      "explanation_hi": "Step 1: कुल भार 4W होने से प्रतिक्रियाएं 2W हैं, अतः अधिकतम SF = 2W।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 54
+    },
+    {
+      "id": 288,
+      "set": 29,
+      "question_en": "A simply supported beam has equal overhanging lengths with equal end loads P. Bending moment between supports is:",
+      "question_hi": "समान ओवरहैंग और समान सिरा भार P वाली बीम में सपोर्ट के बीच बेंडिंग मोमेंट कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "is zero",
+          "hi": "शून्य"
+        },
+        "B": {
+          "en": "is nonzero constant",
+          "hi": "अशून्य स्थिर"
+        },
+        "C": {
+          "en": "varies uniformly",
+          "hi": "एकसमान बदलता है"
+        },
+        "D": {
+          "en": "is maximum at mid span",
+          "hi": "मध्य में अधिकतम"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Constant negative bending moment (-P*x) acts over the span between supports.",
+      "explanation_hi": "Step 1: सपोर्ट के बीच स्थिर बेंडिंग मोमेंट रहता है।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 54
+    },
+    {
+      "id": 289,
+      "set": 29,
+      "question_en": "A cantilever beam of span L carries UDL w. Where is the maximum bending moment?",
+      "question_hi": "UDL लगी कैंटिलीवर बीम में अधिकतम बेंडिंग मोमेंट कहाँ होता है?",
+      "options": {
+        "A": {
+          "en": "Free end",
+          "hi": "मुक्त सिरे पर"
+        },
+        "B": {
+          "en": "Middle",
+          "hi": "मध्य में"
+        },
+        "C": {
+          "en": "Fixed end",
+          "hi": "फिक्स्ड सिरे पर"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Maximum bending moment = -wL^2/2 at the fixed end.",
+      "explanation_hi": "Step 1: फिक्स्ड सिरे पर बेंडिंग मोमेंट अधिकतम होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 46
+    },
+    {
+      "id": 290,
+      "set": 29,
+      "question_en": "The bending moment diagram for a simply supported beam with central load is an:",
+      "question_hi": "केंद्र पर लोड लगी सिंपली सपोर्टेड बीम का BMD कैसा त्रिभुज होता है?",
+      "options": {
+        "A": {
+          "en": "right angled triangle",
+          "hi": "समकोण त्रिभुज"
+        },
+        "B": {
+          "en": "isosceles triangle",
+          "hi": "समद्विबाहु त्रिभुज (isosceles triangle)"
+        },
+        "C": {
+          "en": "equilateral triangle",
+          "hi": "समबाहु त्रिभुज"
+        },
+        "D": {
+          "en": "rectangle",
+          "hi": "आयत"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Both sloping sides are equal in length from the centre to supports, forming an isosceles triangle.",
+      "explanation_hi": "Step 1: दोनों भुजाएं बराबर होने से यह समद्विबाहु त्रिभुज होता है।",
+      "exam_name": "RRB Jammu JE / DMRC JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Medium",
+      "source_page": 45
+    },
+    {
+      "id": 291,
+      "set": 30,
+      "question_en": "The correct shear force diagram for a cantilever beam with UDL over the whole length is:",
+      "question_hi": "पूरी लंबाई में UDL लगी कैंटिलीवर बीम का सही शियर फोर्स डायग्राम कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Triangular (linear from 0 at free end to wl at fixed end)",
+          "hi": "त्रिभुजाकार (मुक्त सिरे पर 0 से फिक्स्ड पर wl)"
+        },
+        "B": {
+          "en": "Rectangular",
+          "hi": "आयताकार"
+        },
+        "C": {
+          "en": "Parabolic",
+          "hi": "पैराबोलिक"
+        },
+        "D": {
+          "en": "Step curve",
+          "hi": "सीढ़ीनुमा"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: V_x = w*x varies linearly from 0 at the free end to w*l at the fixed end.",
+      "explanation_hi": "Step 1: रैखिक वृद्धि के कारण SFD त्रिभुजाकार होता है।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 42
+    },
+    {
+      "id": 292,
+      "set": 30,
+      "question_en": "The bending moment diagram for a cantilever beam carrying UVL (0 at free end to w at fixed end) is:",
+      "question_hi": "UVL (मुक्त सिरे पर 0 से फिक्स्ड पर w) लगी कैंटिलीवर बीम का बेंडिंग मोमेंट डायग्राम किस घात का होता है?",
+      "options": {
+        "A": {
+          "en": "Linear",
+          "hi": "रैखिक"
+        },
+        "B": {
+          "en": "Cubic parabola",
+          "hi": "क्यूबिक पैराबोला (3rd degree)"
+        },
+        "C": {
+          "en": "Quadratic parabola",
+          "hi": "क्वाड्रेटिक पैराबोला"
+        },
+        "D": {
+          "en": "Constant",
+          "hi": "स्थिर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Loading degree 1 => SFD degree 2 => BMD degree 3 (cubic parabola).",
+      "explanation_hi": "Step 1: UVL के लिए BMD क्यूबिक पैराबोला (3rd degree) होता है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 42
+    },
+    {
+      "id": 293,
+      "set": 30,
+      "question_en": "A beam of diameter 75 mm and span 10 m carries UDL w kN/m. If M_max = 6.75 kN-m (simply supported), w is:",
+      "question_hi": "10 m स्पैन की सिंपली सपोर्टेड बीम पर M_max = 6.75 kN-m है। UDL (w) का मान क्या है?",
+      "options": {
+        "A": {
+          "en": "1.5 kN/m",
+          "hi": "1.5 kN/m"
+        },
+        "B": {
+          "en": "0.54 kN/m",
+          "hi": "0.54 kN/m"
+        },
+        "C": {
+          "en": "2 kN/m",
+          "hi": "2 kN/m"
+        },
+        "D": {
+          "en": "5.4 kN/m",
+          "hi": "5.4 kN/m"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: w = 8 * M_max / l^2 = 8 * 6.75 / 100 = 0.54 kN/m.",
+      "explanation_hi": "Step 1: w = 0.54 kN/m।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 41
+    },
+    {
+      "id": 294,
+      "set": 30,
+      "question_en": "For a cantilever beam with UDL over span L, maximum bending moment magnitude is:",
+      "question_hi": "L स्पैन और UDL W वाली कैंटिलीवर बीम में अधिकतम बेंडिंग मोमेंट का मान क्या होगा?",
+      "options": {
+        "A": {
+          "en": "WL / 2",
+          "hi": "WL / 2"
+        },
+        "B": {
+          "en": "WL^2 / 2",
+          "hi": "WL^2 / 2"
+        },
+        "C": {
+          "en": "WL^2 / 4",
+          "hi": "WL^2 / 4"
+        },
+        "D": {
+          "en": "-WL^2 / 2",
+          "hi": "-WL^2 / 2"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Cantilever under UDL experiences hogging (negative bending moment), so M_max = -WL^2/2.",
+      "explanation_hi": "Step 1: हॉगिंग के कारण अधिकतम बेंडिंग मोमेंट -WL^2/2 होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 36
+    },
+    {
+      "id": 295,
+      "set": 30,
+      "question_en": "Consider the torsion equation T/J = tau/R = G*theta/L. Which relations correctly express torsional stiffness K_T?",
+      "question_hi": "टॉर्शनल स्टिफनेस K_T के लिए कौन से संबंध सही हैं? (1) K_T = T/theta, (2) K_T = GJ/L, (3) K_T = G*theta/L",
+      "options": {
+        "A": {
+          "en": "(1), (2) and (3)",
+          "hi": "(1), (2) और (3)"
+        },
+        "B": {
+          "en": "Only (1) and (3)",
+          "hi": "केवल (1) और (3)"
+        },
+        "C": {
+          "en": "Only (1) and (2)",
+          "hi": "केवल (1) और (2)"
+        },
+        "D": {
+          "en": "Only (2) and (3)",
+          "hi": "केवल (2) और (3)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Torsional stiffness is torque per unit twist: K_T = T/theta = GJ/L.",
+      "explanation_hi": "Step 1: K_T = T/theta = GJ/L सही है।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Torsion of Shaft",
+      "difficulty": "Advanced",
+      "source_page": 60
+    },
+    {
+      "id": 296,
+      "set": 30,
+      "question_en": "For a thin cylindrical shell of diameter 200 mm, thickness 5 mm, and internal pressure 10 N/mm^2, what is the hoop stress?",
+      "question_hi": "200 mm व्यास और 5 mm मोटाई वाले सिलेंडर में 10 N/mm^2 दाब पर हूप स्ट्रेस कितना होगा?",
+      "options": {
+        "A": {
+          "en": "100 N/mm^2",
+          "hi": "100 N/mm^2"
+        },
+        "B": {
+          "en": "200 N/mm^2",
+          "hi": "200 N/mm^2"
+        },
+        "C": {
+          "en": "50 N/mm^2",
+          "hi": "50 N/mm^2"
+        },
+        "D": {
+          "en": "400 N/mm^2",
+          "hi": "400 N/mm^2"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: sigma_h = pd / (2t) = (10 * 200) / (2 * 5) = 200 N/mm^2.",
+      "explanation_hi": "Step 1: sigma_h = (10 * 200) / 10 = 200 N/mm^2।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 74
+    },
+    {
+      "id": 297,
+      "set": 30,
+      "question_en": "In a thin spherical shell under internal pressure, radial stress at the outer surface is:",
+      "question_hi": "आंतरिक दाब वाले पतले गोलाकार खोल की बाहरी सतह पर रेडियल स्ट्रेस कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Equal to internal pressure",
+          "hi": "आंतरिक दाब के बराबर"
+        },
+        "B": {
+          "en": "Zero",
+          "hi": "शून्य (Zero)"
+        },
+        "C": {
+          "en": "Twice hoop stress",
+          "hi": "हूप स्ट्रेस का दोगुना"
+        },
+        "D": {
+          "en": "Half hoop stress",
+          "hi": "हूप स्ट्रेस का आधा"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Outer surface is exposed to atmospheric pressure (gauge radial stress = 0).",
+      "explanation_hi": "Step 1: बाहरी सतह पर गेज रेडियल स्ट्रेस शून्य होता है।",
+      "exam_name": "RRB Jammu SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Thin Cylindrical Shell",
+      "difficulty": "Advanced",
+      "source_page": 71
+    },
+    {
+      "id": 298,
+      "set": 30,
+      "question_en": "Maximum resilience or proof resilience of a material is equal to the area under the load-deflection curve:",
+      "question_hi": "प्रूफ रेजिलिएंस (proof resilience) लोड-डिफ्लेक्शन कर्व के नीचे कहाँ तक का क्षेत्रफल होता है?",
+      "options": {
+        "A": {
+          "en": "Up to fracture point",
+          "hi": "फ्रैक्चर पॉइंट तक"
+        },
+        "B": {
+          "en": "Up to elastic limit",
+          "hi": "इलास्टिक लिमिट (elastic limit) तक"
+        },
+        "C": {
+          "en": "Up to ultimate point",
+          "hi": "अल्टीमेट पॉइंट तक"
+        },
+        "D": {
+          "en": "Up to proportional limit only",
+          "hi": "केवल प्रोपोर्शनल लिमिट तक"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Proof resilience is the maximum strain energy stored up to the elastic limit.",
+      "explanation_hi": "Step 1: इलास्टिक लिमिट तक जमा अधिकतम स्ट्रेन एनर्जी को प्रूफ रेजिलिएंस कहते हैं।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Strain Energy",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 299,
+      "set": 30,
+      "question_en": "Pitch of a helical spring is defined as:",
+      "question_hi": "हेलिकल स्प्रिंग की पिच (pitch) को कैसे परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Mean coil diameter",
+          "hi": "औसत कॉइल व्यास"
+        },
+        "B": {
+          "en": "Axial distance between adjacent coils in uncompressed state",
+          "hi": "बिना दबे पास की कॉइलों के बीच अक्षीय दूरी"
+        },
+        "C": {
+          "en": "Wire diameter",
+          "hi": "तार का व्यास"
+        },
+        "D": {
+          "en": "Total number of turns",
+          "hi": "कुल चक्कर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Pitch is the axial distance from one coil to the next in an unloaded helical spring.",
+      "explanation_hi": "Step 1: बिना लोड के दो पास की कॉइलों के बीच की अक्षीय दूरी पिच कहलाती है।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Springs",
+      "difficulty": "Advanced",
+      "source_page": 70
+    },
+    {
+      "id": 300,
+      "set": 30,
+      "question_en": "What is the magnitude and position of maximum bending moment for a simply supported beam carrying total load W uniformly over span L?",
+      "question_hi": "L स्पैन पर कुल एकसमान भार W वाली सिंपली सपोर्टेड बीम में अधिकतम बेंडिंग मोमेंट का मान और स्थान क्या है?",
+      "options": {
+        "A": {
+          "en": "WL/8 at centre",
+          "hi": "केंद्र पर WL/8"
+        },
+        "B": {
+          "en": "WL^2/8 at centre",
+          "hi": "केंद्र पर WL^2/8"
+        },
+        "C": {
+          "en": "WL/8 at ends",
+          "hi": "सिरों पर WL/8"
+        },
+        "D": {
+          "en": "WL^2/8 at ends",
+          "hi": "सिरों पर WL^2/8"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: For UDL intensity w = W/L, M_max = w*L^2/8 = WL^2/8 at the mid-span (centre).",
+      "explanation_hi": "Step 1: केंद्र पर अधिकतम बेंडिंग मोमेंट WL^2/8 होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Shear Force and Bending Moment",
+      "difficulty": "Advanced",
+      "source_page": 49
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Shear Force and Bending Moment",
+      "Springs",
+      "Strain Energy",
+      "Thin Cylindrical Shell",
+      "Torsion of Shaft"
+    ]
+  }
+}
