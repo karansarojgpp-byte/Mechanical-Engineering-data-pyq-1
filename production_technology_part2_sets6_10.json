@@ -1,0 +1,1706 @@
+{
+  "part": "Part 2 (Sets 6-10)",
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(7).PDF",
+  "sets": [
+    {
+      "set_number": 6,
+      "difficulty": "Medium",
+      "title": "Set 6: Tool Life, Materials, Alloys & Measurement (Medium)",
+      "questions": [
+        {
+          "id": "PT-S6-Q51",
+          "question_en": "The relationship between tool life (T) and cutting speed (V) is expressed as, where n and C are constant",
+          "question_hi": "उपकरण कार्यावधि (T) और कर्तन गति (V) के बीच संबंध को किस प्रकार दर्शाया जाता है? यहाँ n और C स्थिरांक हैं।",
+          "options": {
+            "A": {
+              "en": "V/T = C",
+              "hi": "V/T = C"
+            },
+            "B": {
+              "en": "T/V = C",
+              "hi": "T/V = C"
+            },
+            "C": {
+              "en": "V^n * T = C",
+              "hi": "V^n * T = C"
+            },
+            "D": {
+              "en": "V * T^n = C",
+              "hi": "V * T^n = C"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. By Taylor's tool life equation, the relationship between cutting speed (V) and tool life (T) is V*T^n = C.\n2. Here n is the tool exponent and C is a constant.",
+          "explanation_hi": "1. टेलर टूल लाइफ समीकरण के अनुसार V * T^n = C होता है।\n2. जहाँ V = कर्तन गति, T = औजार आयु, और n व C स्थिरांक हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": "PT-S6-Q52",
+          "question_en": "Which part of the cutting tool is prone to crater wear?",
+          "question_hi": "कर्तन औजार का कौन सा भाग क्रेटर-निघर्षण (crater wear) के प्रति संवेदनशील है?",
+          "options": {
+            "A": {
+              "en": "Shank",
+              "hi": "मध्यांग (शैंक)"
+            },
+            "B": {
+              "en": "Base",
+              "hi": "आधार"
+            },
+            "C": {
+              "en": "Flank",
+              "hi": "पार्श्व (फ्लैंक)"
+            },
+            "D": {
+              "en": "Face",
+              "hi": "अग्रभाग (फेस)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Crater wear is caused by abrasion and diffusion of chips sliding over the rake face of the cutting tool at high temperatures.\n2. Therefore, the face of the tool is prone to crater wear.",
+          "explanation_hi": "1. क्रेटर निघर्षण टूल के फेस (rake face) पर छीलन की रगड़ और अधिक ताप के कारण होता है।\n2. इसलिए सही उत्तर अग्रभाग (Face) है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": "PT-S6-Q53",
+          "question_en": "The commonly employed cutting fluid for turning and milling operations on alloy steels is",
+          "question_hi": "मिश्र धातु इस्पातों पर खरादने (turning) और मिलिंग के लिए आमतौर पर कौन सा कटाई तरल प्रयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "water",
+              "hi": "पानी"
+            },
+            "B": {
+              "en": "kerosene",
+              "hi": "मिट्टी का तेल"
+            },
+            "C": {
+              "en": "soluble oil",
+              "hi": "घुलनशील तेल"
+            },
+            "D": {
+              "en": "sulphurised mineral oil",
+              "hi": "सल्फरयुक्त खनिज तेल"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Machining alloy steels generates high heat and friction.\n2. Sulphurised mineral oil provides good lubrication and anti-weld properties, making it the standard choice for turning and milling alloy steels.",
+          "explanation_hi": "1. मिश्र धातु इस्पात की टर्निंग और मिलिंग में अधिक घर्षण और ताप उत्पन्न होता है।\n2. इसके लिए सल्फरयुक्त खनिज तेल (sulphurised mineral oil) सबसे उपयुक्त कटिंग तरल है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "PT-S6-Q54",
+          "question_en": "Which abrasive particle would you choose for grinding tungsten carbide tool inserts?",
+          "question_hi": "टंगस्टन कार्बाइड उपकरण की पिसाई (grinding) के लिए आप किस अपघर्षक का चुनाव करेंगे?",
+          "options": {
+            "A": {
+              "en": "silicon carbide",
+              "hi": "सिलिकन कार्बाइड"
+            },
+            "B": {
+              "en": "aluminium oxide",
+              "hi": "एल्यूमिनियम ऑक्साइड"
+            },
+            "C": {
+              "en": "diamond",
+              "hi": "हीरा"
+            },
+            "D": {
+              "en": "cubic boron carbide",
+              "hi": "घनाकार बोरॉन कार्बाइड"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Tungsten carbide is extremely hard.\n2. To grind such a hard material effectively, a diamond abrasive wheel is chosen.",
+          "explanation_hi": "1. टंगस्टन कार्बाइड बहुत कठोर पदार्थ होता है।\n2. इसकी ग्राइंडिंग के लिए सबसे कठोर अपघर्षक हीरे (diamond) का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "PT-S6-Q55",
+          "question_en": "Which one of the following primary purpose do the flutes on a twist drill serve?",
+          "question_hi": "मरोड़ ड्रिल (twist drill) में फ़्ल्युट (flutes) का प्रमुख उद्देश्य क्या है?",
+          "options": {
+            "A": {
+              "en": "They curl the chips for the easy removal of chips.",
+              "hi": "चिप को सुगमता से निकालने के लिए यह चिप को मोड़ते (कर्ल) हैं।"
+            },
+            "B": {
+              "en": "They provide for additional cooling.",
+              "hi": "ये अतिरिक्त शीतलन प्रदान करते हैं।"
+            },
+            "C": {
+              "en": "They give a better aerodynamic design for material cutting.",
+              "hi": "सामग्री काटने के लिए बेहतर वायुगतिकीय डिज़ाइन देते हैं।"
+            },
+            "D": {
+              "en": "They reduce friction on the cutting edge.",
+              "hi": "कटिंग एज में घर्षण कम करते हैं।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Flutes are the helical grooves cut along the body of a twist drill.\n2. Their primary function is to curl the chips and provide a passage for easy chip removal from the hole.",
+          "explanation_hi": "1. ट्विस्ट ड्रिल पर बने खाँचों को फ़्ल्युट कहते हैं।\n2. इनका मुख्य काम चिप को मोड़ना (curl) और उसे आसानी से छेद से बाहर निकालना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "PT-S6-Q56",
+          "question_en": "The most important requisite of a cutting tool material is:",
+          "question_hi": "कर्तन औजार पदार्थ की सर्वाधिक महत्वपूर्ण आवश्यकता क्या है?",
+          "options": {
+            "A": {
+              "en": "Carbon percentage",
+              "hi": "कार्बन प्रतिशत"
+            },
+            "B": {
+              "en": "Red (hot) hardness",
+              "hi": "लाल (तप्त) कठोरता"
+            },
+            "C": {
+              "en": "Easy fabrication",
+              "hi": "सरल संविरचन"
+            },
+            "D": {
+              "en": "Alloy percentage",
+              "hi": "एलॉय प्रतिशत"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. During machining, very high temperatures are generated at the cutting zone.\n2. A cutting tool must retain its hardness even when red hot; this property is called red (hot) hardness and is its most important requirement.",
+          "explanation_hi": "1. मशीनिंग के दौरान कटिंग एज का तापमान बहुत बढ़ जाता है।\n2. इसलिए औजार का सबसे महत्वपूर्ण गुण लाल (तप्त) कठोरता है, ताकि वह गर्म होने पर भी अपनी कठोरता न खोए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "PT-S6-Q57",
+          "question_en": "Reaming is the operation of:",
+          "question_hi": "परिवेधन (Reaming) एक प्रक्रिया है:",
+          "options": {
+            "A": {
+              "en": "enlarging the end of a hole cylindrically",
+              "hi": "किसी छिद्र के सिरे को बेलनाकार बढ़ाने की"
+            },
+            "B": {
+              "en": "cone shaped enlargement of the end of a hole",
+              "hi": "किसी छिद्र के सिरे को शंकु के आकार में बढ़ाने की"
+            },
+            "C": {
+              "en": "smoothing and squaring the surface around a hole",
+              "hi": "छिद्र के गिर्द पृष्ठ को चिकना और आयताकार करने की"
+            },
+            "D": {
+              "en": "sizing and finishing a hole",
+              "hi": "किसी छिद्र का आमापन और परिष्करण करने की"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Reaming is performed after drilling using a multi-tooth tool called a reamer.\n2. It is used for accurately sizing and finishing an already drilled hole.",
+          "explanation_hi": "1. रीमिंग क्रिया ड्रिलिंग के बाद की जाती है।\n2. इसका उपयोग पहले से बने छिद्र को सही साइज देने (sizing) और चिकना (finishing) करने के लिए होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2008",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "PT-S6-Q58",
+          "question_en": "The ability of a tool material to resist shock or impact forces is known as",
+          "question_hi": "किसी औज़ार की प्रघात (shock) या संघट्ट बल प्रतिरोध क्षमता को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "wear resistance",
+              "hi": "विघर्षण प्रतिरोध"
+            },
+            "B": {
+              "en": "toughness",
+              "hi": "चीमड़पन (टफनेस)"
+            },
+            "C": {
+              "en": "red hardness",
+              "hi": "रक्त कठोरता"
+            },
+            "D": {
+              "en": "machinability",
+              "hi": "मशीनयोग्यता"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Toughness is the property of a material that enables it to absorb energy and resist fracture under shock or impact loading.\n2. It prevents chipping of the cutting edge.",
+          "explanation_hi": "1. किसी पदार्थ का वह गुण जो झटकों या आघात बल का विरोध करता है और टूटने से बचाता है, चीमड़पन (toughness) कहलाता है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "PT-S6-Q59",
+          "question_en": "In a milling machine, bulky workpieces of irregular shapes are clamped directly on the milling machine table by using",
+          "question_hi": "किसी मिलिंग मशीन में अनियमित आकार के भारी वर्कपीस को किसका उपयोग करके सीधे मिलिंग मशीन टेबल पर कसा जाता है?",
+          "options": {
+            "A": {
+              "en": "V-blocks",
+              "hi": "V-ब्लॉकों"
+            },
+            "B": {
+              "en": "T-bolts and clamps",
+              "hi": "T-बोल्ट और क्लैंपों"
+            },
+            "C": {
+              "en": "swivel vise",
+              "hi": "स्विवेल वाइस"
+            },
+            "D": {
+              "en": "angle plates",
+              "hi": "एंगल प्लेटों"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Heavy and irregularly shaped workpieces cannot fit in standard vises.\n2. They are clamped directly onto the T-slotted milling machine table using T-bolts and clamps.",
+          "explanation_hi": "1. भारी और अनियमित आकार के वर्कपीस को सीधे मिलिंग टेबल पर कसने के लिए T-बोल्ट और क्लैंप का उपयोग किया जाता है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Forming",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "PT-S6-Q60",
+          "question_en": "Blanking and piercing operations can be performed simultaneously in",
+          "question_hi": "ब्लैंकिंग तथा वेधन (piercing) के कार्य एक साथ किसमें किए जा सकते हैं?",
+          "options": {
+            "A": {
+              "en": "Simple die",
+              "hi": "सरल डाई"
+            },
+            "B": {
+              "en": "Compound die",
+              "hi": "संयुक्त डाई (Compound die)"
+            },
+            "C": {
+              "en": "Progressive die",
+              "hi": "प्रगामी डाई"
+            },
+            "D": {
+              "en": "Combination die",
+              "hi": "बहुक्रिय डाई"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. A compound die performs two or more cutting operations (such as blanking and piercing) simultaneously at a single station in one stroke of the press.\n2. Therefore, option B is correct.",
+          "explanation_hi": "1. संयुक्त डाई (Compound die) में प्रेस के एक ही स्ट्रोक में ब्लैंकिंग और पियर्सिंग दोनों कटिंग क्रियाएँ एक साथ पूरी होती हैं।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Forming",
+          "difficulty": "Medium",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "difficulty": "Medium",
+      "title": "Set 7: Metal Forming, EDM, Grinding & Machine Tools (Medium)",
+      "questions": [
+        {
+          "id": "PT-S7-Q61",
+          "question_en": "Hot working is done:",
+          "question_hi": "गर्म या तप्त कार्य (Hot working) किस तापमान पर किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Above the melting point temperature of metal",
+              "hi": "धातु के गलनांक बिन्दु के ऊपर"
+            },
+            "B": {
+              "en": "Above the recrystallization temperature of metal",
+              "hi": "धातु के पुनर्क्रिस्टलीकरण तापमान के ऊपर"
+            },
+            "C": {
+              "en": "Below the recrystallization temperature of metal",
+              "hi": "धातु के पुनर्क्रिस्टलीकरण तापमान के नीचे"
+            },
+            "D": {
+              "en": "Below 0°C",
+              "hi": "0°C के नीचे"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Hot working is performed above the recrystallization temperature of the metal (but below melting point).\n2. Cold working is performed below the recrystallization temperature.",
+          "explanation_hi": "1. तप्त कार्य (Hot working) धातु के पुनर्क्रिस्टलीकरण (recrystallization) तापमान से ऊपर किया जाता है।\n2. इससे कम बल लगता है और धातु की तन्यता बढ़ती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Forming",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "PT-S7-Q62",
+          "question_en": "In Electrode Discharge Machining (EDM) process, the gap between the tool and work piece should be:",
+          "question_hi": "इलेक्ट्रोड डिस्चार्ज मशीनिंग (EDM) प्रक्रिया में, टूल और वर्कपीस के बीच का अंतर कितना होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "0.25 mm to 0.5 mm",
+              "hi": "0.25 mm से 0.5 mm"
+            },
+            "B": {
+              "en": "0.025 mm to 0.05 mm",
+              "hi": "0.025 mm से 0.05 mm"
+            },
+            "C": {
+              "en": "0.1 mm to 0.3 mm",
+              "hi": "0.1 mm से 0.3 mm"
+            },
+            "D": {
+              "en": "0.015 mm to 0.025 mm",
+              "hi": "0.015 mm से 0.025 mm"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. In EDM, a very small spark gap is maintained between the cathode (tool) and anode (workpiece).\n2. This gap typically ranges from 0.025 mm to 0.05 mm for accurate sparking.",
+          "explanation_hi": "1. EDM प्रक्रिया में टूल (कैथोड) और वर्कपीस (एनोड) के बीच बहुत कम अंतर रखा जाता है।\n2. यह अंतर 0.025 mm से 0.05 mm होना चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "PT-S7-Q63",
+          "question_en": "The average frequency of sparks in electro discharge machining is",
+          "question_hi": "विद्युत निर्वहन मशीनिंग (EDM) में स्पार्क की औसत आवृत्ति कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "500 sparks/s",
+              "hi": "500 स्पार्क्स/प्रति सेकेंड"
+            },
+            "B": {
+              "en": "1000 sparks/s",
+              "hi": "1000 स्पार्क्स/सेकेंड"
+            },
+            "C": {
+              "en": "5000 sparks/s",
+              "hi": "5000 स्पार्क्स/सेकेंड"
+            },
+            "D": {
+              "en": "10000 sparks/s",
+              "hi": "10000 स्पार्क्स/सेकेंड"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. In EDM, metal erosion happens via rapid, recurring electrical sparks.\n2. The average frequency of sparks is around 10,000 sparks/second.",
+          "explanation_hi": "1. EDM में धातु का क्षय बार-बार होने वाली चिंगारियों (sparks) से होता है।\n2. इन स्पार्क की औसत आवृत्ति लगभग 10,000 स्पार्क्स/सेकेंड होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "PT-S7-Q64",
+          "question_en": "Surface finish produced by electrochemical grinding on 'Tungsten carbide' can be expected to be of the order of ____ micron.",
+          "question_hi": "'टंगस्टन कार्बाइड' पर इलेक्ट्रोकेमिकल ग्राइंडिंग द्वारा निर्मित सरफेस फिनिश किस क्रम की हो सकती है?",
+          "options": {
+            "A": {
+              "en": "0.1 to 0.2",
+              "hi": "0.1 से 0.2"
+            },
+            "B": {
+              "en": "0.2 to 0.4",
+              "hi": "0.2 से 0.4"
+            },
+            "C": {
+              "en": "0.4 to 0.8",
+              "hi": "0.4 से 0.8"
+            },
+            "D": {
+              "en": "0.8 to 0.9",
+              "hi": "0.8 से 0.9"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Electrochemical grinding produces a very smooth surface finish.\n2. For tungsten carbide, the finish is of the order of 0.2 to 0.4 microns (for steel it is 0.4 to 0.8 microns).",
+          "explanation_hi": "1. इलेक्ट्रोकेमिकल ग्राइंडिंग से उच्च कोटि की सतह फिनिश मिलती है।\n2. टंगस्टन कार्बाइड के लिए यह 0.2 से 0.4 माइक्रोन के बीच होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "PT-S7-Q65",
+          "question_en": "Which of the following statements is correct about slotting process?",
+          "question_hi": "खांचन (slotting) प्रक्रिया के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "The tool reciprocates vertically and the workpiece is fed into the cutting tool",
+              "hi": "टूल लंबवत रूप से घूमता/आगे-पीछे चलता है और वर्कपीस को कटिंग टूल में फीड किया जाता है।"
+            },
+            "B": {
+              "en": "Both, tool and workpiece can reciprocate according to the size of slotting machine and workpiece",
+              "hi": "टूल और वर्कपीस दोनों आकार के अनुसार घूम सकते हैं।"
+            },
+            "C": {
+              "en": "The workpiece reciprocates horizontally and the tool is fed in",
+              "hi": "वर्कपीस क्षैतिज रूप से घूमता है और टूल को फीड किया जाता है।"
+            },
+            "D": {
+              "en": "The tool reciprocates horizontally and the workpiece is fed into the cutting tool",
+              "hi": "टूल क्षैतिज रूप से घूमता है और वर्कपीस को कटिंग टूल में फीड किया जाता है।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. A slotting machine is essentially a vertical shaper.\n2. The cutting tool reciprocates vertically (cutting occurs on the downward stroke) while the workpiece is fed into it.",
+          "explanation_hi": "1. स्लॉटर मशीन एक ऊर्ध्वाधर (vertical) शेपर के समान होती है।\n2. इसमें टूल लंबवत रूप से ऊपर-नीचे चलता है और वर्कपीस को फीड दी जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "PT-S7-Q66",
+          "question_en": "The mechanism which serves the purpose of dividing the periphery of a circular piece into a number of equal parts is known as:",
+          "question_hi": "वह यंत्रविन्यास जो एक वृत्तीय कार्यखण्ड की परिधि को समान भागों में बाँटने का कार्य करता है, क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "quick return",
+              "hi": "क्विक रिटर्न"
+            },
+            "B": {
+              "en": "indexing",
+              "hi": "इंडेक्सिंग"
+            },
+            "C": {
+              "en": "oldham",
+              "hi": "ओल्डहम"
+            },
+            "D": {
+              "en": "slider crank",
+              "hi": "स्लाइडर क्रैंक"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Indexing is the operation of dividing the periphery of a workpiece into any number of equal parts.\n2. It is performed using an indexing head (dividing head) for cutting gears, splines, flutes, etc.",
+          "explanation_hi": "1. किसी गोल वर्कपीस की परिधि को बराबर भागों में बाँटने की प्रक्रिया को इंडेक्सिंग (indexing) कहते हैं।\n2. इसका उपयोग गियर के दाँते, स्प्लाइन और ड्रिल फ्लूट्स बनाने में होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "PT-S7-Q67",
+          "question_en": "The grinding wheel is considered better, if the grinding ratio is",
+          "question_hi": "ग्राइंडिंग व्हील को बेहतर माना जाता है, यदि ग्राइंडिंग अनुपात (grinding ratio) हो:",
+          "options": {
+            "A": {
+              "en": "maximum",
+              "hi": "अधिकतम"
+            },
+            "B": {
+              "en": "very low",
+              "hi": "बहुत कम"
+            },
+            "C": {
+              "en": "average",
+              "hi": "औसत"
+            },
+            "D": {
+              "en": "minimum",
+              "hi": "न्यूनतम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Grinding ratio (G) = Volume of metal removed (Vw) / Volume of wheel worn (Vs).\n2. A higher (maximum) grinding ratio means more metal is removed for less wheel wear, which indicates a better wheel.",
+          "explanation_hi": "1. ग्राइंडिंग अनुपात = काटी गई धातु का आयतन / घिसे पहिए का आयतन।\n2. यह जितना अधिक (maximum) होगा, पहिया उतना ही बेहतर माना जाएगा।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "PT-S7-Q68",
+          "question_en": "What is 'burr'?",
+          "question_hi": "'बर्र' (burr) क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Build up edge on a cutting tool",
+              "hi": "एक काटने के उपकरण पर बढ़ी हुई धार"
+            },
+            "B": {
+              "en": "A cutting tool",
+              "hi": "काटने का उपकरण"
+            },
+            "C": {
+              "en": "Burnt sand",
+              "hi": "जली हुई रेत"
+            },
+            "D": {
+              "en": "Sharp edge remaining on metal after cutting, stamping and machining",
+              "hi": "काटने, मुद्रांकन और मशीनिंग के बाद धातु पर रहने वाला तेज किनारा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. A burr is an unwanted sharp raised edge or small piece of material remaining on a workpiece after cutting, stamping, or machining.\n2. It is removed by deburring/fettling operations.",
+          "explanation_hi": "1. कटिंग, स्टैम्पिंग या मशीनिंग के बाद धातु के किनारे पर बची हुई तेज व खुरदरी धार को बर्र (burr) कहते हैं।\n2. इसे ग्राइंडिंग या फैटलिंग द्वारा हटाया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "PT-S7-Q69",
+          "question_en": "The grit size of the abrasives used in the grinding wheel is usually specified by the:",
+          "question_hi": "पीसने वाले पहियों (grinding wheels) में उपयोग होने वाले अपघर्षकों के ग्रिट का आकार सामान्यतः किससे निर्दिष्ट किया जाता है?",
+          "options": {
+            "A": {
+              "en": "hardness number",
+              "hi": "कठोरता संख्या"
+            },
+            "B": {
+              "en": "size of the wheel",
+              "hi": "पहिये का आकार"
+            },
+            "C": {
+              "en": "softness or hardness of the abrasive",
+              "hi": "अपघर्षक की कोमलता अथवा कठोरता"
+            },
+            "D": {
+              "en": "mesh number",
+              "hi": "जाल संख्या (mesh number)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Abrasive grain (grit) size is classified by passing grains through wire screens.\n2. The grit size is specified by the mesh number of the sieve (number of openings per linear inch).",
+          "explanation_hi": "1. ग्राइंडिंग व्हील के अपघर्षक कणों (grit) के आकार को मानक छन्नी से छाँटकर तय किया जाता है।\n2. इसे जाल संख्या (mesh number) से दर्शाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "PT-S7-Q70",
+          "question_en": "Which of the following is NOT a natural abrasive?",
+          "question_hi": "निम्नलिखित में से कौन प्राकृतिक अपघर्षक (natural abrasive) नहीं है?",
+          "options": {
+            "A": {
+              "en": "Garnet",
+              "hi": "गार्नेट"
+            },
+            "B": {
+              "en": "Emery",
+              "hi": "एमरी"
+            },
+            "C": {
+              "en": "Boron-carbide",
+              "hi": "बोरॉन कार्बाइड"
+            },
+            "D": {
+              "en": "Corundum",
+              "hi": "कोरंडम"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Garnet, emery, and corundum are naturally occurring abrasives.\n2. Boron carbide is a synthetic (artificial) abrasive.",
+          "explanation_hi": "1. गार्नेट, एमरी और कोरंडम प्राकृतिक अपघर्षक हैं।\n2. बोरॉन कार्बाइड एक कृत्रिम (synthetic) अपघर्षक है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "10 am",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 16
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "difficulty": "Advanced",
+      "title": "Set 8: Numericals & Analytical Cutting Mechanics (Advanced)",
+      "questions": [
+        {
+          "id": "PT-S8-Q71",
+          "question_en": "If alpha is the rake angle of the cutting tool, phi is the shear angle and v is the cutting velocity, then the velocity of chip sliding along the shear plane is given by:",
+          "question_hi": "यदि alpha काटने के उपकरण का रेक कोण है, phi कतरनी (shear) कोण है और v कटाई वेग है, तो कतरनी तल के साथ स्लाइडिंग चिप की गति क्या होगी?",
+          "options": {
+            "A": {
+              "en": "v cos(alpha) / sin(phi - alpha)",
+              "hi": "v cos(alpha) / sin(phi - alpha)"
+            },
+            "B": {
+              "en": "v sin(alpha) / sin(phi - alpha)",
+              "hi": "v sin(alpha) / sin(phi - alpha)"
+            },
+            "C": {
+              "en": "v sin(alpha) / cos(phi - alpha)",
+              "hi": "v sin(alpha) / cos(phi - alpha)"
+            },
+            "D": {
+              "en": "v sin(phi) / cos(phi - alpha)",
+              "hi": "v sin(phi) / cos(phi - alpha)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. From the velocity triangle in orthogonal cutting, applying the sine rule gives:\nVc / sin(phi) = Vs / sin(90 - alpha) = V / sin(90 + alpha - phi).\n2. Since sin(90 + alpha - phi) = cos(phi - alpha), the chip velocity Vc = V * sin(phi) / cos(phi - alpha).",
+          "explanation_hi": "1. वेग त्रिभुज में साइन नियम (sine rule) लगाने पर:\nVc / sin(phi) = V / sin(90 + alpha - phi)।\n2. चूँकि sin(90 + alpha - phi) = cos(phi - alpha), इसलिए Vc = v * sin(phi) / cos(phi - alpha) होगा।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Metal Cutting",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": "PT-S8-Q72",
+          "question_en": "Determine the maximum possible reduction for cold rolling a 400 mm thick slab when coefficient of friction mu = 0.07 and the roll diameter is 500 mm.",
+          "question_hi": "घर्षण गुणांक mu = 0.07 और रोल व्यास 500 मिमी होने पर 400 मिमी मोटी स्लैब को कोल्ड रोलिंग करने के लिए अधिकतम संभव कमी (reduction) निर्धारित करें।",
+          "options": {
+            "A": {
+              "en": "1.225 mm",
+              "hi": "1.225 mm"
+            },
+            "B": {
+              "en": "1.66 mm",
+              "hi": "1.66 mm"
+            },
+            "C": {
+              "en": "1.44 mm",
+              "hi": "1.44 mm"
+            },
+            "D": {
+              "en": "1.55 mm",
+              "hi": "1.55 mm"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Given: coefficient of friction (mu) = 0.07, Roll diameter (D) = 500 mm => Roll radius (R) = D/2 = 250 mm.\n2. Formula for maximum draft/reduction: Delta h_max = mu^2 * R.\n3. Calculation: Delta h_max = (0.07)^2 * 250 = 0.0049 * 250 = 1.225 mm.",
+          "explanation_hi": "1. दिया है: mu = 0.07, रोल व्यास D = 500 mm, इसलिए त्रिज्या R = 250 mm।\n2. अधिकतम कमी का सूत्र: Delta h_max = mu^2 * R।\n3. गणना: (0.07)^2 * 250 = 0.0049 * 250 = 1.225 mm।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Metal Forming",
+          "difficulty": "Advanced",
+          "source_page": 7
+        },
+        {
+          "id": "PT-S8-Q73",
+          "question_en": "The machining time for drilling process is calculated by: (Where L = Length axial travel in mm; N = rpm of the drill; f = feed per rev in mm)",
+          "question_hi": "ड्रिलिंग प्रक्रिया के लिए मशीनिंग समय की गणना किस सूत्र द्वारा की जाती है? (जहाँ L = mm में अक्षीय यात्रा की लंबाई, N = ड्रिल का rpm, f = mm में प्रति चक्कर फीड)",
+          "options": {
+            "A": {
+              "en": "T = (N * f) / L",
+              "hi": "T = (N * f) / L"
+            },
+            "B": {
+              "en": "T = L^2 / (N * f)",
+              "hi": "T = L^2 / (N * f)"
+            },
+            "C": {
+              "en": "T = L / (N * f)",
+              "hi": "T = L / (N * f)"
+            },
+            "D": {
+              "en": "T = f / (N * L)",
+              "hi": "T = f / (N * L)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Feed rate per minute = N * f (mm/min).\n2. Machining time T = Total axial length / Feed rate = L / (N * f) minutes.",
+          "explanation_hi": "1. प्रति मिनट फीड = N * f (mm/min)।\n2. इसलिए मशीनिंग समय T = कुल लंबाई / प्रति मिनट फीड = L / (N * f)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Metal Forming",
+          "difficulty": "Advanced",
+          "source_page": 7
+        },
+        {
+          "id": "PT-S8-Q74",
+          "question_en": "A drill bit of diameter 25 mm has cutting speed of 15.7 m/min. What is the speed of rotation of drill?",
+          "question_hi": "25 mm व्यास के एक ड्रिल बिट की कर्तन चाल 15.7 m/min है। ड्रिल की घूर्णन चाल (RPM) कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "200 RPM",
+              "hi": "200 RPM"
+            },
+            "B": {
+              "en": "400 RPM",
+              "hi": "400 RPM"
+            },
+            "C": {
+              "en": "314 RPM",
+              "hi": "314 RPM"
+            },
+            "D": {
+              "en": "500 RPM",
+              "hi": "500 RPM"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Formula: V = (pi * d * N) / 1000.\n2. Rearranging for N: N = (1000 * V) / (pi * d).\n3. Substituting V = 15.7, d = 25, pi = 3.14: N = (1000 * 15.7) / (3.14 * 25) = 15700 / 78.5 = 200 RPM.",
+          "explanation_hi": "1. सूत्र: V = (pi * d * N) / 1000।\n2. N = (1000 * 15.7) / (3.14 * 25) = 15700 / 78.5 = 200 RPM।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": "PT-S8-Q75",
+          "question_en": "In a taper turning operation, maximum and minimum diameters of the job are 'D' and 'd' respectively. What is the taper angle, if the job length is L?",
+          "question_hi": "किसी शुंडाकार खरादन (taper turning) संक्रिया में जॉब के अधिकतम और न्यूनतम व्यास क्रमशः 'D' और 'd' हैं। यदि जॉब की लंबाई L है, तो टेपर कोण क्या है?",
+          "options": {
+            "A": {
+              "en": "tan^-1((D - d) / (2L))",
+              "hi": "tan^-1((D - d) / (2L))"
+            },
+            "B": {
+              "en": "tan^-1((D - d) / L)",
+              "hi": "tan^-1((D - d) / L)"
+            },
+            "C": {
+              "en": "tan^-1(D - d)",
+              "hi": "tan^-1(D - d)"
+            },
+            "D": {
+              "en": "2 tan^-1((D - d) / L)",
+              "hi": "2 tan^-1((D - d) / L)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. The radial difference between the maximum and minimum diameters is (D - d)/2.\n2. Using the right triangle formed over length L: tan(alpha) = [(D - d)/2] / L = (D - d)/(2L).\n3. Therefore, taper angle alpha = tan^-1((D - d)/(2L)).",
+          "explanation_hi": "1. अधिकतम और न्यूनतम व्यास के बीच की आधी दूरी = (D - d)/2।\n2. समकोण त्रिभुज से: tan(alpha) = (D - d) / (2L)।\n3. इसलिए टेपर कोण alpha = tan^-1((D - d) / (2L))।",
+          "exam_name": "SSC JE",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Advanced",
+          "source_page": 18
+        },
+        {
+          "id": "PT-S8-Q76",
+          "question_en": "The crank pin is to be connected in the bush and the dimensions for the bush and crank are given respectively in mm as 16 (+0.017 / +0.000) and 16 (-0.035 / -0.062). Maximum clearance between bush and crank pin is:",
+          "question_hi": "क्रैंक पिन बुश में जोड़ी जानी है और बुश तथा क्रैंक की विमा क्रमशः 16 (+0.017 / +0.000) और 16 (-0.035 / -0.062) mm है। बुश और क्रैंक के बीच अधिकतम अंतराल (clearance) कितना है?",
+          "options": {
+            "A": {
+              "en": "0.035 mm",
+              "hi": "0.035 mm"
+            },
+            "B": {
+              "en": "0.063 mm",
+              "hi": "0.063 mm"
+            },
+            "C": {
+              "en": "0.079 mm",
+              "hi": "0.079 mm"
+            },
+            "D": {
+              "en": "0.0079 mm",
+              "hi": "0.0079 mm"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Maximum hole (bush) size = 16 + 0.017 = 16.017 mm.\n2. Minimum shaft (crank pin) size = 16 - 0.062 = 15.938 mm.\n3. Maximum clearance = 16.017 - 15.938 = 0.079 mm.",
+          "explanation_hi": "1. बुश (होल) का अधिकतम साइज = 16 + 0.017 = 16.017 mm।\n2. क्रैंक पिन (शाफ्ट) का न्यूनतम साइज = 16 - 0.062 = 15.938 mm।\n3. अधिकतम अंतराल = 16.017 - 15.938 = 0.079 mm।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "PT-S8-Q77",
+          "question_en": "The velocity potential function is given by an expression phi = -(x*y^3)/3 - x^2 + (x^3*y)/3 + y^2. The velocity component in X-direction is:",
+          "question_hi": "वेग विभव फलन phi = -(x*y^3)/3 - x^2 + (x^3*y)/3 + y^2 दिया गया है। X-दिशा में वेग घटक (u) क्या है?",
+          "options": {
+            "A": {
+              "en": "x*y^2 - (x^3)/3 - 2y",
+              "hi": "x*y^2 - (x^3)/3 - 2y"
+            },
+            "B": {
+              "en": "(y^3)/3 + 2x - x^2*y",
+              "hi": "(y^3)/3 + 2x - x^2*y"
+            },
+            "C": {
+              "en": "3x^2*y + 2x - x*y^2",
+              "hi": "3x^2*y + 2x - x*y^2"
+            },
+            "D": {
+              "en": "x^3*y^2 + 2x^2 - y^2*x",
+              "hi": "x^3*y^2 + 2x^2 - y^2*x"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Velocity component in X-direction: u = -d(phi)/dx.\n2. Differentiating phi partially with respect to x: d(phi)/dx = -(y^3)/3 - 2x + x^2*y.\n3. Applying the negative sign: u = (y^3)/3 + 2x - x^2*y.",
+          "explanation_hi": "1. X-दिशा में वेग घटक u = -d(phi)/dx होता है।\n2. x के सापेक्ष आंशिक अवकलन: d(phi)/dx = -(y^3)/3 - 2x + x^2*y।\n3. ऋण चिन्ह लगाने पर: u = (y^3)/3 + 2x - x^2*y।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Miscellaneous",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "PT-S8-Q78",
+          "question_en": "Select the correct sequence of the following parameters in descending order of influence on tool life: 1. Feed rate, 2. Depth of cut, 3. Cutting speed",
+          "question_hi": "औज़ार के जीवन पर प्रभाव के अवरोही (descending) क्रम में निम्न प्राचलों का सही क्रम चुनिए: 1. भरण दर (Feed rate), 2. कटाई की गहराई (Depth of cut), 3. कर्तन चाल (Cutting speed)",
+          "options": {
+            "A": {
+              "en": "1, 2, 3",
+              "hi": "1, 2, 3"
+            },
+            "B": {
+              "en": "3, 1, 2",
+              "hi": "3, 1, 2"
+            },
+            "C": {
+              "en": "2, 3, 1",
+              "hi": "2, 3, 1"
+            },
+            "D": {
+              "en": "3, 2, 1",
+              "hi": "3, 2, 1"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Cutting speed has the maximum influence on tool life (V*T^n = C).\n2. Feed rate has moderate influence, and depth of cut has the least influence.\n3. Descending order: Cutting speed (3) > Feed rate (1) > Depth of cut (2).",
+          "explanation_hi": "1. टूल लाइफ पर सबसे अधिक प्रभाव कर्तन चाल (3) का होता है।\n2. उसके बाद भरण दर (1) और सबसे कम कटाई की गहराई (2) का प्रभाव पड़ता है।\n3. सही क्रम: 3, 1, 2।",
+          "exam_name": "SSC JE",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Advanced",
+          "source_page": 7
+        },
+        {
+          "id": "PT-S8-Q79",
+          "question_en": "Which one of the following sequence of increasing order of cutting speed of material is correct?",
+          "question_hi": "इनमें से पदार्थ की कटिंग गति के बढ़ते क्रम का सही अनुक्रम कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "HSS < Carbon Steel < Cemented carbide < Ceramics",
+              "hi": "HSS < कार्बन स्टील < सीमेन्टित कार्बाइड < सिरेमिक"
+            },
+            "B": {
+              "en": "Carbon Steel < HSS < Cemented carbide < Ceramics",
+              "hi": "कार्बन स्टील < HSS < सीमेन्टित कार्बाइड < सिरेमिक"
+            },
+            "C": {
+              "en": "Carbon Steel < HSS < Ceramics < Cemented carbide",
+              "hi": "कार्बन स्टील < HSS < सिरेमिक < सीमेन्टित कार्बाइड"
+            },
+            "D": {
+              "en": "HSS < Carbon Steel < Ceramics < Cemented carbide",
+              "hi": "HSS < कार्बन स्टील < सिरेमिक < सीमेन्टित कार्बाइड"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. As hot hardness increases, permissible cutting speed increases.\n2. The correct increasing order is: Carbon Steel < HSS < Cemented Carbide < Ceramics.",
+          "explanation_hi": "1. जैसे-जैसे टूल की तप्त कठोरता बढ़ती है, उसकी कटिंग गति बढ़ती है।\n2. सही बढ़ता क्रम है: कार्बन स्टील < HSS < सीमेंटेड कार्बाइड < सिरेमिक।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Metal Cutting",
+          "difficulty": "Advanced",
+          "source_page": 6
+        },
+        {
+          "id": "PT-S8-Q80",
+          "question_en": "When turning Mild Steel, if the area of cross-section of the cut remains constant, the cutting force will be minimum if depth of cut is",
+          "question_hi": "मृदु इस्पात के खरादन (turning) में, यदि कटाई के अनुप्रस्थ काट का क्षेत्रफल स्थिर रहे, तो कटाई की गहराई कितनी होने पर कर्तन-बल न्यूनतम होगा?",
+          "options": {
+            "A": {
+              "en": "one-and-a-half time the feed per revolution",
+              "hi": "प्रति परिक्रमण फीड का डेढ़ गुना"
+            },
+            "B": {
+              "en": "two times the feed per revolution",
+              "hi": "प्रति परिक्रमण फीड का दुगना"
+            },
+            "C": {
+              "en": "half the feed per revolution",
+              "hi": "प्रति परिक्रमण फीड का आधा"
+            },
+            "D": {
+              "en": "approximately equal to the feed per revolution",
+              "hi": "प्रति परिक्रमण फीड के लगभग बराबर"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. As stated in the source key, when turning mild steel with a constant cross-sectional area of cut, cutting force is minimum when the depth of cut is half the feed per revolution.",
+          "explanation_hi": "1. स्रोत के अनुसार, यदि कटाई का क्षेत्रफल स्थिर रखा जाए, तो मृदु इस्पात की टर्निंग में कटाई की गहराई प्रति चक्कर फीड का आधा होने पर कर्तन बल न्यूनतम होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Advanced",
+          "source_page": 19
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "difficulty": "Advanced",
+      "title": "Set 9: Ferrous Alloys, Standards, TTT & Heat Treatment (Advanced)",
+      "questions": [
+        {
+          "id": "PT-S9-Q81",
+          "question_en": "What is the composition of low-alloy steel 48XX?",
+          "question_hi": "निम्न एलॉय स्टील 48XX का संघटक क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Ni = 3.5%, Mo = 0.25%",
+              "hi": "Ni = 3.5%, Mo = 0.25%"
+            },
+            "B": {
+              "en": "C = 0.6%, Cr = 1.3%",
+              "hi": "C = 0.6%, Cr = 1.3%"
+            },
+            "C": {
+              "en": "C = 0.03%, Cr = 1.3%",
+              "hi": "C = 0.03%, Cr = 1.3%"
+            },
+            "D": {
+              "en": "C = 0.06%, Cr = 13%",
+              "hi": "C = 0.06%, Cr = 13%"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. According to SAE steel designation, 48XX represents a nickel-molybdenum low-alloy steel.\n2. Its standard composition is 3.5% Ni and 0.25% Mo.",
+          "explanation_hi": "1. SAE विनिर्देश के अनुसार 48XX निम्न एलॉय स्टील में 3.5% निकिल (Ni) और 0.25% मॉलिब्डेनम (Mo) होता है।\n2. इसलिए विकल्प A सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Advanced",
+          "source_page": 25
+        },
+        {
+          "id": "PT-S9-Q82",
+          "question_en": "HS6-5-2-5 indicates a high speed steel containing:",
+          "question_hi": "HS6-5-2-5 सूचित करता है कि हाई स्पीड स्टील में शामिल है:",
+          "options": {
+            "A": {
+              "en": "Co=6%, Mo=5%, V=2%, W=5%",
+              "hi": "Co=6%, Mo=5%, V=2%, W=5%"
+            },
+            "B": {
+              "en": "Mo=6%, W=5%, V=2%, Co=5%",
+              "hi": "Mo=6%, W=5%, V=2%, Co=5%"
+            },
+            "C": {
+              "en": "Mo=6%, V=5%, W=2%, Co=5%",
+              "hi": "Mo=6%, V=5%, W=2%, Co=5%"
+            },
+            "D": {
+              "en": "W=6%, Mo=5%, V=2%, Co=5%",
+              "hi": "W=6%, Mo=5%, V=2%, Co=5%"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. HS6-5-2-5 is a molybdenum series (M-series) high speed steel.\n2. Its elements are Tungsten (W) = 6%, Molybdenum (Mo) = 5%, Vanadium (V) = 2%, and Cobalt (Co) = 5%.",
+          "explanation_hi": "1. HS6-5-2-5 में क्रमशः W = 6%, Mo = 5%, V = 2% और Co = 5% होता है।\n2. इसलिए विकल्प D सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Advanced",
+          "source_page": 25
+        },
+        {
+          "id": "PT-S9-Q83",
+          "question_en": "According to Indian Standard Specifications, a plain carbon steel designated by 40 C8 means that the percentage of carbon content is:",
+          "question_hi": "भारतीय मानक विनिर्देशों के अनुसार 40 C8 द्वारा निर्दिष्ट समतल कार्बन इस्पात में कार्बन अंश का प्रतिशत कितना होता है?",
+          "options": {
+            "A": {
+              "en": "0.35 to 0.45",
+              "hi": "0.35 से 0.45"
+            },
+            "B": {
+              "en": "0.4 to 0.6",
+              "hi": "0.4 से 0.6"
+            },
+            "C": {
+              "en": "0.04",
+              "hi": "0.04"
+            },
+            "D": {
+              "en": "0.6 to 0.8",
+              "hi": "0.6 से 0.8"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. In 40 C8, the first number divided by 100 gives the average carbon percentage: 40/100 = 0.4% C.\n2. This corresponds to a carbon range of 0.35% to 0.45% (and 8/10 = 0.8% Mn).",
+          "explanation_hi": "1. 40 C8 में कार्बन = 40/100 = 0.4% (अर्थात 0.35 से 0.45% तक) होता है।\n2. तथा मैंगनीज = 8/10 = 0.8% होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Advanced",
+          "source_page": 31
+        },
+        {
+          "id": "PT-S9-Q84",
+          "question_en": "TTT curves are ____ curves.",
+          "question_hi": "TTT वक्र किस प्रकार के वक्र होते हैं?",
+          "options": {
+            "A": {
+              "en": "isothermal",
+              "hi": "समतापी (isothermal)"
+            },
+            "B": {
+              "en": "isentropic",
+              "hi": "आइसेन्ट्रॉपिक"
+            },
+            "C": {
+              "en": "isochoric",
+              "hi": "समआयतनिक"
+            },
+            "D": {
+              "en": "adiabatic",
+              "hi": "रूद्धोष्म"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. TTT stands for Time-Temperature-Transformation curve (also called an S-curve).\n2. It represents isothermal phase transformations of austenite as a function of time on a logarithmic scale.",
+          "explanation_hi": "1. TTT का पूरा नाम Time-Temperature-Transformation वक्र है।\n2. यह एक समतापी (isothermal) वक्र होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 36
+        },
+        {
+          "id": "PT-S9-Q85",
+          "question_en": "____ structure is obtained by austempering process of heat treatment.",
+          "question_hi": "ऊष्मा उपचार की ऑस्टेम्परिंग (austempering) प्रक्रिया से कौन सी संरचना प्राप्त होती है?",
+          "options": {
+            "A": {
+              "en": "Sorbite",
+              "hi": "सोरबाइट"
+            },
+            "B": {
+              "en": "Bainite",
+              "hi": "बैनाइट"
+            },
+            "C": {
+              "en": "Martensite",
+              "hi": "मार्टेनसाइट"
+            },
+            "D": {
+              "en": "Troostite",
+              "hi": "ट्रूस्टाइट"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Austempering is an isothermal heat treatment process where steel is quenched into a molten salt bath above the Ms temperature.\n2. Holding it there transforms austenite into bainite.",
+          "explanation_hi": "1. ऑस्टेम्परिंग प्रक्रिया में गर्म स्टील को विशेष तापमान पर रोककर ठंडा किया जाता है जिससे बैनाइट (Bainite) संरचना प्राप्त होती है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 37
+        },
+        {
+          "id": "PT-S9-Q86",
+          "question_en": "When solidification starts, iron will appear in ____ form.",
+          "question_hi": "जब ठोसीकरण (solidification) प्रारंभ होता है, तो लोहा किस रूप में प्रकट होता है?",
+          "options": {
+            "A": {
+              "en": "gamma",
+              "hi": "गामा"
+            },
+            "B": {
+              "en": "beta",
+              "hi": "बीटा"
+            },
+            "C": {
+              "en": "delta",
+              "hi": "डेल्टा"
+            },
+            "D": {
+              "en": "alpha",
+              "hi": "अल्फा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. When molten iron begins to solidify (at 1539°C), it first crystallizes as delta-iron (BCC structure).\n2. Upon further cooling below 1410°C it becomes gamma-iron (FCC), and below 910°C alpha-iron (BCC).",
+          "explanation_hi": "1. द्रव लोहे को ठंडा करने पर वह सबसे पहले डेल्टा आयरन (BCC संरचना) के रूप में ठोस होता है।\n2. इसके बाद गामा (FCC) और फिर अल्फा (BCC) बनता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 35
+        },
+        {
+          "id": "PT-S9-Q87",
+          "question_en": "gamma-iron has structure:",
+          "question_hi": "गामा-लोहे (gamma-iron) की क्रिस्टल संरचना कैसी होती है?",
+          "options": {
+            "A": {
+              "en": "FCC",
+              "hi": "FCC"
+            },
+            "B": {
+              "en": "BCC",
+              "hi": "BCC"
+            },
+            "C": {
+              "en": "HCP",
+              "hi": "HCP"
+            },
+            "D": {
+              "en": "SC",
+              "hi": "SC"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Gamma-iron (austenite) exists between 910°C and 1410°C.\n2. Its crystal structure is Face-Centered Cubic (FCC).",
+          "explanation_hi": "1. गामा-आयरन (ऑस्टेनाइट) 910°C से 1410°C के बीच पाया जाता है।\n2. इसकी संरचना FCC (Face Centered Cubic) होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 35
+        },
+        {
+          "id": "PT-S9-Q88",
+          "question_en": "____ surface hardening process gives maximum hardness to the surface.",
+          "question_hi": "कौन सी सतह कठोरता प्रक्रिया सतह को अधिकतम कठोरता देती है?",
+          "options": {
+            "A": {
+              "en": "Pack hardening",
+              "hi": "पैक हार्डनिंग"
+            },
+            "B": {
+              "en": "Nitriding",
+              "hi": "नाइट्राइडिंग"
+            },
+            "C": {
+              "en": "Cyaniding",
+              "hi": "सायनाइडिंग"
+            },
+            "D": {
+              "en": "Induction hardening",
+              "hi": "इंडक्शन हार्डनिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Nitriding diffuses nitrogen into the surface of alloy steels, forming extremely hard nitrides.\n2. It produces the highest surface hardness among common case-hardening processes with minimal distortion.",
+          "explanation_hi": "1. नाइट्राइडिंग (Nitriding) प्रक्रिया सतह को सबसे अधिक कठोरता प्रदान करती है।\n2. इससे घिसाव और जंग प्रतिरोध भी बढ़ता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 38
+        },
+        {
+          "id": "PT-S9-Q89",
+          "question_en": "____ is obtained by isothermal hardening operation.",
+          "question_hi": "आइसोथर्मल हार्डनिंग ऑपरेशन द्वारा क्या प्राप्त किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Cementite",
+              "hi": "सीमेन्टाइट"
+            },
+            "B": {
+              "en": "Sorbite",
+              "hi": "सोरबाइट"
+            },
+            "C": {
+              "en": "Acicular troostite",
+              "hi": "ऐसीक्यूलर ट्रूस्टाइट"
+            },
+            "D": {
+              "en": "Bainite",
+              "hi": "बैनाइट"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. As given in the source answer key, acicular troostite is obtained by the isothermal hardening operation (medium temperature tempering at 350-500°C produces tempered troostite).",
+          "explanation_hi": "1. दिए गए स्रोत के अनुसार, आइसोथर्मल हार्डनिंग ऑपरेशन द्वारा ऐसीक्यूलर ट्रूस्टाइट (Acicular troostite) प्राप्त किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 38
+        },
+        {
+          "id": "PT-S9-Q90",
+          "question_en": "The process used for relieving the internal stress previously set up in the metal and for increasing the machinability of steel, is:",
+          "question_hi": "धातु में पहले से स्थापित आंतरिक प्रतिबल को दूर करने और इस्पात की मशीनन कुशलता को बढ़ाने के लिए प्रयुक्त प्रक्रिया क्या है?",
+          "options": {
+            "A": {
+              "en": "normalising",
+              "hi": "प्रसामान्यकरण (नॉर्मलाइजिंग)"
+            },
+            "B": {
+              "en": "process annealing",
+              "hi": "प्रक्रिया अनीलन (प्रोसेस अनीलिंग)"
+            },
+            "C": {
+              "en": "full annealing",
+              "hi": "पूर्ण अनीलन"
+            },
+            "D": {
+              "en": "spheroidising",
+              "hi": "गोलभकरण (स्फेरोइडाइजिंग)"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Process annealing heats cold-worked steel below the lower critical temperature to relieve internal stresses.\n2. It restores ductility and improves machinability.",
+          "explanation_hi": "1. प्रक्रिया अनीलन (process annealing) द्वारा धातु के आंतरिक प्रतिबल (internal stresses) दूर किए जाते हैं।\n2. इससे इस्पात की मशीनन क्षमता बढ़ती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Heat Treatment of Metals",
+          "difficulty": "Advanced",
+          "source_page": 39
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "difficulty": "Advanced",
+      "title": "Set 10: Metrology, Gauges, Polymers & Fluid Mechanics (Advanced)",
+      "questions": [
+        {
+          "id": "PT-S10-Q91",
+          "question_en": "Gear tooth Vernier is used:",
+          "question_hi": "गियर टूथ वर्नियर का उपयोग किस लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "to measure the addendum",
+              "hi": "परिशिष्ट (addendum) मापने के लिए"
+            },
+            "B": {
+              "en": "to measure the addendum and dedendum",
+              "hi": "परिशिष्ट और डेडेंडम मापने के लिए"
+            },
+            "C": {
+              "en": "to measure the circular pitch",
+              "hi": "गोल पिच मापने के लिए"
+            },
+            "D": {
+              "en": "to measure the pitch line thickness of tooth",
+              "hi": "दाँत की पिच लाइन मोटाई मापने के लिए"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. A gear tooth Vernier caliper has two Vernier scales: vertical and horizontal.\n2. It is specifically used to measure the chordal (pitch line) thickness of a gear tooth.",
+          "explanation_hi": "1. गियर टूथ वर्नियर कैलीपर में दो पैमाने होते हैं।\n2. इसका उपयोग गियर दाँत की पिच लाइन मोटाई मापने के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": "PT-S10-Q92",
+          "question_en": "An optical gauge works on the principle of",
+          "question_hi": "एक ऑप्टिकल गेज किस सिद्धांत पर काम करता है?",
+          "options": {
+            "A": {
+              "en": "reflection of light rays",
+              "hi": "प्रकाश किरणों का प्रतिबिंब"
+            },
+            "B": {
+              "en": "polarization of light rays",
+              "hi": "प्रकाश किरणों का ध्रुवीकरण"
+            },
+            "C": {
+              "en": "interference of light rays",
+              "hi": "प्रकाश किरणों का व्यतिकरण (interference)"
+            },
+            "D": {
+              "en": "refraction of light rays",
+              "hi": "प्रकाश किरणों का अपवर्तन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Optical gauges (like optical flats) work on the principle of interference of light rays.\n2. Interference fringes reveal very small surface flatness errors.",
+          "explanation_hi": "1. ऑप्टिकल गेज प्रकाश किरणों के व्यतिकरण (interference) के सिद्धांत पर काम करता है।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Morning",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": "PT-S10-Q93",
+          "question_en": "The following type of gauge has gauging sections combined on one end:",
+          "question_hi": "निम्नलिखित में से किस प्रकार के गेज में एक ही छोर पर गेजिंग सेक्शन जुड़े होते हैं?",
+          "options": {
+            "A": {
+              "en": "Progressive gauge",
+              "hi": "प्रगतिशील गेज (Progressive gauge)"
+            },
+            "B": {
+              "en": "fixed gauge",
+              "hi": "निश्चित गेज"
+            },
+            "C": {
+              "en": "limit gauge",
+              "hi": "सीमा गेज"
+            },
+            "D": {
+              "en": "combination gauge",
+              "hi": "संयोजन गेज"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. In a progressive plug gauge, both the GO and NOT-GO gauging sections are combined on the same end, separated by a small groove.\n2. This allows checking in a single pass.",
+          "explanation_hi": "1. प्रगतिशील गेज (progressive gauge) में GO और NOT-GO दोनों सेक्शन एक ही छोर पर होते हैं।\n2. इसलिए विकल्प A सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": "PT-S10-Q94",
+          "question_en": "A master gauge is mainly used for which of the following purpose?",
+          "question_hi": "निम्नलिखित में से किस उद्देश्य के लिए मास्टर गेज का मुख्यतः उपयोग होता है?",
+          "options": {
+            "A": {
+              "en": "checking thread cutting angle",
+              "hi": "चूड़ी कटान कोण की जांच"
+            },
+            "B": {
+              "en": "measuring internal diameters",
+              "hi": "आंतरिक व्यास मापने में"
+            },
+            "C": {
+              "en": "verifying the accuracy of gauges used on shop floor",
+              "hi": "शॉप फ्लोर में मापक की परिशुद्धता का सत्यापन करने में"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. A master gauge is a reference gauge kept in standards rooms.\n2. It is used to check and verify the accuracy of working gauges used on the shop floor.",
+          "explanation_hi": "1. मास्टर गेज का उपयोग शॉप फ्लोर पर इस्तेमाल होने वाले गेजों की परिशुद्धता (accuracy) जाँचने और कैलिब्रेट करने के लिए होता है।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "PT-S10-Q95",
+          "question_en": "Basic shaft is one:",
+          "question_hi": "बेसिक शाफ्ट (Basic shaft) क्या होता है?",
+          "options": {
+            "A": {
+              "en": "whose upper deviation is zero",
+              "hi": "जिसका ऊपरी विचलन शून्य हो"
+            },
+            "B": {
+              "en": "whose lower deviation is zero",
+              "hi": "जिसका निचला विचलन शून्य हो"
+            },
+            "C": {
+              "en": "whose lower as well as upper deviations are zero",
+              "hi": "जिसका निचला और ऊपरी दोनों विचलन शून्य हो"
+            },
+            "D": {
+              "en": "does not exist",
+              "hi": "जिसका अस्तित्व नहीं है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. In a shaft basis system, the basic shaft is denoted by 'h'.\n2. Its upper deviation is zero (maximum shaft size equals the basic size).",
+          "explanation_hi": "1. वह शाफ्ट जिसका ऊपरी विचलन (upper deviation) शून्य होता है, बेसिक शाफ्ट कहलाता है।\n2. इसलिए विकल्प A सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "PT-S10-Q96",
+          "question_en": "Pressure measurement is done by measuring heat loss from a heated wire by:",
+          "question_hi": "एक ऊष्मित तार (heated wire) से ऊष्मा हानि मापकर दाब मापन किसके द्वारा किया जाता है?",
+          "options": {
+            "A": {
+              "en": "a Pirani gauge",
+              "hi": "एक पिरानी गेज"
+            },
+            "B": {
+              "en": "a manometer",
+              "hi": "एक मैनोमीटर"
+            },
+            "C": {
+              "en": "a barometer",
+              "hi": "एक बैरोमीटर"
+            },
+            "D": {
+              "en": "an orifice meter",
+              "hi": "एक आरिफिस मीटर"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. A Pirani gauge is used for low/vacuum pressure measurement.\n2. It measures the thermal conductivity (heat loss) from a heated wire, which varies with gas pressure, working on the Wheatstone bridge principle.",
+          "explanation_hi": "1. पिरानी गेज निम्न/निर्वात दाब मापने के लिए प्रयोग होता है।\n2. इसमें गर्म तार से होने वाली ऊष्मा हानि द्वारा दाब मापा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Miscellaneous",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "PT-S10-Q97",
+          "question_en": "The reciprocal of Euler's number is known as:",
+          "question_hi": "यूलर संख्या के व्युत्क्रम (reciprocal) को किस नाम से जाना जाता है?",
+          "options": {
+            "A": {
+              "en": "Mach's number",
+              "hi": "मैक संख्या"
+            },
+            "B": {
+              "en": "Newton's number",
+              "hi": "न्यूटन संख्या"
+            },
+            "C": {
+              "en": "Weber's number",
+              "hi": "वेबर संख्या"
+            },
+            "D": {
+              "en": "Froude's number",
+              "hi": "फ्राउड संख्या"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Euler's number (Eu) is the square root of the ratio of inertial force to pressure force.\n2. Its reciprocal is known as Newton's number.",
+          "explanation_hi": "1. यूलर संख्या के व्युत्क्रम (reciprocal) को न्यूटन संख्या (Newton's number) कहा जाता है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Miscellaneous",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "PT-S10-Q98",
+          "question_en": "Principle of similitude forms the basis of:",
+          "question_hi": "समानता का सिद्धांत (Principle of similitude) किसका आधार बनाता है?",
+          "options": {
+            "A": {
+              "en": "comparing two identical equipment",
+              "hi": "दो समान उपकरणों की तुलना"
+            },
+            "B": {
+              "en": "designing models so that the result can be converted to prototypes",
+              "hi": "मॉडल तैयार करना ताकि परिणाम को प्रोटोटाइप में बदला जा सके"
+            },
+            "C": {
+              "en": "comparing similarity between design and actual equipment",
+              "hi": "डिजाइन और वास्तविक उपकरण के बीच समानता की तुलना करना"
+            },
+            "D": {
+              "en": "hydraulic designs",
+              "hi": "हाइड्रोलिक डिजाइन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. As marked in the source PDF answer key, option C is given as the answer: comparing similarity between design and actual equipment.",
+          "explanation_hi": "1. स्रोत PDF की उत्तर कुंजी के अनुसार, समानता का सिद्धांत डिजाइन और वास्तविक उपकरण के बीच समानता की तुलना करने का आधार बनता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Miscellaneous",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "PT-S10-Q99",
+          "question_en": "Which of the following is not a thermoset material?",
+          "question_hi": "निम्नलिखित में से कौन तापदृढ़ (thermoset) सामग्री नहीं है?",
+          "options": {
+            "A": {
+              "en": "Phenolic resin",
+              "hi": "फेनोलिक रेजिन"
+            },
+            "B": {
+              "en": "Formaldehyde",
+              "hi": "फॉर्मेल्डिहाइड"
+            },
+            "C": {
+              "en": "Bakelite",
+              "hi": "बेकेलाइट"
+            },
+            "D": {
+              "en": "Nylon",
+              "hi": "नायलॉन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Phenolic resin, formaldehyde resins, and Bakelite are thermosetting polymers that cannot be remelted.\n2. Nylon is a thermoplastic material.",
+          "explanation_hi": "1. फेनोलिक रेजिन, फॉर्मेल्डिहाइड और बेकेलाइट थर्मोसेट प्लास्टिक हैं।\n2. नायलॉन (Nylon) एक थर्मोप्लास्टिक सामग्री है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Miscellaneous Materials",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": "PT-S10-Q100",
+          "question_en": "Which of the following is not a thermoplastic material?",
+          "question_hi": "निम्न में से क्या थर्मोप्लास्टिक सामग्री नहीं है?",
+          "options": {
+            "A": {
+              "en": "Polystyrene",
+              "hi": "पोलीस्टीरीन"
+            },
+            "B": {
+              "en": "Polypropylene",
+              "hi": "पोलीप्रोपिलीन"
+            },
+            "C": {
+              "en": "Polyethylene",
+              "hi": "पोलीएथिलीन"
+            },
+            "D": {
+              "en": "Polyvinyl chloride",
+              "hi": "पोलीविनाइल क्लोराइड"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. As marked in the source PDF answer key, polystyrene is given as the answer (though standard polymer classification lists it as thermoplastic, we preserve the PYQ source key).",
+          "explanation_hi": "1. स्रोत PDF की उत्तर कुंजी के अनुसार इसका उत्तर पोलीस्टीरीन (Polystyrene) दिया गया है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Miscellaneous Materials",
+          "difficulty": "Advanced",
+          "source_page": 40
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Ferrous Metals",
+      "Heat Treatment of Metals",
+      "Machine Tool Technology & Maintenance",
+      "Mechanical Measurement and Engineering Drawing",
+      "Metal Cutting",
+      "Metal Forming",
+      "Miscellaneous",
+      "Miscellaneous Materials",
+      "Newer Machining Processes"
+    ]
+  }
+}

@@ -1,0 +1,1711 @@
+{
+  "part": "Part 1 (Sets 1-5)",
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(7).PDF",
+  "sets": [
+    {
+      "set_number": 1,
+      "difficulty": "Basic",
+      "title": "Set 1: Metal Cutting & Machine Tool Fundamentals (Basic)",
+      "questions": [
+        {
+          "id": "PT-S1-Q01",
+          "question_en": "In the shaping process, the cutting tool moves",
+          "question_hi": "शेपिंग प्रक्रिया में, कर्तन उपकरण (cutting tool) कैसे चलता है?",
+          "options": {
+            "A": {
+              "en": "in a straight line",
+              "hi": "एक सीधी रेखा में"
+            },
+            "B": {
+              "en": "in a circular motion",
+              "hi": "वृत्तीय गति में"
+            },
+            "C": {
+              "en": "in a parabolic motion",
+              "hi": "परवलयिक गति में"
+            },
+            "D": {
+              "en": "in an elliptical motion",
+              "hi": "दीर्घवृत्तीय गति में"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. A shaper machine is a reciprocating type machine tool.\n2. The cutting tool is mounted on the ram and moves back and forth in a straight line (reciprocating motion), while the workpiece remains stationary.\n3. Therefore, the cutting tool moves in a straight line.",
+          "explanation_hi": "1. शेपर मशीन एक प्रत्यागामी (reciprocating) प्रकार की मशीन है।\n2. इसमें कटिंग टूल रैम पर लगा होता है और एक सीधी रेखा में आगे-पीछे चलता है, जबकि वर्कपीस स्थिर रहता है।\n3. इसलिए सही उत्तर एक सीधी रेखा में है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": "PT-S1-Q02",
+          "question_en": "Which of the following assertions related to drilling is true?",
+          "question_hi": "ड्रिलिंग से संबंधित निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "Drilling is a process that uses a hammer to make a hole in a workpiece",
+              "hi": "ड्रिलिंग एक ऐसी प्रक्रिया है जिसमें किसी वर्कपीस में छेद करने के लिए हथौड़े का उपयोग किया जाता है।"
+            },
+            "B": {
+              "en": "Drilling is a process that uses a rotating tool to make a hole in a workpiece",
+              "hi": "ड्रिलिंग एक ऐसी प्रक्रिया है जिसमें वर्कपीस में छेद करने के लिए एक घूर्णी उपकरण का उपयोग किया जाता है।"
+            },
+            "C": {
+              "en": "Drilling is a process that uses a saw to make a hole in a workpiece",
+              "hi": "ड्रिलिंग एक ऐसी प्रक्रिया है जिसमें किसी वर्कपीस में छेद करने के लिए आरी का उपयोग किया जाता है।"
+            },
+            "D": {
+              "en": "Drilling is a process that uses a non-rotating tool to make a hole in a workpiece",
+              "hi": "ड्रिलिंग एक ऐसी प्रक्रिया है जिसमें वर्कपीस में छेद करने के लिए एक अघूर्णी उपकरण का उपयोग किया जाता है।"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Drilling is a machining operation used to create initial circular holes in a solid workpiece.\n2. It uses a rotating multi-point cutting tool called a drill bit.\n3. Hence, option B is correct.",
+          "explanation_hi": "1. ड्रिलिंग किसी ठोस वर्कपीस में गोल छेद बनाने की मशीनिंग प्रक्रिया है।\n2. इसमें एक घूमने वाले (rotating) टूल का उपयोग किया जाता है जिसे ड्रिल या बरमा कहते हैं।\n3. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": "PT-S1-Q03",
+          "question_en": "A Tool signature consists of",
+          "question_hi": "एक औजार नामकरण (Tool signature) में कितने तत्व होते हैं?",
+          "options": {
+            "A": {
+              "en": "Two elements",
+              "hi": "दो तत्व"
+            },
+            "B": {
+              "en": "Five elements",
+              "hi": "पाँच तत्व"
+            },
+            "C": {
+              "en": "Four elements",
+              "hi": "चार तत्व"
+            },
+            "D": {
+              "en": "Seven elements",
+              "hi": "सात तत्व"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. According to the ASA (American Standard Association) system, a single-point cutting tool signature consists of 7 elements.\n2. The sequence is: Back Rake Angle, Side Rake Angle, End Relief Angle, Side Relief Angle, End Cutting Edge Angle, Side Cutting Edge Angle, and Nose Radius.",
+          "explanation_hi": "1. ASA प्रणाली के अनुसार, एकल बिंदु कटिंग टूल के नामकरण (tool signature) में कुल 7 तत्व होते हैं।\n2. इनका क्रम है: बैक रेक कोण, साइड रेक कोण, एंड रिलीफ कोण, साइड रिलीफ कोण, एंड कटिंग एज कोण, साइड कटिंग एज कोण, और नोज रेडियस।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": "PT-S1-Q04",
+          "question_en": "Taylor's tool life equation is as follows",
+          "question_hi": "टेलर का औजार आयु समीकरण निम्नलिखित में से कौन सा है?",
+          "options": {
+            "A": {
+              "en": "TV^n = C",
+              "hi": "TV^n = C"
+            },
+            "B": {
+              "en": "VT^(1/n) = C",
+              "hi": "VT^(1/n) = C"
+            },
+            "C": {
+              "en": "VT^n = C",
+              "hi": "VT^n = C"
+            },
+            "D": {
+              "en": "VT = C",
+              "hi": "VT = C"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Taylor's tool life equation gives the relationship between cutting speed (V) and tool life (T).\n2. It is expressed as VT^n = C, where n is the tool life exponent and C is a constant.",
+          "explanation_hi": "1. टेलर का टूल लाइफ समीकरण कर्तन गति (V) और औजार की आयु (T) के बीच संबंध बताता है।\n2. इसे VT^n = C से दर्शाते हैं, जहाँ n और C स्थिरांक (constants) हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "PT-S1-Q05",
+          "question_en": "Ductile materials produce",
+          "question_hi": "तन्य पदार्थ (Ductile materials) किस प्रकार के चिप उत्पन्न करते हैं?",
+          "options": {
+            "A": {
+              "en": "no chips",
+              "hi": "कोई चिप नहीं"
+            },
+            "B": {
+              "en": "continuous chips with built up edge",
+              "hi": "निर्मित किनारे के साथ निरंतर चिप"
+            },
+            "C": {
+              "en": "discontinuous chips",
+              "hi": "टूटने वाला चिप"
+            },
+            "D": {
+              "en": "curly chips",
+              "hi": "घुँघराले चिप"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Ductile materials undergo plastic deformation before fracturing.\n2. During machining, they generally produce continuous/curly chips, whereas brittle materials produce discontinuous chips.",
+          "explanation_hi": "1. तन्य पदार्थ (ductile materials) टूटने से पहले खिंचते हैं।\n2. मशीनिंग के दौरान ये घुँघराले (curly/continuous) चिप उत्पन्न करते हैं, जबकि भंगुर पदार्थ (जैसे कास्ट आयरन) टूटने वाले चिप बनाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2010",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "PT-S1-Q06",
+          "question_en": "In 18-4-1 HSS (high speed steel) the percentage of chromium is",
+          "question_hi": "18-4-1 HSS (तीव्र गति इस्पात) में क्रोमियम का प्रतिशत कितना होता है?",
+          "options": {
+            "A": {
+              "en": "1%",
+              "hi": "1%"
+            },
+            "B": {
+              "en": "4%",
+              "hi": "4%"
+            },
+            "C": {
+              "en": "18%",
+              "hi": "18%"
+            },
+            "D": {
+              "en": "20%",
+              "hi": "20%"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. 18-4-1 High Speed Steel (HSS) represents the composition of alloying elements.\n2. It contains 18% Tungsten, 4% Chromium, and 1% Vanadium (with about 0.6-0.7% carbon).",
+          "explanation_hi": "1. 18-4-1 हाई स्पीड स्टील (HSS) में मिश्र तत्वों का प्रतिशत होता है।\n2. इसमें 18% टंगस्टन, 4% क्रोमियम और 1% वैनेडियम होता है। इसलिए क्रोमियम 4% है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": "PT-S1-Q07",
+          "question_en": "High speed steel belongs to the category of ____ steel.",
+          "question_hi": "उच्च गति इस्पात (HSS) किस प्रकार के इस्पात की श्रेणी में आता है?",
+          "options": {
+            "A": {
+              "en": "alloy",
+              "hi": "मिश्र धातु"
+            },
+            "B": {
+              "en": "stainless",
+              "hi": "स्टेनलेस"
+            },
+            "C": {
+              "en": "low carbon",
+              "hi": "निम्न कार्बन"
+            },
+            "D": {
+              "en": "high carbon",
+              "hi": "उच्च कार्बन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. High Speed Steel (HSS) contains significant alloying elements like tungsten, chromium, vanadium, or molybdenum.\n2. Therefore, it belongs to the category of alloy steel.",
+          "explanation_hi": "1. हाई स्पीड स्टील में टंगस्टन, क्रोमियम और वैनेडियम जैसे तत्व मिलाए जाते हैं।\n2. इसलिए यह मिश्र धातु इस्पात (alloy steel) की श्रेणी में आता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": "PT-S1-Q08",
+          "question_en": "Orthogonal cutting system is also called",
+          "question_hi": "लांबिक कटाई पद्धति (Orthogonal cutting system) को और क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "one-dimensional cutting system",
+              "hi": "एक-विमीय कटाई पद्धति"
+            },
+            "B": {
+              "en": "two-dimensional cutting system",
+              "hi": "द्वि-विमीय कटाई पद्धति"
+            },
+            "C": {
+              "en": "three-dimensional cutting system",
+              "hi": "त्रि-विमीय कटाई पद्धति"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई भी नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. In orthogonal cutting, the cutting edge of the tool is perpendicular to the direction of tool travel.\n2. Because all forces and motions lie in a single plane, it is known as a two-dimensional (2D) cutting system.",
+          "explanation_hi": "1. लांबिक कटाई में टूल की कटिंग एज, टूल की गति की दिशा के लंबवत (90°) होती है।\n2. चूँकि इसमें सभी बल एक ही समतल में होते हैं, इसलिए इसे द्वि-विमीय (2D) कटाई पद्धति कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "PT-S1-Q09",
+          "question_en": "Choose the correct option related to lathe turning operation.",
+          "question_hi": "खराद मशीन के द्वारा खरादन (turning) कार्य से संबंधित सही विकल्प का चयन कीजिए।",
+          "options": {
+            "A": {
+              "en": "Work piece will rotate",
+              "hi": "वर्कपीस घूमेगा"
+            },
+            "B": {
+              "en": "Both tool and work piece will not rotate",
+              "hi": "टूल और वर्कपीस दोनों नहीं घूमेंगे"
+            },
+            "C": {
+              "en": "Tool will rotate",
+              "hi": "टूल घूमेगा"
+            },
+            "D": {
+              "en": "Both tool and work piece will rotate",
+              "hi": "टूल और वर्कपीस दोनों घूमेंगे"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. In a lathe turning operation, the workpiece is held in the chuck or between centers and rotated.\n2. The single-point cutting tool does not rotate; it moves linearly (feed motion) to remove material.",
+          "explanation_hi": "1. लेथ मशीन पर टर्निंग ऑपरेशन के दौरान वर्कपीस घूमता है।\n2. कटिंग टूल घूमता नहीं है, बल्कि सीधी रेखा में आगे बढ़ता (फीड) है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Forming",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": "PT-S1-Q10",
+          "question_en": "Which of the following machining operations is NOT related to turning?",
+          "question_hi": "निम्नलिखित में से कौन-सा मशीनिंग ऑपरेशन, टर्निंग से संबंधित नहीं है?",
+          "options": {
+            "A": {
+              "en": "External threading",
+              "hi": "बाह्य थ्रेडिंग"
+            },
+            "B": {
+              "en": "Boring",
+              "hi": "बोरिंग"
+            },
+            "C": {
+              "en": "Facing",
+              "hi": "फेसिंग"
+            },
+            "D": {
+              "en": "Shaping",
+              "hi": "शेपिंग"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. External threading, boring, and facing are standard operations performed on a lathe machine (turning family).\n2. Shaping is performed on a shaper machine using a reciprocating cutting tool and is not a turning operation.",
+          "explanation_hi": "1. बाह्य थ्रेडिंग, बोरिंग और फेसिंग सभी लेथ मशीन पर किए जाने वाले टर्निंग ऑपरेशन हैं।\n2. शेपिंग एक अलग मशीन (शेपर) पर किया जाता है जिसमें टूल आगे-पीछे चलता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Forming",
+          "difficulty": "Basic",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "difficulty": "Basic",
+      "title": "Set 2: Machine Tools, Sawing, Grinding & Engineering Materials (Basic)",
+      "questions": [
+        {
+          "id": "PT-S2-Q11",
+          "question_en": "Which of the following operation is used for grinding a flat surface?",
+          "question_hi": "निम्नलिखित में से किस ऑपरेशन का उपयोग समतल सतह की ग्राइंडिंग के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Form grinding",
+              "hi": "फॉर्म ग्राइंडिंग"
+            },
+            "B": {
+              "en": "Centerless grinding",
+              "hi": "केंद्ररहित ग्राइंडिंग"
+            },
+            "C": {
+              "en": "Cylindrical grinding",
+              "hi": "बेलनाकार ग्राइंडिंग"
+            },
+            "D": {
+              "en": "Surface grinding",
+              "hi": "सतह ग्राइंडिंग"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Surface grinding uses a rotating abrasive wheel to produce a smooth, flat finish on flat surfaces.\n2. Cylindrical and centerless grinding are used for cylindrical surfaces.",
+          "explanation_hi": "1. समतल (flat) सतहों को चिकना और सटीक बनाने के लिए सतह ग्राइंडिंग (surface grinding) का उपयोग किया जाता है।\n2. बेलनाकार और केंद्ररहित ग्राइंडिंग गोल सतहों के लिए होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Metal Forming",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "PT-S2-Q12",
+          "question_en": "Production of the conical surface by a gradual reduction in diameter along the length of the cylinder is known as",
+          "question_hi": "बेलन की लंबाई के साथ-साथ व्यास में धीरे-धीरे कमी करके शंक्वाकार सतह का उत्पादन कहलाता है:",
+          "options": {
+            "A": {
+              "en": "drilling operation",
+              "hi": "ड्रिलिंग ऑपरेशन"
+            },
+            "B": {
+              "en": "knurling operation",
+              "hi": "नर्लिंग ऑपरेशन"
+            },
+            "C": {
+              "en": "taper turning operation",
+              "hi": "टेपर टर्निंग ऑपरेशन"
+            },
+            "D": {
+              "en": "boring operation",
+              "hi": "बोरिंग ऑपरेशन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Gradually reducing the diameter of a cylindrical workpiece along its length forms a cone (taper).\n2. This lathe operation is called taper turning.",
+          "explanation_hi": "1. किसी बेलनाकार जॉब की लंबाई के साथ उसका व्यास धीरे-धीरे कम करने पर शंक्वाकार (conical) सतह बनती है।\n2. इस प्रक्रिया को टेपर टर्निंग कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Metal Forming",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "PT-S2-Q13",
+          "question_en": "____ is the machining process that uses a saw blade to remove material from a workpiece.",
+          "question_hi": "____ वह मशीनिंग प्रक्रिया है जो वर्कपीस से सामग्री को हटाने के लिए आरा ब्लेड का उपयोग करती है।",
+          "options": {
+            "A": {
+              "en": "Filing",
+              "hi": "फाइलिंग"
+            },
+            "B": {
+              "en": "Turning",
+              "hi": "टर्निंग"
+            },
+            "C": {
+              "en": "Sawing",
+              "hi": "सॉइंग"
+            },
+            "D": {
+              "en": "Drilling",
+              "hi": "ड्रिलिंग"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Sawing uses a toothed saw blade to cut through and remove material from a workpiece.\n2. Filing smooths surfaces, turning rotates workpieces, and drilling makes circular holes.",
+          "explanation_hi": "1. सॉइंग (Sawing) प्रक्रिया में वर्कपीस से धातु काटने या हटाने के लिए आरा ब्लेड (saw blade) का उपयोग किया जाता है।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": "PT-S2-Q14",
+          "question_en": "Which of the following point angles of a twist drill is used for general purpose work?",
+          "question_hi": "सामान्य प्रयोजन के कार्यों के लिए मरोड़ी बरमा (twist drill) का बिंदु कोण कितना होता है?",
+          "options": {
+            "A": {
+              "en": "128°",
+              "hi": "128°"
+            },
+            "B": {
+              "en": "118°",
+              "hi": "118°"
+            },
+            "C": {
+              "en": "138°",
+              "hi": "138°"
+            },
+            "D": {
+              "en": "108°",
+              "hi": "108°"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. For general-purpose drilling work, the standard point angle of a twist drill is 118°.\n2. It provides a good balance between cutting efficiency and strength of the cutting lip.",
+          "explanation_hi": "1. सामान्य कार्यों के लिए ट्विस्ट ड्रिल का मानक बिंदु कोण (point angle) 118° रखा जाता है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": "PT-S2-Q15",
+          "question_en": "Lead screw of a lathe machine is an example of a ____ pair.",
+          "question_hi": "एक खराद मशीन का लीड-स्क्रू एक ____ युगल (pair) का उदाहरण है।",
+          "options": {
+            "A": {
+              "en": "turning",
+              "hi": "टर्निंग"
+            },
+            "B": {
+              "en": "screw",
+              "hi": "स्क्रू"
+            },
+            "C": {
+              "en": "sliding",
+              "hi": "स्लाइडिंग"
+            },
+            "D": {
+              "en": "rolling",
+              "hi": "रोलिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. A lead screw converts rotary motion into linear motion using threads.\n2. Hence, the lead screw and nut of a lathe machine form a screw pair (lower pair).",
+          "explanation_hi": "1. लेथ मशीन का लीड स्क्रू चूड़ियों के माध्यम से घूर्णन गति को सीधी गति में बदलता है।\n2. इसलिए यह एक स्क्रू युगल (screw pair) का उदाहरण है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": "PT-S2-Q16",
+          "question_en": "Lathe bed is made of:",
+          "question_hi": "खराद तल (Lathe bed) किससे बनता है?",
+          "options": {
+            "A": {
+              "en": "Alloy Steel",
+              "hi": "इस्पात की मिश्रधातु"
+            },
+            "B": {
+              "en": "High Carbon Steel",
+              "hi": "उच्च कार्बन इस्पात"
+            },
+            "C": {
+              "en": "Mild Steel",
+              "hi": "मृदु इस्पात"
+            },
+            "D": {
+              "en": "Cast Iron",
+              "hi": "ढलवाँ लोहा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Lathe beds require high compressive strength, good damping capacity to absorb vibrations, and wear resistance.\n2. Cast iron has all these properties and contains 2-4% carbon, making it ideal for lathe beds.",
+          "explanation_hi": "1. लेथ बेड के लिए उच्च संपीडन क्षमता और कंपन (vibration) सोखने का गुण जरूरी है।\n2. ढलवाँ लोहा (Cast Iron) में ये गुण होते हैं, इसलिए लेथ बेड इससे बनाया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "PT-S2-Q17",
+          "question_en": "The operation of sharpening a grinding wheel is called:",
+          "question_hi": "घिसाई पहिए (grinding wheel) को तेज करने की क्रिया कहलाती है:",
+          "options": {
+            "A": {
+              "en": "trueing",
+              "hi": "ट्रूईंग"
+            },
+            "B": {
+              "en": "dressing",
+              "hi": "ड्रेसिंग"
+            },
+            "C": {
+              "en": "aligning",
+              "hi": "संरेखण"
+            },
+            "D": {
+              "en": "balancing",
+              "hi": "संतुलन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Dressing removes dull abrasive grains and loaded metal particles from a grinding wheel.\n2. This exposes fresh, sharp cutting edges, effectively sharpening the wheel.",
+          "explanation_hi": "1. घिसाई पहिए की सतह से घिसे हुए कणों को हटाकर नए तेज कणों को बाहर निकालने की क्रिया को ड्रेसिंग (dressing) कहते हैं।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2009",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "PT-S2-Q18",
+          "question_en": "The property of the material by which the material recovers its original shape after the removal of load is known as:",
+          "question_hi": "पदार्थ का वह गुण जिसके द्वारा भार हटाने के बाद वह अपने मूल आकार को पुनः प्राप्त कर लेता है, क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "hardness",
+              "hi": "कठोरता"
+            },
+            "B": {
+              "en": "elasticity",
+              "hi": "प्रत्यास्थता"
+            },
+            "C": {
+              "en": "ductility",
+              "hi": "तन्यता"
+            },
+            "D": {
+              "en": "plasticity",
+              "hi": "सुघट्यता या प्लास्टिकता"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Elasticity is the ability of a deformed body to return to its original shape and size once the external load is removed.\n2. Plasticity means permanent deformation.",
+          "explanation_hi": "1. प्रत्यास्थता (Elasticity) वह गुण है जिससे बाहरी बल हटाने पर वस्तु अपने पुराने आकार में वापस आ जाती है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engineering Materials - General Introduction",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "PT-S2-Q19",
+          "question_en": "Which of the following is NOT an example of brittle material?",
+          "question_hi": "निम्नलिखित में से क्या एक भंगुर (brittle) पदार्थ का उदाहरण नहीं है?",
+          "options": {
+            "A": {
+              "en": "High carbon steel",
+              "hi": "उच्च कार्बन इस्पात"
+            },
+            "B": {
+              "en": "Ceramic materials",
+              "hi": "सिरेमिक सामग्री"
+            },
+            "C": {
+              "en": "Cast iron",
+              "hi": "ढलवां लोहा"
+            },
+            "D": {
+              "en": "Aluminium",
+              "hi": "एल्युमीनियम"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Brittle materials fracture with very little plastic deformation (typically elongation < 5%).\n2. Aluminium is a ductile material, whereas cast iron, ceramics, and high carbon steel are brittle.",
+          "explanation_hi": "1. भंगुर पदार्थ बिना ज्यादा खिंचे टूट जाते हैं।\n2. एल्युमीनियम एक तन्य (ductile) धातु है, जबकि ढलवाँ लोहा, सिरेमिक और उच्च कार्बन स्टील भंगुर होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Engineering Materials - General Introduction",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "PT-S2-Q20",
+          "question_en": "The main constituent of ferrous metals is:",
+          "question_hi": "इनमें से कौन सा फेरस (लौह) धातुओं का मुख्य घटक है?",
+          "options": {
+            "A": {
+              "en": "copper",
+              "hi": "तांबा"
+            },
+            "B": {
+              "en": "lead",
+              "hi": "लेड"
+            },
+            "C": {
+              "en": "iron",
+              "hi": "लोहा"
+            },
+            "D": {
+              "en": "zinc",
+              "hi": "जिंक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Ferrous metals are defined by having iron (Fe) as their primary constituent.\n2. Copper, lead, and zinc are non-ferrous metals.",
+          "explanation_hi": "1. लौह (Ferrous) धातुओं का मुख्य घटक लोहा (Iron) होता है।\n2. ताँबा, लेड और जिंक अलौह (non-ferrous) धातुएँ हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Basic",
+          "source_page": 28
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "difficulty": "Basic",
+      "title": "Set 3: Materials, Heat Treatment, Measurement & Misc (Basic)",
+      "questions": [
+        {
+          "id": "PT-S3-Q21",
+          "question_en": "Mild steel belongs to which of the category?",
+          "question_hi": "मृदु इस्पात (Mild steel) इनमें से किस श्रेणी से संबंधित है?",
+          "options": {
+            "A": {
+              "en": "No carbon steel",
+              "hi": "शून्य कार्बन स्टील"
+            },
+            "B": {
+              "en": "Low carbon steel",
+              "hi": "निम्न कार्बन स्टील"
+            },
+            "C": {
+              "en": "Medium carbon steel",
+              "hi": "मध्यम कार्बन स्टील"
+            },
+            "D": {
+              "en": "High carbon steel",
+              "hi": "उच्च कार्बन स्टील"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Mild steel contains approximately 0.15% to 0.3% carbon.\n2. Therefore, it falls under the category of low carbon steel.",
+          "explanation_hi": "1. मृदु इस्पात (Mild steel) में कार्बन की मात्रा 0.15% से 0.3% के बीच होती है।\n2. इसलिए यह निम्न कार्बन स्टील (low carbon steel) कहलाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Basic",
+          "source_page": 28
+        },
+        {
+          "id": "PT-S3-Q22",
+          "question_en": "The corrosion resistance property of stainless steel is due to the presence of",
+          "question_hi": "स्टेनलेस स्टील में जंग प्रतिरोध (corrosion resistance) किस तत्व की उपस्थिति से होता है?",
+          "options": {
+            "A": {
+              "en": "manganese",
+              "hi": "मैंगनीज"
+            },
+            "B": {
+              "en": "chromium",
+              "hi": "क्रोमियम"
+            },
+            "C": {
+              "en": "cobalt",
+              "hi": "कोबाल्ट"
+            },
+            "D": {
+              "en": "silicon",
+              "hi": "सिलिकॉन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Chromium forms a thin, passive oxide layer on the surface of stainless steel.\n2. This prevents rust and provides excellent corrosion resistance.",
+          "explanation_hi": "1. स्टेनलेस स्टील में क्रोमियम (Cr) जंग रोकने का काम करता है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Basic",
+          "source_page": 28
+        },
+        {
+          "id": "PT-S3-Q23",
+          "question_en": "Which of the following is NOT a non-ferrous alloy?",
+          "question_hi": "निम्नलिखित में से कौन सा अलौह (non-ferrous) मिश्रण नहीं है?",
+          "options": {
+            "A": {
+              "en": "Stainless steel",
+              "hi": "बेदाग इस्पात (स्टेनलेस स्टील)"
+            },
+            "B": {
+              "en": "Magnesium",
+              "hi": "मैग्नीशियम"
+            },
+            "C": {
+              "en": "Titanium",
+              "hi": "टाइटेनियम"
+            },
+            "D": {
+              "en": "Aluminium",
+              "hi": "एल्युमीनियम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Stainless steel is an iron-based alloy (ferrous alloy) containing chromium and nickel.\n2. Magnesium, titanium, and aluminium are non-ferrous metals.",
+          "explanation_hi": "1. स्टेनलेस स्टील एक लौह-आधारित (ferrous) मिश्रधातु है।\n2. मैग्नीशियम, टाइटेनियम और एल्युमीनियम अलौह धातुएँ हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Non-Ferrous Metals",
+          "difficulty": "Basic",
+          "source_page": 31
+        },
+        {
+          "id": "PT-S3-Q24",
+          "question_en": "Heating elements are generally made of",
+          "question_hi": "ताप तत्व (Heating elements) आमतौर पर किसके बने होते हैं?",
+          "options": {
+            "A": {
+              "en": "invar",
+              "hi": "इन्वार"
+            },
+            "B": {
+              "en": "perminvar",
+              "hi": "परमिनवार"
+            },
+            "C": {
+              "en": "white metal",
+              "hi": "सफेद धातु"
+            },
+            "D": {
+              "en": "nichrome",
+              "hi": "नाइक्रोम"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Nichrome (Nickel, Chromium, and Iron alloy) has high electrical resistance and resists oxidation at high temperatures.\n2. Therefore, it is widely used for heating elements.",
+          "explanation_hi": "1. नाइक्रोम (निकल + क्रोमियम + आयरन) का विद्युत प्रतिरोध अधिक होता है और यह उच्च ताप पर खराब नहीं होता।\n2. इसलिए हीटिंग एलिमेंट नाइक्रोम के बनाए जाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Non-Ferrous Metals",
+          "difficulty": "Basic",
+          "source_page": 32
+        },
+        {
+          "id": "PT-S3-Q25",
+          "question_en": "____ is not a ceramic material.",
+          "question_hi": "____ सिरेमिक सामग्री नहीं है।",
+          "options": {
+            "A": {
+              "en": "Glass",
+              "hi": "कांच"
+            },
+            "B": {
+              "en": "Bakelite",
+              "hi": "बेकेलाइट"
+            },
+            "C": {
+              "en": "Clay",
+              "hi": "क्ले"
+            },
+            "D": {
+              "en": "Aluminium oxide",
+              "hi": "एल्यूमिनियम ऑक्साइड"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Glass, clay, and aluminium oxide are ceramic materials.\n2. Bakelite is a thermosetting polymer (plastic), not a ceramic.",
+          "explanation_hi": "1. काँच, क्ले और एल्युमिनियम ऑक्साइड सिरेमिक पदार्थ हैं।\n2. बेकेलाइट एक थर्मोसेट प्लास्टिक है, सिरेमिक नहीं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Non-Metallic Materials",
+          "difficulty": "Basic",
+          "source_page": 33
+        },
+        {
+          "id": "PT-S3-Q26",
+          "question_en": "____ is the hardest known material.",
+          "question_hi": "सबसे कठोर ज्ञात पदार्थ कौन सा है?",
+          "options": {
+            "A": {
+              "en": "Cemented carbide",
+              "hi": "सीमेंटेड कार्बाइड"
+            },
+            "B": {
+              "en": "Ceramic",
+              "hi": "सिरेमिक"
+            },
+            "C": {
+              "en": "Diamond",
+              "hi": "हीरा"
+            },
+            "D": {
+              "en": "Alloy steel",
+              "hi": "अलॉय स्टील"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Diamond is an allotrope of carbon with a rigid tetrahedral crystal lattice.\n2. It is the hardest known natural material.",
+          "explanation_hi": "1. हीरा कार्बन का अपरूप है और यह दुनिया का सबसे कठोर ज्ञात पदार्थ है।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Miscellaneous Materials",
+          "difficulty": "Basic",
+          "source_page": 40
+        },
+        {
+          "id": "PT-S3-Q27",
+          "question_en": "Mechanical seals are used",
+          "question_hi": "यांत्रिक सील (Mechanical seals) का इस्तेमाल किस लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "to prevent vibrations",
+              "hi": "कंपन को रोकने के लिए"
+            },
+            "B": {
+              "en": "to prevent leakage",
+              "hi": "रिसाव को रोकने के लिए"
+            },
+            "C": {
+              "en": "to reduce friction",
+              "hi": "घर्षण को कम करने के लिए"
+            },
+            "D": {
+              "en": "to balance the equipment",
+              "hi": "उपकरणों को संतुलित करने के लिए"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Mechanical seals are devices used in rotating equipment such as pumps and compressors.\n2. Their primary purpose is to prevent fluid leakage.",
+          "explanation_hi": "1. यांत्रिक सील का मुख्य उपयोग पंप और अन्य उपकरणों में तरल या गैस के रिसाव (leakage) को रोकने के लिए किया जाता है।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Miscellaneous Materials",
+          "difficulty": "Basic",
+          "source_page": 40
+        },
+        {
+          "id": "PT-S3-Q28",
+          "question_en": "The unit of density in FPS (Foot Pound System) is given by:",
+          "question_hi": "FPS (फुट पाउंड सिस्टम) में घनत्व का मात्रक क्या होता है?",
+          "options": {
+            "A": {
+              "en": "lb/ft^3",
+              "hi": "lb/ft^3"
+            },
+            "B": {
+              "en": "lb/ft^2",
+              "hi": "lb/ft^2"
+            },
+            "C": {
+              "en": "lb/ft^1",
+              "hi": "lb/ft^1"
+            },
+            "D": {
+              "en": "lb^2/ft^3",
+              "hi": "lb^2/ft^3"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Density = Mass / Volume.\n2. In the FPS system, mass is in pounds (lb) and volume is in cubic feet (ft^3), so the unit is lb/ft^3.",
+          "explanation_hi": "1. घनत्व = द्रव्यमान / आयतन।\n2. FPS प्रणाली में द्रव्यमान पाउंड (lb) में और आयतन घन फुट (ft^3) में होता है, इसलिए मात्रक lb/ft^3 है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Miscellaneous",
+          "difficulty": "Basic",
+          "source_page": 43
+        },
+        {
+          "id": "PT-S3-Q29",
+          "question_en": "A very soft whisper may have noise level of",
+          "question_hi": "बहुत हल्के से फुसफुसाने के शोर का स्तर लगभग कितना होता है?",
+          "options": {
+            "A": {
+              "en": "about 10 dB",
+              "hi": "लगभग 10 dB"
+            },
+            "B": {
+              "en": "about 30 dB",
+              "hi": "लगभग 30 dB"
+            },
+            "C": {
+              "en": "about 40 dB",
+              "hi": "लगभग 40 dB"
+            },
+            "D": {
+              "en": "about 100 dB",
+              "hi": "लगभग 100 dB"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Normal conversation is about 40-50 dB.\n2. A very soft whisper typically has a noise level of about 30 dB.",
+          "explanation_hi": "1. सामान्य बातचीत का स्तर 40-50 dB होता है।\n2. हल्के से फुसफुसाने की आवाज का स्तर लगभग 30 dB होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Miscellaneous",
+          "difficulty": "Basic",
+          "source_page": 43
+        },
+        {
+          "id": "PT-S3-Q30",
+          "question_en": "Reynold's number is the ratio of inertial force to",
+          "question_hi": "रेनॉल्ड की संख्या जड़त्व बल और किस बल का अनुपात होती है?",
+          "options": {
+            "A": {
+              "en": "surface tension",
+              "hi": "सतही तनाव"
+            },
+            "B": {
+              "en": "elasticity",
+              "hi": "लचीलापन"
+            },
+            "C": {
+              "en": "viscosity",
+              "hi": "श्यानता (viscous force)"
+            },
+            "D": {
+              "en": "gravitational force",
+              "hi": "गुरुत्वाकर्षण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Reynolds number (Re) = Inertial force / Viscous force.\n2. It helps predict flow patterns (laminar vs turbulent).",
+          "explanation_hi": "1. रेनॉल्ड संख्या = जड़त्व बल / श्यान बल (viscous force)।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Miscellaneous",
+          "difficulty": "Basic",
+          "source_page": 43
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "difficulty": "Medium",
+      "title": "Set 4: Cutting Tools, Forming & Newer Machining (Medium)",
+      "questions": [
+        {
+          "id": "PT-S4-Q31",
+          "question_en": "In a side milling cutter, the angle between the cleared flank of the blade and a tangent to the periphery in a diametral plane passing through the cutting edge is called",
+          "question_hi": "किसी साइड मिलिंग कटर में ब्लेड के क्लियर्ड पार्श्व और कटिंग एज से गुजरने वाले एक व्यासीय समतल में परिधि पर स्पर्श रेखा के बीच के कोण को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "peripheral relief angle",
+              "hi": "परिधीय रिलीफ कोण"
+            },
+            "B": {
+              "en": "face relief angle",
+              "hi": "फेस रिलीफ कोण"
+            },
+            "C": {
+              "en": "peripheral clearance angle",
+              "hi": "परिधीय क्लीयरेंस कोण"
+            },
+            "D": {
+              "en": "face clearance angle",
+              "hi": "फेस क्लीयरेंस कोण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. In a side milling cutter, the angle between the cleared flank of the blade and the tangent to the periphery at the cutting edge is defined as the peripheral clearance angle.\n2. It prevents rubbing behind the cutting edge.",
+          "explanation_hi": "1. साइड मिलिंग कटर में ब्लेड के क्लियर्ड फ्लैंक और परिधि की स्पर्श रेखा के बीच के कोण को परिधीय क्लीयरेंस कोण (peripheral clearance angle) कहते हैं।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": "PT-S4-Q32",
+          "question_en": "The only angle on which the strength of the tool depends, is:",
+          "question_hi": "औज़ार का सामर्थ्य केवल किस कोण पर निर्भर करता है?",
+          "options": {
+            "A": {
+              "en": "rake angle",
+              "hi": "नति कोण (रेक कोण)"
+            },
+            "B": {
+              "en": "cutting angle",
+              "hi": "कर्तन कोण"
+            },
+            "C": {
+              "en": "lip angle",
+              "hi": "ओष्ठ कोण"
+            },
+            "D": {
+              "en": "clearance angle",
+              "hi": "अंतराल कोण"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. The strength of a cutting tool depends primarily on the rake angle.\n2. Increasing the rake angle reduces tool strength, while a negative rake angle increases tool strength for machining hard/brittle materials.",
+          "explanation_hi": "1. औजार की मजबूती मुख्य रूप से रेक कोण (नति कोण) पर निर्भर करती है।\n2. रेक कोण बढ़ने पर औजार की मजबूती घटती है, इसलिए कठोर पदार्थों के लिए नेगेटिव रेक कोण दिया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": "PT-S4-Q33",
+          "question_en": "Crater wear takes place in a single point cutting tool at the",
+          "question_hi": "एकल प्वाइंट वाले कर्तन उपकरण में क्रेटर निघर्षण (crater wear) कहाँ होता है?",
+          "options": {
+            "A": {
+              "en": "tip",
+              "hi": "अनी (टिप)"
+            },
+            "B": {
+              "en": "face",
+              "hi": "फलक (फेस)"
+            },
+            "C": {
+              "en": "flank",
+              "hi": "तख्ता (फ्लैंक)"
+            },
+            "D": {
+              "en": "side rake",
+              "hi": "पाश्व रेक"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Crater wear occurs on the rake face of a single-point cutting tool due to high temperature and diffusion/abrasion at the tool-chip interface.\n2. It is measured by the depth of the crater.",
+          "explanation_hi": "1. एकल बिंदु कटिंग टूल में क्रेटर वियर उसके फलक (face/rake face) पर होता है।\n2. यह उच्च तापमान और चिप के घर्षण के कारण बनता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": "PT-S4-Q34",
+          "question_en": "____ is the binding material in cemented carbides.",
+          "question_hi": "सीमेंटेड कार्बाइड में बंधन सामग्री (binding material) क्या है?",
+          "options": {
+            "A": {
+              "en": "Nickel",
+              "hi": "निकल"
+            },
+            "B": {
+              "en": "Cobalt",
+              "hi": "कोबाल्ट"
+            },
+            "C": {
+              "en": "Carbon",
+              "hi": "कार्बन"
+            },
+            "D": {
+              "en": "Vanadium",
+              "hi": "वैनेडियम"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Cemented carbide tools are made by powder metallurgy.\n2. Cobalt is used as the binder material to hold the hard tungsten carbide particles together.",
+          "explanation_hi": "1. सीमेंटेड कार्बाइड पाउडर मेटलर्जी से बनाया जाता है।\n2. इसमें कोबाल्ट (Cobalt) को बंधन सामग्री (binder) के रूप में प्रयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "PT-S4-Q35",
+          "question_en": "Single point thread cutting tool should ideally have",
+          "question_hi": "एकल बिंदु चूड़ी काटने के उपकरण में आदर्श रूप से कौन सा रेक कोण होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "positive rake",
+              "hi": "सकारात्मक रेक"
+            },
+            "B": {
+              "en": "zero rake",
+              "hi": "शून्य रेक"
+            },
+            "C": {
+              "en": "normal rake",
+              "hi": "सामान्य रेक"
+            },
+            "D": {
+              "en": "negative rake",
+              "hi": "नकारात्मक रेक"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. To reproduce the exact thread profile geometry on the workpiece, a single-point thread cutting tool should ideally have a zero rake angle.\n2. Non-zero rake distorts the thread angle.",
+          "explanation_hi": "1. चूड़ी का सही आकार (exact profile) काटने के लिए थ्रेड कटिंग टूल में आदर्श रूप से शून्य रेक (zero rake) कोण होना चाहिए।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "PT-S4-Q36",
+          "question_en": "Ceramic tools are fixed to tool by the following process",
+          "question_hi": "सिरेमिक टूल निम्न में से किस प्रक्रिया द्वारा टूल में जोड़े जाते हैं?",
+          "options": {
+            "A": {
+              "en": "soldering",
+              "hi": "सोल्डरिंग"
+            },
+            "B": {
+              "en": "brazing",
+              "hi": "टांकना (ब्रेजिंग)"
+            },
+            "C": {
+              "en": "welding",
+              "hi": "वेल्डिंग"
+            },
+            "D": {
+              "en": "clamping",
+              "hi": "क्लैंपिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Ceramic inserts are brittle and cannot be welded easily.\n2. They are joined to the tool shank using brazing (or mechanical clamping, with brazing being the standard answer in the given key).",
+          "explanation_hi": "1. सिरेमिक टूल को टूल शैंक में जोड़ने के लिए ब्रेजिंग (टांकना) प्रक्रिया का उपयोग किया जाता है।\n2. ब्रेजिंग से मजबूत जोड़ प्राप्त होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Metal Cutting",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "PT-S4-Q37",
+          "question_en": "Which one of the following milling operations is used to produce a flat surface parallel to the axis of rotation of the cutter?",
+          "question_hi": "निम्नलिखित में से किस मिलिंग ऑपरेशन का उपयोग कटर के घूर्णन अक्ष के समानांतर एक सपाट सतह बनाने के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Profile milling",
+              "hi": "प्रोफाइल मिलिंग"
+            },
+            "B": {
+              "en": "Plain milling",
+              "hi": "प्लेन मिलिंग"
+            },
+            "C": {
+              "en": "End milling",
+              "hi": "एंड मिलिंग"
+            },
+            "D": {
+              "en": "Face milling",
+              "hi": "फेस मिलिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Plain milling (also called slab milling) produces a flat surface parallel to the axis of rotation of the cutter.\n2. Face milling produces a flat surface perpendicular to the cutter axis.",
+          "explanation_hi": "1. प्लेन मिलिंग (या स्लैब मिलिंग) द्वारा कटर के घूर्णन अक्ष के समानांतर सपाट सतह बनाई जाती है।\n2. फेस मिलिंग अक्ष के समकोण पर सतह बनाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Metal Forming",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": "PT-S4-Q38",
+          "question_en": "In ____ process, the cross-section of the bar is increased at the cost of reducing its length.",
+          "question_hi": "वह प्रक्रिया क्या कहलाती है जिसमें बार (bar) की लंबाई कम करके उसकी अनुप्रस्थ काट (cross-section) को बढ़ाया जाता है?",
+          "options": {
+            "A": {
+              "en": "Upsetting",
+              "hi": "अपसेटिंग"
+            },
+            "B": {
+              "en": "Reaming",
+              "hi": "रीमिंग"
+            },
+            "C": {
+              "en": "Drawing down",
+              "hi": "ड्राइंग डाउन"
+            },
+            "D": {
+              "en": "Spinning",
+              "hi": "स्पिनिंग"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Upsetting is a forging operation that increases the cross-sectional area of a bar by reducing its length (e.g., forming bolt heads).\n2. Drawing down does the opposite.",
+          "explanation_hi": "1. अपसेटिंग (Upsetting) में बार की लंबाई कम करके उसकी मोटाई (cross-section) बढ़ाई जाती है।\n2. बोल्ट के हेड इसी विधि से बनाए जाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Metal Forming",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "PT-S4-Q39",
+          "question_en": "In chemical machining, material is removed from the work piece by",
+          "question_hi": "रासायनिक मशीनिंग में, सामग्री को वर्कपीस से किसके द्वारा हटाया जाता है?",
+          "options": {
+            "A": {
+              "en": "chemical burning",
+              "hi": "रासायनिक ज्वलन"
+            },
+            "B": {
+              "en": "chemical evaporation",
+              "hi": "रासायनिक वाष्पीकरण"
+            },
+            "C": {
+              "en": "erosion",
+              "hi": "अपघर्षण"
+            },
+            "D": {
+              "en": "chemical dissolution",
+              "hi": "रासायनिक विघटन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Chemical machining removes material from selective areas of a workpiece through controlled chemical dissolution using etchants.\n2. It does not produce mechanical or thermal stress.",
+          "explanation_hi": "1. रासायनिक मशीनिंग में वर्कपीस की सामग्री को रसायनों की मदद से रासायनिक विघटन (chemical dissolution) द्वारा हटाया जाता है।\n2. इसलिए विकल्प D सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "PT-S4-Q40",
+          "question_en": "In the electro-discharge machining process, the work-piece and the electrode are submerged in ____.",
+          "question_hi": "वैद्युत-निर्वहन मशीनिंग (EDM) प्रक्रिया में, वर्कपीस और इलेक्ट्रोड को ____ में डुबाया जाता है।",
+          "options": {
+            "A": {
+              "en": "a dielectric fluid",
+              "hi": "असंवाहक (डाई-इलेक्ट्रिक) द्रव"
+            },
+            "B": {
+              "en": "an abrasive slurry",
+              "hi": "अपघर्षक घोल"
+            },
+            "C": {
+              "en": "an electrolytic solution",
+              "hi": "विद्युत-अपघटनी विलयन"
+            },
+            "D": {
+              "en": "vacuum",
+              "hi": "निर्वात"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. In EDM, both the tool electrode and the workpiece are submerged in a dielectric fluid (like kerosene or transformer oil).\n2. The dielectric fluid acts as an insulator until ionization creates a spark, and flushes away debris.",
+          "explanation_hi": "1. EDM प्रक्रिया में वर्कपीस और इलेक्ट्रोड को डाई-इलेक्ट्रिक द्रव में डुबोया जाता है।\n2. यह स्पार्क नियंत्रण और कटे हुए कणों को साफ करने में मदद करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Medium",
+          "source_page": 12
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "difficulty": "Medium",
+      "title": "Set 5: Milling, Grinding, Holding Devices & Heat Treatment (Medium)",
+      "questions": [
+        {
+          "id": "PT-S5-Q41",
+          "question_en": "If the cutter and workpiece movements are in opposite direction, the milling process is known as:",
+          "question_hi": "यदि कटर और वर्कपीस की गतियाँ विपरीत दिशाओं में होती हैं, तो मिलिंग प्रक्रिया क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Side milling",
+              "hi": "साइड मिलिंग"
+            },
+            "B": {
+              "en": "Up milling",
+              "hi": "अप मिलिंग"
+            },
+            "C": {
+              "en": "Down milling",
+              "hi": "डाउन मिलिंग"
+            },
+            "D": {
+              "en": "Face milling",
+              "hi": "फेस मिलिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. In up milling (conventional milling), the cutter rotates against the direction of feed of the workpiece.\n2. In down milling (climb milling), they move in the same direction.",
+          "explanation_hi": "1. जब कटर और वर्कपीस विपरीत दिशा में चलते हैं, तो उसे अप मिलिंग (conventional milling) कहते हैं।\n2. समान दिशा में चलने पर उसे डाउन मिलिंग (climb milling) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "PT-S5-Q42",
+          "question_en": "Identify the operation of production of flat vertical surfaces on both sides of a workpiece by using two side milling cutters mounted on the same arbor.",
+          "question_hi": "एक ही धुरक (arbor) पर लगे दो साइड मिलिंग कटर का उपयोग करके वर्कपीस के दोनों किनारों पर समतल ऊर्ध्वाधर सतह बनाने की प्रक्रिया को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Face milling",
+              "hi": "फेस मिलिंग"
+            },
+            "B": {
+              "en": "Straddle milling",
+              "hi": "स्ट्रैडल मिलिंग"
+            },
+            "C": {
+              "en": "Gang milling",
+              "hi": "गैंग मिलिंग"
+            },
+            "D": {
+              "en": "Side milling",
+              "hi": "साइड मिलिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "1. Straddle milling uses two side milling cutters mounted on the same arbor with a spacer between them.\n2. It machines two parallel vertical surfaces simultaneously.",
+          "explanation_hi": "1. एक ही आर्बर पर दो साइड मिलिंग कटर लगाकर वर्कपीस के दोनों किनारों पर एक साथ समतल ऊर्ध्वाधर सतह बनाने को स्ट्रैडल मिलिंग कहते हैं।\n2. इसलिए विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "PT-S5-Q43",
+          "question_en": "Which of the following machines does not require quick return mechanism?",
+          "question_hi": "निम्नलिखित में से किस मशीन में क्विक रिटर्न प्रणाली की आवश्यकता नहीं होती है?",
+          "options": {
+            "A": {
+              "en": "slotter",
+              "hi": "स्लॉटर"
+            },
+            "B": {
+              "en": "planer",
+              "hi": "प्लेनर"
+            },
+            "C": {
+              "en": "shaper",
+              "hi": "शेपर"
+            },
+            "D": {
+              "en": "broaching",
+              "hi": "ब्रोचिंग"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "1. Slotter, planer, and shaper are reciprocating machines where the return stroke is idle, so they use a quick return mechanism to save time.\n2. Broaching does not require a quick return mechanism.",
+          "explanation_hi": "1. स्लॉटर, प्लेनर और शेपर में वापसी स्ट्रोक खाली जाता है, इसलिए समय बचाने के लिए क्विक रिटर्न मैकेनिज्म लगता है।\n2. ब्रोचिंग मशीन में इसकी जरूरत नहीं होती।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Newer Machining Processes",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "PT-S5-Q44",
+          "question_en": "Which bond is commonly used in grinding wheel?",
+          "question_hi": "ग्राइंडिंग व्हील में आमतौर पर कौन से बॉन्ड का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Vitrified bond",
+              "hi": "विट्रीफाइड बॉन्ड"
+            },
+            "B": {
+              "en": "Silicate bond",
+              "hi": "सिलिकेट बॉन्ड"
+            },
+            "C": {
+              "en": "Shellac bond",
+              "hi": "शेलैक बॉन्ड"
+            },
+            "D": {
+              "en": "Resinoid bond",
+              "hi": "रेसीनोइड बॉन्ड"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Vitrified bond is the most commonly used bond in grinding wheels (about 80% of all wheels).\n2. It is made of clay, feldspar, and quartz and offers high strength and temperature resistance.",
+          "explanation_hi": "1. ग्राइंडिंग व्हील में लगभग 80% पहिए विट्रीफाइड बॉन्ड से बनाए जाते हैं।\n2. यह उच्च तापमान सहन करने में सक्षम होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "PT-S5-Q45",
+          "question_en": "Which of the following is NOT a gear finishing process?",
+          "question_hi": "निम्न में से कौन सी गियर परिष्करण (finishing) प्रक्रिया नहीं है?",
+          "options": {
+            "A": {
+              "en": "Gear hobbing",
+              "hi": "गियर हॉबिंग"
+            },
+            "B": {
+              "en": "Gear shaving",
+              "hi": "गियर शेविंग"
+            },
+            "C": {
+              "en": "Gear lapping",
+              "hi": "गियर लैपिंग"
+            },
+            "D": {
+              "en": "Gear grinding",
+              "hi": "गियर ग्राइंडिंग"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Gear hobbing is a gear generation/production process, not a finishing process.\n2. Gear shaving, lapping, and grinding are gear finishing processes.",
+          "explanation_hi": "1. गियर हॉबिंग गियर बनाने (उत्पादन) की प्रक्रिया है।\n2. गियर शेविंग, लैपिंग और ग्राइंडिंग गियर फिनिशिंग प्रक्रियाएँ हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Machine Tool Technology & Maintenance",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "PT-S5-Q46",
+          "question_en": "Jig bushes are:",
+          "question_hi": "जिग बुश (Jig bushes) क्या होते हैं?",
+          "options": {
+            "A": {
+              "en": "the parts of a drill jig through which the cutting tools are operated and located",
+              "hi": "ड्रिल जिग के वे पुर्जे जिनसे काटने के उपकरण संचालित और स्थित (locate) होते हैं"
+            },
+            "B": {
+              "en": "the locating devices used in jigs along with the fixture",
+              "hi": "फिक्सचर के साथ जिग में उपयोग होने वाले लोकेटिंग उपकरण"
+            },
+            "C": {
+              "en": "the operating bushes in a jig",
+              "hi": "एक जिग में ऑपरेटिंग बुश"
+            },
+            "D": {
+              "en": "the locating and clamping parts of a jig and fixture arrangement",
+              "hi": "जिग और फिक्सचर व्यवस्था के लोकेटिंग और क्लैंपिंग भाग"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. In a drilling jig, hardened jig bushes are fitted into the bush plate.\n2. They accurately guide and locate the cutting tool (like a drill or reamer) during machining.",
+          "explanation_hi": "1. ड्रिलिंग जिग में कठोर जिग बुश लगे होते हैं जो ड्रिल या रीमर जैसे टूल को सही दिशा (guide) और स्थिति (locate) देते हैं।\n2. इसलिए विकल्प A सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Holding and Supporting Devices",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": "PT-S5-Q47",
+          "question_en": "The essential constituent of hardened steel is",
+          "question_hi": "कठोर इस्पात (hardened steel) का मूलभूत घटक क्या है?",
+          "options": {
+            "A": {
+              "en": "Pearlite",
+              "hi": "पर्लाइट"
+            },
+            "B": {
+              "en": "Austenite",
+              "hi": "ऑस्टेनाइट"
+            },
+            "C": {
+              "en": "Martensite",
+              "hi": "मार्टेनसाइट"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई भी नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Rapid quenching of austenitized steel forms martensite.\n2. Martensite is a very hard and brittle phase, making it the essential constituent of hardened steel.",
+          "explanation_hi": "1. गर्म स्टील को तेजी से ठंडा (quench) करने पर मार्टेनसाइट बनता है।\n2. यह बहुत कठोर होता है और कठोर स्टील का मुख्य घटक है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Structure of Metals and Deformation",
+          "difficulty": "Medium",
+          "source_page": 23
+        },
+        {
+          "id": "PT-S5-Q48",
+          "question_en": "Cementite has chemical formula:",
+          "question_hi": "सीमेंटाइट (Cementite) का रासायनिक सूत्र क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Fe3C",
+              "hi": "Fe3C"
+            },
+            "B": {
+              "en": "Fe2C",
+              "hi": "Fe2C"
+            },
+            "C": {
+              "en": "Fe4C",
+              "hi": "Fe4C"
+            },
+            "D": {
+              "en": "Fe2C2",
+              "hi": "Fe2C2"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "1. Cementite is iron carbide, a compound of iron and carbon.\n2. Its chemical formula is Fe3C (contains ~6.67% carbon).",
+          "explanation_hi": "1. सीमेंटाइट आयरन और कार्बन का यौगिक (आयरन कार्बाइड) है।\n2. इसका रासायनिक सूत्र Fe3C होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Ferrous Metals",
+          "difficulty": "Medium",
+          "source_page": 25
+        },
+        {
+          "id": "PT-S5-Q49",
+          "question_en": "Which of the following tests is a non-destructive test?",
+          "question_hi": "निम्नलिखित में से कौन सा परीक्षण एक गैर-भंजक (non-destructive) परीक्षण है?",
+          "options": {
+            "A": {
+              "en": "Impact",
+              "hi": "संघात"
+            },
+            "B": {
+              "en": "Creep",
+              "hi": "विसर्पण"
+            },
+            "C": {
+              "en": "Radiography",
+              "hi": "रेडियोग्राफी"
+            },
+            "D": {
+              "en": "Tensile",
+              "hi": "तनन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. Non-destructive testing (NDT) inspects a component without damaging it.\n2. Radiography is an NDT method, while impact, creep, and tensile tests are destructive.",
+          "explanation_hi": "1. गैर-भंजक परीक्षण (NDT) में जॉब को तोड़े बिना उसकी जाँच की जाती है।\n2. रेडियोग्राफी एक NDT विधि है, जबकि बाकी सभी भंजक (destructive) परीक्षण हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Identification and Testing of Metal Alloys",
+          "difficulty": "Medium",
+          "source_page": 34
+        },
+        {
+          "id": "PT-S5-Q50",
+          "question_en": "A dead weight tester is used widely for:",
+          "question_hi": "एक डेड वेट टेस्टर व्यापक रूप से किसके लिए उपयोगी है?",
+          "options": {
+            "A": {
+              "en": "producing high pressures",
+              "hi": "उच्च दाब उत्पन्न करने"
+            },
+            "B": {
+              "en": "accurate measurement of loads",
+              "hi": "भार के यथार्थ मापन"
+            },
+            "C": {
+              "en": "calibration of other equipment",
+              "hi": "दूसरे उपकरण के अंशांकन (calibration)"
+            },
+            "D": {
+              "en": "testing magnitude of the given weight",
+              "hi": "दिये गये भार के परिमाण परीक्षण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "1. A dead weight tester is a primary pressure calibration standard.\n2. It uses known weights and piston area to accurately calibrate other pressure-measuring devices.",
+          "explanation_hi": "1. डेड वेट टेस्टर का मुख्य उपयोग अन्य दाब मापने वाले उपकरणों के अंशांकन (calibration) के लिए किया जाता है।\n2. इसलिए विकल्प C सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Mechanical Measurement and Engineering Drawing",
+          "difficulty": "Medium",
+          "source_page": 41
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Engineering Materials - General Introduction",
+      "Ferrous Metals",
+      "Holding and Supporting Devices",
+      "Identification and Testing of Metal Alloys",
+      "Machine Tool Technology & Maintenance",
+      "Mechanical Measurement and Engineering Drawing",
+      "Metal Cutting",
+      "Metal Forming",
+      "Miscellaneous",
+      "Miscellaneous Materials",
+      "Newer Machining Processes",
+      "Non-Ferrous Metals",
+      "Non-Metallic Materials",
+      "Structure of Metals and Deformation"
+    ]
+  }
+}
