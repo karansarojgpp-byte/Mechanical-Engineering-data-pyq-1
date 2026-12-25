@@ -1,0 +1,1170 @@
+{
+  "part": "Part 4 (Sets 16–19)",
+  "subject": "Refrigeration and Air Conditioning (PYQ)",
+  "sets": {
+    "set_16": {
+      "title": "Set 16 - Ice Plant, Li-Br, Moisture & Sub-cooling",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "RAC-151",
+          "question_en": "The most suitable refrigerant for a commercial ice plant is:",
+          "question_hi": "व्यावसायिक बर्फ संयन्त्र के लिए उपयुक्त रेफ्रिजरेंट कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Brine",
+              "hi": "ब्राइन"
+            },
+            "B": {
+              "en": "NH3",
+              "hi": "NH3"
+            },
+            "C": {
+              "en": "Freon",
+              "hi": "फ्रेऑन"
+            },
+            "D": {
+              "en": "Air",
+              "hi": "वायु"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Commercial ice plants require a cheap refrigerant with high latent heat of vaporization. Step 2: Ammonia (NH3) meets these criteria and is widely used.",
+          "explanation_hi": "चरण 1: व्यावसायिक बर्फ संयंत्र में सस्ता और अधिक गुप्त ऊष्मा वाला प्रशीतक चाहिए। चरण 2: इसके लिए अमोनिया (NH3) सबसे उपयुक्त है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": "RAC-152",
+          "question_en": "Lithium bromide in vapour absorption refrigeration system is used as:",
+          "question_hi": "वाष्प अवशोषण रेफ्रिजरेशन सिस्टम में लिथियम ब्रोमाइड का उपयोग ________ के लिए होता है।",
+          "options": {
+            "A": {
+              "en": "refrigerant",
+              "hi": "रेफ्रिजरेंट"
+            },
+            "B": {
+              "en": "cooling substance",
+              "hi": "ठंडा करने वाला तत्व"
+            },
+            "C": {
+              "en": "auxiliary refrigerant",
+              "hi": "सहायक रेफ्रिजरेंट"
+            },
+            "D": {
+              "en": "absorbent",
+              "hi": "अवशोषक"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In a Li-Br–water absorption system, water is the refrigerant. Step 2: Lithium bromide acts as the absorbent.",
+          "explanation_hi": "चरण 1: लिथियम ब्रोमाइड और जल प्रणाली में जल प्रशीतक होता है। चरण 2: लिथियम ब्रोमाइड अवशोषक (absorbent) के रूप में काम करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": "RAC-153",
+          "question_en": "The coefficient of performance is the ratio of the refrigerant effect to the: A. Heat compression, B. Work done by compressor, C. Enthalpy increase in compressor",
+          "question_hi": "निष्पादन गुणांक, रेफ्रिजरेंट प्रभाव का ________ से अनुपात होता है। A. संपीडन की गर्मी, B. संपीडक द्वारा किया गया कार्य, C. संपीडक में बढ़ी एन्थेल्पी",
+          "options": {
+            "A": {
+              "en": "only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "only B",
+              "hi": "केवल B"
+            },
+            "C": {
+              "en": "only C",
+              "hi": "केवल C"
+            },
+            "D": {
+              "en": "A, B and C",
+              "hi": "A, B और C"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In a VCC cycle, W = h2 - h1. Step 2: This equals the work done by the compressor, heat of compression, and enthalpy increase in the compressor.",
+          "explanation_hi": "चरण 1: वाष्प संपीडन चक्र में COP = प्रशीतन प्रभाव / कार्य इनपुट (h2 - h1)। चरण 2: ये तीनों (A, B और C) इसी राशि को दर्शाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Basic Concept",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": "RAC-154",
+          "question_en": "Moisture in freon refrigeration system causes:",
+          "question_hi": "फ्रेऑन प्रशीतन सिस्टम में नमी किसके कारण होती है?",
+          "options": {
+            "A": {
+              "en": "Ineffective refrigeration",
+              "hi": "अप्रभावी प्रशीतन"
+            },
+            "B": {
+              "en": "high power consumption",
+              "hi": "अधिक बिजली की खपत"
+            },
+            "C": {
+              "en": "freezing automatic regulating valve",
+              "hi": "स्वतः नियंत्रण वाल्व फ्रीजिंग"
+            },
+            "D": {
+              "en": "corrosion of whole system",
+              "hi": "पूरे सिस्टम में जंग"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Moisture mixed with Freon separates out at the low-temperature expansion valve. Step 2: It freezes there and chokes the automatic regulating valve.",
+          "explanation_hi": "चरण 1: फ्रेऑन सिस्टम में नमी कम तापमान पर प्रसार वाल्व के पास जम जाती है। चरण 2: इससे स्वतः नियंत्रण वाल्व फ्रीजिंग (चोक) हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Maintenance & Operations",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": "RAC-155",
+          "question_en": "Fittings in Ammonia absorption refrigeration system are made of:",
+          "question_hi": "अमोनिया अवशोषण प्रशीतन प्रणाली की फिटिंग्स किसकी बनी होती हैं?",
+          "options": {
+            "A": {
+              "en": "Cast steel",
+              "hi": "ढलवाँ स्टील"
+            },
+            "B": {
+              "en": "Copper",
+              "hi": "ताँबा"
+            },
+            "C": {
+              "en": "Brass",
+              "hi": "पीतल"
+            },
+            "D": {
+              "en": "Aluminium",
+              "hi": "एल्यूमीनियम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Ammonia reacts with and corrodes copper, brass, and aluminium in the presence of moisture. Step 2: Therefore, fittings are made of cast steel or iron.",
+          "explanation_hi": "चरण 1: अमोनिया ताँबे, पीतल और एल्यूमीनियम को संक्षारित कर सकती है। चरण 2: इसलिए इसकी फिटिंग्स ढलवाँ स्टील (cast steel) की बनाई जाती हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Materials & Components",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": "RAC-156",
+          "question_en": "In ammonia-water vapour absorption Refrigeration system:",
+          "question_hi": "अमोनिया-जल वाष्प अवशोषण प्रशीतन प्रणाली में:",
+          "options": {
+            "A": {
+              "en": "both ammonia and water are absorbents",
+              "hi": "अमोनिया और जल दोनों अवशोषक होते हैं"
+            },
+            "B": {
+              "en": "ammonia is the refrigerant and water is absorbent",
+              "hi": "अमोनिया प्रशीतक होता है और जल अवशोषक होता है"
+            },
+            "C": {
+              "en": "ammonia is the absorbent and water is refrigerant",
+              "hi": "अमोनिया अवशोषक होता है और जल प्रशीतक होता है"
+            },
+            "D": {
+              "en": "both ammonia and water are refrigerants",
+              "hi": "अमोनिया और जल दोनों प्रशीतक होते हैं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In an NH3-H2O VAS, ammonia has a much lower boiling point and absorbs heat in the evaporator. Step 2: Ammonia is the refrigerant and water is the absorbent.",
+          "explanation_hi": "चरण 1: अमोनिया-जल वाष्प अवशोषण प्रणाली में अमोनिया प्रशीतक और जल अवशोषक होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": "RAC-157",
+          "question_en": "Sub-cooling in a vapour compression cycle:",
+          "question_hi": "वाष्प संपीडन चक्र में उपशीतलन क्या करता है?",
+          "options": {
+            "A": {
+              "en": "increases the required work and decreases the refrigeration effect",
+              "hi": "अपेक्षित कार्य को बढ़ाता है और प्रशीतन प्रभाव को घटाता है"
+            },
+            "B": {
+              "en": "increases the required work and refrigeration effect",
+              "hi": "अपेक्षित कार्य और प्रशीतन प्रभाव को बढ़ाता है"
+            },
+            "C": {
+              "en": "decreases the required work and refrigeration effect",
+              "hi": "अपेक्षित कार्य और प्रशीतन प्रभाव को घटाता है"
+            },
+            "D": {
+              "en": "does not affect the required work and increases the refrigeration effect",
+              "hi": "अपेक्षित कार्य को प्रभावित नहीं करता और प्रशीतन प्रभाव को बढ़ाता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Sub-cooling shifts the liquid state before expansion to a lower enthalpy without changing the compression process (1-2). Step 2: Therefore, required work stays the same while refrigeration effect increases.",
+          "explanation_hi": "चरण 1: उपशीतलन से संपीडन कार्य (1-2) नहीं बदलता। चरण 2: इससे प्रशीतन प्रभाव और COP बढ़ जाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": "RAC-158",
+          "question_en": "Lowering the evaporator pressure in a vapour compression cycle:",
+          "question_hi": "वाष्प संपीडन चक्र में वाष्पित्र दाब को कम करने से:",
+          "options": {
+            "A": {
+              "en": "increases the required work and decreases the COP",
+              "hi": "अपेक्षित कार्य बढ़ता है और COP घटता है"
+            },
+            "B": {
+              "en": "decreases the required work and COP",
+              "hi": "अपेक्षित कार्य और COP घटता है"
+            },
+            "C": {
+              "en": "decreases the required work and increases COP",
+              "hi": "अपेक्षित कार्य घटता है और COP बढ़ता है"
+            },
+            "D": {
+              "en": "increases the required work and COP",
+              "hi": "अपेक्षित कार्य और COP बढ़ता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Lowering evaporator pressure increases the pressure ratio across the compressor. Step 2: This increases compressor work, decreases refrigerating effect, and reduces COP.",
+          "explanation_hi": "चरण 1: वाष्पित्र दाब कम करने से संपीडन कार्य बढ़ जाता है और प्रशीतन प्रभाव घटता है। चरण 2: इसलिए COP कम हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": "RAC-159",
+          "question_en": "The expansion process in the throttling device of a vapour compression cycle is:",
+          "question_hi": "वाष्प संपीडन चक्र की अवरोधन युक्ति में प्रसार प्रक्रिया कैसी होती है?",
+          "options": {
+            "A": {
+              "en": "isenthalpic process",
+              "hi": "सम एन्थेल्पी प्रक्रिया"
+            },
+            "B": {
+              "en": "adiabatic process",
+              "hi": "रुद्धोष्म प्रक्रिया"
+            },
+            "C": {
+              "en": "isothermal process",
+              "hi": "समतापी प्रक्रिया"
+            },
+            "D": {
+              "en": "isentropic process",
+              "hi": "समएन्ट्रॉपी प्रक्रिया"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In a throttling valve, there is no heat transfer and no work done. Step 2: Therefore, enthalpy remains constant (isenthalpic process).",
+          "explanation_hi": "चरण 1: थ्रॉटल वाल्व में ऊष्मा स्थानांतरण और कार्य दोनों शून्य होते हैं। चरण 2: इसलिए यह सम एन्थेल्पी प्रक्रिया है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": "RAC-160",
+          "question_en": "Which of the following evaporators are used for refrigeration units of 2 to 250 TR capacity?",
+          "question_hi": "2 से 250 TR क्षमता की प्रशीतन इकाइयों के लिए निम्नलिखित में से कौन-से वाष्पित्रों का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Flooded shell and tube evaporators",
+              "hi": "फ्लडेड शेल और ट्यूब वाष्पित्र"
+            },
+            "B": {
+              "en": "Shell and coil evaporators",
+              "hi": "शेल और कॉइल वाष्पित्र"
+            },
+            "C": {
+              "en": "Dry expansion shell and tube evaporators",
+              "hi": "शुष्क प्रसरण शेल और ट्यूब वाष्पित्र"
+            },
+            "D": {
+              "en": "Plate evaporators",
+              "hi": "प्लेट वाष्पित्र"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Dry expansion shell and tube evaporators are compact and need less refrigerant charge. Step 2: They are standard for units from 2 to 250 TR capacity.",
+          "explanation_hi": "चरण 1: 2 से 250 TR क्षमता की प्रशीतन इकाइयों के लिए शुष्क प्रसरण शेल और ट्यूब वाष्पित्र उपयोग किए जाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Medium",
+          "source_page": 37
+        }
+      ]
+    },
+    "set_17": {
+      "title": "Set 17 - Condensers, Lubricants & Air Conditioning",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "RAC-161",
+          "question_en": "Which of the following does NOT indicate that the refrigeration plant has to be charged with the refrigerant?",
+          "question_hi": "निम्नलिखित में से क्या यह संकेत नहीं करता है कि प्रशीतन संयंत्र में प्रशीतक भरा जाना है?",
+          "options": {
+            "A": {
+              "en": "Short cycling of compressor",
+              "hi": "संपीडित्र का लघु चक्रण"
+            },
+            "B": {
+              "en": "Reduction in the efficiency of the plant",
+              "hi": "संयंत्र की दक्षता में कमी"
+            },
+            "C": {
+              "en": "High suction pressure",
+              "hi": "उच्च चूषण दाब"
+            },
+            "D": {
+              "en": "Difficult to maintain temperature of rooms and holds",
+              "hi": "कमरे और होल्ड का तापमान बनाए रखना मुश्किल होना"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Low refrigerant charge causes low suction pressure, short cycling, reduced efficiency, and difficulty maintaining temperature. Step 2: High suction pressure does NOT indicate a need to add refrigerant.",
+          "explanation_hi": "चरण 1: प्रशीतक कम होने पर चूषण दाब कम होता है और तापमान बनाए रखना मुश्किल होता है। चरण 2: उच्च चूषण दाब गैस भरने का संकेत नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Maintenance & Operations",
+          "difficulty": "Medium",
+          "source_page": 38
+        },
+        {
+          "id": "RAC-162",
+          "question_en": "Which type of condenser is used for small installations of refrigeration system (up to 30 kW)?",
+          "question_hi": "प्रशीतन प्रणालियों (30 kW तक) की छोटी संस्थापनाओं के लिए किस प्रकार के कंडेनसर का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Forced convection type",
+              "hi": "प्रणोदित संवहन प्रकार"
+            },
+            "B": {
+              "en": "Shell and tube type",
+              "hi": "शेल और नलिका प्रकार"
+            },
+            "C": {
+              "en": "Double tube type",
+              "hi": "द्वि-नलिका प्रकार"
+            },
+            "D": {
+              "en": "Shell and coil type",
+              "hi": "शेल और कॉइल प्रकार"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Double tube (tube-in-tube) condensers are economical and easy to construct for small capacities. Step 2: They are typically used for installations up to 30 kW.",
+          "explanation_hi": "चरण 1: 30 kW तक की छोटी संस्थापनाओं के लिए द्वि-नलिका (double tube) प्रकार के कंडेनसर का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Medium",
+          "source_page": 38
+        },
+        {
+          "id": "RAC-163",
+          "question_en": "Which of the following refrigeration lubricants were the first synthetic oils to be used in the refrigeration industry?",
+          "question_hi": "निम्नलिखित में से कौन-से प्रशीतन स्नेहक, प्रशीतन उद्योग में उपयोग किए जाने वाले पहले सिंथेटिक तेल थे?",
+          "options": {
+            "A": {
+              "en": "Alkylbenzenes oil",
+              "hi": "एल्किल बेंजीन तेल"
+            },
+            "B": {
+              "en": "Mineral oil",
+              "hi": "खनिज तेल"
+            },
+            "C": {
+              "en": "Polyol ester oil",
+              "hi": "पॉलीओल एस्टर तेल"
+            },
+            "D": {
+              "en": "Poly alkylene glycol oil",
+              "hi": "पॉली एल्किलीन ग्लाइकॉल तेल"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Alkylbenzene oils were developed for better miscibility and thermal stability with HCFCs like R-22. Step 2: They were the first synthetic oils used in the refrigeration industry.",
+          "explanation_hi": "चरण 1: एल्किल बेंजीन तेल प्रशीतन उद्योग में उपयोग किए जाने वाले पहले सिंथेटिक तेल थे।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 38
+        },
+        {
+          "id": "RAC-164",
+          "question_en": "Which of the following is NOT an application for steam in industry?",
+          "question_hi": "उद्योग में निम्नलिखित में से कौन-सा विकल्प भाप का अनुप्रयोग नहीं है?",
+          "options": {
+            "A": {
+              "en": "Propulsion",
+              "hi": "नोदन"
+            },
+            "B": {
+              "en": "Humidification",
+              "hi": "आर्द्रण"
+            },
+            "C": {
+              "en": "De-atomisation",
+              "hi": "विकणन"
+            },
+            "D": {
+              "en": "Heating",
+              "hi": "तापन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Steam is widely used for propulsion, humidification, and heating. Step 2: De-atomisation is not an industrial application of steam.",
+          "explanation_hi": "चरण 1: उद्योग में भाप का उपयोग नोदन, आर्द्रण और तापन में होता है। चरण 2: विकणन (De-atomisation) इसका अनुप्रयोग नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 38
+        },
+        {
+          "id": "RAC-165",
+          "question_en": "In actual air-conditioning applications, the heat rejection factor depends upon the:",
+          "question_hi": "वास्तविक वातानुकूलन अनुप्रयोगों में, ऊष्मा परित्याग गुणक ________ पर निर्भर करता है।",
+          "options": {
+            "A": {
+              "en": "evaporator temperature",
+              "hi": "वाष्पित्र के तापमान"
+            },
+            "B": {
+              "en": "evaporator and condenser temperatures",
+              "hi": "वाष्पित्र और संघनित्र तापमान"
+            },
+            "C": {
+              "en": "rate of flow",
+              "hi": "प्रवाह की दर"
+            },
+            "D": {
+              "en": "condenser temperature",
+              "hi": "संघनित्र के तापमान"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: HRF = 1 + (1 / COP). Step 2: Since COP depends on both evaporator and condenser temperatures, HRF also depends on both temperatures.",
+          "explanation_hi": "चरण 1: HRF = 1 + (1 / COP)। चरण 2: चूँकि COP वाष्पित्र और संघनित्र दोनों के तापमान पर निर्भर करती है, इसलिए HRF भी दोनों पर निर्भर करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 38
+        },
+        {
+          "id": "RAC-166",
+          "question_en": "In a refrigeration system, why are expansion devices located closer to the evaporator?",
+          "question_hi": "एक प्रशीतन प्रणाली में, प्रसार युक्ति को वाष्पित्र के नजदीक क्यों लगाया जाता है?",
+          "options": {
+            "A": {
+              "en": "To minimise the heat gain",
+              "hi": "ऊष्मा वृद्धि को न्यूनतम करने के लिए"
+            },
+            "B": {
+              "en": "To avoid the flow of the refrigerant",
+              "hi": "प्रशीतक के प्रवाह से बचने के लिए"
+            },
+            "C": {
+              "en": "To maximise the heat gain",
+              "hi": "ऊष्मा वृद्धि को अधिकतम करने के लिए"
+            },
+            "D": {
+              "en": "To ease the flow of the refrigerant",
+              "hi": "प्रशीतक के प्रवाह को आसान बनाने के लिए"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Refrigerant leaving the expansion device is very cold. Step 2: Keeping it close to the evaporator minimizes unwanted heat gain from the surroundings.",
+          "explanation_hi": "चरण 1: प्रसार युक्ति से निकलने वाला प्रशीतक बहुत ठंडा होता है। चरण 2: बाहरी ऊष्मा वृद्धि (heat gain) को न्यूनतम करने के लिए इसे वाष्पित्र के पास लगाया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Medium",
+          "source_page": 39
+        },
+        {
+          "id": "RAC-167",
+          "question_en": "Air is normally dehumidified by:",
+          "question_hi": "वायु में उपस्थित नमी को किसके द्वारा हटाया जाता है?",
+          "options": {
+            "A": {
+              "en": "injecting water",
+              "hi": "पानी को मिलाकर"
+            },
+            "B": {
+              "en": "passing steam",
+              "hi": "वाष्प प्रवाहित कर"
+            },
+            "C": {
+              "en": "heating",
+              "hi": "गर्म करके"
+            },
+            "D": {
+              "en": "cooling",
+              "hi": "ठंडा करके"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: When air is cooled below its dew point temperature, water vapour condenses out. Step 2: Thus, air is normally dehumidified by cooling.",
+          "explanation_hi": "चरण 1: वायु को उसके ओस बिंदु से नीचे ठंडा करने पर नमी संघनित होकर अलग हो जाती है। चरण 2: इसलिए वायु को ठंडा करके आर्द्रता हटाई जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Medium",
+          "source_page": 41
+        },
+        {
+          "id": "RAC-168",
+          "question_en": "In humidification process:",
+          "question_hi": "आर्द्रिकरण प्रक्रिया में-",
+          "options": {
+            "A": {
+              "en": "relative humidity increases",
+              "hi": "सापेक्ष आर्द्रता बढ़ जाती है"
+            },
+            "B": {
+              "en": "relative humidity decreases",
+              "hi": "सापेक्ष आर्द्रता घट जाती है"
+            },
+            "C": {
+              "en": "specific humidity increases",
+              "hi": "विशिष्ट आर्द्रता बढ़ जाती है"
+            },
+            "D": {
+              "en": "specific humidity decreases",
+              "hi": "विशिष्ट आर्द्रता घट जाती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Humidification is the addition of moisture to air. Step 2: Therefore, specific humidity increases (note: PDF mentions the commission later treated this question cautiously, with option C highlighted).",
+          "explanation_hi": "चरण 1: आर्द्रिकरण में हवा में नमी जोड़ी जाती है। चरण 2: इससे विशिष्ट आर्द्रता (specific humidity) बढ़ जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Psychrometry",
+          "difficulty": "Medium",
+          "source_page": 41
+        },
+        {
+          "id": "RAC-169",
+          "question_en": "Filling or decking in a cooling tower increases the rate of heat transfer by providing:",
+          "question_hi": "शीतलन टॉवर में भरने अथवा पाटन (फिलिंग अथवा डेकिंग) से ऊष्मा स्थानांतरण की दर किस प्रकार बढ़ जाती है?",
+          "options": {
+            "A": {
+              "en": "increased flow of water",
+              "hi": "जल के प्रवाह को बढ़ाकर"
+            },
+            "B": {
+              "en": "increased flow of air",
+              "hi": "वायु के प्रवाह को बढ़ाकर"
+            },
+            "C": {
+              "en": "increased flow of water and air",
+              "hi": "जल और वायु के प्रवाह को बढ़ाकर"
+            },
+            "D": {
+              "en": "a large amount of wetted surface",
+              "hi": "गीली सतह की बढ़ी राशि से"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Filling/decking breaks falling water into fine droplets and thin films. Step 2: This creates a large wetted surface area, increasing the rate of heat transfer.",
+          "explanation_hi": "चरण 1: फिलिंग अथवा डेकिंग पानी को पतली परतों में फैलाती है जिससे गीली सतह का क्षेत्रफल बढ़ता है और ऊष्मा स्थानांतरण की दर बढ़ती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 41
+        },
+        {
+          "id": "RAC-170",
+          "question_en": "In cooling tower, water is cooled by the process of:",
+          "question_hi": "शीतलन टावर में, जल को ________ प्रक्रिया द्वारा ठंडा किया जाता है।",
+          "options": {
+            "A": {
+              "en": "condensation",
+              "hi": "संघनन"
+            },
+            "B": {
+              "en": "fusion",
+              "hi": "संलयन"
+            },
+            "C": {
+              "en": "evaporation",
+              "hi": "वाष्पीकरण"
+            },
+            "D": {
+              "en": "sublimation",
+              "hi": "ऊर्ध्वपतन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A small portion of warm water evaporates into the rising air stream. Step 2: This absorbs latent heat from the remaining water, cooling it by evaporation.",
+          "explanation_hi": "चरण 1: शीतलन टावर में पानी की कुछ मात्रा वाष्पीकृत होकर बाकी पानी से गुप्त ऊष्मा ले लेती है। चरण 2: अतः पानी वाष्पीकरण प्रक्रिया द्वारा ठंडा होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 41
+        }
+      ]
+    },
+    "set_18": {
+      "title": "Set 18 - Psychrometry & Air Properties",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-171",
+          "question_en": "For air with a relative humidity of 80%:",
+          "question_hi": "80% आपेक्षिक आर्द्रता वाली वायु के लिए-",
+          "options": {
+            "A": {
+              "en": "The dry bulb temperature is less than the wet bulb temperature.",
+              "hi": "शुष्क बल्ब तापमान, आर्द्र बल्ब तापमान से कम होगा।"
+            },
+            "B": {
+              "en": "The dew point temperature is less than the wet bulb temperature.",
+              "hi": "ओसांक तापमान, आर्द्र बल्ब तापमान से कम होगा।"
+            },
+            "C": {
+              "en": "The dew point and wet bulb temperatures are equal",
+              "hi": "ओसांक तथा आर्द्र बल्ब तापमान समान हैं।"
+            },
+            "D": {
+              "en": "The dry bulb and dew point temperatures are equal",
+              "hi": "शुष्क बल्ब तापमान तथा ओसांक तापमान समान हैं।"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For unsaturated air (RH < 100%), the order is DBT > WBT > DPT. Step 2: Therefore, dew point temperature is less than wet bulb temperature.",
+          "explanation_hi": "चरण 1: असंतृप्त वायु (RH < 100%) के लिए DBT > WBT > DPT होता है। चरण 2: इसलिए ओसांक तापमान, आर्द्र बल्ब तापमान से कम होगा।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "10 am",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "RAC-172",
+          "question_en": "What is the usual quantity of free air taken per person in air conditioning system?",
+          "question_hi": "सामान्यतः वातानुकूलित प्रणाली में प्रति व्यक्ति स्वतंत्र (फ्री) वायु की मात्रा क्या ली जाती है?",
+          "options": {
+            "A": {
+              "en": "1.2 m³/sec",
+              "hi": "1.2 मी³/सेकंड"
+            },
+            "B": {
+              "en": "1.2 m³/min",
+              "hi": "1.2 मी³/मिनट"
+            },
+            "C": {
+              "en": "1.2 m³/hour",
+              "hi": "1.2 मी³/घंटा"
+            },
+            "D": {
+              "en": "6 m³/min",
+              "hi": "6 मी³/मिनट"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Standard comfort ventilation guidelines take free air intake per person in an air conditioning system as 1.2 m³/min.",
+          "explanation_hi": "चरण 1: सामान्यतः वातानुकूलित प्रणाली में प्रति व्यक्ति स्वतंत्र वायु की मात्रा 1.2 m³/min ली जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "RAC-173",
+          "question_en": "The difference between dry bulb and wet bulb temperature increases as:",
+          "question_hi": "शुष्क बल्ब और गीले बल्ब के तापमान में अंतर बढ़ने से:",
+          "options": {
+            "A": {
+              "en": "air becomes wetter",
+              "hi": "वायु गीली हो जाती है"
+            },
+            "B": {
+              "en": "air becomes drier",
+              "hi": "वायु शुष्क हो जाती है"
+            },
+            "C": {
+              "en": "atmospheric temperature rises",
+              "hi": "वायुमंडलीय तापमान बढ़ जाता है"
+            },
+            "D": {
+              "en": "atmospheric temperature decreases",
+              "hi": "वायुमंडलीय तापमान घट जाता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The difference (DBT - WBT) is called wet bulb depression. Step 2: As air becomes drier, evaporation is faster and WBT drops, increasing this difference.",
+          "explanation_hi": "चरण 1: शुष्क बल्ब और गीले बल्ब के तापमान का अंतर बढ़ने का अर्थ है कि वायु अधिक शुष्क हो रही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "RAC-174",
+          "question_en": "The weight of the water vapour in kg contained in 1 m³ of air-vapour mixture at its total pressure is known as:",
+          "question_hi": "कुल दाब पर 1 मी³ वायु-वाष्प मिश्रण में निहित जलवाष्प का भार (कि.ग्रा. में) क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "degree of saturation",
+              "hi": "संतृप्तता की डिग्री"
+            },
+            "B": {
+              "en": "percent humidity",
+              "hi": "आर्द्रता प्रतिशत"
+            },
+            "C": {
+              "en": "humidity ratio",
+              "hi": "आर्द्रता अनुपात"
+            },
+            "D": {
+              "en": "vapour density",
+              "hi": "वाष्प घनत्व"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Mass of water vapour per unit volume (kg/m³) of air-vapour mixture is defined as absolute humidity or vapour density.",
+          "explanation_hi": "चरण 1: 1 मी³ वायु-वाष्प मिश्रण में उपस्थित जलवाष्प का द्रव्यमान (kg में) वाष्प घनत्व (vapour density) कहलाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "RAC-175",
+          "question_en": "Dehumidification is the process of removing moisture from air with dry bulb temperature:",
+          "question_hi": "निराद्रीकरण वह प्रक्रिया है जिसमें वायु में मौजूद नमी को शुष्क बल्ब के तापमान को ________ हटाया जाता है।",
+          "options": {
+            "A": {
+              "en": "increasing",
+              "hi": "बढ़ाकर"
+            },
+            "B": {
+              "en": "decreasing",
+              "hi": "घटाकर"
+            },
+            "C": {
+              "en": "remaining constant",
+              "hi": "समान रखकर"
+            },
+            "D": {
+              "en": "changing in any direction",
+              "hi": "किसी भी दिशा में परिवर्तित करके"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Pure dehumidification removes moisture from air without changing its dry bulb temperature. Step 2: Thus, DBT remains constant.",
+          "explanation_hi": "चरण 1: शुद्ध निराद्रीकरण में वायु का शुष्क बल्ब तापमान (DBT) समान रखते हुए नमी हटाई जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 42
+        },
+        {
+          "id": "RAC-176",
+          "question_en": "Spray humidifying is the process of adding moisture to the air by passing it through: A. Chiller, B. Air Conditioning Plant, C. Washers",
+          "question_hi": "स्प्रे ह्यूमिडिफाइंग वह प्रक्रिया है जिसमें नमी को ________ से गुजारकर वायु में जोड़ा जाता है: A. चिलर, B. वातानुकूलित संयंत्र, C. वाशर",
+          "options": {
+            "A": {
+              "en": "only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "only B",
+              "hi": "केवल B"
+            },
+            "C": {
+              "en": "only C",
+              "hi": "केवल C"
+            },
+            "D": {
+              "en": "A or B",
+              "hi": "A अथवा B"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In spray humidification, unsaturated air is passed through an insulated chamber with water sprays. Step 2: This device is called an air washer.",
+          "explanation_hi": "चरण 1: स्प्रे ह्यूमिडिफाइंग में असंतृप्त वायु को वाशर (Washers) से गुजारकर पानी की फुहार द्वारा नमी जोड़ी जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "RAC-177",
+          "question_en": "Dew point is:",
+          "question_hi": "ओस (ड्यू) बिंदु क्या होता है?",
+          "options": {
+            "A": {
+              "en": "the temperature at which condensation of steam in saturated air will start",
+              "hi": "वह तापमान जिस पर संतृप्त वायु में वाष्प का संघनन आरंभ होता है।"
+            },
+            "B": {
+              "en": "the lowest attainable temperature for mixture of air and steam",
+              "hi": "हवा और वाष्प के मिश्रण के लिए प्राप्य न्यूनतम तापमान।"
+            },
+            "C": {
+              "en": "dependent on pressure of air",
+              "hi": "वायु दाब पर निर्भर करता है।"
+            },
+            "D": {
+              "en": "used in connection with air conditioning",
+              "hi": "वातानुकूलन के संबंध में प्रयोग होता है।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: When moist air is cooled at constant pressure, condensation begins at the dew point temperature. Step 2: Therefore, option (A) is correct.",
+          "explanation_hi": "चरण 1: जिस तापमान पर वायु में उपस्थित वाष्प का संघनन आरंभ होता है, उसे ओस बिंदु (dew point) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 43
+        }
+      ]
+    },
+    "set_19": {
+      "title": "Set 19 - Advanced Numericals (Remaining PYQs)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-178",
+          "question_en": "An air refrigeration system works on Bell-Coleman cycle. It draws air at 1 kg/s from cold chamber at 1 bar and 5°C. Air is compressed to 7 bar and cooled to 25°C before expansion. (γ = 1.4, Cp = 1.005 kJ/kg·K, 7^0.286 = 1.745). Refrigeration effect in TR is:",
+          "question_hi": "एक वायु प्रशीतन प्रणाली बेल-कोलमैन चक्र पर कार्य करती है। यह 1 bar व 5°C पर 1 kg/s वायु चूषित करती है। वायु 7 bar तक संपीड़ित करके 25°C तक ठंडी की जाती है। (γ = 1.4, Cp = 1.005 kJ/kg·K, 7^0.286 = 1.745)। प्रशीतन प्रभाव (TR में) है:",
+          "options": {
+            "A": {
+              "en": "3.06",
+              "hi": "3.06"
+            },
+            "B": {
+              "en": "1.58",
+              "hi": "1.58"
+            },
+            "C": {
+              "en": "30.6",
+              "hi": "30.6"
+            },
+            "D": {
+              "en": "15.8",
+              "hi": "15.8"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: T1 = 278 K, T3 = 298 K. T4 = T3 / (7^0.286) = 298 / 1.745 = 170.8 K. Step 2: Q_e = m·Cp·(T1 - T4) = 1 × 1.005 × (278 - 170.8) = 107.7 kW. Step 3: RE = 107.7 / 3.5 ≈ 30.7 TR (nearest option: 30.6).",
+          "explanation_hi": "चरण 1: T1 = 278 K, T3 = 298 K, T4 = 298 / 1.745 = 170.8 K। चरण 2: Q_e = 1 × 1.005 × (278 - 170.8) = 107.7 kW। चरण 3: TR में = 107.7 / 3.5 ≈ 30.6 TR।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 10
+        },
+        {
+          "id": "RAC-179",
+          "question_en": "In a simple vapour compression refrigeration cycle, the enthalpy at point 1, 2 and 4 are 260 kJ/kg, 60 kJ/kg and 180 kJ/kg respectively. If 2 kg of refrigerant is used, then COP of the refrigerator will be:",
+          "question_hi": "एक साधारण वाष्प संपीडन प्रशीतन चक्र में बिंदु 1, 2 और 4 पर एन्थैल्पी क्रमशः 260 kJ/kg, 60 kJ/kg और 180 kJ/kg है। यदि 2 kg प्रशीतक का उपयोग होता है तो COP कितना होगा?",
+          "options": {
+            "A": {
+              "en": "2.25",
+              "hi": "2.25"
+            },
+            "B": {
+              "en": "3.5",
+              "hi": "3.5"
+            },
+            "C": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "D": {
+              "en": "3",
+              "hi": "3"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Using the labeling in the PDF diagram: COP = (h4 - h2) / (h1 - h4). Step 2: (180 - 60) / (260 - 180) = 120 / 80 = 1.5.",
+          "explanation_hi": "चरण 1: PDF आरेख के अनुसार COP = (h4 - h2) / (h1 - h4)। चरण 2: (180 - 60) / (260 - 180) = 120 / 80 = 1.5।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": "RAC-180",
+          "question_en": "A vapour compression refrigeration cycle with subcooling has h1 = 220 kJ/kg, h2 = 257 kJ/kg, h3 = 87 kJ/kg, subcooling Δt = 5°C, and specific heat of liquid refrigerant = 5 kJ/kg·K. What is the COP of the cycle?",
+          "question_hi": "सबकूलिंग के साथ एक वाष्प संपीडन चक्र में h1 = 220 kJ/kg, h2 = 257 kJ/kg, h3 = 87 kJ/kg, सबकूलिंग 5°C और विशिष्ट ऊष्मा 5 kJ/kg·K है। चक्र का प्रदर्शन गुणांक क्या है?",
+          "options": {
+            "A": {
+              "en": "2.9",
+              "hi": "2.9"
+            },
+            "B": {
+              "en": "5.4",
+              "hi": "5.4"
+            },
+            "C": {
+              "en": "3.8",
+              "hi": "3.8"
+            },
+            "D": {
+              "en": "4.3",
+              "hi": "4.3"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: h3' = h4 = h3 - C_p·Δt = 87 - (5 × 5) = 62 kJ/kg. Step 2: COP = (h1 - h4) / (h2 - h1) = (220 - 62) / (257 - 220) = 158 / 37 = 4.27 ≈ 4.3.",
+          "explanation_hi": "चरण 1: h3' = h4 = 87 - 5×5 = 62 kJ/kg। चरण 2: COP = (220 - 62) / (257 - 220) = 158 / 37 = 4.27 ≈ 4.3।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 31
+        },
+        {
+          "id": "RAC-181",
+          "question_en": "A refrigeration cycle operates between condenser temperature of +27°C and evaporator temperature of -23°C. The Carnot coefficient of performance of cycle will be:",
+          "question_hi": "एक रेफ्रिजरेशन चक्र संघनन तापमान +27°C और वाष्पीकरण तापमान -23°C में कार्य करता है। चक्र की कार्नोट निष्पादन गुणांक क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.2",
+              "hi": "0.2"
+            },
+            "B": {
+              "en": "1.2",
+              "hi": "1.2"
+            },
+            "C": {
+              "en": "5",
+              "hi": "5"
+            },
+            "D": {
+              "en": "6",
+              "hi": "6"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: T_H = 27 + 273 = 300 K; T_L = -23 + 273 = 250 K. Step 2: COP = T_L / (T_H - T_L) = 250 / (300 - 250) = 250 / 50 = 5.",
+          "explanation_hi": "चरण 1: T_H = 300 K, T_L = 250 K। चरण 2: COP = 250 / (300 - 250) = 250 / 50 = 5।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 33
+        },
+        {
+          "id": "RAC-182",
+          "question_en": "A Carnot heat pump is used to maintain a room at 30°C; the initial temperature of the room was 30°C. If the power requirement is 20 kW, what is the heat pumped (in kW)?",
+          "question_hi": "एक कार्नोट पंप का इस्तेमाल एक कक्ष को 30°C पर बनाए रखने के लिए किया जाता है। प्रारंभिक तापमान 30°C था। यदि शक्ति आवश्यकता 20 kW है तो पंप की गई ऊष्मा (kW में) क्या है?",
+          "options": {
+            "A": {
+              "en": "3",
+              "hi": "3"
+            },
+            "B": {
+              "en": "17",
+              "hi": "17"
+            },
+            "C": {
+              "en": "154",
+              "hi": "154"
+            },
+            "D": {
+              "en": "174",
+              "hi": "174"
+            }
+          },
+          "correct_option": "No Correct Answer",
+          "explanation_en": "Step 1: Both T_H and T_L are given as 30°C, making T_H - T_L = 0. Step 2: COP becomes undefined (infinity). The commission declared 'No Correct Answer' due to erroneous data.",
+          "explanation_hi": "चरण 1: यहाँ दोनों तापमान 30°C दिए गए हैं जिससे हर (T_H - T_L) शून्य हो जाता है। चरण 2: आंकड़े गलत होने के कारण आयोग ने इसका कोई सही उत्तर नहीं माना।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Morning",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 15
+        },
+        {
+          "id": "RAC-183",
+          "question_en": "1 ton of refrigeration is equal to which of the following?",
+          "question_hi": "1 टन प्रशीतन, निम्न में किसके बराबर है?",
+          "options": {
+            "A": {
+              "en": "3.5 kJ",
+              "hi": "3.5 kJ"
+            },
+            "B": {
+              "en": "3.5 kJ/min",
+              "hi": "3.5 kJ/min"
+            },
+            "C": {
+              "en": "210 kJ",
+              "hi": "210 kJ"
+            },
+            "D": {
+              "en": "210 kJ/min",
+              "hi": "210 kJ/min"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: 1 TR = 3.5 kW = 3.5 kJ/s. Step 2: Multiply by 60 s/min => 3.5 × 60 = 210 kJ/min.",
+          "explanation_hi": "चरण 1: 1 TR = 3.5 kJ/s। चरण 2: 60 से गुणा करने पर 3.5 × 60 = 210 kJ/min।",
+          "exam_name": "SSC JE",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Units & Conversion",
+          "difficulty": "Advanced",
+          "source_page": 16
+        },
+        {
+          "id": "RAC-184",
+          "question_en": "Air refrigeration cycle is used in aeroplanes because of:",
+          "question_hi": "वायु प्रशीतक चक्र का उपयोग हवाई जहाज में किया जाता है क्योंकि-",
+          "options": {
+            "A": {
+              "en": "its weight per ton of the refrigeration is low",
+              "hi": "इसका प्रति टन प्रशीतन वजन कम होता है"
+            },
+            "B": {
+              "en": "it uses air that is available in plenty in the atmosphere",
+              "hi": "यह वायु का प्रयोग करता है जो वायुमंडल में बहुतायत में उपलब्ध होती है"
+            },
+            "C": {
+              "en": "it has high COP",
+              "hi": "इसमें उच्च COP होता है"
+            },
+            "D": {
+              "en": "it is cheaper",
+              "hi": "यह सस्ता होता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Despite low COP, air refrigeration equipment has the lowest weight per ton of refrigeration. Step 2: Therefore, it is used in aeroplanes.",
+          "explanation_hi": "चरण 1: हवाई जहाज में वजन कम रखना आवश्यक है और वायु प्रशीतन चक्र का प्रति टन वजन कम होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Advanced",
+          "source_page": 18
+        }
+      ]
+    }
+  },
+  "coverage_summary": {
+    "total_sets": 4,
+    "total_questions": 34,
+    "types_covered": [
+      "Refrigerants",
+      "Vapour Absorption System",
+      "Basic Concept",
+      "Maintenance & Operations",
+      "Materials & Components",
+      "Vapour Compression System",
+      "VCC & VAS Components",
+      "Air Conditioning",
+      "Psychrometry",
+      "Numerical",
+      "Units & Conversion",
+      "Air Refrigeration Cycle"
+    ]
+  }
+}

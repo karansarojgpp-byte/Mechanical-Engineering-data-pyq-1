@@ -1,0 +1,1707 @@
+{
+  "part": "Part 2 (Sets 6–10)",
+  "subject": "Refrigeration and Air Conditioning (PYQ)",
+  "sets": {
+    "set_6": {
+      "title": "Set 6 - Refrigerant Properties & Designation",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "RAC-051",
+          "question_en": "For the ice refrigeration system, which of the following statements holds true?",
+          "question_hi": "बर्फ प्रशीतन प्रणाली के लिए, निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "The rate of refrigeration decreases with time",
+              "hi": "समय के साथ प्रशीतन की दर कम हो जाती है।"
+            },
+            "B": {
+              "en": "The rate of refrigeration increases with time",
+              "hi": "समय के साथ प्रशीतन की दर बढ़ जाती है।"
+            },
+            "C": {
+              "en": "The rate of refrigeration remains constant with time",
+              "hi": "प्रशीतन की दर समय के साथ स्थिर रहती है।"
+            },
+            "D": {
+              "en": "Chilled liquid water is used as the refrigerant",
+              "hi": "ठंडा तरल पानी प्रशीतक के रूप में प्रयोग किया जाता है।"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In ice refrigeration, ordinary ice melts inside an insulated chamber to absorb heat. Step 2: As ice melts, its surface area decreases, so the rate of refrigeration decreases with time.",
+          "explanation_hi": "चरण 1: बर्फ प्रशीतन में बर्फ पिघलकर ऊष्मा सोखती है। चरण 2: जैसे-जैसे बर्फ पिघलती है, उसका आकार घटता जाता है जिससे समय के साथ प्रशीतन की दर कम हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Basic Concept",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "RAC-052",
+          "question_en": "The fully halogenated refrigerants with chlorine (Cl) atom in their molecules are referred to as:",
+          "question_hi": "पूरी तरह से हैलोजनीकृत प्रशीतक जिसके अणुओं में क्लोरीन (Cl) परमाणु होते हैं, को ________ कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "inorganic refrigerants",
+              "hi": "अकार्बनिक प्रशीतक"
+            },
+            "B": {
+              "en": "hydro-carbon refrigerants",
+              "hi": "हाइड्रो-कार्बन प्रशीतक"
+            },
+            "C": {
+              "en": "CFC refrigerants",
+              "hi": "CFC प्रशीतक"
+            },
+            "D": {
+              "en": "HCFC refrigerants",
+              "hi": "HCFC प्रशीतक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Fully halogenated means all hydrogen atoms are replaced by halogen atoms (Cl and F). Step 2: Those containing chlorine, fluorine, and carbon are called CFC (Chlorofluorocarbon) refrigerants.",
+          "explanation_hi": "चरण 1: पूरी तरह हैलोजनीकृत यौगिकों में सभी हाइड्रोजन परमाणु Cl और F से बदल जाते हैं। चरण 2: जिनमें क्लोरीन (Cl) होता है, उन्हें CFC प्रशीतक कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "RAC-053",
+          "question_en": "The boiling point of inorganic refrigerant R-744 is:",
+          "question_hi": "अकार्बनिक प्रशीतक R-744 का क्वथनांक ________ होता है।",
+          "options": {
+            "A": {
+              "en": "+33.6°C",
+              "hi": "+33.6°C"
+            },
+            "B": {
+              "en": "-15.8°C",
+              "hi": "-15.8°C"
+            },
+            "C": {
+              "en": "-73.6°C",
+              "hi": "-73.6°C"
+            },
+            "D": {
+              "en": "+22.4°C",
+              "hi": "+22.4°C"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: R-744 is Carbon Dioxide (CO2). Step 2: Its boiling point at atmospheric pressure as given in the SSC JE paper is -73.6°C.",
+          "explanation_hi": "चरण 1: R-744 कार्बन डाइऑक्साइड (CO2) है। चरण 2: SSC JE प्रश्न के अनुसार इसका क्वथनांक -73.6°C होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "RAC-054",
+          "question_en": "Which of the following methods is NOT used for the leakage detection of CFC refrigerants?",
+          "question_hi": "CFC प्रशीतक के रिसाव का पता लगाने के लिए निम्नलिखित में से कौन-सी विधि का उपयोग नहीं किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Soap solution",
+              "hi": "साबुन विलयन"
+            },
+            "B": {
+              "en": "Halide torch",
+              "hi": "हैलाइड टॉर्च"
+            },
+            "C": {
+              "en": "Burning candle",
+              "hi": "जलती हुई मोमबत्ती"
+            },
+            "D": {
+              "en": "Electronic leak detection device",
+              "hi": "इलेक्ट्रॉनिक रिसाव संसूचक उपकरण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: CFC leaks are detected using soap solution, halide torch, or electronic leak detectors. Step 2: A burning candle (sulphur candle) is used for ammonia (NH3), not CFCs.",
+          "explanation_hi": "चरण 1: CFC के रिसाव के लिए साबुन विलयन, हैलाइड टॉर्च और इलेक्ट्रॉनिक डिटेक्टर उपयोग होते हैं। चरण 2: जलती हुई मोमबत्ती का उपयोग CFC के लिए नहीं किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Maintenance & Operations",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "RAC-055",
+          "question_en": "Sulphur dioxide refrigerant can be designated as:",
+          "question_hi": "सल्फर डाइऑक्साइड प्रशीतक को ________ के रूप में चिन्हित किया जा सकता है।",
+          "options": {
+            "A": {
+              "en": "R-744",
+              "hi": "R-744"
+            },
+            "B": {
+              "en": "R-764",
+              "hi": "R-764"
+            },
+            "C": {
+              "en": "R-727",
+              "hi": "R-727"
+            },
+            "D": {
+              "en": "R-729",
+              "hi": "R-729"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Molecular weight of SO2 = 32 + 2(16) = 64. Step 2: Inorganic designation = 700 + 64 = R-764.",
+          "explanation_hi": "चरण 1: सल्फर डाइऑक्साइड (SO2) का अणुभार = 32 + 32 = 64। चरण 2: अकार्बनिक कोड = 700 + 64 = R-764।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerant Designation",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "RAC-056",
+          "question_en": "Which of the following is the chemical formula of hydro-carbon refrigerant R-170?",
+          "question_hi": "निम्नलिखित में से कौन-सा हाइड्रोकार्बन प्रशीतक R-170 का रासायनिक सूत्र है?",
+          "options": {
+            "A": {
+              "en": "C3H6",
+              "hi": "C3H6"
+            },
+            "B": {
+              "en": "C3H3",
+              "hi": "C3H3"
+            },
+            "C": {
+              "en": "C2H6",
+              "hi": "C2H6"
+            },
+            "D": {
+              "en": "C4H10",
+              "hi": "C4H10"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Using R-(m-1)(n+1)p: m-1 = 1 => m = 2 (Carbon), n+1 = 7 => n = 6 (Hydrogen), p = 0 (Fluorine). Step 2: Therefore, the formula is C2H6 (Ethane).",
+          "explanation_hi": "चरण 1: सूत्र R-(m-1)(n+1)p से: m-1=1 => C=2, n+1=7 => H=6, p=0। चरण 2: अतः रासायनिक सूत्र C2H6 (एथेन) है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerant Designation",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "RAC-057",
+          "question_en": "Which of the following is NOT a function of lubricating oils used in refrigerants?",
+          "question_hi": "निम्नलिखित में से कौन-सा प्रशीतक में उपयोग किए जाने वाले स्नेहन तेल का कार्य नहीं है?",
+          "options": {
+            "A": {
+              "en": "Sealing the gas between the suction and discharge ports",
+              "hi": "चूषण और विसर्जन पोर्ट के बीच गैस को सील करना"
+            },
+            "B": {
+              "en": "Decreasing the coolant temperature and hence increasing COP",
+              "hi": "शीतलक तापमान घटाना और इस प्रकार COP बढ़ाना"
+            },
+            "C": {
+              "en": "Minimizing friction",
+              "hi": "घर्षण को कम करना"
+            },
+            "D": {
+              "en": "Transferring heat from the crank-case to the compressor",
+              "hi": "क्रैंक-केस से संपीडक में ऊष्मा स्थानांतरित करना"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Lubricating oil reduces friction, seals gas between ports, and helps transfer heat. Step 2: It does not decrease coolant temperature to increase COP.",
+          "explanation_hi": "चरण 1: स्नेहन तेल घर्षण कम करने, गैस सील करने और ऊष्मा हटाने का काम करता है। चरण 2: शीतलक का तापमान घटाकर COP बढ़ाना इसका कार्य नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "RAC-058",
+          "question_en": "For ammonia refrigerating systems, the tubes of a shell and tube condenser are made of:",
+          "question_hi": "अमोनिया प्रशीतन प्रणाली के लिए, शेल और ट्यूब कंडेनसर की ट्यूब ________ की बनी होती हैं।",
+          "options": {
+            "A": {
+              "en": "copper",
+              "hi": "ताँबे"
+            },
+            "B": {
+              "en": "steel",
+              "hi": "इस्पात"
+            },
+            "C": {
+              "en": "aluminium",
+              "hi": "ऐलुमिनियम"
+            },
+            "D": {
+              "en": "brass",
+              "hi": "पीतल"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Ammonia corrodes copper and brass in the presence of moisture. Step 2: Steel is compatible with ammonia and corrosion-resistant, so steel tubes are used.",
+          "explanation_hi": "चरण 1: अमोनिया नमी की उपस्थिति में ताँबे और पीतल को संक्षारित (corrode) करती है। चरण 2: इसलिए शेल और ट्यूब कंडेनसर की ट्यूब इस्पात (steel) की बनाई जाती हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Materials & Components",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "RAC-059",
+          "question_en": "The boiling point of refrigerant R-13 is:",
+          "question_hi": "प्रशीतक R-13 का क्वथनांक ________ होता है।",
+          "options": {
+            "A": {
+              "en": "-107.7°C",
+              "hi": "-107.7°C"
+            },
+            "B": {
+              "en": "-81.4°C",
+              "hi": "-81.4°C"
+            },
+            "C": {
+              "en": "+86.6°C",
+              "hi": "+86.6°C"
+            },
+            "D": {
+              "en": "-157.5°C",
+              "hi": "-157.5°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: R-13 (CClF3) is a low-temperature CFC refrigerant. Step 2: From standard refrigerant tables, its normal boiling point is -81.4°C.",
+          "explanation_hi": "चरण 1: R-13 (CClF3) एक निम्न तापमान प्रशीतक है। चरण 2: मानक तालिका के अनुसार इसका क्वथनांक -81.4°C होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "RAC-060",
+          "question_en": "Which of the following is the correct designation of the refrigerant CCl3F?",
+          "question_hi": "निम्नलिखित में से कौन-सा प्रशीतक CCl3F का सही पदनाम है?",
+          "options": {
+            "A": {
+              "en": "R 22",
+              "hi": "R 22"
+            },
+            "B": {
+              "en": "R 21",
+              "hi": "R 21"
+            },
+            "C": {
+              "en": "R 11",
+              "hi": "R 11"
+            },
+            "D": {
+              "en": "R 12",
+              "hi": "R 12"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For CCl3F, m=1 (C), n=0 (H), p=1 (F). Step 2: Using R-(m-1)(n+1)p => R-(1-1)(0+1)1 => R-011 => R-11.",
+          "explanation_hi": "चरण 1: CCl3F में m=1, n=0, p=1 है। चरण 2: सूत्र R-(m-1)(n+1)p से => R-(0)(1)(1) = R-11।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Refrigerant Designation",
+          "difficulty": "Medium",
+          "source_page": 6
+        }
+      ]
+    },
+    "set_7": {
+      "title": "Set 7 - Matching, Air Cycle & Special Systems",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "RAC-061",
+          "question_en": "Match the following: 1. Halons (A. R-32), 2. CFCs (B. R-22), 3. HFCs (C. R-11), 4. HCFCs (D. R-10)",
+          "question_hi": "निम्न का मिलान कीजिए: 1. Halons (A. R-32), 2. CFCs (B. R-22), 3. HFCs (C. R-11), 4. HCFCs (D. R-10)",
+          "options": {
+            "A": {
+              "en": "1-A, 2-C, 3-D, 4-B",
+              "hi": "1-A, 2-C, 3-D, 4-B"
+            },
+            "B": {
+              "en": "1-B, 2-C, 3-D, 4-A",
+              "hi": "1-B, 2-C, 3-D, 4-A"
+            },
+            "C": {
+              "en": "1-D, 2-C, 3-B, 4-A",
+              "hi": "1-D, 2-C, 3-B, 4-A"
+            },
+            "D": {
+              "en": "1-D, 2-C, 3-A, 4-B",
+              "hi": "1-D, 2-C, 3-A, 4-B"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Halons -> R-10 (D), CFCs -> R-11 (C). Step 2: HFCs -> R-32 (A), HCFCs -> R-22 (B). Hence 1-D, 2-C, 3-A, 4-B.",
+          "explanation_hi": "चरण 1: हैलोन्स -> R-10 (D), CFC -> R-11 (C)। चरण 2: HFC -> R-32 (A), HCFC -> R-22 (B)। सही मिलान: 1-D, 2-C, 3-A, 4-B।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Matching",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "RAC-062",
+          "question_en": "Match the types of refrigerants with their representations: 1. CFC (A. R-22), 2. HFC (B. R-11), 3. HC (C. R-134a), 4. HCFC (D. R-290/R-390)",
+          "question_hi": "प्रशीतकों के प्रकार को उनके निरूपण के साथ सुमेलित कीजिए: 1. CFC (A. R-22), 2. HFC (B. R-11), 3. HC (C. R-134a), 4. HCFC (D. R-290/R-390)",
+          "options": {
+            "A": {
+              "en": "1-A, 2-C, 3-D, 4-B",
+              "hi": "1-A, 2-C, 3-D, 4-B"
+            },
+            "B": {
+              "en": "1-B, 2-C, 3-D, 4-A",
+              "hi": "1-B, 2-C, 3-D, 4-A"
+            },
+            "C": {
+              "en": "1-A, 2-D, 3-B, 4-C",
+              "hi": "1-A, 2-D, 3-B, 4-C"
+            },
+            "D": {
+              "en": "1-B, 2-D, 3-C, 4-A",
+              "hi": "1-B, 2-D, 3-C, 4-A"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: CFC = R-11 (B), HFC = R-134a (C). Step 2: HC = R-290 (printed as R-390 in paper) (D), HCFC = R-22 (A). Correct option: 1-B, 2-C, 3-D, 4-A.",
+          "explanation_hi": "चरण 1: CFC = R-11 (B), HFC = R-134a (C)। चरण 2: HC = R-290 (D), HCFC = R-22 (A)। सही उत्तर: 1-B, 2-C, 3-D, 4-A।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Matching",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "RAC-063",
+          "question_en": "The number of heat exchangers in a boot strap air cooling system is:",
+          "question_hi": "बूट स्ट्रैप वायु शीतलन प्रणाली में हीट-एक्सचेंजर की संख्या होती है-",
+          "options": {
+            "A": {
+              "en": "two",
+              "hi": "दो"
+            },
+            "B": {
+              "en": "three",
+              "hi": "तीन"
+            },
+            "C": {
+              "en": "one",
+              "hi": "एक"
+            },
+            "D": {
+              "en": "four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A simple air cooling system has one heat exchanger. Step 2: A bootstrap system adds a secondary compressor and a second heat exchanger, so it has two heat exchangers.",
+          "explanation_hi": "चरण 1: साधारण वायु शीतलन प्रणाली में 1 हीट एक्सचेंजर होता है। चरण 2: बूट स्ट्रैप प्रणाली में 2 हीट एक्सचेंजर होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "RAC-064",
+          "question_en": "Identify the incorrect statement: An air refrigeration cycle",
+          "question_hi": "गलत कथन की पहचान कीजिए: वायु प्रशीतन चक्र",
+          "options": {
+            "A": {
+              "en": "heat rejection and heat removal from the cooled space are constant volume processes",
+              "hi": "शीतित स्थान से ऊष्मा अस्वीकरण और ऊष्मा निष्कासन स्थिर आयतन प्रक्रियाएँ हैं"
+            },
+            "B": {
+              "en": "is used for air conditioning in aeroplanes",
+              "hi": "का प्रयोग हवाई जहाजों में वातानुकूलन के लिए किया जाता है"
+            },
+            "C": {
+              "en": "operates on reverse Brayton cycle",
+              "hi": "रिवर्स ब्रेटन चक्र पर काम करता है"
+            },
+            "D": {
+              "en": "employs air as the refrigerant",
+              "hi": "प्रशीतक के रूप में वायु का उपयोग किया जाता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In an air refrigeration (reversed Brayton) cycle, heat rejection and heat absorption occur at constant pressure. Step 2: Saying they are constant volume processes is incorrect.",
+          "explanation_hi": "चरण 1: वायु प्रशीतन चक्र में ऊष्मा का आदान-प्रदान स्थिर दाब (constant pressure) पर होता है। चरण 2: इसे स्थिर आयतन बताना गलत कथन है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Identify Incorrect",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "RAC-065",
+          "question_en": "The compression of vapour is carried out by an ejector in which of the following refrigeration systems?",
+          "question_hi": "निम्नलिखित में से किस प्रशीतन प्रणाली में वाष्प का संपीडन एक इजेक्टर द्वारा किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Vapour absorption refrigeration system",
+              "hi": "वाष्प अवशोषण प्रशीतन प्रणाली"
+            },
+            "B": {
+              "en": "Vapour compression refrigeration system",
+              "hi": "वाष्प संपीडन प्रशीतन प्रणाली"
+            },
+            "C": {
+              "en": "Vapour jet refrigeration system",
+              "hi": "वाष्प जेट प्रशीतन प्रणाली"
+            },
+            "D": {
+              "en": "Air cycle refrigeration system",
+              "hi": "वायु चक्र प्रशीतन प्रणाली"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A vapour jet (steam jet) refrigeration system replaces the mechanical compressor. Step 2: It uses a steam nozzle and an ejector to compress the water vapour.",
+          "explanation_hi": "चरण 1: वाष्प जेट प्रशीतन प्रणाली में यांत्रिक कंप्रेसर नहीं होता। चरण 2: इसमें वाष्प का संपीडन एक इजेक्टर द्वारा किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Special Systems",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "RAC-066",
+          "question_en": "Which of the following is an undesirable property of refrigerants?",
+          "question_hi": "इनमें से कौन-सा प्रशीतक का अवांछनीय गुण है?",
+          "options": {
+            "A": {
+              "en": "Low viscosity",
+              "hi": "कम श्यानता"
+            },
+            "B": {
+              "en": "Low freezing point",
+              "hi": "निम्न हिमांक बिंदु"
+            },
+            "C": {
+              "en": "Low latent heat of vaporisation",
+              "hi": "वाष्पीकरण की गुप्त ऊष्मा का निम्न होना"
+            },
+            "D": {
+              "en": "High miscibility with lubricating oil",
+              "hi": "स्नेहन तेल के साथ उच्च मिश्रणीयता"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A good refrigerant should have high latent heat of vaporization so less mass flow is needed. Step 2: Low latent heat of vaporization is undesirable.",
+          "explanation_hi": "चरण 1: अच्छे प्रशीतक की वाष्पीकरण गुप्त ऊष्मा अधिक होनी चाहिए। चरण 2: इसलिए कम गुप्त ऊष्मा एक अवांछनीय गुण है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "RAC-067",
+          "question_en": "Modified polyolester is a suitable lubricant in a refrigeration system with the refrigerant:",
+          "question_hi": "संशोधित पॉलिएस्टर किस प्रशीतक युक्त प्रशीतन प्रणाली में प्रयुक्त उपयुक्त स्नेहक है?",
+          "options": {
+            "A": {
+              "en": "R11",
+              "hi": "R11"
+            },
+            "B": {
+              "en": "R134a",
+              "hi": "R134a"
+            },
+            "C": {
+              "en": "R245fa",
+              "hi": "R245fa"
+            },
+            "D": {
+              "en": "R12",
+              "hi": "R12"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Mineral oils are not miscible with HFC refrigerants like R134a. Step 2: Modified polyolester (POE) oil is used as a suitable lubricant with R134a.",
+          "explanation_hi": "चरण 1: खनिज तेल R134a के साथ घुलनशील नहीं होते। चरण 2: R134a के साथ संशोधित पॉलिएस्टर (POE) स्नेहक का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "RAC-068",
+          "question_en": "A mixture of refrigerants having a fixed boiling point is called:",
+          "question_hi": "रेफ्रिजरेंट का एक ऐसा मिश्रण जिसका क्वथनांक स्थिर होता है ________ कहलाता है।",
+          "options": {
+            "A": {
+              "en": "brine",
+              "hi": "ब्राइन"
+            },
+            "B": {
+              "en": "a secondary refrigerant",
+              "hi": "एक द्वितीयक रेफ्रिजरेंट"
+            },
+            "C": {
+              "en": "Azeotropic mixture",
+              "hi": "एजियोट्रॉपिक मिश्रण"
+            },
+            "D": {
+              "en": "Primary refrigerant",
+              "hi": "प्राथमिक रेफ्रिजरेंट"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Mixtures of two or more refrigerants that behave like a single substance with a fixed boiling point are called azeotropic mixtures.",
+          "explanation_hi": "चरण 1: दो या अधिक प्रशीतकों का ऐसा मिश्रण जिसका क्वथनांक स्थिर हो और एकल प्रशीतक जैसा व्यवहार करे, उसे एजियोट्रॉपिक मिश्रण कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Refrigerants",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "RAC-069",
+          "question_en": "In actual refrigeration systems, the compressor handles vapour only. What is this process commonly referred to as?",
+          "question_hi": "वास्तविक प्रशीतन प्रणाली में, संपीड़क (कंप्रेसर) केवल वाष्प पर कार्य करता है। यह प्रक्रिया सामान्यतः क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Gas compression",
+              "hi": "गैस संपीड़न"
+            },
+            "B": {
+              "en": "Phase compression",
+              "hi": "अवस्था संपीड़न"
+            },
+            "C": {
+              "en": "Dry compression",
+              "hi": "शुष्क संपीड़न"
+            },
+            "D": {
+              "en": "Wet compression",
+              "hi": "नम (आर्द्र) संपीड़न"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: When the refrigerant enters the compressor as dry saturated or superheated vapour with no liquid droplets, it is called dry compression.",
+          "explanation_hi": "चरण 1: जब कंप्रेसर में सिर्फ शुष्क वाष्प प्रवेश करती है और उसमें द्रव नहीं होता, तो इसे शुष्क संपीड़न (dry compression) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "10 am",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": "RAC-070",
+          "question_en": "The refrigeration plants are charged by refrigerants from the cylinder at the:",
+          "question_hi": "प्रशीतन संयंत्र में सिलेंडर से प्रशीतक कहाँ पर भरा जाता है?",
+          "options": {
+            "A": {
+              "en": "suction of compressor",
+              "hi": "कंप्रेसर के सक्शन पर"
+            },
+            "B": {
+              "en": "crank case of compressor",
+              "hi": "कंप्रेसर के क्रैंक केस पर"
+            },
+            "C": {
+              "en": "evaporator",
+              "hi": "उद्वाष्पक (इवोपोरेटर) पर"
+            },
+            "D": {
+              "en": "receiver",
+              "hi": "रिसीवर पर"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In standard refrigeration plants, liquid refrigerant from the cylinder is charged directly into the liquid receiver (per SSC JE answer key).",
+          "explanation_hi": "चरण 1: प्रशीतन संयंत्र में सिलेंडर से प्रशीतक को रिसीवर (receiver) पर भरा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Maintenance & Operations",
+          "difficulty": "Medium",
+          "source_page": 17
+        }
+      ]
+    },
+    "set_8": {
+      "title": "Set 8 - P-H/H-S Diagrams & VCRS/VARS Analysis",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-071",
+          "question_en": "In P-H diagram of vapour compression refrigeration cycle, the compression process is shown by a:",
+          "question_hi": "वाष्प संपीडन प्रशीतन चक्र के P-H आरेख में संपीडन प्रक्रिया ________ द्वारा दिखाई जाती है।",
+          "options": {
+            "A": {
+              "en": "straight line with negative slope",
+              "hi": "ऋणात्मक ढलान वाली सीधी रेखा"
+            },
+            "B": {
+              "en": "curved line with positive slope",
+              "hi": "वक्र रेखा के साथ धनात्मक ढलान"
+            },
+            "C": {
+              "en": "horizontal line",
+              "hi": "क्षैतिज रेखा"
+            },
+            "D": {
+              "en": "straight line with positive slope",
+              "hi": "सकारात्मक ढलान के साथ सीधी रेखा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: During isentropic compression in a VCR cycle, both pressure (P) and enthalpy (h) increase. Step 2: On a P-H diagram, this appears as an inclined straight line with a positive slope.",
+          "explanation_hi": "चरण 1: संपीडन के दौरान दाब (P) और एन्थैल्पी (h) दोनों बढ़ते हैं। चरण 2: P-H आरेख पर इसे सकारात्मक ढलान वाली सीधी रेखा से दिखाया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Diagram & Cycle Analysis",
+          "difficulty": "Advanced",
+          "source_page": 18
+        },
+        {
+          "id": "RAC-072",
+          "question_en": "A rectifier is fitted in an ammonia absorption plant to:",
+          "question_hi": "अमोनिया अवशोषण संयंत्र में एक परिशोधक (rectifier) किस लिए फिट किया जाता है?",
+          "options": {
+            "A": {
+              "en": "only remove the unwanted water vapour by cooling the vapour mixture",
+              "hi": "वाष्प मिश्रण को ठंडा करके अवांछित जल वाष्प को हटाने के लिए"
+            },
+            "B": {
+              "en": "remove the unwanted water vapour by cooling the vapour mixture and condensing the water vapour",
+              "hi": "वाष्प मिश्रण को ठंडा करके जल वाष्प को संघनित करके अवांछित जल वाष्प को हटाने के लिए"
+            },
+            "C": {
+              "en": "remove the unwanted water vapour by heating the vapour mixture",
+              "hi": "वाष्प मिश्रण को गर्म करके अवांछित जल वाष्प को हटाने के लिए"
+            },
+            "D": {
+              "en": "superheat ammonia vapour",
+              "hi": "अमोनिया वाष्प को अतितापित करने के लिए"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Vapour leaving the generator contains ammonia plus some water vapour. Step 2: The rectifier cools the mixture and condenses out the unwanted water vapour before it enters the condenser.",
+          "explanation_hi": "चरण 1: जनरेटर से निकली अमोनिया वाष्प में थोड़ी जलवाष्प भी होती है। चरण 2: रेक्टीफायर इसे ठंडा और संघनित करके अवांछित जलवाष्प को अलग कर देता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Advanced",
+          "source_page": 19
+        },
+        {
+          "id": "RAC-073",
+          "question_en": "The net effect of superheating after compression in vapour compression refrigeration cycle is to have:",
+          "question_hi": "वाष्प संपीडन प्रशीतन चक्र में संपीडन के बाद अतितापन का शुद्ध प्रभाव ________",
+          "options": {
+            "A": {
+              "en": "decrease in refrigeration effect",
+              "hi": "प्रशीतन प्रभाव में कमी होना है"
+            },
+            "B": {
+              "en": "decrease in refrigeration capacity",
+              "hi": "प्रशीतन क्षमता में कमी होना है"
+            },
+            "C": {
+              "en": "high C.O.P",
+              "hi": "उच्च C.O.P. प्राप्त होना है"
+            },
+            "D": {
+              "en": "low C.O.P",
+              "hi": "निम्न C.O.P. प्राप्त होना है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Superheating increases the compressor work input per kg of refrigerant more than any benefit gained. Step 2: Therefore, the net effect is a lower C.O.P.",
+          "explanation_hi": "चरण 1: अतितापन से कंप्रेसर का कार्य इनपुट बढ़ जाता है। चरण 2: इसलिए इसका शुद्ध प्रभाव निम्न C.O.P. (कमी) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": "RAC-074",
+          "question_en": "Which of the following statements is true regarding vapour-compression refrigeration system (VCRS)?",
+          "question_hi": "वाष्प संपीडन प्रशीतन प्रणाली (VCRS) के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "VCRS with both water cooled and air cooled condenser will require same power for same refrigeration effect",
+              "hi": "दोनों को समान बिजली की आवश्यकता होगी"
+            },
+            "B": {
+              "en": "Power consumption of VCRS with air cooled condenser is less as compared to that of VCRS with water cooled condenser",
+              "hi": "वायुशीतित संघनित्र वाले VCRS की बिजली खपत कम होती है"
+            },
+            "C": {
+              "en": "Power consumption of VCRS with air cooled condenser is more as compared to that of VCRS with water cooled condenser",
+              "hi": "जलशीतित संघनित्र वाले VCRS की बिजली खपत की तुलना में वायुशीतित संघनित्र वाले VCRS की बिजली खपत अधिक होती है"
+            },
+            "D": {
+              "en": "May be lesser or greater",
+              "hi": "कम या अधिक हो सकती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Water-cooled condensers reject heat more efficiently at a lower condensing temperature than air-cooled condensers. Step 2: Thus, air-cooled VCRS requires a higher pressure ratio and consumes more power.",
+          "explanation_hi": "चरण 1: जलशीतित संघनित्र कम तापमान पर ऊष्मा आसानी से निकाल देता है। चरण 2: इसलिए वायुशीतित संघनित्र वाले VCRS में बिजली की खपत अधिक होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "RAC-075",
+          "question_en": "The expansion process in a vapour compression refrigeration cycle is a/an:",
+          "question_hi": "वाष्प संपीडन प्रशीतन चक्र में प्रसार प्रक्रम एक ________ होता है।",
+          "options": {
+            "A": {
+              "en": "Constant volume process",
+              "hi": "स्थिर आयतन प्रक्रम"
+            },
+            "B": {
+              "en": "Isenthalpic process",
+              "hi": "समएन्थैल्पिक प्रक्रम"
+            },
+            "C": {
+              "en": "Isentropic process",
+              "hi": "समऐन्ट्रॉपिक प्रक्रम"
+            },
+            "D": {
+              "en": "Reversible isothermal process",
+              "hi": "उत्क्रमणीय समतापी प्रक्रम"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Throttling takes place across the expansion valve with no heat or work transfer. Step 2: Therefore, enthalpy remains constant (h3 = h4), making it an isenthalpic process.",
+          "explanation_hi": "चरण 1: प्रसार वाल्व में न तो ऊष्मा का आदान-प्रदान होता है और न ही कार्य होता है। चरण 2: इसमें एन्थैल्पी स्थिर रहती है, इसलिए इसे समएन्थैल्पिक प्रक्रम कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "RAC-076",
+          "question_en": "The highest temperature during the cycle, in a vapour compression refrigeration system, occurs after:",
+          "question_hi": "वाष्प संपीडन प्रशीतन प्रणाली में चक्र के दौरान उच्चतम तापमान ________ के बाद होता है।",
+          "options": {
+            "A": {
+              "en": "expansion",
+              "hi": "प्रसार"
+            },
+            "B": {
+              "en": "compression",
+              "hi": "संपीडन"
+            },
+            "C": {
+              "en": "condensation",
+              "hi": "संघनन"
+            },
+            "D": {
+              "en": "evaporation",
+              "hi": "वाष्पीकरण"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Work is supplied during compression (1-2), raising both temperature and pressure. Step 2: Hence, highest temperature occurs after compression.",
+          "explanation_hi": "चरण 1: संपीडन के दौरान यांत्रिक कार्य दिया जाता है। चरण 2: इसलिए चक्र का उच्चतम तापमान संपीडन के बाद मिलता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "RAC-077",
+          "question_en": "In a vapour compression refrigeration system, the lowest temperature during the cycle is observed after:",
+          "question_hi": "वाष्प संपीडन प्रशीतन प्रणाली में चक्र के दौरान न्यूनतम तापमान ________ के बाद देखा जाता है।",
+          "options": {
+            "A": {
+              "en": "compression",
+              "hi": "संपीडन"
+            },
+            "B": {
+              "en": "evaporation",
+              "hi": "वाष्पीकरण"
+            },
+            "C": {
+              "en": "condensation",
+              "hi": "संघनन"
+            },
+            "D": {
+              "en": "expansion",
+              "hi": "प्रसार"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Throttling expansion drops the pressure and temperature of the liquid refrigerant drastically. Step 2: Thus, the lowest temperature is observed after expansion.",
+          "explanation_hi": "चरण 1: प्रसार (थ्रॉटलिंग) के दौरान दाब और ताप दोनों तेज़ी से गिरते हैं। चरण 2: इसलिए न्यूनतम तापमान प्रसार के बाद होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "RAC-078",
+          "question_en": "In the P-H diagram of the vapour compression cycle, the compression process is shown by a/an:",
+          "question_hi": "वाष्प संपीडन चक्र के P-H आरेख में, संपीडन प्रक्रिया को ________ द्वारा दर्शाया जाता है।",
+          "options": {
+            "A": {
+              "en": "inclined straight line with a negative slope",
+              "hi": "ऋणात्मक प्रवणता के साथ आनत सीधी रेखा"
+            },
+            "B": {
+              "en": "vertical line",
+              "hi": "ऊर्ध्वाधर रेखा"
+            },
+            "C": {
+              "en": "curved line",
+              "hi": "वक्रीय रेखा"
+            },
+            "D": {
+              "en": "inclined straight line with a positive slope",
+              "hi": "धनात्मक प्रवणता के साथ आनत सीधी रेखा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Both P and h increase during isentropic compression. Step 2: This is shown as an inclined straight line with a positive slope on the P-H diagram.",
+          "explanation_hi": "चरण 1: संपीडन में दाब और एन्थैल्पी दोनों बढ़ते हैं। चरण 2: P-H आरेख पर इसे धनात्मक प्रवणता वाली आनत सीधी रेखा द्वारा दर्शाया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Diagram & Cycle Analysis",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "RAC-079",
+          "question_en": "In aqua-ammonia absorption refrigeration system, incomplete rectification leads to accumulation of water in:",
+          "question_hi": "जलीय-अमोनिया अवशोषण प्रशीतन प्रणाली में अपूर्ण परिशोधन से ________ में जल का संचय होता है।",
+          "options": {
+            "A": {
+              "en": "Condenser",
+              "hi": "संघनित्र"
+            },
+            "B": {
+              "en": "Absorber",
+              "hi": "अवशोषक"
+            },
+            "C": {
+              "en": "Evaporator",
+              "hi": "वाष्पित्र"
+            },
+            "D": {
+              "en": "Heat exchanger",
+              "hi": "ऊष्मा विनिमित्र"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The rectifier sits between the generator and condenser. Step 2: If rectification is incomplete, water vapour carries over into the condenser and accumulates there.",
+          "explanation_hi": "चरण 1: परिशोधक (rectifier) जनरेटर और संघनित्र के बीच लगा होता है। चरण 2: अपूर्ण परिशोधन होने पर जलवाष्प आगे बढ़कर संघनित्र (condenser) में जमा हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "RAC-080",
+          "question_en": "In the vapour compression refrigeration cycle with dry saturated vapour after compression, the entropy at the end of compression is the same as the:",
+          "question_hi": "शुष्क संतृप्त वाष्प के साथ वाष्प संपीडन प्रशीतन चक्र में संपीडन के अंत में एंट्रोपी ________ के समान होती है।",
+          "options": {
+            "A": {
+              "en": "entropy at the end of evaporation",
+              "hi": "वाष्पीकरण के अंत में एंट्रोपी"
+            },
+            "B": {
+              "en": "entropy at the end of condensation",
+              "hi": "संघनन के अंत में एंट्रोपी"
+            },
+            "C": {
+              "en": "entropy at the end of expansion",
+              "hi": "प्रसार के अंत में एंट्रोपी"
+            },
+            "D": {
+              "en": "entropy at the start of expansion",
+              "hi": "प्रसार की शुरुआत में एंट्रोपी"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Compression (1-2) is assumed to be isentropic (constant entropy). Step 2: Therefore, entropy at the end of compression (s2) equals entropy at the end of evaporation (s1).",
+          "explanation_hi": "चरण 1: संपीडन (1-2) एक समएन्ट्रॉपिक प्रक्रम (s = स्थिर) है। चरण 2: इसलिए संपीडन के अंत में एंट्रोपी (s2), वाष्पीकरण के अंत में एंट्रोपी (s1) के समान होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Diagram & Cycle Analysis",
+          "difficulty": "Advanced",
+          "source_page": 23
+        }
+      ]
+    },
+    "set_9": {
+      "title": "Set 9 - Numericals: COP, Carnot & Heat Rejection",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-081",
+          "question_en": "In actual air-conditioning applications for R-12 and R-22 refrigerant and operating at a condenser temperature of 40°C and an evaporator temperature of 5°C, the heat rejection factor is about:",
+          "question_hi": "R-12 और R-22 के लिए वास्तविक वातानुकूलन अनुप्रयोगों में और 40°C के संघनित्र तापमान तथा 5°C के वाष्पित्र तापमान पर परिचालन में ऊष्मा अस्वीकृति गुणक लगभग ________ होगा।",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "5.12",
+              "hi": "5.12"
+            },
+            "C": {
+              "en": "1.25",
+              "hi": "1.25"
+            },
+            "D": {
+              "en": "2.15",
+              "hi": "2.15"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: T_L = 5 + 273 = 278 K; T_H = 40 + 273 = 313 K. Step 2: Carnot COP = 278 / (313 - 278) = 278 / 35 = 7.94. Step 3: HRF = 1 + (1/COP) = 1 + 1/7.94 = 1.126 ≈ 1.25 (nearest option for actual AC).",
+          "explanation_hi": "चरण 1: T_L = 5 + 273 = 278 K; T_H = 40 + 273 = 313 K। चरण 2: COP = 278 / (313 - 278) = 7.94। चरण 3: HRF = 1 + 1/COP = 1 + 1/7.94 = 1.126 ≈ 1.25।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "RAC-082",
+          "question_en": "In a refrigeration system, the work input is 20 kJ/kg while 80 kJ/kg of heat is rejected out of the system. The COP of the system will be:",
+          "question_hi": "किसी प्रशीतन प्रणाली में कार्य इनपुट 20 kJ/kg है जबकि 80 kJ/kg ऊष्मा को सिस्टम से बाहर निकाल दिया जाता है। सिस्टम का COP होगा:",
+          "options": {
+            "A": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "B": {
+              "en": "5",
+              "hi": "5"
+            },
+            "C": {
+              "en": "4",
+              "hi": "4"
+            },
+            "D": {
+              "en": "3",
+              "hi": "3"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Heat absorbed (Q_add) = Q_rej - W_input = 80 - 20 = 60 kJ/kg. Step 2: COP = Q_add / W_input = 60 / 20 = 3.",
+          "explanation_hi": "चरण 1: अवशोषित ऊष्मा (Q_add) = 80 - 20 = 60 kJ/kg। चरण 2: COP = Q_add / W_input = 60 / 20 = 3।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 3
+        },
+        {
+          "id": "RAC-083",
+          "question_en": "If the C.O.P. of 1 TR ammonia-water absorption refrigeration plant is 0.5, then the heat supplied in the generator is ________. (1 TR = 3.51 kW)",
+          "question_hi": "यदि 1 TR अमोनिया-जल अवशोषण प्रशीतन संयंत्र का C.O.P. 0.5 है, तो जनरेटर में आपूर्ति की गई ऊष्मा ________ होगी। (1 TR = 3.51 kW)",
+          "options": {
+            "A": {
+              "en": "7 kW",
+              "hi": "7 kW"
+            },
+            "B": {
+              "en": "3.5 kW",
+              "hi": "3.5 kW"
+            },
+            "C": {
+              "en": "10.5 kW",
+              "hi": "10.5 kW"
+            },
+            "D": {
+              "en": "1.5 kW",
+              "hi": "1.5 kW"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Refrigeration effect Q_out = 1 TR = 3.51 kW. Step 2: COP = Q_out / Q_gen => 0.5 = 3.51 / Q_gen => Q_gen = 3.51 / 0.5 = 7.02 kW ≈ 7 kW.",
+          "explanation_hi": "चरण 1: प्रशीतन प्रभाव = 1 TR = 3.51 kW। चरण 2: COP = 3.51 / Q_gen => 0.5 = 3.51 / Q_gen => Q_gen = 7.02 kW ≈ 7 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 5
+        },
+        {
+          "id": "RAC-084",
+          "question_en": "Ideal refrigeration system is used to cool the system at 5°C. Heat rejection happens at 100°C. COP of the system is:",
+          "question_hi": "आदर्श प्रशीतन प्रणाली का प्रयोग निकाय को 5°C पर ठंडा करने के लिए किया जाता है। ऊष्मा निष्कासन 100°C पर होता है। प्रणाली की COP है:",
+          "options": {
+            "A": {
+              "en": "1.56",
+              "hi": "1.56"
+            },
+            "B": {
+              "en": "4.05",
+              "hi": "4.05"
+            },
+            "C": {
+              "en": "3.54",
+              "hi": "3.54"
+            },
+            "D": {
+              "en": "2.93",
+              "hi": "2.93"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: T_L = 5 + 273 = 278 K; T_H = 100 + 273 = 373 K. Step 2: COP = T_L / (T_H - T_L) = 278 / (373 - 278) = 278 / 95 ≈ 2.93.",
+          "explanation_hi": "चरण 1: T_L = 5 + 273 = 278 K; T_H = 100 + 273 = 373 K। चरण 2: COP = 278 / (373 - 278) = 278 / 95 ≈ 2.93।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 10
+        },
+        {
+          "id": "RAC-085",
+          "question_en": "A Carnot refrigerator is used to maintain temperature at -30°C that requires 1.28 kW per ton of refrigeration. The heat rejected in kW per tonne refrigeration is:",
+          "question_hi": "एक कारनॉट रेफ्रिजरेटर -30°C पर तापमान बनाए रखने के लिए 1.28 kW प्रति टन लेता है। प्रति टन प्रशीतन के लिए निष्कासित ऊष्मा (kW में) है:",
+          "options": {
+            "A": {
+              "en": "5.45",
+              "hi": "5.45"
+            },
+            "B": {
+              "en": "3.5",
+              "hi": "3.5"
+            },
+            "C": {
+              "en": "4.78",
+              "hi": "4.78"
+            },
+            "D": {
+              "en": "2.78",
+              "hi": "2.78"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Refrigeration effect Q_e = 1 TR = 3.5 kW, Work input W_c = 1.28 kW. Step 2: Heat rejected Q_R = Q_e + W_c = 3.5 + 1.28 = 4.78 kW.",
+          "explanation_hi": "चरण 1: Q_e = 1 TR = 3.5 kW, W_c = 1.28 kW। चरण 2: निष्कासित ऊष्मा Q_R = 3.5 + 1.28 = 4.78 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 10
+        },
+        {
+          "id": "RAC-086",
+          "question_en": "The capacity of a refrigeration system is 10 TR. What is the heat extracted per minute?",
+          "question_hi": "प्रशीतन प्रणाली की क्षमता 10 TR है। प्रति मिनट चूषित ऊष्मा क्या है?",
+          "options": {
+            "A": {
+              "en": "1800 kJ/min",
+              "hi": "1800 kJ/min"
+            },
+            "B": {
+              "en": "2100 kJ/min",
+              "hi": "2100 kJ/min"
+            },
+            "C": {
+              "en": "1900 kJ/min",
+              "hi": "1900 kJ/min"
+            },
+            "D": {
+              "en": "2000 kJ/min",
+              "hi": "2000 kJ/min"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: 1 TR = 210 kJ/min. Step 2: For 10 TR, heat extracted = 10 × 210 = 2100 kJ/min.",
+          "explanation_hi": "चरण 1: 1 TR = 210 kJ/min। चरण 2: 10 TR के लिए = 10 × 210 = 2100 kJ/min।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 11
+        },
+        {
+          "id": "RAC-087",
+          "question_en": "A Carnot heat pump is used to maintain a room at a temperature of 27°C, the initial temperature of the room was -4°C. The heat loss from the room is 20 kW. What is the power requirement of the pump?",
+          "question_hi": "एक कार्नोट ऊष्मा पंप का उपयोग 27°C पर एक कमरे को बनाए रखने के लिए किया जाता है, प्रारंभिक तापमान -4°C था। ऊष्मा हानि 20 kW है। पंप को कितनी शक्ति की आवश्यकता है?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: T_H = 27 + 273 = 300 K; T_L = -4 + 273 = 269 K. Step 2: (COP)_HP = T_H / (T_H - T_L) = 300 / 31 = 9.67. Step 3: W = Q_1 / COP = 20 / 9.67 = 2.06 kW ≈ 2 kW.",
+          "explanation_hi": "चरण 1: T_H = 300 K, T_L = 269 K। चरण 2: (COP)_HP = 300 / (300 - 269) = 9.67। चरण 3: शक्ति W = 20 / 9.67 = 2.06 ≈ 2 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 14
+        },
+        {
+          "id": "RAC-088",
+          "question_en": "If the COP of Carnot refrigerator is 4, then the thermal efficiency of the Carnot engine would be:",
+          "question_hi": "अगर कार्नोट रेफ्रिजरेटर का COP 4 है, तो कार्नोट इंजन की ऊष्मीय दक्षता ________ होगी।",
+          "options": {
+            "A": {
+              "en": "0.33",
+              "hi": "0.33"
+            },
+            "B": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "C": {
+              "en": "0.2",
+              "hi": "0.2"
+            },
+            "D": {
+              "en": "0.18",
+              "hi": "0.18"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Efficiency of Carnot engine η = 1 / (1 + COP_R). Step 2: η = 1 / (1 + 4) = 1 / 5 = 0.2 (or 20%).",
+          "explanation_hi": "चरण 1: सूत्र η = 1 / (1 + COP_R)। चरण 2: η = 1 / (1 + 4) = 1 / 5 = 0.2 (20%)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 15
+        },
+        {
+          "id": "RAC-089",
+          "question_en": "A refrigeration plant operates in reverse Carnot engine. Temperature is maintained at -10°C and heat is transferred at 10 kW to atmosphere at 25°C. What is the power (in kW) required?",
+          "question_hi": "एक प्रशीतन संयंत्र रिवर्स कार्नोट इंजन में कार्य करता है। तापमान -10°C है और 10 kW ऊष्मा 25°C के वातावरण में भेजी जाती है। आवश्यक शक्ति (kW) क्या होगी?",
+          "options": {
+            "A": {
+              "en": "1.2",
+              "hi": "1.2"
+            },
+            "B": {
+              "en": "1.26",
+              "hi": "1.26"
+            },
+            "C": {
+              "en": "1.33",
+              "hi": "1.33"
+            },
+            "D": {
+              "en": "2",
+              "hi": "2"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: T_L = -10 + 273 = 263 K; T_H = 25 + 273 = 298 K. Step 2: COP = 263 / (298 - 263) = 263 / 35 = 7.514. Step 3: W = Q_2 / COP = 10 / 7.514 = 1.33 kW.",
+          "explanation_hi": "चरण 1: T_L = 263 K, T_H = 298 K। चरण 2: COP = 263 / 35 = 7.514। चरण 3: आवश्यक कार्य W = 10 / 7.514 = 1.33 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 16
+        },
+        {
+          "id": "RAC-090",
+          "question_en": "If the ratio of the lower to the higher absolute temperature is 7/8, then what will be the COP of the Carnot refrigerator?",
+          "question_hi": "यदि न्यूनतम और अधिकतम निरपेक्ष तापमान का अनुपात 7/8 है, तो कार्नोट रेफ्रिजरेटर का COP क्या होगा?",
+          "options": {
+            "A": {
+              "en": "6",
+              "hi": "6"
+            },
+            "B": {
+              "en": "7",
+              "hi": "7"
+            },
+            "C": {
+              "en": "8",
+              "hi": "8"
+            },
+            "D": {
+              "en": "Insufficient data",
+              "hi": "अपर्याप्त डेटा"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Given T_L / T_H = 7/8, so T_H / T_L = 8/7. Step 2: COP = 1 / ((T_H / T_L) - 1) = 1 / (8/7 - 1) = 1 / (1/7) = 7.",
+          "explanation_hi": "चरण 1: T_L / T_H = 7/8 तो T_H / T_L = 8/7। चरण 2: COP = 1 / (8/7 - 1) = 7।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 16
+        }
+      ]
+    },
+    "set_10": {
+      "title": "Set 10 - Advanced Numericals: VCRS, VARS & AC",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-091",
+          "question_en": "Efficiency of the Carnot engine is given as 80%. If the cycle direction be reversed, what will be the value of coefficient of performance of reversed Carnot cycle?",
+          "question_hi": "कार्नोट इंजन की दक्षता 80% दी गई है। यदि चक्र की दिशा को उल्टा कर दिया जाता है तो विपरीत कार्नोट चक्र के प्रदर्शन गुणांक का क्या मान होगा?",
+          "options": {
+            "A": {
+              "en": "1.25",
+              "hi": "1.25"
+            },
+            "B": {
+              "en": "0.8",
+              "hi": "0.8"
+            },
+            "C": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "D": {
+              "en": "0.25",
+              "hi": "0.25"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: (COP)_HP = 1 / η = 1 / 0.8 = 1.25. Step 2: (COP)_R = (COP)_HP - 1 = 1.25 - 1 = 0.25.",
+          "explanation_hi": "चरण 1: (COP)_HP = 1 / 0.8 = 1.25। चरण 2: (COP)_R = 1.25 - 1 = 0.25।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 17
+        },
+        {
+          "id": "RAC-092",
+          "question_en": "The food compartment of a refrigerator is maintained at 4°C by removing heat from it at a rate of 360 kJ/min. If the required power input to the refrigerator is 2 kW, the COP of the refrigerator is:",
+          "question_hi": "एक रेफ्रिजरेटर के भोजन वाले खाने का तापमान उसमें से 360 kJ/मिनट की दर से ऊष्मा हटाकर 4°C पर रखा जाता है। यदि विद्युत शक्ति इनपुट 2 kW है, तो COP कितना होगा?",
+          "options": {
+            "A": {
+              "en": "2.0",
+              "hi": "2.0"
+            },
+            "B": {
+              "en": "1/3",
+              "hi": "1/3"
+            },
+            "C": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "D": {
+              "en": "3.0",
+              "hi": "3.0"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Convert Q_R to kW: 360 kJ/min = 360 / 60 = 6 kW. Step 2: COP = Q_R / W = 6 / 2 = 3.0.",
+          "explanation_hi": "चरण 1: ऊष्मा निष्कासन दर = 360 / 60 = 6 kW। चरण 2: COP = 6 / 2 = 3.0।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 17
+        },
+        {
+          "id": "RAC-093",
+          "question_en": "In an ammonia vapour compression system, pressure in evaporator is 2 bar. Ammonia at exit is 0.85 dry and at entry 0.19 dry. Work done is 150 kJ/kg and latent heat is 1325 kJ/kg. What will be its C.O.P?",
+          "question_hi": "अमोनिया वाष्प संपीडन प्रणाली में वाष्पित्र में दाब 2 bar है। निकास पर अमोनिया 0.85 शुष्क और प्रवेश पर 0.19 शुष्क है। संपीडन कार्य 150 kJ/kg और गुप्त ऊष्मा 1325 kJ/kg है। इसका C.O.P. क्या होगा?",
+          "options": {
+            "A": {
+              "en": "5.83",
+              "hi": "5.83"
+            },
+            "B": {
+              "en": "4.34",
+              "hi": "4.34"
+            },
+            "C": {
+              "en": "3.82",
+              "hi": "3.82"
+            },
+            "D": {
+              "en": "6.74",
+              "hi": "6.74"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: h1 - h4 = (0.85 - 0.19) × 1325 = 0.66 × 1325 = 874.5 kJ/kg. Step 2: COP = 874.5 / 150 = 5.83.",
+          "explanation_hi": "चरण 1: प्रशीतन प्रभाव = (0.85 - 0.19) × 1325 = 874.5 kJ/kg। चरण 2: COP = 874.5 / 150 = 5.83।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "RAC-094",
+          "question_en": "In a vapour absorption refrigeration system, heating, cooling and refrigeration take place at 100°C, 20°C and -5°C respectively. Find the maximum C.O.P. of the system.",
+          "question_hi": "वाष्प अवशोषण प्रशीतन प्रणाली में तापन, शीतलन और प्रशीतन क्रमशः 100°C, 20°C और -5°C पर होता है। अधिकतम C.O.P. ज्ञात कीजिए।",
+          "options": {
+            "A": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "B": {
+              "en": "1.8",
+              "hi": "1.8"
+            },
+            "C": {
+              "en": "2.7",
+              "hi": "2.7"
+            },
+            "D": {
+              "en": "2.3",
+              "hi": "2.3"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: T_E = 268 K, T_G = 373 K, T_O = 293 K. Step 2: (COP)_max = [T_E(T_G - T_O)] / [T_G(T_O - T_E)] = [268 × 80] / [373 × 25] = 21440 / 9325 ≈ 2.3.",
+          "explanation_hi": "चरण 1: T_E = 268 K, T_G = 373 K, T_O = 293 K। चरण 2: (COP)_max = [268 × (373 - 293)] / [373 × (293 - 268)] = 21440 / 9325 ≈ 2.3।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 22
+        },
+        {
+          "id": "RAC-095",
+          "question_en": "The enthalpies at beginning of compression, end of compression and end of condensation are 180 kJ/kg, 200 kJ/kg and 90 kJ/kg respectively. Determine COP of the VCRS.",
+          "question_hi": "संपीडन के प्रारंभ, अंत और संघनन के अंत में एन्थैल्पी क्रमशः 180 kJ/kg, 200 kJ/kg तथा 90 kJ/kg है। VCRS का COP ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "5.5",
+              "hi": "5.5"
+            },
+            "B": {
+              "en": "5",
+              "hi": "5"
+            },
+            "C": {
+              "en": "6",
+              "hi": "6"
+            },
+            "D": {
+              "en": "4.5",
+              "hi": "4.5"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: h1 = 180, h2 = 200, h3 = h4 = 90 kJ/kg. Step 2: COP = (h1 - h4) / (h2 - h1) = (180 - 90) / (200 - 180) = 90 / 20 = 4.5.",
+          "explanation_hi": "चरण 1: h1 = 180, h2 = 200, h4 = 90 kJ/kg। चरण 2: COP = (180 - 90) / (200 - 180) = 90 / 20 = 4.5।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Numerical",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": "RAC-096",
+          "question_en": "If the by-pass factor is 0.30, what will be the efficiency of cooling coil or the contact factor?",
+          "question_hi": "यदि बाई-पास फैक्टर 0.30 है, तो कूलिंग कॉइल की दक्षता या संपर्क फैक्टर क्या होगी?",
+          "options": {
+            "A": {
+              "en": "0.30",
+              "hi": "0.30"
+            },
+            "B": {
+              "en": "0.15",
+              "hi": "0.15"
+            },
+            "C": {
+              "en": "0.66",
+              "hi": "0.66"
+            },
+            "D": {
+              "en": "0.70",
+              "hi": "0.70"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Efficiency (contact factor) = 1 - by-pass factor. Step 2: η = 1 - 0.30 = 0.70.",
+          "explanation_hi": "चरण 1: दक्षता = 1 - बाई-पास फैक्टर। चरण 2: 1 - 0.30 = 0.70।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Air Conditioning Numerical",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "RAC-097",
+          "question_en": "Atmospheric air at DBT 20°C enters a heating coil maintained at 50°C. If air leaves at 35°C, what will be the efficiency of the coil?",
+          "question_hi": "DBT 20°C पर वायु 50°C वाली हीटिंग कॉइल में प्रवेश करती है और 35°C पर निकलती है। कॉइल की दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "0.35",
+              "hi": "0.35"
+            },
+            "B": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "C": {
+              "en": "0.22",
+              "hi": "0.22"
+            },
+            "D": {
+              "en": "0.6",
+              "hi": "0.6"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Bypass factor (BPF) = (t_s - t_2) / (t_s - t_1) = (50 - 35) / (50 - 20) = 15 / 30 = 0.5. Step 2: Efficiency = 1 - BPF = 1 - 0.5 = 0.5.",
+          "explanation_hi": "चरण 1: बाई-पास फैक्टर = (50 - 35) / (50 - 20) = 15 / 30 = 0.5। चरण 2: दक्षता = 1 - 0.5 = 0.5।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Air Conditioning Numerical",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "RAC-098",
+          "question_en": "The by-pass factor of a single cooling coil is 0.8. What will be the by-pass factor if three such cooling coils are kept one behind the other?",
+          "question_hi": "एकल कूलिंग कॉइल का बाई-पास फैक्टर 0.8 है। यदि तीन ऐसी कॉइल एक के पीछे एक रखी जाएँ तो बाई-पास फैक्टर क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.343",
+              "hi": "0.343"
+            },
+            "B": {
+              "en": "0.512",
+              "hi": "0.512"
+            },
+            "C": {
+              "en": "0.226",
+              "hi": "0.226"
+            },
+            "D": {
+              "en": "0.102",
+              "hi": "0.102"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For n identical coils in series, net BPF = (BPF)^n. Step 2: (0.8)^3 = 0.512.",
+          "explanation_hi": "चरण 1: n कॉइल के लिए कुल बाई-पास फैक्टर = (BPF)^n। चरण 2: (0.8)^3 = 0.512।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Air Conditioning Numerical",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "RAC-099",
+          "question_en": "Dew point temperature is always an indication of:",
+          "question_hi": "ओस बिंदु तापमान हमेशा ________ को इंगित करता है।",
+          "options": {
+            "A": {
+              "en": "dryness of air",
+              "hi": "वायु की शुष्कता"
+            },
+            "B": {
+              "en": "latent heat",
+              "hi": "गुप्त ऊष्मा"
+            },
+            "C": {
+              "en": "moisture content of the air",
+              "hi": "वायु में निहित आर्द्रता"
+            },
+            "D": {
+              "en": "coolness of air",
+              "hi": "वायु की ठंडक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Dew point is the temperature at which moisture starts condensing at constant pressure. Step 2: Therefore, it directly indicates the moisture content of the air.",
+          "explanation_hi": "चरण 1: ओस बिंदु वह तापमान है जहाँ हवा की नमी संघनित होने लगती है। चरण 2: यह हमेशा हवा में निहित आर्द्रता (moisture content) को इंगित करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": "RAC-100",
+          "question_en": "Relative humidity is:",
+          "question_hi": "सापेक्ष आर्द्रता क्या होती है?",
+          "options": {
+            "A": {
+              "en": "something concerned with air conditioning",
+              "hi": "वातानुकूलन से संबंधित"
+            },
+            "B": {
+              "en": "the ratio of moisture present in air to the capability of air to hold maximum moisture",
+              "hi": "वायु में उपस्थित नमी और वायु द्वारा अधिकतम नमी रखने की क्षमता का अनुपात"
+            },
+            "C": {
+              "en": "the ratio of actual humidity to absolute humidity",
+              "hi": "निरपेक्ष आर्द्रता के लिए वास्तविक नमी का अनुपात"
+            },
+            "D": {
+              "en": "representative of amount of moisture held in air",
+              "hi": "वायु में मौजूद नमी की मात्रा"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Relative humidity (φ) = m_v / (m_v)_sat at the same temperature. Step 2: It is the ratio of actual moisture present in air to the maximum moisture it can hold at that temperature.",
+          "explanation_hi": "चरण 1: सापेक्ष आर्द्रता = वायु में उपस्थित नमी / अधिकतम नमी धारण करने की क्षमता (उसी तापमान पर)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Advanced",
+          "source_page": 42
+        }
+      ]
+    }
+  },
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Basic Concept",
+      "Refrigerants",
+      "Refrigerant Designation",
+      "Maintenance & Operations",
+      "Materials & Components",
+      "Matching",
+      "Air Refrigeration Cycle",
+      "Identify Incorrect",
+      "Special Systems",
+      "Vapour Compression System",
+      "Vapour Absorption System",
+      "Diagram & Cycle Analysis",
+      "Numerical",
+      "Air Conditioning Numerical",
+      "Psychrometry"
+    ]
+  }
+}

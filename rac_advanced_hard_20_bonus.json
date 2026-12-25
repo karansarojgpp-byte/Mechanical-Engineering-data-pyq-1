@@ -1,0 +1,700 @@
+{
+  "part": "Bonus Set - 20 Advanced Hard Level Questions (Outside PDF)",
+  "subject": "Refrigeration and Air Conditioning (Advanced Practice)",
+  "sets": {
+    "set_20": {
+      "title": "Set 20 - Hard Level Numericals & Concepts (1–10)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-ADV-01",
+          "question_en": "In a two-stage cascade refrigeration system, the COP of the low-temperature stage is 3 and that of the high-temperature stage is 4. What is the overall COP of the cascade system?",
+          "question_hi": "दो-चरण वाले कैस्केड प्रशीतन प्रणाली में निम्न-तापमान चरण का COP 3 है और उच्च-तापमान चरण का COP 4 है। इस प्रणाली का कुल (overall) COP क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "B": {
+              "en": "1.6",
+              "hi": "1.6"
+            },
+            "C": {
+              "en": "1.71",
+              "hi": "1.71"
+            },
+            "D": {
+              "en": "2.0",
+              "hi": "2.0"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Formula for overall COP of a 2-stage cascade system: COP_overall = (COP_1 * COP_2) / (1 + COP_1 + COP_2). Step 2: Substitute COP_1 = 3, COP_2 = 4 => (3 * 4) / (1 + 3 + 4) = 12 / 8 = 1.5.",
+          "explanation_hi": "चरण 1: दो-चरण कैस्केड प्रणाली का सूत्र: COP_total = (COP_1 × COP_2) / (1 + COP_1 + COP_2)। चरण 2: मान रखने पर = (3 × 4) / (1 + 3 + 4) = 12 / 8 = 1.5।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Cascade System Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-02",
+          "question_en": "A refrigeration system operates on a Carnot cycle between 27°C and -23°C. If a second system has a condenser temperature of 27°C and we want to double the COP of the first system, what should be the evaporator temperature (in °C)?",
+          "question_hi": "एक प्रशीतन प्रणाली 27°C और -23°C के बीच कार्नोट चक्र पर काम करती है। यदि संघनित्र तापमान 27°C ही रखते हुए COP को दोगुना करना हो, तो वाष्पित्र तापमान (°C में) क्या होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "0°C",
+              "hi": "0°C"
+            },
+            "B": {
+              "en": "-0.27°C",
+              "hi": "-0.27°C"
+            },
+            "C": {
+              "en": "-5°C",
+              "hi": "-5°C"
+            },
+            "D": {
+              "en": "-10°C",
+              "hi": "-10°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: T_H = 300 K, T_L1 = 250 K. COP_1 = 250 / (300 - 250) = 5. Step 2: Target COP_2 = 2 * 5 = 10. Step 3: 10 = T_L2 / (300 - T_L2) => 3000 - 10 T_L2 = T_L2 => 11 T_L2 = 3000 => T_L2 = 272.73 K = -0.27°C.",
+          "explanation_hi": "चरण 1: T_H = 300 K, T_L1 = 250 K, इसलिए COP_1 = 250 / 50 = 5। चरण 2: नया COP = 10। चरण 3: 10 = T_L2 / (300 - T_L2) => T_L2 = 3000 / 11 = 272.73 K = -0.27°C।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Carnot Cycle Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-03",
+          "question_en": "In a vapour compression system, the mass flow rate of refrigerant is 0.05 kg/s. The specific volume at compressor suction is 0.2 m³/kg and volumetric efficiency is 80%. What is the required piston displacement rate (in m³/s)?",
+          "question_hi": "एक वाष्प संपीडन प्रणाली में प्रशीतक की द्रव्यमान प्रवाह दर 0.05 kg/s है। कंप्रेसर सक्शन पर विशिष्ट आयतन 0.2 m³/kg और आयतनिक दक्षता 80% है। आवश्यक पिस्टन विस्थापन दर (m³/s में) क्या होगी?",
+          "options": {
+            "A": {
+              "en": "0.0100 m³/s",
+              "hi": "0.0100 m³/s"
+            },
+            "B": {
+              "en": "0.0125 m³/s",
+              "hi": "0.0125 m³/s"
+            },
+            "C": {
+              "en": "0.0080 m³/s",
+              "hi": "0.0080 m³/s"
+            },
+            "D": {
+              "en": "0.0150 m³/s",
+              "hi": "0.0150 m³/s"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Actual volume flow rate V_act = m * v_1 = 0.05 * 0.2 = 0.01 m³/s. Step 2: Swept/piston displacement volume V_s = V_act / η_vol = 0.01 / 0.80 = 0.0125 m³/s.",
+          "explanation_hi": "चरण 1: वास्तविक आयतन प्रवाह दर = 0.05 × 0.2 = 0.01 m³/s। चरण 2: पिस्टन विस्थापन दर = 0.01 / 0.80 = 0.0125 m³/s।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Compressor Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-04",
+          "question_en": "What is the optimum intermediate pressure P_i for a two-stage vapour compression system with single flash tank operating between evaporator pressure P_1 = 2 bar and condenser pressure P_2 = 18 bar?",
+          "question_hi": "वाष्पित्र दाब P_1 = 2 bar और संघनित्र दाब P_2 = 18 bar के बीच काम करने वाले दो-चरण वाष्प संपीडन प्रणाली के लिए इष्टतम मध्यवर्ती दाब (optimum intermediate pressure) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "10 bar",
+              "hi": "10 bar"
+            },
+            "B": {
+              "en": "8 bar",
+              "hi": "8 bar"
+            },
+            "C": {
+              "en": "6 bar",
+              "hi": "6 bar"
+            },
+            "D": {
+              "en": "9 bar",
+              "hi": "9 bar"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Optimum intermediate pressure P_i = sqrt(P_1 * P_2). Step 2: P_i = sqrt(2 * 18) = sqrt(36) = 6 bar.",
+          "explanation_hi": "चरण 1: इष्टतम मध्यवर्ती दाब P_i = √(P_1 × P_2)। चरण 2: P_i = √(2 × 18) = √36 = 6 bar।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Multi-stage VCR",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-05",
+          "question_en": "In a psychrometric process, moist air enters a cooling coil at 32°C DBT and 25 kJ/kg? No: with enthalpy 80 kJ/kg and leaves at enthalpy 50 kJ/kg. If mass flow rate of dry air is 2 kg/s, what is the refrigeration capacity of the coil (in TR)?",
+          "question_hi": "एक साइक्रोमेट्रिक प्रक्रम में आर्द्र वायु 80 kJ/kg एन्थैल्पी पर कूलिंग कॉइल में प्रवेश करती है और 50 kJ/kg एन्थैल्पी पर बाहर निकलती है। यदि शुष्क वायु की द्रव्यमान प्रवाह दर 2 kg/s है, तो कॉइल की प्रशीतन क्षमता (TR में) कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "15.2 TR",
+              "hi": "15.2 TR"
+            },
+            "B": {
+              "en": "17.14 TR",
+              "hi": "17.14 TR"
+            },
+            "C": {
+              "en": "20.0 TR",
+              "hi": "20.0 TR"
+            },
+            "D": {
+              "en": "14.5 TR",
+              "hi": "14.5 TR"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Total cooling load Q = m_a * (h_1 - h_2) = 2 * (80 - 50) = 60 kW. Step 2: Capacity in TR = 60 / 3.5 = 17.14 TR.",
+          "explanation_hi": "चरण 1: कुल कूलिंग लोड Q = 2 × (80 - 50) = 60 kW। चरण 2: TR में क्षमता = 60 / 3.5 = 17.14 TR।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Psychrometry Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-06",
+          "question_en": "A room has a sensible heat load of 40 kW and a latent heat load of 10 kW. What is the Sensible Heat Factor (SHF) of the room?",
+          "question_hi": "एक कमरे का सेंसिबल हीट लोड 40 kW और लेटेंट हीट लोड 10 kW है। कमरे का सेंसिबल हीट फैक्टर (SHF) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "B": {
+              "en": "0.75",
+              "hi": "0.75"
+            },
+            "C": {
+              "en": "0.80",
+              "hi": "0.80"
+            },
+            "D": {
+              "en": "0.85",
+              "hi": "0.85"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: SHF = Sensible Heat / (Sensible Heat + Latent Heat). Step 2: SHF = 40 / (40 + 10) = 40 / 50 = 0.80.",
+          "explanation_hi": "चरण 1: SHF = सेंसिबल हीट / (सेंसिबल + लेटेंट हीट)। चरण 2: SHF = 40 / (40 + 10) = 0.80।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Air Conditioning Load",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-07",
+          "question_en": "For an ideal single-stage reciprocating compressor with clearance ratio C = 0.05, pressure ratio P_2/P_1 = 8, and polytropic index n = 1.0, what is the volumetric efficiency?",
+          "question_hi": "क्लीयरेंस अनुपात C = 0.05, दाब अनुपात P_2/P_1 = 8 और पॉलीट्रॉपिक इंडेक्स n = 1.0 के लिए आदर्श रेसिप्रोकेटिंग कंप्रेसर की आयतनिक दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "65%",
+              "hi": "65%"
+            },
+            "B": {
+              "en": "70%",
+              "hi": "70%"
+            },
+            "C": {
+              "en": "60%",
+              "hi": "60%"
+            },
+            "D": {
+              "en": "75%",
+              "hi": "75%"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: η_vol = 1 + C - C * (P_2/P_1)^(1/n). Step 2: η_vol = 1 + 0.05 - 0.05 * (8)^1 = 1.05 - 0.40 = 0.65 = 65%.",
+          "explanation_hi": "चरण 1: η_vol = 1 + C - C × (P_2/P_1)^(1/n)। चरण 2: 1 + 0.05 - 0.05 × 8 = 0.65 = 65%।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Compressor Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-08",
+          "question_en": "In a vapour absorption system, heat is supplied at 127°C, condenser/absorber rejects heat at 27°C, and evaporator is at -23°C. What is the maximum possible COP?",
+          "question_hi": "एक वाष्प अवशोषण प्रणाली में 127°C पर ऊष्मा दी जाती है, 27°C पर ऊष्मा निष्कासित होती है और वाष्पित्र -23°C पर है। अधिकतम संभव COP क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1.25",
+              "hi": "1.25"
+            },
+            "B": {
+              "en": "1.50",
+              "hi": "1.50"
+            },
+            "C": {
+              "en": "2.00",
+              "hi": "2.00"
+            },
+            "D": {
+              "en": "2.50",
+              "hi": "2.50"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Convert to Kelvin: T_G = 400 K, T_O = 300 K, T_E = 250 K. Step 2: COP_max = [T_E (T_G - T_O)] / [T_G (T_O - T_E)] = [250 * 100] / [400 * 50] = 25000 / 20000 = 1.25.",
+          "explanation_hi": "चरण 1: केल्विन में: T_G = 400 K, T_O = 300 K, T_E = 250 K। चरण 2: COP_max = [250 × 100] / [400 × 50] = 1.25।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "VARS Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-09",
+          "question_en": "Two streams of moist air are mixed adiabatically: Stream 1 (2 kg/s, 20°C DBT) and Stream 2 (3 kg/s, 40°C DBT). Assuming constant specific heat, what is the DBT of the mixed air?",
+          "question_hi": "दो आर्द्र वायु धाराओं को रुद्धोष्म रूप से मिलाया जाता है: धारा 1 (2 kg/s, 20°C DBT) और धारा 2 (3 kg/s, 40°C DBT)। मिश्रित वायु का DBT क्या होगा?",
+          "options": {
+            "A": {
+              "en": "30°C",
+              "hi": "30°C"
+            },
+            "B": {
+              "en": "32°C",
+              "hi": "32°C"
+            },
+            "C": {
+              "en": "28°C",
+              "hi": "28°C"
+            },
+            "D": {
+              "en": "34°C",
+              "hi": "34°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: T_mix = (m_1*T_1 + m_2*T_2) / (m_1 + m_2). Step 2: T_mix = (2*20 + 3*40) / (2 + 3) = (40 + 120) / 5 = 160 / 5 = 32°C.",
+          "explanation_hi": "चरण 1: T_mix = (m_1·T_1 + m_2·T_2) / (m_1 + m_2)। चरण 2: (2×20 + 3×40) / 5 = 160 / 5 = 32°C।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Psychrometry Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-10",
+          "question_en": "Which refrigerant has an Ozone Depletion Potential (ODP) of zero but a relatively high Global Warming Potential (GWP) of about 1430?",
+          "question_hi": "किस प्रशीतक का ओजोन क्षरण विभव (ODP) शून्य है लेकिन ग्लोबल वार्मिंग विभव (GWP) लगभग 1430 (उच्च) है?",
+          "options": {
+            "A": {
+              "en": "R-11",
+              "hi": "R-11"
+            },
+            "B": {
+              "en": "R-22",
+              "hi": "R-22"
+            },
+            "C": {
+              "en": "R-134a",
+              "hi": "R-134a"
+            },
+            "D": {
+              "en": "R-290",
+              "hi": "R-290"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: R-134a is an HFC with no chlorine, so ODP = 0. Step 2: However, HFCs like R-134a have high GWP (~1430), unlike natural hydrocarbons such as R-290 (GWP ≈ 3).",
+          "explanation_hi": "चरण 1: R-134a में क्लोरीन नहीं होता इसलिए ODP = 0 है। चरण 2: लेकिन इसका ग्लोबल वार्मिंग विभव (GWP) लगभग 1430 होता है।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Refrigerant Environment",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        }
+      ]
+    },
+    "set_21": {
+      "title": "Set 21 - Hard Level Numericals & Concepts (11–20)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "RAC-ADV-11",
+          "question_en": "A cooling tower cools water from 40°C to 30°C when the ambient wet bulb temperature is 24°C. What are the 'Range' and 'Approach' of the cooling tower respectively?",
+          "question_hi": "एक कूलिंग टावर पानी को 40°C से 30°C तक ठंडा करता है जबकि वातावरण का वेट बल्ब तापमान 24°C है। कूलिंग टावर का 'रेंज' और 'एप्रोच' क्रमशः क्या होगा?",
+          "options": {
+            "A": {
+              "en": "10°C and 6°C",
+              "hi": "10°C और 6°C"
+            },
+            "B": {
+              "en": "6°C and 10°C",
+              "hi": "6°C और 10°C"
+            },
+            "C": {
+              "en": "16°C and 6°C",
+              "hi": "16°C और 6°C"
+            },
+            "D": {
+              "en": "10°C and 16°C",
+              "hi": "10°C और 16°C"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Range = Inlet water temp - Outlet water temp = 40 - 30 = 10°C. Step 2: Approach = Outlet water temp - Ambient WBT = 30 - 24 = 6°C.",
+          "explanation_hi": "चरण 1: रेंज = प्रवेश जल ताप - निकास जल ताप = 40 - 30 = 10°C। चरण 2: एप्रोच = निकास जल ताप - वेट बल्ब ताप = 30 - 24 = 6°C।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Cooling Tower Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-12",
+          "question_en": "What is the efficiency of the cooling tower in the previous question (inlet 40°C, outlet 30°C, ambient WBT 24°C)?",
+          "question_hi": "पिछले प्रश्न में (प्रवेश 40°C, निकास 30°C, वेट बल्ब तापमान 24°C) कूलिंग टावर की दक्षता कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "50%",
+              "hi": "50%"
+            },
+            "B": {
+              "en": "62.5%",
+              "hi": "62.5%"
+            },
+            "C": {
+              "en": "75%",
+              "hi": "75%"
+            },
+            "D": {
+              "en": "40%",
+              "hi": "40%"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: η_CT = Range / (Range + Approach) = (40 - 30) / (40 - 24). Step 2: 10 / 16 = 0.625 = 62.5%.",
+          "explanation_hi": "चरण 1: दक्षता = (40 - 30) / (40 - 24) = 10 / 16 = 0.625 = 62.5%।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Cooling Tower Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-13",
+          "question_en": "For unsaturated air at 1 atm, if the partial pressure of water vapour is 0.02 bar and the saturation pressure at DBT is 0.04 bar, what is the relative humidity (RH)?",
+          "question_hi": "1 atm पर असंतृप्त वायु में यदि जलवाष्प का आंशिक दाब 0.02 bar है और DBT पर संतृप्ति दाब 0.04 bar है, तो सापेक्ष आर्द्रता (RH) कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "25%",
+              "hi": "25%"
+            },
+            "B": {
+              "en": "50%",
+              "hi": "50%"
+            },
+            "C": {
+              "en": "60%",
+              "hi": "60%"
+            },
+            "D": {
+              "en": "80%",
+              "hi": "80%"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Relative humidity φ = P_v / P_vs. Step 2: φ = 0.02 / 0.04 = 0.50 = 50%.",
+          "explanation_hi": "चरण 1: सापेक्ष आर्द्रता = P_v / P_vs। चरण 2: 0.02 / 0.04 = 0.50 = 50%।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Psychrometry Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-14",
+          "question_en": "Why does the COP of a Li-Br–water absorption system drop sharply if the generator temperature is pushed too high?",
+          "question_hi": "यदि जनरेटर का तापमान बहुत अधिक कर दिया जाए तो Li-Br–जल अवशोषण प्रणाली में क्या मुख्य समस्या आती है?",
+          "options": {
+            "A": {
+              "en": "Freezing of water in evaporator",
+              "hi": "वाष्पित्र में पानी जम जाता है"
+            },
+            "B": {
+              "en": "Crystallization of Li-Br salt",
+              "hi": "Li-Br लवण का क्रिस्टलीकरण (crystallization)"
+            },
+            "C": {
+              "en": "Air leakage in absorber",
+              "hi": "अवशोषक में हवा का रिसाव"
+            },
+            "D": {
+              "en": "Corrosion of copper tubes only",
+              "hi": "केवल ताँबे की ट्यूबों में जंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: High generator temperature drives off excessive water vapour, concentrating the Li-Br solution. Step 2: When the concentrated solution cools in the heat exchanger, Li-Br salt can crystallize and block pipes.",
+          "explanation_hi": "चरण 1: बहुत उच्च तापमान पर पानी अधिक वाष्पित हो जाता है और Li-Br विलयन अत्यधिक गाढ़ा हो जाता है। चरण 2: इससे Li-Br लवण का क्रिस्टलीकरण होकर पाइप जाम हो सकते हैं।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-15",
+          "question_en": "What is the chemical formula of the azeotropic refrigerant R-502?",
+          "question_hi": "एजियोट्रॉपिक प्रशीतक R-502 किसका मिश्रण है?",
+          "options": {
+            "A": {
+              "en": "48.8% R-22 and 51.2% R-115",
+              "hi": "48.8% R-22 और 51.2% R-115"
+            },
+            "B": {
+              "en": "73.8% R-12 and 26.2% R-152a",
+              "hi": "73.8% R-12 और 26.2% R-152a"
+            },
+            "C": {
+              "en": "50% R-32 and 50% R-125",
+              "hi": "50% R-32 और 50% R-125"
+            },
+            "D": {
+              "en": "100% R-134a",
+              "hi": "100% R-134a"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: R-502 is a classic azeotropic blend used in low-temperature commercial refrigeration. Step 2: Its composition is 48.8% R-22 and 51.2% R-115.",
+          "explanation_hi": "चरण 1: R-502 एक एजियोट्रॉपिक मिश्रण है। चरण 2: यह 48.8% R-22 और 51.2% R-115 से मिलकर बना होता है।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Refrigerant Blends",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-16",
+          "question_en": "In a duct system, which method of duct design maintains constant friction loss per unit length throughout the duct?",
+          "question_hi": "डक्ट सिस्टम डिज़ाइन की किस विधि में पूरे डक्ट में प्रति इकाई लंबाई घर्षण हानि स्थिर रखी जाती है?",
+          "options": {
+            "A": {
+              "en": "Velocity reduction method",
+              "hi": "वेग कमी विधि"
+            },
+            "B": {
+              "en": "Equal friction method",
+              "hi": "समान घर्षण विधि"
+            },
+            "C": {
+              "en": "Static regain method",
+              "hi": "स्थिर पुनर्प्राप्ति विधि"
+            },
+            "D": {
+              "en": "Constant velocity method",
+              "hi": "स्थिर वेग विधि"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In the equal friction method, the pressure drop per unit length (ΔP/L) is kept constant throughout the main duct and branches.",
+          "explanation_hi": "चरण 1: समान घर्षण विधि (Equal friction method) में प्रति इकाई लंबाई दाब/घर्षण हानि को स्थिर रखा जाता है।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Duct Design",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-17",
+          "question_en": "In a vapour compression cycle, if the compressor runs with a wet suction (liquid entering the compressor), what phenomenon can damage the compressor valves?",
+          "question_hi": "यदि वाष्प संपीडन चक्र में कंप्रेसर के सक्शन में द्रव प्रशीतक प्रवेश कर जाए (wet compression), तो किस घटना से वाल्व क्षतिग्रस्त हो सकते हैं?",
+          "options": {
+            "A": {
+              "en": "Flashing",
+              "hi": "फ्लैशिंग"
+            },
+            "B": {
+              "en": "Liquid slugging",
+              "hi": "लिक्विड स्लगिंग (Liquid slugging)"
+            },
+            "C": {
+              "en": "Sub-cooling",
+              "hi": "सब-कूलिंग"
+            },
+            "D": {
+              "en": "Purging",
+              "hi": "पर्जिंग"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Liquids are practically incompressible. Step 2: If liquid enters the cylinder, it causes hydraulic shock known as liquid slugging, damaging valves and pistons.",
+          "explanation_hi": "चरण 1: द्रव असंपीड्य (incompressible) होता है। चरण 2: सिलेंडर में द्रव आने से लिक्विड स्लगिंग होती है जिससे वाल्व टूट सकते हैं।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "VCRS Troubleshooting",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-18",
+          "question_en": "Which type of expansion valve automatically maintains a constant degree of superheat at the exit of the evaporator?",
+          "question_hi": "कौन-सा प्रसार वाल्व वाष्पित्र के निकास पर अतितापन (superheat) की एक स्थिर डिग्री बनाए रखता है?",
+          "options": {
+            "A": {
+              "en": "Capillary tube",
+              "hi": "कैपिलरी ट्यूब"
+            },
+            "B": {
+              "en": "Automatic expansion valve (AEV)",
+              "hi": "स्वचालित प्रसार वाल्व (AEV)"
+            },
+            "C": {
+              "en": "Thermostatic expansion valve (TEV)",
+              "hi": "थर्मोस्टैटिक प्रसार वाल्व (TEV)"
+            },
+            "D": {
+              "en": "Float valve",
+              "hi": "फ्लोट वाल्व"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A TEV uses a sensing bulb clamped to the evaporator outlet. Step 2: It modulates refrigerant flow to maintain constant superheat at the evaporator exit.",
+          "explanation_hi": "चरण 1: थर्मोस्टैटिक प्रसार वाल्व (TEV) में एक सेंसिंग बल्ब वाष्पित्र के आउटलेट पर लगा होता है। चरण 2: यह निकास पर स्थिर सुपरहीट बनाए रखता है।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Expansion Devices",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-19",
+          "question_en": "Which psychrometric process is typically used during summer air-conditioning for hot and humid outdoor air?",
+          "question_hi": "गर्म और आर्द्र मौसम में ग्रीष्मकालीन वातानुकूलन के लिए सामान्यतः किस साइक्रोमेट्रिक प्रक्रिया का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Sensible heating",
+              "hi": "सेंसिबल हीटिंग"
+            },
+            "B": {
+              "en": "Cooling and dehumidification",
+              "hi": "कूलिंग और डिह्यूमिडिफिकेशन"
+            },
+            "C": {
+              "en": "Heating and humidification",
+              "hi": "हीटिंग और ह्यूमिडिफिकेशन"
+            },
+            "D": {
+              "en": "Adiabatic humidification",
+              "hi": "रुद्धोष्म आर्द्रिकरण"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Hot and humid air needs both lower temperature and lower moisture content. Step 2: Cooling the air below its dew point achieves cooling and dehumidification.",
+          "explanation_hi": "चरण 1: गर्म और आर्द्र हवा में तापमान और नमी दोनों अधिक होते हैं। चरण 2: इसलिए कूलिंग और डिह्यूमिडिफिकेशन किया जाता है।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Air Conditioning Processes",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        },
+        {
+          "id": "RAC-ADV-20",
+          "question_en": "For an ideal Bell-Coleman cycle operating between 1 bar and 16 bar (γ = 1.4, 16^0.286 ≈ 2.21), what is the COP of the cycle?",
+          "question_hi": "1 bar और 16 bar के बीच काम करने वाले आदर्श बेल-कोलमैन चक्र (γ = 1.4, 16^0.286 ≈ 2.21) का COP क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.83",
+              "hi": "0.83"
+            },
+            "B": {
+              "en": "1.21",
+              "hi": "1.21"
+            },
+            "C": {
+              "en": "1.50",
+              "hi": "1.50"
+            },
+            "D": {
+              "en": "2.21",
+              "hi": "2.21"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Pressure ratio r_p = 16 / 1 = 16. Step 2: COP = 1 / (r_p^((γ-1)/γ) - 1) = 1 / (16^0.286 - 1) = 1 / (2.21 - 1) = 1 / 1.21 ≈ 0.83.",
+          "explanation_hi": "चरण 1: दाब अनुपात r_p = 16 / 1 = 16। चरण 2: COP = 1 / (16^0.286 - 1) = 1 / (2.21 - 1) = 1 / 1.21 ≈ 0.83।",
+          "exam_name": "Practice Set (Hard Level)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Bell-Coleman Numerical",
+          "difficulty": "Advanced",
+          "source_page": "Outside PDF (Original Hard Level)"
+        }
+      ]
+    }
+  },
+  "coverage_summary": {
+    "total_sets": 2,
+    "total_questions": 20,
+    "types_covered": [
+      "Cascade System Numerical",
+      "Carnot Cycle Numerical",
+      "Compressor Numerical",
+      "Multi-stage VCR",
+      "Psychrometry Numerical",
+      "Air Conditioning Load",
+      "VARS Numerical",
+      "Refrigerant Environment",
+      "Cooling Tower Numerical",
+      "Vapour Absorption System",
+      "Refrigerant Blends",
+      "Duct Design",
+      "VCRS Troubleshooting",
+      "Expansion Devices",
+      "Air Conditioning Processes",
+      "Bell-Coleman Numerical"
+    ]
+  }
+}

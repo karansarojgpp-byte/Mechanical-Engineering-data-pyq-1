@@ -1,0 +1,1705 @@
+{
+  "part": "Part 1 (Sets 1–5)",
+  "subject": "Refrigeration and Air Conditioning (PYQ)",
+  "sets": {
+    "set_1": {
+      "title": "Set 1 - Basic Concepts, Units & Cycles",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "RAC-001",
+          "question_en": "Coefficient of performance is also called",
+          "question_hi": "प्रदर्शन गुणांक को और किस नाम से जाना जाता है?",
+          "options": {
+            "A": {
+              "en": "performance ratio",
+              "hi": "प्रदर्शन अनुपात"
+            },
+            "B": {
+              "en": "heat ratio",
+              "hi": "ऊष्मा अनुपात"
+            },
+            "C": {
+              "en": "energy ratio",
+              "hi": "ऊर्जा अनुपात"
+            },
+            "D": {
+              "en": "refrigeration ratio",
+              "hi": "प्रशीतन अनुपात"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: COP (Coefficient of Performance) measures the ratio of desired refrigeration effect to work input. Step 2: It is also known as the energy performance ratio or energy ratio.",
+          "explanation_hi": "चरण 1: COP (प्रदर्शन गुणांक) प्रशीतन प्रभाव और कार्य इनपुट का अनुपात होता है। चरण 2: इसे ऊर्जा प्रदर्शन अनुपात या ऊर्जा अनुपात (energy ratio) भी कहा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Basic Concept",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "RAC-002",
+          "question_en": "The pressure at the inlet of a refrigerant compressor is called",
+          "question_hi": "प्रशीतक संपीडित्र के इनलेट पर दाब को ________ कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "suction pressure",
+              "hi": "चूषण दाब"
+            },
+            "B": {
+              "en": "discharge pressure",
+              "hi": "निस्सरण दाब"
+            },
+            "C": {
+              "en": "critical pressure",
+              "hi": "क्रांतिक दाब"
+            },
+            "D": {
+              "en": "back pressure",
+              "hi": "पश्च दाब"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The compressor draws in low-pressure vapour refrigerant from the evaporator. Step 2: Therefore, the pressure at the inlet is called suction pressure, while the outlet pressure is discharge pressure.",
+          "explanation_hi": "चरण 1: कंप्रेसर वाष्पित्र से कम दाब वाली वाष्प को अंदर खींचता है। चरण 2: इसलिए इनलेट के दाब को चूषण दाब (suction pressure) कहते हैं, और आउटलेट दाब को निस्सरण दाब कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Basic Concept",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": "RAC-003",
+          "question_en": "Which of the following is a suitable unit for measuring the capacity of refrigeration?",
+          "question_hi": "प्रशीतन क्षमता को मापने के लिए निम्नलिखित में से कौन-सा एक उपयुक्त मात्रक है?",
+          "options": {
+            "A": {
+              "en": "TR",
+              "hi": "TR"
+            },
+            "B": {
+              "en": "kW/kg",
+              "hi": "kW/kg"
+            },
+            "C": {
+              "en": "kg",
+              "hi": "kg"
+            },
+            "D": {
+              "en": "kJ",
+              "hi": "kJ"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Refrigeration capacity is the rate of heat extraction. Step 2: The standard unit is Ton of Refrigeration (TR), where 1 TR = 3.5 kW = 210 kJ/min.",
+          "explanation_hi": "चरण 1: प्रशीतन क्षमता का अर्थ है ऊष्मा निकालने की दर। चरण 2: इसका मानक मात्रक TR (टन ऑफ रेफ्रिजरेशन) है, जहाँ 1 TR = 3.5 kW = 210 kJ/min होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Units & Conversion",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": "RAC-004",
+          "question_en": "Where is air cycle refrigeration commonly used?",
+          "question_hi": "निम्नलिखित में से किसमें वायु चक्र प्रशीतन साधारणतः उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Domestic refrigerator",
+              "hi": "घरेलू प्रशीतक"
+            },
+            "B": {
+              "en": "Cold storage",
+              "hi": "शीतित भण्डारण"
+            },
+            "C": {
+              "en": "Aircraft conditioning",
+              "hi": "वायुयान वातानुकूलन"
+            },
+            "D": {
+              "en": "Car air conditioning",
+              "hi": "कार वातानुकूलन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Air cycle refrigeration has a very low weight per ton of refrigeration. Step 2: Because weight is critical in flight, it is commonly used in aircraft air conditioning.",
+          "explanation_hi": "चरण 1: वायु चक्र प्रशीतन का वजन प्रति टन प्रशीतन बहुत कम होता है। चरण 2: विमान में वजन कम रखना ज़रूरी होता है, इसलिए इसका उपयोग वायुयान वातानुकूलन में किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "RAC-005",
+          "question_en": "What was the first refrigerant used in continuous refrigeration system?",
+          "question_hi": "सतत प्रशीतन निकाय में उपयोगी प्रथम प्रशीतक क्या था?",
+          "options": {
+            "A": {
+              "en": "Ammonia",
+              "hi": "अमोनिया"
+            },
+            "B": {
+              "en": "Water",
+              "hi": "जल"
+            },
+            "C": {
+              "en": "Air",
+              "hi": "वायु"
+            },
+            "D": {
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाईऑक्साइड"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In 1755, Prof. William Cullen performed the first artificial refrigeration experiment. Step 2: He used water as the first refrigerant in a continuous refrigeration system.",
+          "explanation_hi": "चरण 1: 1755 में प्रोफेसर विलियम कूलेन ने पहला कृत्रिम प्रशीतन प्रयोग किया था। चरण 2: उन्होंने सतत प्रशीतन प्रणाली में पहले प्रशीतक के रूप में जल (पानी) का उपयोग किया था।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Refrigerants",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": "RAC-006",
+          "question_en": "One ton of refrigeration is equal to _______ kW.",
+          "question_hi": "प्रशीतन का एक टन _______ kW के बराबर है।",
+          "options": {
+            "A": {
+              "en": "5",
+              "hi": "5"
+            },
+            "B": {
+              "en": "2.5",
+              "hi": "2.5"
+            },
+            "C": {
+              "en": "3.5",
+              "hi": "3.5"
+            },
+            "D": {
+              "en": "1",
+              "hi": "1"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: 1 Ton of Refrigeration (TR) = 210 kJ/min. Step 2: Convert minutes to seconds: 210 / 60 = 3.5 kJ/s = 3.5 kW.",
+          "explanation_hi": "चरण 1: 1 टन प्रशीतन (TR) = 210 kJ/min होता है। चरण 2: सेकंड में बदलने पर: 210 / 60 = 3.5 kJ/s = 3.5 kW।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Units & Conversion",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": "RAC-007",
+          "question_en": "Another name for the Bell-Coleman cycle is:",
+          "question_hi": "बेल-कोलेमेन चक्र का एक दूसरा नाम है-",
+          "options": {
+            "A": {
+              "en": "reversed Carnot cycle",
+              "hi": "प्रतिवर्ती कारनॉट चक्र"
+            },
+            "B": {
+              "en": "ideal reverse Brayton cycle",
+              "hi": "आदर्श प्रतिवर्ती ब्रेटॉन चक्र"
+            },
+            "C": {
+              "en": "Carnot cycle",
+              "hi": "कारनॉट चक्र"
+            },
+            "D": {
+              "en": "Rankine cycle",
+              "hi": "रैन्काइन चक्र"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The Bell-Coleman cycle consists of two isentropic and two constant pressure (isobaric) processes. Step 2: Therefore, it is also called the ideal reversed Brayton cycle or reversed Joule cycle.",
+          "explanation_hi": "चरण 1: बेल-कोलेमेन चक्र में 2 समएन्ट्रॉपिक और 2 समदाबी प्रक्रम होते हैं। चरण 2: इसलिए इसे आदर्श प्रतिवर्ती ब्रेटॉन चक्र (या रिवर्स जूल चक्र) भी कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": "RAC-008",
+          "question_en": "In Bell-Coleman cycle, the refrigeration effect happens at constant:",
+          "question_hi": "बेल-कोलेमन चक्र में, प्रशीतन प्रभाव नियत ________ पर होता है।",
+          "options": {
+            "A": {
+              "en": "enthalpy",
+              "hi": "एन्थॉल्पी"
+            },
+            "B": {
+              "en": "entropy",
+              "hi": "एन्ट्रॉपी"
+            },
+            "C": {
+              "en": "pressure",
+              "hi": "दाब"
+            },
+            "D": {
+              "en": "volume",
+              "hi": "आयतन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In the Bell-Coleman cycle, heat addition (refrigeration effect) occurs in the cold chamber from state 4 to 1. Step 2: This heat absorption takes place at constant pressure.",
+          "explanation_hi": "चरण 1: बेल-कोलेमेन चक्र में प्रक्रम 4-1 के दौरान ऊष्मा का अवशोषण (प्रशीतन प्रभाव) होता है। चरण 2: यह प्रक्रिया स्थिर दाब (constant pressure) पर होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": "RAC-009",
+          "question_en": "The numerical designation of air as refrigerant is:",
+          "question_hi": "प्रशीतक के रूप में वायु का आंकिक विनिर्देशन है-",
+          "options": {
+            "A": {
+              "en": "717",
+              "hi": "717"
+            },
+            "B": {
+              "en": "744",
+              "hi": "744"
+            },
+            "C": {
+              "en": "729",
+              "hi": "729"
+            },
+            "D": {
+              "en": "718",
+              "hi": "718"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Inorganic refrigerants use the 700 series + molecular weight. Step 2: Molecular weight of air is about 29, so Air is designated as R-729 (NH3 = 717, H2O = 718, CO2 = 744).",
+          "explanation_hi": "चरण 1: अकार्बनिक प्रशीतकों का नामकरण 700 + अणुभार से किया जाता है। चरण 2: वायु का अणुभार लगभग 29 है, इसलिए इसका कोड R-729 है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Refrigerant Designation",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": "RAC-010",
+          "question_en": "Refrigerant R-717 is:",
+          "question_hi": "प्रशीतक R-717 ________ है।",
+          "options": {
+            "A": {
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाइऑक्साइड"
+            },
+            "B": {
+              "en": "Nitrogen",
+              "hi": "नाइट्रोजन"
+            },
+            "C": {
+              "en": "Ammonia",
+              "hi": "अमोनिया"
+            },
+            "D": {
+              "en": "Air",
+              "hi": "हवा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Inorganic refrigerants are numbered 700 + molecular weight. Step 2: NH3 (Ammonia) has molecular weight 17, so R-717 is Ammonia.",
+          "explanation_hi": "चरण 1: अकार्बनिक प्रशीतक की संख्या 700 + अणुभार होती है। चरण 2: अमोनिया (NH3) का अणुभार 17 है, इसलिए R-717 अमोनिया है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Refrigerant Designation",
+          "difficulty": "Basic",
+          "source_page": 11
+        }
+      ]
+    },
+    "set_2": {
+      "title": "Set 2 - Refrigerants, Laws & Basic Facts",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "RAC-011",
+          "question_en": "Which refrigerant is used commonly in domestic refrigerators?",
+          "question_hi": "घरेलू प्रशीतकों में सामान्यतः प्रयोग किया जाने वाला प्रशीतक कौन-सा है?",
+          "options": {
+            "A": {
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाई ऑक्साइड"
+            },
+            "B": {
+              "en": "R12",
+              "hi": "R12"
+            },
+            "C": {
+              "en": "R-134a",
+              "hi": "R-134a"
+            },
+            "D": {
+              "en": "Sulphur dioxide",
+              "hi": "सल्फर डाई ऑक्साइड"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Modern domestic refrigerators require an ozone-friendly, non-toxic refrigerant. Step 2: R-134a (tetrafluoroethane) contains no chlorine atoms and is widely used in domestic refrigerators.",
+          "explanation_hi": "चरण 1: आधुनिक घरेलू फ्रिज में ऐसा प्रशीतक चाहिए जो ओजोन परत को नुकसान न पहुँचाए। चरण 2: R-134a में क्लोरीन नहीं होता और यह सामान्यतः घरेलू रेफ्रिजरेटर में उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Refrigerants",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": "RAC-012",
+          "question_en": "How many chlorine atoms does the refrigerant R-134a contain?",
+          "question_hi": "प्रशीतक R-134a में कितने क्लोरीन के अणु होते हैं?",
+          "options": {
+            "A": {
+              "en": "Seven",
+              "hi": "सात"
+            },
+            "B": {
+              "en": "Nil",
+              "hi": "शून्य"
+            },
+            "C": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "D": {
+              "en": "Eight",
+              "hi": "आठ"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The chemical formula of R-134a is CF3CH2F (tetrafluoroethane). Step 2: There is no chlorine (Cl) atom in its molecule, so the answer is Nil (zero).",
+          "explanation_hi": "चरण 1: R-134a का रासायनिक सूत्र CF3CH2F है। चरण 2: इसमें एक भी क्लोरीन (Cl) परमाणु नहीं होता, इसलिए उत्तर शून्य (Nil) है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Refrigerants",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": "RAC-013",
+          "question_en": "The air refrigeration system works on the:",
+          "question_hi": "वायु प्रशीतन प्रणाली ________ पर कार्य करती है।",
+          "options": {
+            "A": {
+              "en": "vapour compression cycle",
+              "hi": "वाष्प संपीडन चक्र"
+            },
+            "B": {
+              "en": "Bell-Coleman cycle",
+              "hi": "बेल-कोलमैन चक्र"
+            },
+            "C": {
+              "en": "Rankine cycle",
+              "hi": "रैंकिन चक्र"
+            },
+            "D": {
+              "en": "Carnot cycle",
+              "hi": "कारनॉट चक्र"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Air refrigeration uses air as the working fluid throughout the cycle without phase change. Step 2: It works on the Bell-Coleman cycle (reversed Brayton/Joule cycle).",
+          "explanation_hi": "चरण 1: वायु प्रशीतन प्रणाली में हवा कार्यकारी तरल के रूप में काम करती है। चरण 2: यह बेल-कोलमैन चक्र पर कार्य करती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": "RAC-014",
+          "question_en": "The chemical formula of R717 is:",
+          "question_hi": "R717 का रासायनिक सूत्र ________ है।",
+          "options": {
+            "A": {
+              "en": "CO2",
+              "hi": "CO2"
+            },
+            "B": {
+              "en": "NH3",
+              "hi": "NH3"
+            },
+            "C": {
+              "en": "N2",
+              "hi": "N2"
+            },
+            "D": {
+              "en": "H2O",
+              "hi": "H2O"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: R-717 represents Ammonia. Step 2: The chemical formula of Ammonia is NH3.",
+          "explanation_hi": "चरण 1: R-717 अमोनिया प्रशीतक का कोड है। चरण 2: अमोनिया का रासायनिक सूत्र NH3 होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Refrigerant Designation",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": "RAC-015",
+          "question_en": "A refrigeration system works on:",
+          "question_hi": "एक प्रशीतन प्रणाली इस पर काम करती है-",
+          "options": {
+            "A": {
+              "en": "second law of thermodynamics",
+              "hi": "ऊष्मागतिकी के दूसरे नियम"
+            },
+            "B": {
+              "en": "first law of thermodynamics",
+              "hi": "ऊष्मागतिकी के पहले नियम"
+            },
+            "C": {
+              "en": "zeroth law of thermodynamics",
+              "hi": "ऊष्मागतिकी के शून्यवाँ नियम"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Transferring heat from a cold body to a hot body requires external work input. Step 2: This is governed by the Clausius statement of the second law of thermodynamics.",
+          "explanation_hi": "चरण 1: ठंडी वस्तु से गर्म वस्तु की ओर ऊष्मा ले जाने के लिए बाहरी कार्य देना पड़ता है। चरण 2: यह ऊष्मागतिकी के दूसरे नियम (क्लॉसियस कथन) पर आधारित है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Morning",
+          "question_type": "Thermodynamics Law",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": "RAC-016",
+          "question_en": "Tonnes of refrigeration mean:",
+          "question_hi": "प्रशीतन के टन का अर्थ ________ है।",
+          "options": {
+            "A": {
+              "en": "the weight of the machine is one tonne.",
+              "hi": "मशीन का वजन एक टन है।"
+            },
+            "B": {
+              "en": "the weight of the refrigerant is one tonne.",
+              "hi": "प्रशीतक का वजन एक टन है।"
+            },
+            "C": {
+              "en": "the rate of the heat extraction is one tonne.",
+              "hi": "ऊष्मा निष्कर्षण की दर एक टन है।"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: One ton of refrigeration is defined as the rate of heat extraction needed to freeze 1 tonne of water at 0°C into ice at 0°C in 24 hours. Step 2: Hence, it represents the rate of heat extraction.",
+          "explanation_hi": "चरण 1: 1 टन प्रशीतन का अर्थ है 0°C के 1 टन पानी को 24 घंटे में 0°C की बर्फ बनाने के लिए निकाली गई ऊष्मा की दर। चरण 2: इसलिए यह ऊष्मा निष्कर्षण की दर को दर्शाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Units & Conversion",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": "RAC-017",
+          "question_en": "One Ton of Refrigeration is approximately equal to:",
+          "question_hi": "प्रशीतन का एक टन लगभग समतुल्य होता है-",
+          "options": {
+            "A": {
+              "en": "3.5 kJ",
+              "hi": "3.5 kJ"
+            },
+            "B": {
+              "en": "3.5 kJ/min",
+              "hi": "3.5 kJ/min"
+            },
+            "C": {
+              "en": "210 kJ",
+              "hi": "210 kJ"
+            },
+            "D": {
+              "en": "210 kJ/min",
+              "hi": "210 kJ/min"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: 1 TR = (1000 kg × 336 kJ/kg) / (24 × 60 min). Step 2: Calculating this gives approximately 210 kJ/min (or 3.5 kJ/s = 3.5 kW).",
+          "explanation_hi": "चरण 1: 1 TR = (1000 × 336) / (24 × 60) kJ/min। चरण 2: हल करने पर यह लगभग 210 kJ/min (या 3.5 kW) आता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Units & Conversion",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": "RAC-018",
+          "question_en": "The door of a running refrigerator inside a room was left open. Which of the following statement is correct?",
+          "question_hi": "कक्ष में कार्य कर रहे प्रशीतक (रेफ्रिजरेटर) का दरवाजा खुला छोड़ दिया जाता है। निम्नलिखित में से कौन-सा कथन सत्य होगा?",
+          "options": {
+            "A": {
+              "en": "The room will be cooled to the temperature inside the refrigerator",
+              "hi": "रेफ्रिजरेटर के भीतर के तापमान तक कक्ष ठंडा हो जाएगा।"
+            },
+            "B": {
+              "en": "The room will be cooled slightly",
+              "hi": "कक्ष थोड़ा ठंडा हो जाएगा।"
+            },
+            "C": {
+              "en": "The room will be gradually warmed up",
+              "hi": "कक्ष धीरे-धीरे गर्म हो जाएगा।"
+            },
+            "D": {
+              "en": "The temperature of the air in the room will remain unaffected",
+              "hi": "कमरे के तापमान में कोई परिवर्तन नहीं होगा।"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: When the door is left open, the heat removed by the evaporator equals the heat rejected plus the compressor work input. Step 2: Since net heat is added to the room, the room gradually warms up.",
+          "explanation_hi": "चरण 1: दरवाजा खुला रहने पर रेफ्रिजरेटर द्वारा कमरे में छोड़ी गई कुल ऊष्मा (अवशोषित ऊष्मा + कंप्रेसर कार्य) अंदर खींची गई ऊष्मा से अधिक होती है। चरण 2: इसलिए कमरा धीरे-धीरे गर्म हो जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "10 am",
+          "question_type": "Basic Concept",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "RAC-019",
+          "question_en": "Air refrigeration is preferably used in aircrafts because:",
+          "question_hi": "वायुयानों में वायु प्रशीतन के प्रयोग को वरीयता क्यों दी जाती है?",
+          "options": {
+            "A": {
+              "en": "its weight per ton of the refrigeration is low",
+              "hi": "इसका प्रति टन प्रशीतन वजन कम होता है"
+            },
+            "B": {
+              "en": "it uses air that is available in plenty in the atmosphere",
+              "hi": "यह वायु का प्रयोग करता है जो वायुमंडल में बहुतायत में उपलब्ध होती है"
+            },
+            "C": {
+              "en": "it has high COP",
+              "hi": "इसमें उच्च COP होता है"
+            },
+            "D": {
+              "en": "it is cheaper",
+              "hi": "यह सस्ता होता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Although air refrigeration has lower COP than VCR systems, its power-to-weight ratio is favorable. Step 2: Its weight per ton of refrigeration is low, which makes it ideal for aircraft.",
+          "explanation_hi": "चरण 1: यद्यपि वायु प्रशीतन की COP कम होती है, फिर भी इसका वजन प्रति टन प्रशीतन बहुत कम होता है। चरण 2: इसलिए वायुयानों में इसे वरीयता दी जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Air Refrigeration Cycle",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "RAC-020",
+          "question_en": "The condenser and evaporator tubes in a Freon refrigeration plant are made of:",
+          "question_hi": "संघनित्र तथा वाष्पीकरण की नलियाँ फ्रीआन प्रशीतन संयंत्र में किस धातु की बनाई जाती हैं?",
+          "options": {
+            "A": {
+              "en": "Steel",
+              "hi": "इस्पात"
+            },
+            "B": {
+              "en": "Copper",
+              "hi": "ताँबे"
+            },
+            "C": {
+              "en": "Brass",
+              "hi": "पीतल"
+            },
+            "D": {
+              "en": "Aluminium",
+              "hi": "एल्युमिनियम"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Freon refrigerants do not react with copper. Step 2: Copper has high thermal conductivity and good formability, so condenser and evaporator tubes are made of copper.",
+          "explanation_hi": "चरण 1: फ्रीआन प्रशीतक ताँबे के साथ कोई रासायनिक अभिक्रिया नहीं करते। चरण 2: ताँबे की ऊष्मीय चालकता बहुत अच्छी होती है, इसलिए ये नलियाँ ताँबे की बनाई जाती हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Materials & Components",
+          "difficulty": "Basic",
+          "source_page": 18
+        }
+      ]
+    },
+    "set_3": {
+      "title": "Set 3 - VCC & VAS Components Basics",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "RAC-021",
+          "question_en": "The function of condenser in refrigeration cooling system is:",
+          "question_hi": "रेफ्रिजरेशन कूलिंग प्रणाली में संघनित्र का कार्य ________ होता है।",
+          "options": {
+            "A": {
+              "en": "to give heat into the system",
+              "hi": "प्रणाली को ऊष्मा प्रदान करना"
+            },
+            "B": {
+              "en": "to reject heat out of the system",
+              "hi": "प्रणाली से ऊष्मा को बाहर निकालना"
+            },
+            "C": {
+              "en": "to give external work to the system",
+              "hi": "प्रणाली को बाहरी कार्य देना"
+            },
+            "D": {
+              "en": "to convert liquid refrigerant into vapour refrigerant",
+              "hi": "तरल प्रशीतक को वाष्प प्रशीतक में बदलना"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: High-pressure, high-temperature vapour enters the condenser from the compressor. Step 2: The condenser rejects heat to the surroundings and converts the vapour into liquid refrigerant.",
+          "explanation_hi": "चरण 1: कंप्रेसर से उच्च दाब और ताप वाली वाष्प संघनित्र में आती है। चरण 2: संघनित्र का कार्य इस ऊष्मा को सिस्टम से बाहर निकालकर वाष्प को द्रव में बदलना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "RAC-022",
+          "question_en": "Which of the following is NOT a part of refrigeration systems?",
+          "question_hi": "निम्नलिखित में से कौन-सा एक प्रशीतन सिस्टम का भाग नहीं है?",
+          "options": {
+            "A": {
+              "en": "Turbine",
+              "hi": "टरबाइन"
+            },
+            "B": {
+              "en": "Evaporator",
+              "hi": "वाष्पित्र"
+            },
+            "C": {
+              "en": "Compressor",
+              "hi": "संपीडक"
+            },
+            "D": {
+              "en": "Condenser",
+              "hi": "संघनित्र"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The four basic components of a vapour compression refrigeration system are evaporator, compressor, condenser, and expansion valve. Step 2: A turbine is a power-producing device used in power plants, not in standard VCR refrigeration systems.",
+          "explanation_hi": "चरण 1: प्रशीतन प्रणाली के मुख्य चार भाग होते हैं: वाष्पित्र, संपीडक, संघनित्र और प्रसार वाल्व। चरण 2: टरबाइन शक्ति संयंत्र का भाग है, प्रशीतन सिस्टम का नहीं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Basic",
+          "source_page": 24
+        },
+        {
+          "id": "RAC-023",
+          "question_en": "Within a refrigeration system, the expansion valve is incorporated between the:",
+          "question_hi": "एक प्रशीतन निकाय के अन्तर्गत, प्रसारक वाल्व किसके बीच में शामिल होता है?",
+          "options": {
+            "A": {
+              "en": "super-heater and sub-cooler",
+              "hi": "सुपरहीटर और सब-कूलर"
+            },
+            "B": {
+              "en": "compressor and condenser",
+              "hi": "सम्पीडक और संघनित्र"
+            },
+            "C": {
+              "en": "evaporator and compressor",
+              "hi": "वाष्पित्र और संपीडक"
+            },
+            "D": {
+              "en": "condenser and evaporator",
+              "hi": "संघनित्र और वाष्पित्र"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: High-pressure liquid refrigerant exits the condenser. Step 2: It passes through the expansion valve to drop its pressure and temperature before entering the evaporator.",
+          "explanation_hi": "चरण 1: संघनित्र से निकला उच्च दाब का द्रव प्रशीतक प्रसार वाल्व में जाता है। चरण 2: वहां दाब व ताप कम होकर यह वाष्पित्र में प्रवेश करता है। अतः यह संघनित्र और वाष्पित्र के बीच लगा होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Basic",
+          "source_page": 24
+        },
+        {
+          "id": "RAC-024",
+          "question_en": "Aqua ammonia solution used in a vapour absorption refrigeration system is a solution of ammonia in:",
+          "question_hi": "एक वाष्प अवशोषण प्रशीतन निकाय में उपयोग किया गया एक्वा-अमोनिया विलयन, ________ में अमोनिया का विलयन होता है।",
+          "options": {
+            "A": {
+              "en": "CF3",
+              "hi": "CF3"
+            },
+            "B": {
+              "en": "LiBr",
+              "hi": "LiBr"
+            },
+            "C": {
+              "en": "H2O2",
+              "hi": "H2O2"
+            },
+            "D": {
+              "en": "H2O",
+              "hi": "H2O"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Aqua means water (H2O). Step 2: In an aqua-ammonia VAS, ammonia (NH3) is the refrigerant and water (H2O) is the absorbent.",
+          "explanation_hi": "चरण 1: एक्वा का अर्थ जल (H2O) होता है। चरण 2: एक्वा-अमोनिया प्रणाली में अमोनिया प्रशीतक और जल (H2O) अवशोषक के रूप में उपयोग होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "RAC-025",
+          "question_en": "The refrigerant used in the VCR based refrigerant cycle rejects heat in:",
+          "question_hi": "प्रशीतक जो VCR आधारित प्रशीतक चक्र में प्रयुक्त होता है, ________ में ऊष्मा निष्कासित करता है।",
+          "options": {
+            "A": {
+              "en": "the expansion valve",
+              "hi": "प्रसार वाल्व"
+            },
+            "B": {
+              "en": "the evaporator",
+              "hi": "वाष्पित्र"
+            },
+            "C": {
+              "en": "the condenser",
+              "hi": "संघनित्र"
+            },
+            "D": {
+              "en": "the compressor",
+              "hi": "सम्पीडक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In a VCR cycle, process 2-3 takes place in the condenser. Step 2: During this constant-pressure process, heat is rejected from the refrigerant to the atmosphere.",
+          "explanation_hi": "चरण 1: VCR चक्र में प्रक्रम 2-3 संघनित्र में होता है। चरण 2: यहाँ स्थिर दाब पर प्रशीतक अपनी ऊष्मा वायुमंडल में निष्कासित करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "RAC-026",
+          "question_en": "Lithium bromide is used as an absorbent in:",
+          "question_hi": "लिथियम ब्रोमाइड ________ में एक अवशोषक के रूप में प्रयुक्त होता है।",
+          "options": {
+            "A": {
+              "en": "vapour compression refrigeration",
+              "hi": "वाष्प सम्पीडन प्रशीतन"
+            },
+            "B": {
+              "en": "vapour absorption refrigeration",
+              "hi": "वाष्प अवशोषण प्रशीतन"
+            },
+            "C": {
+              "en": "steam jet refrigeration",
+              "hi": "स्टीम जेट प्रशीतन"
+            },
+            "D": {
+              "en": "Electrolux refrigerators",
+              "hi": "इलेक्ट्रोलक्स प्रशीतक"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In a Li-Br–H2O system, water acts as the refrigerant. Step 2: Lithium bromide (Li-Br) acts as the absorbent in this vapour absorption refrigeration system.",
+          "explanation_hi": "चरण 1: Li-Br और जल प्रणाली में जल प्रशीतक का काम करता है। चरण 2: लिथियम ब्रोमाइड वाष्प अवशोषण प्रशीतन प्रणाली में अवशोषक के रूप में प्रयुक्त होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "RAC-027",
+          "question_en": "In a refrigeration plant, removal of air to maintain pressure is termed as:",
+          "question_hi": "एक प्रशीतन संयंत्र में, दाब को बनाए रखने के लिए वायु को निकालना कहलाता है-",
+          "options": {
+            "A": {
+              "en": "merging",
+              "hi": "मर्जिंग"
+            },
+            "B": {
+              "en": "charging",
+              "hi": "चार्जिंग"
+            },
+            "C": {
+              "en": "purging",
+              "hi": "पर्जिंग"
+            },
+            "D": {
+              "en": "surging",
+              "hi": "सर्जिंग"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Non-condensable gases like air can enter the refrigeration system during charging or maintenance. Step 2: Removing this trapped air to maintain proper condenser pressure is called purging.",
+          "explanation_hi": "चरण 1: प्रशीतन संयंत्र में कभी-कभी हवा अंदर आ जाती है जिससे दाब बढ़ जाता है। चरण 2: इस अवांछित हवा को बाहर निकालने की प्रक्रिया को पर्जिंग (purging) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Maintenance & Operations",
+          "difficulty": "Basic",
+          "source_page": 26
+        },
+        {
+          "id": "RAC-028",
+          "question_en": "In a refrigeration system, why is receiver installed in the liquid line?",
+          "question_hi": "एक प्रशीतन प्रणाली में, रिसीवर द्रव लाइन में क्यों लगाया जाता है?",
+          "options": {
+            "A": {
+              "en": "To dry the refrigerant",
+              "hi": "प्रशीतक को शुष्क करने के लिए"
+            },
+            "B": {
+              "en": "To wet the refrigerant",
+              "hi": "प्रशीतक को आर्द्र करने के लिए"
+            },
+            "C": {
+              "en": "To collect the refrigerant",
+              "hi": "प्रशीतक को इकट्ठा करने के लिए"
+            },
+            "D": {
+              "en": "To heat the refrigerant",
+              "hi": "प्रशीतक को गर्म करने के लिए"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A receiver is a storage tank located after the condenser in the liquid line. Step 2: Its main purpose is to collect and store liquid refrigerant before it goes to the expansion valve.",
+          "explanation_hi": "चरण 1: रिसीवर संघनित्र के बाद द्रव लाइन में लगा एक पात्र होता है। चरण 2: इसका मुख्य काम द्रव प्रशीतक को इकट्ठा (store) करना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-II",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Basic",
+          "source_page": 26
+        },
+        {
+          "id": "RAC-029",
+          "question_en": "The refrigerant reaches its highest temperature when the vapour leaves the ________ in a refrigeration system based on vapour compression.",
+          "question_hi": "वाष्प संपीडन पर आधारित प्रशीतन प्रणाली में जब वाष्प ________ को छोड़ती है, तो प्रशीतक का तापमान उच्चतम स्थिति में पहुँच जाता है।",
+          "options": {
+            "A": {
+              "en": "compressor",
+              "hi": "कंप्रेसर"
+            },
+            "B": {
+              "en": "condenser",
+              "hi": "संघनित्र"
+            },
+            "C": {
+              "en": "evaporator",
+              "hi": "वाष्पक"
+            },
+            "D": {
+              "en": "throttle valve",
+              "hi": "थ्रॉटल वाल्व"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: During isentropic compression (process 1-2), work is added to the refrigerant vapour. Step 2: Thus, the refrigerant reaches its highest temperature and pressure when leaving the compressor.",
+          "explanation_hi": "चरण 1: संपीडन (process 1-2) के दौरान प्रशीतक पर कार्य किया जाता है। चरण 2: इसलिए कंप्रेसर से निकलते समय प्रशीतक का तापमान अधिकतम होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Basic",
+          "source_page": 27
+        },
+        {
+          "id": "RAC-030",
+          "question_en": "The ________ part of the vapour compression cycle produces refrigeration effect.",
+          "question_hi": "वाष्प संपीडन चक्र का ________ भाग प्रशीतन प्रभाव उत्पन्न करता है।",
+          "options": {
+            "A": {
+              "en": "Condenser",
+              "hi": "संघनित्र"
+            },
+            "B": {
+              "en": "Compressor",
+              "hi": "कंप्रेसर"
+            },
+            "C": {
+              "en": "Throttle valve",
+              "hi": "थ्रॉटल वाल्व"
+            },
+            "D": {
+              "en": "Evaporator",
+              "hi": "वाष्पक"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Process 4-1 occurs in the evaporator at low pressure and temperature. Step 2: The refrigerant absorbs heat from the space to be cooled, producing the refrigeration effect.",
+          "explanation_hi": "चरण 1: वाष्पित्र (Evaporator) में निम्न दाब और ताप पर प्रशीतक ठंडे होने वाले स्थान से ऊष्मा खींचता है। चरण 2: यही भाग प्रशीतन प्रभाव उत्पन्न करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Basic",
+          "source_page": 27
+        }
+      ]
+    },
+    "set_4": {
+      "title": "Set 4 - VCC & VAS Cycles & Systems",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "RAC-031",
+          "question_en": "Refrigerant exits as a high-pressure liquid from the ________ in a vapour compression system.",
+          "question_hi": "वाष्प संपीडन प्रणाली में प्रशीतक ________ से उच्च दाब वाले तरल के रूप में बाहर निकलता है।",
+          "options": {
+            "A": {
+              "en": "Evaporator",
+              "hi": "वाष्पक"
+            },
+            "B": {
+              "en": "Compressor",
+              "hi": "कंप्रेसर"
+            },
+            "C": {
+              "en": "Condenser",
+              "hi": "संघनित्र"
+            },
+            "D": {
+              "en": "Throttle valve",
+              "hi": "थ्रॉटल वाल्व"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The compressor sends high-pressure superheated vapour to the condenser. Step 2: The condenser rejects heat at constant high pressure and discharges high-pressure liquid refrigerant.",
+          "explanation_hi": "चरण 1: कंप्रेसर से उच्च दाब की वाष्प संघनित्र में जाती है। चरण 2: संघनित्र ऊष्मा बाहर निकालकर इसे उच्च दाब वाले तरल के रूप में बाहर भेजता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 28
+        },
+        {
+          "id": "RAC-032",
+          "question_en": "In a vapour compression cycle, the refrigerant exists in a superheated vapour state:",
+          "question_hi": "वाष्प संपीडन चक्र में, प्रशीतक अतिऊष्मित वाष्प अवस्था (superheated vapour state) में मौजूद होता है:",
+          "options": {
+            "A": {
+              "en": "after passing through the condenser",
+              "hi": "संघनित्र से गुजरने के बाद"
+            },
+            "B": {
+              "en": "after leaving the evaporator",
+              "hi": "वाष्पक को छोड़ने के बाद"
+            },
+            "C": {
+              "en": "at the exit of the compressor",
+              "hi": "कंप्रेसर के निर्गम पर"
+            },
+            "D": {
+              "en": "after leaving the expansion valve",
+              "hi": "प्रसारण वाल्व को छोड़ने के बाद"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Dry saturated vapour enters the compressor at state 1. Step 2: Compression raises both pressure and temperature, so the refrigerant exits the compressor (state 2) as superheated vapour.",
+          "explanation_hi": "चरण 1: वाष्पित्र से वाष्प कंप्रेसर में प्रवेश करती है। चरण 2: संपीडन के बाद दाब और ताप दोनों बढ़ जाते हैं, इसलिए कंप्रेसर के निर्गम (exit) पर यह अतिऊष्मित वाष्प अवस्था में होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 28
+        },
+        {
+          "id": "RAC-033",
+          "question_en": "In a Li-Br water absorption cycle, ________ is used as a refrigerant.",
+          "question_hi": "Li-Br जल अवशोषण चक्र में प्रशीतक के रूप में ________ का उपयोग किया जाता है।",
+          "options": {
+            "A": {
+              "en": "water",
+              "hi": "जल"
+            },
+            "B": {
+              "en": "ammonia",
+              "hi": "अमोनिया"
+            },
+            "C": {
+              "en": "lithium-bromide",
+              "hi": "लिथियम ब्रोमाइड"
+            },
+            "D": {
+              "en": "air",
+              "hi": "वायु"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In a Li-Br–water absorption system, two fluids are used. Step 2: Water (H2O) acts as the refrigerant, and Lithium Bromide (Li-Br) acts as the absorbent.",
+          "explanation_hi": "चरण 1: Li-Br जल अवशोषण चक्र में दो तरल होते हैं। चरण 2: इसमें जल (H2O) प्रशीतक के रूप में और Li-Br अवशोषक के रूप में कार्य करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Medium",
+          "source_page": 28
+        },
+        {
+          "id": "RAC-034",
+          "question_en": "What is the use of a Hermetic sealed compressor?",
+          "question_hi": "हर्मेटिक सील्ड कंप्रेसर का क्या उपयोग होता है?",
+          "options": {
+            "A": {
+              "en": "It is used in aircraft engines to supply air to the cabin",
+              "hi": "इसका उपयोग केबिन में हवा की आपूर्ति के लिए विमान के इंजन में किया जाता है।"
+            },
+            "B": {
+              "en": "It is used in domestic refrigerators to prevent leakages of refrigerant",
+              "hi": "इसका उपयोग घरेलू रेफ्रिजरेटर में प्रशीतक के रिसाव की रोकथाम के लिए किया जाता है।"
+            },
+            "C": {
+              "en": "It is used to supply air at low pressure in high volume applications such as air curtains",
+              "hi": "इसका उपयोग हवा के पर्दे जैसे उच्च मात्रा वाले अनुप्रयोगों में कम दाब पर हवा की आपूर्ति करने के लिए किया जाता है।"
+            },
+            "D": {
+              "en": "It is used to supply air at constant low volume in high pressure applications such as in industrial operations",
+              "hi": "इसका उपयोग औद्योगिक संचालन में निरंतर कम मात्रा में हवा की आपूर्ति करने के लिए किया जाता है।"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In a hermetic sealed compressor, both the motor and compressor are enclosed inside a single welded steel casing. Step 2: This eliminates shaft seals, preventing refrigerant leakage in domestic refrigerators.",
+          "explanation_hi": "चरण 1: हर्मेटिक सील्ड कंप्रेसर में मोटर और कंप्रेसर दोनों एक ही बंद केसिंग में होते हैं। चरण 2: इसका उपयोग घरेलू रेफ्रिजरेटर में प्रशीतक के रिसाव को रोकने के लिए किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "VCC & VAS Components",
+          "difficulty": "Medium",
+          "source_page": 28
+        },
+        {
+          "id": "RAC-035",
+          "question_en": "The process of cooling the refrigerant in vapour compression refrigeration system known as sub-cooling, is done before:",
+          "question_hi": "वाष्प संपीडन प्रशीतन प्रणाली में प्रशीतक को ठंडा करने की प्रक्रिया सब-कूलिंग कहलाती है जो ________ से पहले संपन्न होती है।",
+          "options": {
+            "A": {
+              "en": "Condensation",
+              "hi": "संघनन"
+            },
+            "B": {
+              "en": "Throttling",
+              "hi": "थ्रॉटलिंग"
+            },
+            "C": {
+              "en": "Evaporation",
+              "hi": "वाष्पीकरण"
+            },
+            "D": {
+              "en": "Compression",
+              "hi": "संपीडन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Saturated liquid leaves the condenser at high pressure. Step 2: It is further cooled (sub-cooled) before entering the throttling/expansion valve to increase refrigeration effect and COP.",
+          "explanation_hi": "चरण 1: संघनित्र से निकला द्रव प्रशीतक और अधिक ठंडा किया जाता है, जिसे सब-कूलिंग कहते हैं। चरण 2: यह प्रक्रिया थ्रॉटलिंग (प्रसार वाल्व) से पहले की जाती है जिससे COP बढ़ती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 29
+        },
+        {
+          "id": "RAC-036",
+          "question_en": "The vapour compression refrigeration cycle operates on reversed ________ cycle.",
+          "question_hi": "वाष्प संपीडन प्रशीतन चक्र, व्युत्क्रम ________ चक्र पर संचालित होता है।",
+          "options": {
+            "A": {
+              "en": "Rankine",
+              "hi": "रैंकिन"
+            },
+            "B": {
+              "en": "Joule's",
+              "hi": "जूल"
+            },
+            "C": {
+              "en": "Ericsson",
+              "hi": "एरिक्सन"
+            },
+            "D": {
+              "en": "Atkinson",
+              "hi": "एटकिंसन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A power-producing Rankine cycle involves phase change of the working fluid. Step 2: Its reversed version, used for cooling, is the Vapour Compression Refrigeration (VCR) cycle.",
+          "explanation_hi": "चरण 1: रैंकिन चक्र में कार्यकारी तरल की अवस्था बदलती है और यह शक्ति उत्पन्न करता है। चरण 2: इसका व्युत्क्रम (उल्टा) रूप ही वाष्प संपीडन प्रशीतन चक्र है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 29
+        },
+        {
+          "id": "RAC-037",
+          "question_en": "Electrolux system of refrigerant has:",
+          "question_hi": "रेफ्रिजरेंट के इलेक्ट्रोलक्स प्रणाली में ________ होता है-",
+          "options": {
+            "A": {
+              "en": "Only one liquid pump",
+              "hi": "केवल एक द्रव पम्प"
+            },
+            "B": {
+              "en": "Only three liquid pump",
+              "hi": "केवल तीन द्रव पम्प"
+            },
+            "C": {
+              "en": "No liquid pump",
+              "hi": "कोई द्रव पम्प नहीं"
+            },
+            "D": {
+              "en": "Only two liquid pump",
+              "hi": "केवल दो द्रव पम्प"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The Electrolux refrigerator is a 3-fluid absorption system using Ammonia (NH3), Water (H2O), and Hydrogen (H2). Step 2: Hydrogen removes the need for a mechanical pump, so it has no liquid pump.",
+          "explanation_hi": "चरण 1: इलेक्ट्रोलक्स एक 3-फ्लूड प्रणाली है जिसमें NH3, H2O और H2 का उपयोग होता है। चरण 2: इसमें पम्प के स्थान पर हाइड्रोजन गैस का उपयोग किया जाता है, इसलिए इसमें कोई द्रव पम्प नहीं होता।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Medium",
+          "source_page": 31
+        },
+        {
+          "id": "RAC-038",
+          "question_en": "In the ammonia-water vapour absorption refrigeration cycle, the refrigerant used is:",
+          "question_hi": "अमोनिया-जल वाष्प अवशोषण प्रशीतन चक्र में उपयोग किया जाने वाला प्रशीतक ________ है।",
+          "options": {
+            "A": {
+              "en": "brine",
+              "hi": "लवणीय जल"
+            },
+            "B": {
+              "en": "R-22",
+              "hi": "R-22"
+            },
+            "C": {
+              "en": "NH3",
+              "hi": "NH3"
+            },
+            "D": {
+              "en": "water",
+              "hi": "जल"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In the NH3–H2O vapour absorption cycle, two fluids operate together. Step 2: Ammonia (NH3) acts as the refrigerant, while water acts as the absorbent.",
+          "explanation_hi": "चरण 1: अमोनिया-जल अवशोषण प्रणाली में दो तरल होते हैं। चरण 2: इसमें अमोनिया (NH3) प्रशीतक और जल अवशोषक का काम करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Vapour Absorption System",
+          "difficulty": "Medium",
+          "source_page": 31
+        },
+        {
+          "id": "RAC-039",
+          "question_en": "Commercial ice plants work on:",
+          "question_hi": "कमर्शियल आइस प्लांट ________ पर कार्य करता है।",
+          "options": {
+            "A": {
+              "en": "Vapour compression cycle",
+              "hi": "वाष्प संपीडन चक्र"
+            },
+            "B": {
+              "en": "Pulse tube refrigeration",
+              "hi": "पल्स ट्यूब रेफ्रिजरेशन"
+            },
+            "C": {
+              "en": "Vapour absorption cycle",
+              "hi": "वाष्प अवशोषण चक्र"
+            },
+            "D": {
+              "en": "Vortex tube",
+              "hi": "भ्रमिल नलिका"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Commercial ice plants need high refrigeration capacity and good COP. Step 2: Therefore, they operate on the Vapour Compression Refrigeration (VCC) cycle, usually using ammonia (R-717).",
+          "explanation_hi": "चरण 1: कमर्शियल आइस प्लांट को उच्च दक्षता (COP) की ज़रूरत होती है। चरण 2: इसलिए ये वाष्प संपीडन चक्र (VCC) पर कार्य करते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 31
+        },
+        {
+          "id": "RAC-040",
+          "question_en": "A domestic refrigerator works on the:",
+          "question_hi": "घरेलू रेफ्रिजरेटर ________ पर कार्य करता है।",
+          "options": {
+            "A": {
+              "en": "vapour compression refrigeration cycle",
+              "hi": "वाष्प संपीडन प्रशीतन चक्र"
+            },
+            "B": {
+              "en": "vapour absorption refrigeration cycle",
+              "hi": "वाष्प अवशोषण प्रशीतन चक्र"
+            },
+            "C": {
+              "en": "air refrigeration cycle",
+              "hi": "वायु प्रशीतन चक्र"
+            },
+            "D": {
+              "en": "steam jet refrigeration cycle",
+              "hi": "स्टीम जेट प्रशीतन चक्र"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Domestic refrigerators use a sealed compressor and R-134a refrigerant. Step 2: They operate on the Vapour Compression Refrigeration (VCC) cycle.",
+          "explanation_hi": "चरण 1: घरेलू रेफ्रिजरेटर में हर्मेटिक कंप्रेसर और R-134a का उपयोग होता है। चरण 2: यह वाष्प संपीडन प्रशीतन चक्र (VCC) पर काम करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Vapour Compression System",
+          "difficulty": "Medium",
+          "source_page": 32
+        }
+      ]
+    },
+    "set_5": {
+      "title": "Set 5 - Air Conditioning & Psychrometry Basics",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "RAC-041",
+          "question_en": "For a winter air-conditioning system, relative humidity should NOT be more than:",
+          "question_hi": "शीतकालीन वातानुकूलन प्रणाली के लिए, सापेक्ष आर्द्रता ________ से अधिक नहीं होनी चाहिए।",
+          "options": {
+            "A": {
+              "en": "90%",
+              "hi": "90%"
+            },
+            "B": {
+              "en": "75%",
+              "hi": "75%"
+            },
+            "C": {
+              "en": "60%",
+              "hi": "60%"
+            },
+            "D": {
+              "en": "40%",
+              "hi": "40%"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Comfort standards limit indoor humidity in winter to prevent condensation on cold windows and discomfort. Step 2: For winter AC systems, relative humidity should not exceed 40%.",
+          "explanation_hi": "चरण 1: सर्दियों में आरामदायक वातावरण और खिड़कियों पर संघनन रोकने के लिए आर्द्रता सीमित रखी जाती है। चरण 2: शीतकालीन वातानुकूलन में सापेक्ष आर्द्रता 40% से अधिक नहीं होनी चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": "RAC-042",
+          "question_en": "Ammonia is NOT used in domestic refrigeration and comfort air-conditioning because:",
+          "question_hi": "घरेलू प्रशीतन और सहज वातानुकूलन में अमोनिया का उपयोग नहीं किया जाता है, क्योंकि ________",
+          "options": {
+            "A": {
+              "en": "It is not soluble in water",
+              "hi": "यह जल में विलेय नहीं है"
+            },
+            "B": {
+              "en": "It is toxic and flammable",
+              "hi": "यह विषाक्त और ज्वलनशील होता है"
+            },
+            "C": {
+              "en": "Its heat transfer coefficient is very low",
+              "hi": "इसका ऊष्मा अंतरण गुणांक बहुत निम्न होता है"
+            },
+            "D": {
+              "en": "Lubricating oil is not soluble in ammonia at all",
+              "hi": "स्नेहक तेल अमोनिया में बिल्कुल भी विलेय नहीं होता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Ammonia (R-717) has excellent thermodynamic properties and is cheap. Step 2: However, it is toxic and flammable, making it unsafe for domestic refrigerators and comfort AC.",
+          "explanation_hi": "चरण 1: अमोनिया (R-717) एक अच्छा और सस्ता प्रशीतक है। चरण 2: लेकिन यह विषाक्त (toxic) और ज्वलनशील होता है, इसलिए घरेलू उपयोग के लिए सुरक्षित नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": "RAC-043",
+          "question_en": "The difference in low temperature cascade condenser temperature and high temperature cascade evaporator temperature is called:",
+          "question_hi": "निम्न ताप कैस्केड संघनित्र तापमान और उच्च ताप कैस्केड वाष्पित्र तापमान में अंतर को ________ कहा जाता है।",
+          "options": {
+            "A": {
+              "en": "Temperature overlap",
+              "hi": "तापमान ओवरलैप"
+            },
+            "B": {
+              "en": "Degree of superheat",
+              "hi": "अतितापन मात्रा"
+            },
+            "C": {
+              "en": "Degree of subcooling",
+              "hi": "अवशीतलन मात्रा"
+            },
+            "D": {
+              "en": "Average temperature",
+              "hi": "औसत तापमान"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In a cascade system, two refrigeration circuits are thermally coupled via a cascade heat exchanger. Step 2: The temperature difference between the low-stage condenser and high-stage evaporator is called temperature overlap.",
+          "explanation_hi": "चरण 1: कैस्केड प्रणाली में दो प्रशीतन चक्र ऊष्मीय रूप से जुड़े होते हैं। चरण 2: निम्न ताप संघनित्र और उच्च ताप वाष्पित्र के तापमान के अंतर को तापमान ओवरलैप कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 37
+        },
+        {
+          "id": "RAC-044",
+          "question_en": "In air-conditioning of aeroplanes, using air as a refrigerant, the cycle used is:",
+          "question_hi": "हवाई जहाजों के वातानुकूलन में, वायु को प्रशीतक के रूप में उपयोग करने के लिए किस चक्र का उपयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Reversed joule cycle",
+              "hi": "उत्क्रमित जूल चक्र"
+            },
+            "B": {
+              "en": "Reversed carnot cycle",
+              "hi": "उत्क्रमित कार्नो चक्र"
+            },
+            "C": {
+              "en": "Reversed brayton cycle",
+              "hi": "उत्क्रमित ब्रेटन चक्र"
+            },
+            "D": {
+              "en": "Reversed otto cycle",
+              "hi": "उत्क्रमित ऑटो चक्र"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Aircraft air conditioning uses air as the working fluid. Step 2: The standard cycle employed is the Reversed Brayton cycle (also known as Bell-Coleman or reversed Joule cycle; SSC JE officially selected Reversed Brayton cycle).",
+          "explanation_hi": "चरण 1: हवाई जहाज के वातानुकूलन में हवा प्रशीतक के रूप में कार्य करती है। चरण 2: इसमें उत्क्रमित ब्रेटन चक्र (Reversed Brayton cycle) का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 37
+        },
+        {
+          "id": "RAC-045",
+          "question_en": "The function of a halide torch is:",
+          "question_hi": "हैलाइड टॉर्च का कार्य क्या होता है?",
+          "options": {
+            "A": {
+              "en": "detecting leakage of the refrigerant",
+              "hi": "प्रशीतक के रिसाव का पता लगाना"
+            },
+            "B": {
+              "en": "defrosting of the cooling coil",
+              "hi": "शीतलक कुंडली की डीफ्रॉस्टिंग"
+            },
+            "C": {
+              "en": "superheating the vapour refrigerant",
+              "hi": "वाष्प प्रशीतक का अतितापन"
+            },
+            "D": {
+              "en": "facilitating better lubrication in the refrigerator",
+              "hi": "रेफ्रिजरेटर में बेहतर स्नेहन को सुगम बनाना"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Halide torches change flame color when exposed to chlorinated/halocarbon refrigerants. Step 2: Therefore, they are used for detecting leakage of halocarbon refrigerants.",
+          "explanation_hi": "चरण 1: हैलाइड टॉर्च क्लोरीन युक्त प्रशीतकों के संपर्क में आने पर लौ का रंग बदलती है। चरण 2: इसका उपयोग प्रशीतक के रिसाव (leakage) का पता लगाने में किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 37
+        },
+        {
+          "id": "RAC-046",
+          "question_en": "The evaporative cooling system is suitable under:",
+          "question_hi": "इवेपोरेटिव कूलिंग प्रणाली उपयुक्त होती है-",
+          "options": {
+            "A": {
+              "en": "moderately hot and humid condition",
+              "hi": "मध्यम गर्म और आर्द्र स्थिति"
+            },
+            "B": {
+              "en": "cold and dry condition",
+              "hi": "ठंड और शुष्क स्थिति"
+            },
+            "C": {
+              "en": "cold and humid condition",
+              "hi": "ठंड और आर्द्र स्थिति"
+            },
+            "D": {
+              "en": "hot and dry condition",
+              "hi": "गर्म और शुष्क स्थिति"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Evaporative cooling relies on water absorbing latent heat to evaporate into the air. Step 2: Evaporation occurs fastest when the air is hot and dry (low relative humidity).",
+          "explanation_hi": "चरण 1: इवेपोरेटिव कूलिंग (जैसे डेजर्ट कूलर) में पानी वाष्पीकृत होकर हवा को ठंडा करता है। चरण 2: यह गर्म और शुष्क (hot and dry) मौसम में सबसे ज़्यादा प्रभावी होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Air Conditioning",
+          "difficulty": "Medium",
+          "source_page": 39
+        },
+        {
+          "id": "RAC-047",
+          "question_en": "During the sensible cooling process:",
+          "question_hi": "संवेदनशील प्रशीतन प्रक्रिया के दौरान-",
+          "options": {
+            "A": {
+              "en": "specific humidity remains constant",
+              "hi": "विशिष्ट आर्द्रता स्थिर रहती है"
+            },
+            "B": {
+              "en": "specific humidity increases",
+              "hi": "विशिष्ट आर्द्रता बढ़ जाती है"
+            },
+            "C": {
+              "en": "specific humidity decreases",
+              "hi": "विशिष्ट आर्द्रता कम हो जाती है"
+            },
+            "D": {
+              "en": "specific humidity is unpredictable",
+              "hi": "विशिष्ट आर्द्रता अप्रत्याशित होती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Sensible cooling lowers the dry bulb temperature without adding or removing moisture. Step 2: Therefore, specific humidity (moisture content) remains constant.",
+          "explanation_hi": "चरण 1: सेंसिबल कूलिंग में बिना नमी घटाए या बढ़ाए हवा का तापमान कम किया जाता है। चरण 2: इसलिए विशिष्ट आर्द्रता (specific humidity) स्थिर रहती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Medium",
+          "source_page": 39
+        },
+        {
+          "id": "RAC-048",
+          "question_en": "Water, by evaporative cooling, can theoretically be cooled down to:",
+          "question_hi": "वाष्पीकरण ठंडक द्वारा जल को सैद्धांतिक रूप से ________ तक ठंडा किया जा सकता है:",
+          "options": {
+            "A": {
+              "en": "atmospheric temperature",
+              "hi": "वायुमंडलीय तापमान"
+            },
+            "B": {
+              "en": "air's dry bulb temperature",
+              "hi": "हवा के शुष्क बल्ब तापमान"
+            },
+            "C": {
+              "en": "air's wet bulb temperature",
+              "hi": "हवा के गीला (वेट) बल्ब तापमान"
+            },
+            "D": {
+              "en": "air's dew point temperature",
+              "hi": "हवा का ओस बिंदु तापमान"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In a cooling tower or evaporative cooler, unsaturated air contacts water until it reaches 100% saturation. Step 2: Theoretically, water can be cooled down to the air's wet bulb temperature (WBT).",
+          "explanation_hi": "चरण 1: वाष्पीकरण शीतलन में पानी हवा के संपर्क में आकर ठंडा होता है। चरण 2: सैद्धांतिक रूप से पानी को हवा के गीला बल्ब तापमान (WBT) तक ठंडा किया जा सकता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Psychrometry",
+          "difficulty": "Medium",
+          "source_page": 40
+        },
+        {
+          "id": "RAC-049",
+          "question_en": "On psychrometric chart, wet bulb temperature lines are:",
+          "question_hi": "साइक्रोमेट्रिक चार्ट में, नम बल्ब की ताप रेखाएं कैसी होती हैं?",
+          "options": {
+            "A": {
+              "en": "horizontal",
+              "hi": "क्षैतिज"
+            },
+            "B": {
+              "en": "vertical",
+              "hi": "लम्बवत्"
+            },
+            "C": {
+              "en": "straight inclined sloping downward to the right",
+              "hi": "दायीं ओर नीचे की तरफ स्लोप में सीधी झुकी हुई"
+            },
+            "D": {
+              "en": "curved",
+              "hi": "वक्र"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: On a standard psychrometric chart, dry bulb lines are vertical and humidity ratio lines are horizontal. Step 2: Wet bulb temperature (WBT) lines are straight inclined lines sloping downward to the right.",
+          "explanation_hi": "चरण 1: साइक्रोमेट्रिक चार्ट पर शुष्क बल्ब रेखाएँ खड़ी और आर्द्रता रेखाएँ आड़ी होती हैं। चरण 2: नम बल्ब ताप (WBT) रेखाएँ दायीं ओर नीचे झुकी हुई सीधी रेखाएँ होती हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Medium",
+          "source_page": 40
+        },
+        {
+          "id": "RAC-050",
+          "question_en": "If air is heated without changing its moisture content, the dew point will:",
+          "question_hi": "यदि वायु के नमी कंटेन्ट को प्रभावित किए बिना गर्म किया जाता है, तो ड्यू पॉइंट क्या होगा?",
+          "options": {
+            "A": {
+              "en": "increase",
+              "hi": "बढ़ जाता है"
+            },
+            "B": {
+              "en": "decrease",
+              "hi": "घट जाता है"
+            },
+            "C": {
+              "en": "remain the same",
+              "hi": "समान रहता है"
+            },
+            "D": {
+              "en": "unpredictable",
+              "hi": "अप्रत्याशित रहता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Heating without changing moisture content is sensible heating (constant specific humidity). Step 2: Because dew point temperature depends solely on moisture content/vapour pressure, the dew point remains the same.",
+          "explanation_hi": "चरण 1: बिना नमी बदले हवा गर्म करना सेंसिबल हीटिंग है। चरण 2: चूँकि ओस बिंदु (dew point) सिर्फ नमी की मात्रा पर निर्भर करता है, इसलिए यह समान रहता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Psychrometry",
+          "difficulty": "Medium",
+          "source_page": 40
+        }
+      ]
+    }
+  },
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Basic Concept",
+      "Units & Conversion",
+      "Air Refrigeration Cycle",
+      "Refrigerants",
+      "Refrigerant Designation",
+      "Thermodynamics Law",
+      "Materials & Components",
+      "VCC & VAS Components",
+      "Vapour Absorption System",
+      "Vapour Compression System",
+      "Maintenance & Operations",
+      "Air Conditioning",
+      "Psychrometry"
+    ]
+  }
+}
