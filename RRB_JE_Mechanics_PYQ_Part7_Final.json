@@ -1,0 +1,1367 @@
+{
+  "part": "Part 7 (Sets 31–34)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers.PDF",
+  "note": "This completes the extracted unique questions from Chapter 01 (Mechanics, pages 11–76). Total across Parts 1–7 = 340 unique questions (PDF contains 354 numbered entries including minor exact reprints across exams).",
+  "sets": [
+    {
+      "set_number": 31,
+      "difficulty": "Medium",
+      "topic_focus": "Law of Motion & Kinematics (Final Remaining PYQs)",
+      "questions": [
+        {
+          "id": "Q301",
+          "question_en": "Choose the CORRECT graph for the motion of an object moving with linearly increasing acceleration with respect to time:",
+          "question_hi": "Samay ke sath linear roop se badhte hue twaran (acceleration) se gatisheel vastu ke liye sahi distance-time graph kaisa hoga?",
+          "options": {
+            "A": {
+              "en": "Linear curve (distance vs time)",
+              "hi": "Raikhik rekha (linear)"
+            },
+            "B": {
+              "en": "Cubic curve (x = t^3/6 + c1·t + c2)",
+              "hi": "Cubic curve (x = t^3/6 + c1·t + c2)"
+            },
+            "C": {
+              "en": "Parabolic curve",
+              "hi": "Parabolic curve"
+            },
+            "D": {
+              "en": "Constant horizontal line",
+              "hi": "Kshaitij seedhi rekha"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: a = t => dv/dt = t => v = t²/2 + c1. Step 2: dx/dt = t²/2 + c1 => x = t³/6 + c1·t + c2 (cubic relation).",
+          "explanation_hi": "Step 1: a = t ko do bar integrate karne par x = t³/6 + c1·t + c2 (cubic relation) milta hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 57
+        },
+        {
+          "id": "Q302",
+          "question_en": "If a rigid body is acted upon by a system of forces, this system may be reduced to a single resultant force whose magnitude, direction and line of action may be found out by graphic statics. This statement is known as:",
+          "question_hi": "Graphic statics dwara balon ke nikay ko ek single resultant force mein badalne ka kathan kya kehlata hai?",
+          "options": {
+            "A": {
+              "en": "Newton's second law",
+              "hi": "Newton ka dusra niyam"
+            },
+            "B": {
+              "en": "D'Alembert's Principle",
+              "hi": "D'Alembert's Principle"
+            },
+            "C": {
+              "en": "Coulomb's law",
+              "hi": "Coulomb's law"
+            },
+            "D": {
+              "en": "Newton's third law",
+              "hi": "Newton ka teesra niyam"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: As per the PDF, this is D'Alembert's Principle (rearranging F = ma as F + (-ma) = 0).",
+          "explanation_hi": "Step 1: PDF ke anusaar yah D'Alembert's Principle hai.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 58
+        },
+        {
+          "id": "Q303",
+          "question_en": "Opening a limca bottle is due to:",
+          "question_hi": "Limca ki bottle kholna kiske karan hota hai?",
+          "options": {
+            "A": {
+              "en": "Moment",
+              "hi": "Moment"
+            },
+            "B": {
+              "en": "Couple",
+              "hi": "Couple"
+            },
+            "C": {
+              "en": "Torque",
+              "hi": "Torque"
+            },
+            "D": {
+              "en": "Parallel force",
+              "hi": "Parallel force"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: As per the PDF answer key, opening a bottle cap uses a Moment.",
+          "explanation_hi": "Step 1: PDF answer key ke anusaar iska sahi uttar Moment hai.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 59
+        },
+        {
+          "id": "Q304",
+          "question_en": "For two points A and B located on a planar rigid body, the relative velocity between the two points:",
+          "question_hi": "Ek planar rigid body par sthit do binduon A aur B ke beech sapeksh veg (relative velocity) kaisa hota hai?",
+          "options": {
+            "A": {
+              "en": "should always be perpendicular to AB",
+              "hi": "hamesha AB ke lambvat hota hai"
+            },
+            "B": {
+              "en": "should always be perpendicular to AB when the body undergoes pure translation",
+              "hi": "shuddh sthanantaran par AB ke lambvat"
+            },
+            "C": {
+              "en": "should always be along AB",
+              "hi": "hamesha AB ke anudish"
+            },
+            "D": {
+              "en": "can be oriented along any direction",
+              "hi": "kisi bhi disha mein"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: V_AB = ω × r_AB. Because it is a cross product with r_AB, V_AB is always perpendicular to the line AB.",
+          "explanation_hi": "Step 1: V_AB = ω × r_AB, isliye relative velocity hamesha AB ke lambvat hoti hai.",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 59
+        },
+        {
+          "id": "Q305",
+          "question_en": "A ball is thrown up. The sum of kinetic and potential energies will be maximum at:",
+          "question_hi": "Ek gend upar fenki gayi hai. Gatij urja aur sthitij urja ka yog adhiktam kahan hoga?",
+          "options": {
+            "A": {
+              "en": "ground",
+              "hi": "zameen par"
+            },
+            "B": {
+              "en": "highest point",
+              "hi": "uchchtam bindu par"
+            },
+            "C": {
+              "en": "in the centre while going up",
+              "hi": "upar jate samay beech mein"
+            },
+            "D": {
+              "en": "at all points",
+              "hi": "sabhi binduon par saman"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: By conservation of mechanical energy (neglecting air resistance), KE + PE remains constant at all points.",
+          "explanation_hi": "Step 1: Urja sanrakshan ke niyam se KE + PE sabhi binduon par saman rehta hai.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 61
+        },
+        {
+          "id": "Q306",
+          "question_en": "The impulse of a body is equal to the change in its:",
+          "question_hi": "Kisi pind ka aaveg (impulse) kiske parivartan ke barabar hota hai?",
+          "options": {
+            "A": {
+              "en": "Force",
+              "hi": "Force"
+            },
+            "B": {
+              "en": "Acceleration",
+              "hi": "Acceleration"
+            },
+            "C": {
+              "en": "Momentum",
+              "hi": "Momentum (Samveg)"
+            },
+            "D": {
+              "en": "Displacement",
+              "hi": "Displacement"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Impulse = F × t = m·Δv = change in momentum.",
+          "explanation_hi": "Step 1: Impulse = samveg mein parivartan.",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 62
+        },
+        {
+          "id": "Q307",
+          "question_en": "The maximum difference between the actual physical centre of a body and its axis of rotation is called:",
+          "question_hi": "Kisi pind ke vastavik kendra aur uske ghurnan aksh ke beech adhiktam antar kya kehlata hai?",
+          "options": {
+            "A": {
+              "en": "Axial run out",
+              "hi": "Axial run out"
+            },
+            "B": {
+              "en": "Radial run out",
+              "hi": "Radial run out"
+            },
+            "C": {
+              "en": "Misalignment",
+              "hi": "Misalignment"
+            },
+            "D": {
+              "en": "Slip",
+              "hi": "Slip"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Variable eccentricity between the shaft centre and axis of rotation during steady rotation is radial run out.",
+          "explanation_hi": "Step 1: Is antar ko radial run out kehte hain.",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 62
+        },
+        {
+          "id": "Q308",
+          "question_en": "If we validate v = displacement/time using dimensional analysis, then the number of repeating variables (m) is:",
+          "question_hi": "Dimensional analysis se v = displacement/time validate karne par repeating variables (m) ki sankhya kya hai?",
+          "options": {
+            "A": {
+              "en": "3",
+              "hi": "3"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "1",
+              "hi": "1"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: As per the PDF answer key, m = 1.",
+          "explanation_hi": "Step 1: PDF answer key ke anusaar m = 1.",
+          "exam_name": "RRB Mumbai C&G SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 64
+        },
+        {
+          "id": "Q309",
+          "question_en": "A particle sliding down a smooth plane of length 19.86√2 m acquires a velocity of 19.86 m/sec. The inclination of the plane is:",
+          "question_hi": "19.86√2 m lambe chikne nat tal par fisalne par kan 19.86 m/s veg prapt karta hai. Tal ka jhukav kon kya hoga?",
+          "options": {
+            "A": {
+              "en": "30°",
+              "hi": "30°"
+            },
+            "B": {
+              "en": "45°",
+              "hi": "45°"
+            },
+            "C": {
+              "en": "60°",
+              "hi": "60°"
+            },
+            "D": {
+              "en": "75°",
+              "hi": "75°"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: v² = 2aS => 19.86² = 2a(19.86√2) => a = 19.86/(2√2) = g sin θ. Step 2: sin θ ≈ 0.716 => θ ≈ 45°.",
+          "explanation_hi": "Step 1: a = g sin θ = 19.86/(2√2). Step 2: θ ≈ 45°.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 64
+        },
+        {
+          "id": "Q310",
+          "question_en": "An object falls from the top of a tower and comes down half the height in 2 seconds. Total time taken to reach the ground is:",
+          "question_hi": "Ek vastu tower se girte samay 2 second mein aadhi oonchai tay karti hai. Zameen tak pahunchne ka kul samay kya hoga?",
+          "options": {
+            "A": {
+              "en": "2.8 s",
+              "hi": "2.8 s"
+            },
+            "B": {
+              "en": "3.2 s",
+              "hi": "3.2 s"
+            },
+            "C": {
+              "en": "4.0 s",
+              "hi": "4.0 s"
+            },
+            "D": {
+              "en": "4.5 s",
+              "hi": "4.5 s"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Half height S1 = 0.5 × 10 × 2² = 20 m. Step 2: Total height = 40 m. Step 3: 40 = 0.5 × 10 × t² => t = √8 ≈ 2.82 s.",
+          "explanation_hi": "Step 1: Aadhi oonchai = 20 m; kul oonchai = 40 m. Step 2: t = √(40/5) ≈ 2.8 s.",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 66
+        }
+      ]
+    },
+    {
+      "set_number": 32,
+      "difficulty": "Medium",
+      "topic_focus": "Work, Energy, Gravitation & Rotation (Final Remaining PYQs)",
+      "questions": [
+        {
+          "id": "Q311",
+          "question_en": "The quantity whose dimensions are M²L²T⁻³ could be the product of:",
+          "question_hi": "M²L²T⁻³ vimayein (dimensions) kiske gunanfal ki ho sakti hain?",
+          "options": {
+            "A": {
+              "en": "Force and velocity",
+              "hi": "Force aur velocity"
+            },
+            "B": {
+              "en": "Mass and Power",
+              "hi": "Mass aur Power"
+            },
+            "C": {
+              "en": "Force and pressure",
+              "hi": "Force aur pressure"
+            },
+            "D": {
+              "en": "Force and distance",
+              "hi": "Force aur distance"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Mass = [M]; Power = [ML²T⁻³]. Step 2: Mass × Power = [M²L²T⁻³].",
+          "explanation_hi": "Step 1: [M] × [ML²T⁻³] = [M²L²T⁻³].",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 67
+        },
+        {
+          "id": "Q312",
+          "question_en": "Force keeping the planets in a regular orbit is:",
+          "question_hi": "Grahon (planets) ko niyamit kaksha mein rakhne wala bal kaun sa hai?",
+          "options": {
+            "A": {
+              "en": "Electrostatic force",
+              "hi": "Electrostatic force"
+            },
+            "B": {
+              "en": "Magnetic force",
+              "hi": "Magnetic force"
+            },
+            "C": {
+              "en": "Nuclear force",
+              "hi": "Nuclear force"
+            },
+            "D": {
+              "en": "Gravitational force",
+              "hi": "Gravitational force (Gurutwakarshan bal)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Gravitational attraction between the Sun and planets keeps them in stable orbits.",
+          "explanation_hi": "Step 1: Gurutwakarshan bal grahon ko apni kaksha mein banaye rakhta hai.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 67
+        },
+        {
+          "id": "Q313",
+          "question_en": "A body of weight 100 N falls freely through 10 m against an atmospheric drag force of 5 N. Considering the body as the system, the work interaction is:",
+          "question_hi": "100 N bhar ki vastu 5 N vayu pratirodh ke viruddh 10 m neeche girti hai. Work interaction kitna hoga?",
+          "options": {
+            "A": {
+              "en": "1000 Nm",
+              "hi": "1000 Nm"
+            },
+            "B": {
+              "en": "1050 Nm",
+              "hi": "1050 Nm"
+            },
+            "C": {
+              "en": "950 Nm",
+              "hi": "950 Nm"
+            },
+            "D": {
+              "en": "50 Nm",
+              "hi": "50 Nm"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Work interaction against the external drag force = F_drag × d = 5 N × 10 m = 50 N-m.",
+          "explanation_hi": "Step 1: Drag force ke viruddh kiya gaya karya = 5 × 10 = 50 N-m.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 67
+        },
+        {
+          "id": "Q314",
+          "question_en": "A body of mass 5 kg is pushed up 2 m on a smooth 30° inclined plane by a force of 60 N parallel to the plane. The effective work done on the body is approximately:",
+          "question_hi": "5 kg ki vastu ko 30° nat tal par 60 N bal se 2 m upar dhakela gaya. Prabhaavi karya (effective work done) lagbhag kitna hoga?",
+          "options": {
+            "A": {
+              "en": "141.9 J",
+              "hi": "141.9 J"
+            },
+            "B": {
+              "en": "35.47 J",
+              "hi": "35.47 J"
+            },
+            "C": {
+              "en": "Zero",
+              "hi": "Zero"
+            },
+            "D": {
+              "en": "70.95 J",
+              "hi": "70.95 J"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Net force along plane F_net = 60 - mg sin 30° = 60 - 25 = 35 N (approx). Step 2: W = 35 × 2 = 70 J (≈ 70.95 J using g = 9.81).",
+          "explanation_hi": "Step 1: Net force = 60 - 25 = 35 N. Step 2: W = 35 × 2 ≈ 70.95 J.",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 68
+        },
+        {
+          "id": "Q315",
+          "question_en": "The piston of a vertical piston-cylinder device has a mass of 60 kg and cross-sectional area 0.04 m², placed in vacuum. What is the pressure of gas inside (g = 9.8 m/s²)?",
+          "question_hi": "60 kg aur 0.04 m² kshetrafal wala piston vacuum mein hai. Cylinder ke andar gas ka dabav (pressure) kya hoga?",
+          "options": {
+            "A": {
+              "en": "0.3 bar",
+              "hi": "0.3 bar"
+            },
+            "B": {
+              "en": "0.147 bar",
+              "hi": "0.147 bar"
+            },
+            "C": {
+              "en": "0.7 bar",
+              "hi": "0.7 bar"
+            },
+            "D": {
+              "en": "0 bar",
+              "hi": "0 bar"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: P = F/A = mg/A = (60 × 9.8) / 0.04 = 14,700 N/m². Step 2: In bar, P = 14,700 / 10⁵ = 0.147 bar.",
+          "explanation_hi": "Step 1: P = (60 × 9.8)/0.04 = 14,700 Pa = 0.147 bar.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 68
+        },
+        {
+          "id": "Q316",
+          "question_en": "If the x-component of a force is negative and the y-component is positive, the direction of that force must lie in the:",
+          "question_hi": "Yadi kisi bal ka x-ghatak rinatmak aur y-ghatak dhanatmak ho, to wah bal kis chaturthansh (quadrant) mein hoga?",
+          "options": {
+            "A": {
+              "en": "Second quadrant",
+              "hi": "Dusra chaturthansh (Second)"
+            },
+            "B": {
+              "en": "Third quadrant",
+              "hi": "Teesra chaturthansh (Third)"
+            },
+            "C": {
+              "en": "Fourth quadrant",
+              "hi": "Chautha chaturthansh (Fourth)"
+            },
+            "D": {
+              "en": "First quadrant",
+              "hi": "Pehla chaturthansh (First)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: (-x, +y) corresponds to the Second quadrant.",
+          "explanation_hi": "Step 1: (-x, +y) dusre quadrant mein sthit hota hai.",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 68
+        },
+        {
+          "id": "Q317",
+          "question_en": "Which of Newton's laws states that every action has an equal and opposite reaction?",
+          "question_hi": "Newton ka kaun sa niyam kehta hai ki har kriya ki barabar aur vipreet pratikriya hoti hai?",
+          "options": {
+            "A": {
+              "en": "Newton's first law of motion",
+              "hi": "Pehla niyam"
+            },
+            "B": {
+              "en": "Newton's second law of motion",
+              "hi": "Dusra niyam"
+            },
+            "C": {
+              "en": "Newton's third law of motion",
+              "hi": "Teesra niyam"
+            },
+            "D": {
+              "en": "Newton's fourth law of motion",
+              "hi": "Chautha niyam"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Newton's third law of motion is the law of action and reaction.",
+          "explanation_hi": "Step 1: Newton ka teesra niyam kriya-pratikriya ka niyam hai.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 69
+        },
+        {
+          "id": "Q318",
+          "question_en": "When a lift is going down freely, the apparent weight of a man compared to his original weight is:",
+          "question_hi": "Jab lift neeche gir rahi ho, to aadmi ka aabhasi bhar asli bhar ki tulna mein kaisa hota hai?",
+          "options": {
+            "A": {
+              "en": "Less",
+              "hi": "Kam (Less)"
+            },
+            "B": {
+              "en": "More",
+              "hi": "Adhik"
+            },
+            "C": {
+              "en": "Equal",
+              "hi": "Barabar"
+            },
+            "D": {
+              "en": "none of the above",
+              "hi": "inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Going down with acceleration gives R = m(g - a) < mg.",
+          "explanation_hi": "Step 1: R = m(g - a) < mg, isliye bhar kam lagta hai.",
+          "exam_name": "RRB Mumbai C&G SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 69
+        },
+        {
+          "id": "Q319",
+          "question_en": "The normal velocity ratio in a belt drive is around:",
+          "question_hi": "Belt drive mein samanya velocity ratio lagbhag kitna hota hai?",
+          "options": {
+            "A": {
+              "en": "30",
+              "hi": "30"
+            },
+            "B": {
+              "en": "20",
+              "hi": "20"
+            },
+            "C": {
+              "en": "10",
+              "hi": "10"
+            },
+            "D": {
+              "en": "3 to 4",
+              "hi": "3 se 4"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Normal flat belt drives typically operate at a velocity ratio around 3 to 4.",
+          "explanation_hi": "Step 1: Samanya belt drive mein velocity ratio 3 se 4 ke aas-paas hota hai.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 70
+        },
+        {
+          "id": "Q320",
+          "question_en": "Choose the CORRECT equation for acceleration in terms of distance (s) and velocity (v):",
+          "question_hi": "Doori (s) aur veg (v) ke roop mein twaran (acceleration) ka sahi samikaran chunein:",
+          "options": {
+            "A": {
+              "en": "a = dS/dt",
+              "hi": "a = dS/dt"
+            },
+            "B": {
+              "en": "a = d^2S/dt^2",
+              "hi": "a = d^2S/dt^2"
+            },
+            "C": {
+              "en": "a = dV/dt",
+              "hi": "a = dV/dt"
+            },
+            "D": {
+              "en": "both a = d^2S/dt^2 and a = dV/dt",
+              "hi": "dono d^2S/dt^2 aur dV/dt"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Acceleration is dV/dt, and since V = dS/dt, a = d²S/dt² as well.",
+          "explanation_hi": "Step 1: a = dV/dt = d²S/dt².",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 70
+        }
+      ]
+    },
+    {
+      "set_number": 33,
+      "difficulty": "Advanced",
+      "topic_focus": "Remaining Mechanics Numericals & Conservation Laws",
+      "questions": [
+        {
+          "id": "Q321",
+          "question_en": "A body is moving in a circular path with radius 'r'. The relation between its linear velocity 'v' and angular velocity 'ω' is:",
+          "question_hi": "Trijya 'r' ke vrittakar path par linear velocity 'v' aur angular velocity 'ω' mein kya sambandh hai?",
+          "options": {
+            "A": {
+              "en": "v = r·ω^2",
+              "hi": "v = r·ω^2"
+            },
+            "B": {
+              "en": "v = ω/r",
+              "hi": "v = ω/r"
+            },
+            "C": {
+              "en": "v = r/ω",
+              "hi": "v = r/ω"
+            },
+            "D": {
+              "en": "None of the above (v = r·ω)",
+              "hi": "Inmein se koi nahi (v = r·ω)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Linear velocity v = r·ω, which is not listed in A, B, or C.",
+          "explanation_hi": "Step 1: Sahi sambandh v = r·ω hai.",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 70
+        },
+        {
+          "id": "Q322",
+          "question_en": "A ball dropped vertically hits the floor with velocity 9 m/s and bounces to a height of 1.2 m. Coefficient of restitution e is:",
+          "question_hi": "9 m/s veg se farsh se takra kar gend 1.2 m uchhalti hai. Coefficient of restitution e kya hoga?",
+          "options": {
+            "A": {
+              "en": "0.54",
+              "hi": "0.54"
+            },
+            "B": {
+              "en": "zero",
+              "hi": "zero"
+            },
+            "C": {
+              "en": "1",
+              "hi": "1"
+            },
+            "D": {
+              "en": "0.27",
+              "hi": "0.27"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Drop height h = v²/(2g) = 81/(2×9.81) = 4.128 m. Step 2: e = √(1.2 / 4.128) = √0.2907 ≈ 0.54.",
+          "explanation_hi": "Step 1: h = 81/(19.62) = 4.13 m. Step 2: e = √(1.2/4.13) ≈ 0.54.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 70
+        },
+        {
+          "id": "Q323",
+          "question_en": "A body is dropped from rest at height 'h'. It covers a distance of 9h/25 in the 10th second. Determine the height 'h' (g = 10 m/s²):",
+          "question_hi": "Viram se h oonchai se giraya gaya pind 10vein second mein 9h/25 doori tay karta hai. Oonchai h kya hogi?",
+          "options": {
+            "A": {
+              "en": "115 m",
+              "hi": "115 m"
+            },
+            "B": {
+              "en": "125 m",
+              "hi": "125 m"
+            },
+            "C": {
+              "en": "126 m",
+              "hi": "126 m"
+            },
+            "D": {
+              "en": "264 m",
+              "hi": "264 m"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: S_n = u + (g/2)(2n - 1). Step 2: 9h/25 = 0 + (10/2)(19) = 95. Step 3: h = (95 × 25)/9 ≈ 264 m.",
+          "explanation_hi": "Step 1: 9h/25 = 5 × 19 = 95. Step 2: h = 2375 / 9 ≈ 264 m.",
+          "exam_name": "RRB Allahabad JE / Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 70
+        },
+        {
+          "id": "Q324",
+          "question_en": "The principle of conservation of energy cannot be applied in which of the following cases?",
+          "question_hi": "Urja sanrakshan ka siddhant inmein se kis sthiti mein lagu NAHI ho sakta?",
+          "options": {
+            "A": {
+              "en": "body sliding down a rough inclined plane",
+              "hi": "khurdure nat tal par fisalta pind"
+            },
+            "B": {
+              "en": "simple pendulum",
+              "hi": "saral lolak"
+            },
+            "C": {
+              "en": "flow through a venturi tube",
+              "hi": "venturi tube se pravah"
+            },
+            "D": {
+              "en": "a particle moving in a gravitational field",
+              "hi": "gurutva kshetra mein gatisheel kan"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Friction on a rough inclined plane dissipates mechanical energy as heat, so mechanical energy is not conserved.",
+          "explanation_hi": "Step 1: Khurdure nat tal par gharshan se urja nasht hoti hai.",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Medium",
+          "source_page": 73
+        },
+        {
+          "id": "Q325",
+          "question_en": "The potential energy of a vertically raised body is ______ the kinetic energy of a vertically falling body.",
+          "question_hi": "Upar uthaye gaye pind ki sthitij urja, neeche girte pind ki gatij urja ke ______ hoti hai.",
+          "options": {
+            "A": {
+              "en": "equal to",
+              "hi": "barabar (equal to)"
+            },
+            "B": {
+              "en": "less than",
+              "hi": "kam"
+            },
+            "C": {
+              "en": "greater than",
+              "hi": "adhik"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By conservation of mechanical energy, PE lost = KE gained.",
+          "explanation_hi": "Step 1: Urja sanrakshan se dono barabar hote hain.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Basic",
+          "source_page": 73
+        },
+        {
+          "id": "Q326",
+          "question_en": "When the spring of a watch is wound, it will possess:",
+          "question_hi": "Ghadi ki spring mein chabi bharne par usme kaun si urja sanchit hoti hai?",
+          "options": {
+            "A": {
+              "en": "strain energy",
+              "hi": "strain energy (vikriti urja)"
+            },
+            "B": {
+              "en": "kinetic energy",
+              "hi": "kinetic energy"
+            },
+            "C": {
+              "en": "heat energy",
+              "hi": "heat energy"
+            },
+            "D": {
+              "en": "electrical energy",
+              "hi": "electrical energy"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Elastic deformation of the spring stores strain energy E = (1/2)kx².",
+          "explanation_hi": "Step 1: Spring mein strain energy (1/2)kx² store hoti hai.",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Basic",
+          "source_page": 73
+        },
+        {
+          "id": "Q327",
+          "question_en": "The sum of kinetic and potential energy of a falling body:",
+          "question_hi": "Girte hue pind ki gatij aur sthitij urja ka yog:",
+          "options": {
+            "A": {
+              "en": "is constant at all points",
+              "hi": "sabhi binduon par sthir rehta hai"
+            },
+            "B": {
+              "en": "varies from point to point",
+              "hi": "alag-alag binduon par badalta hai"
+            },
+            "C": {
+              "en": "is maximum at starting and goes on increasing",
+              "hi": "shuru mein adhiktam aur badhta rehta hai"
+            },
+            "D": {
+              "en": "is maximum at starting and goes on decreasing",
+              "hi": "shuru mein adhiktam aur ghatta rehta hai"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Total mechanical energy (KE + PE) remains constant throughout free fall.",
+          "explanation_hi": "Step 1: Free fall ke dauran KE + PE har bindu par sthir rehta hai.",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Basic",
+          "source_page": 73
+        },
+        {
+          "id": "Q328",
+          "question_en": "Pick up the correct statement regarding kinetic energy before and after inelastic impact:",
+          "question_hi": "Takkar se pehle aur baad mein gatij urja ke bare mein sahi kathan chunein:",
+          "options": {
+            "A": {
+              "en": "KE before impact equals KE after impact",
+              "hi": "barabar hoti hai"
+            },
+            "B": {
+              "en": "KE before impact is less than KE after impact",
+              "hi": "pehle kam hoti hai"
+            },
+            "C": {
+              "en": "KE before impact is more than that after impact",
+              "hi": "pehle ki KE baad ki KE se adhik hoti hai"
+            },
+            "D": {
+              "en": "KE remains constant",
+              "hi": "sthir rehti hai"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: During inelastic impact, some kinetic energy is lost as heat and sound, so KE_before > KE_after.",
+          "explanation_hi": "Step 1: Takkar mein urja ki hani hone se KE_before > KE_after hoti hai.",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Medium",
+          "source_page": 74
+        },
+        {
+          "id": "Q329",
+          "question_en": "The total momentum of a system of masses in any one direction remains constant, unless acted upon by an external force in that direction. This is called:",
+          "question_hi": "Kisi disha mein kul samveg sthir rehta hai jab tak koi bahya bal na lage. Yah kathan hai:",
+          "options": {
+            "A": {
+              "en": "Principle of conservation of energy",
+              "hi": "Urja sanrakshan ka siddhant"
+            },
+            "B": {
+              "en": "Newton's first law of motion",
+              "hi": "Newton ka pehla niyam"
+            },
+            "C": {
+              "en": "Principle of conservation of momentum",
+              "hi": "Samveg sanrakshan ka siddhant"
+            },
+            "D": {
+              "en": "Law of transmissibility of forces",
+              "hi": "Law of transmissibility"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: This is the exact statement of the Principle of Conservation of Momentum.",
+          "explanation_hi": "Step 1: Yah samveg sanrakshan ka siddhant hai.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "Q330",
+          "question_en": "What is the unit of moment of inertia of an area in the SI system?",
+          "question_hi": "SI pranali mein area moment of inertia ki unit kya hai?",
+          "options": {
+            "A": {
+              "en": "kg-m^2",
+              "hi": "kg-m^2"
+            },
+            "B": {
+              "en": "m^4",
+              "hi": "m^4"
+            },
+            "C": {
+              "en": "N-m",
+              "hi": "N-m"
+            },
+            "D": {
+              "en": "m^2/kg",
+              "hi": "m^2/kg"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Area moment of inertia I = A·k² has unit m⁴.",
+          "explanation_hi": "Step 1: Area M.I. ki SI unit m⁴ hoti hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 50
+        }
+      ]
+    },
+    {
+      "set_number": 34,
+      "difficulty": "Basic",
+      "topic_focus": "Friction & CG Match Final Review",
+      "questions": [
+        {
+          "id": "Q331",
+          "question_en": "Match the CG: (a) Rectangle, (b) Triangle, (c) Circle, (d) Semicircle, (e) Hemisphere, (f) Right circular cone",
+          "question_hi": "CG milan karein: (a) Rectangle, (b) Triangle, (c) Circle, (d) Semicircle, (e) Hemisphere, (f) Right circular cone",
+          "options": {
+            "A": {
+              "en": "(ii), (v), (i), (iii), (vi), (iv)",
+              "hi": "(ii), (v), (i), (iii), (vi), (iv)"
+            },
+            "B": {
+              "en": "(i), (vi), (i), (iii), (v), (iv)",
+              "hi": "(i), (vi), (i), (iii), (v), (iv)"
+            },
+            "C": {
+              "en": "(ii), (vi), (iii), (i), (v), (iv)",
+              "hi": "(ii), (vi), (iii), (i), (v), (iv)"
+            },
+            "D": {
+              "en": "(iii), (iv), (i), (ii), (vi), (v)",
+              "hi": "(iii), (iv), (i), (ii), (vi), (v)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Standard CG locations: Rectangle-diagonals, Triangle-medians, Circle-centre, Semicircle-4r/3π, Hemisphere-3r/8, Cone-h/4.",
+          "explanation_hi": "Standard CG positions: Rectangle-diagonals, Triangle-medians, Circle-centre, Semicircle-4r/3π, Hemisphere-3r/8, Cone-h/4.",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Medium",
+          "source_page": 47
+        },
+        {
+          "id": "Q332",
+          "question_en": "A section shown with top 40 mm, total height 100 mm, web 20 mm (symmetric) has moment of inertia about X-axis:",
+          "question_hi": "Sammit section ka X-axis ke about M.I. kitna hoga?",
+          "options": {
+            "A": {
+              "en": "413.34×10^3 mm^4",
+              "hi": "413.34×10^3 mm^4"
+            },
+            "B": {
+              "en": "313.72×10^3 mm^4",
+              "hi": "313.72×10^3 mm^4"
+            },
+            "C": {
+              "en": "212.46×10^3 mm^4",
+              "hi": "212.46×10^3 mm^4"
+            },
+            "D": {
+              "en": "443.35×10^3 mm^4",
+              "hi": "443.35×10^3 mm^4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: I_xx = (100×20³)/12 + 2[(20×20³)/12 + 400×20²] = 413.34×10³ mm⁴.",
+          "explanation_hi": "Step 1: I_xx = 413.34×10³ mm⁴.",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 46
+        },
+        {
+          "id": "Q333",
+          "question_en": "Moment of inertia of a circular section of diameter d about its diameter axis is:",
+          "question_hi": "d vyas wale circular section ka vyas aksh par MOI kya hai?",
+          "options": {
+            "A": {
+              "en": "πd^4/64",
+              "hi": "πd^4/64"
+            },
+            "B": {
+              "en": "πd^4/16",
+              "hi": "πd^4/16"
+            },
+            "C": {
+              "en": "πd^3/64",
+              "hi": "πd^3/64"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Standard formula for solid circle about diameter is πd⁴/64.",
+          "explanation_hi": "Step 1: Standard formula πd⁴/64 hai.",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 49
+        },
+        {
+          "id": "Q334",
+          "question_en": "A body is projected vertically upward; its total time of flight equals:",
+          "question_hi": "Seedha upar fenke gaye pind ka kul uddayan kal hota hai:",
+          "options": {
+            "A": {
+              "en": "u/g",
+              "hi": "u/g"
+            },
+            "B": {
+              "en": "2u/g",
+              "hi": "2u/g"
+            },
+            "C": {
+              "en": "u^2/2g",
+              "hi": "u^2/2g"
+            },
+            "D": {
+              "en": "u/2g",
+              "hi": "u/2g"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Ascent time = u/g, descent time = u/g, total T = 2u/g.",
+          "explanation_hi": "Step 1: Upar + neeche = 2u/g.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Basic",
+          "source_page": 51
+        },
+        {
+          "id": "Q335",
+          "question_en": "The static friction force:",
+          "question_hi": "Sthaitik gharshan bal:",
+          "options": {
+            "A": {
+              "en": "bears a constant ratio to normal reaction",
+              "hi": "abhilamb pratikriya se sthir anupat rakhta hai"
+            },
+            "B": {
+              "en": "is independent of area of contact",
+              "hi": "sampark kshetrafal se swatantra hota hai"
+            },
+            "C": {
+              "en": "acts opposite to tendency of motion",
+              "hi": "gati ki pravritti ke vipreet lagta hai"
+            },
+            "D": {
+              "en": "all of the above",
+              "hi": "upari sabhi"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: All three statements are fundamental laws of static friction.",
+          "explanation_hi": "Step 1: Teeno kathan sthaitik gharshan ke niyam hain.",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 32
+        },
+        {
+          "id": "Q336",
+          "question_en": "Which option is INCORRECT about friction?",
+          "question_hi": "Gharshan ke bare mein kaun sa vikalp GALAT hai?",
+          "options": {
+            "A": {
+              "en": "Friction produces heat",
+              "hi": "Gharshan ushma paida karta hai"
+            },
+            "B": {
+              "en": "Leads to decrease in velocity",
+              "hi": "Veg ghatata hai"
+            },
+            "C": {
+              "en": "Leads to increase in velocity",
+              "hi": "Veg badhata hai"
+            },
+            "D": {
+              "en": "Can stop a moving object",
+              "hi": "Chalti vastu ko rok sakta hai"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Friction opposes relative motion and does not increase the velocity of an object moving across a surface.",
+          "explanation_hi": "Step 1: Gharshan gati ka virodh karta hai, veg badhata nahi.",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 32
+        },
+        {
+          "id": "Q337",
+          "question_en": "The frictional force which acts on the body when the body tends to move is known as:",
+          "question_hi": "Jab pind chalne ki pravritti rakhta hai to lagne wala gharshan bal kehlata hai:",
+          "options": {
+            "A": {
+              "en": "normal reaction",
+              "hi": "normal reaction"
+            },
+            "B": {
+              "en": "limiting force of friction",
+              "hi": "limiting force of friction"
+            },
+            "C": {
+              "en": "gravitational force",
+              "hi": "gravitational force"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Limiting friction is the maximum static friction before motion begins.",
+          "explanation_hi": "Step 1: Isse limiting force of friction kehte hain.",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 33
+        },
+        {
+          "id": "Q338",
+          "question_en": "Rolling friction is the friction experienced by a body when the body:",
+          "question_hi": "Lotnik gharshan (rolling friction) tab lagta hai jab pind:",
+          "options": {
+            "A": {
+              "en": "is in motion",
+              "hi": "gati mein ho"
+            },
+            "B": {
+              "en": "is at rest",
+              "hi": "viram mein ho"
+            },
+            "C": {
+              "en": "just begins to slide",
+              "hi": "theek fisalne wala ho"
+            },
+            "D": {
+              "en": "none of the above (rolls over another body)",
+              "hi": "inmein se koi nahi (dusre par ludhakta ho)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Rolling friction occurs specifically when a body rolls over another surface.",
+          "explanation_hi": "Step 1: Rolling friction tab lagta hai jab koi vastu dusri par ludhakti hai.",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 33
+        },
+        {
+          "id": "Q339",
+          "question_en": "The maximum frictional force when motion is impending is known as:",
+          "question_hi": "Gati shuru hone se theek pehle ka adhiktam gharshan bal kehlata hai:",
+          "options": {
+            "A": {
+              "en": "Limiting friction",
+              "hi": "Limiting friction"
+            },
+            "B": {
+              "en": "Dynamic friction",
+              "hi": "Dynamic friction"
+            },
+            "C": {
+              "en": "Static friction",
+              "hi": "Static friction"
+            },
+            "D": {
+              "en": "Sliding friction",
+              "hi": "Sliding friction"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Maximum static friction at impending motion is limiting friction.",
+          "explanation_hi": "Step 1: Isse limiting friction kehte hain.",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 36
+        },
+        {
+          "id": "Q340",
+          "question_en": "Angle of friction is defined as:",
+          "question_hi": "Gharshan kon (angle of friction) ki paribhasha hai:",
+          "options": {
+            "A": {
+              "en": "Angle between normal reaction and resultant of normal reaction & limiting friction",
+              "hi": "Abhilamb pratikriya aur parinami ke beech ka kon"
+            },
+            "B": {
+              "en": "Ratio of limiting friction and normal reaction",
+              "hi": "Anupat"
+            },
+            "C": {
+              "en": "Ratio of static and dynamic friction",
+              "hi": "Static aur dynamic ka anupat"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Angle of friction φ = tan⁻¹(F/R).",
+          "explanation_hi": "Step 1: φ abhilamb pratikriya aur parinami ke beech ka kon hai.",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 34
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 4,
+    "total_questions": 40,
+    "types_covered": [
+      "Friction",
+      "Law of Conservation of Energy",
+      "Law of Motion",
+      "Moment",
+      "Moment of Inertia and Radius of Gyration",
+      "Motion of Projectile"
+    ]
+  }
+}

@@ -1,0 +1,1706 @@
+{
+  "part": "Part 2 (Sets 6–10)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers.PDF",
+  "sets": [
+    {
+      "set_number": 6,
+      "difficulty": "Advanced",
+      "topic_focus": "Law of Forces, Lami's Theorem & Equilibrium (Advanced Numericals)",
+      "questions": [
+        {
+          "id": "Q51",
+          "question_en": "Two equal forces F act at an angle θ. The resultant force is given by which of the following expressions?",
+          "question_hi": "जब दो बराबर बल F एक दूसरे से θ कोण पर कार्य करते हैं, तो परिणामी बल का व्यंजक क्या होता है?",
+          "options": {
+            "A": {
+              "en": "R = F1 - F2",
+              "hi": "R = F1 - F2"
+            },
+            "B": {
+              "en": "R = F1 + F2",
+              "hi": "R = F1 + F2"
+            },
+            "C": {
+              "en": "R = 2F cos(θ/2)",
+              "hi": "R = 2F cos(θ/2)"
+            },
+            "D": {
+              "en": "R = 2F sin(θ/2)",
+              "hi": "R = 2F sin(θ/2)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: R = √(F² + F² + 2F·F·cos θ) = √(2F²(1 + cos θ)). Step 2: Using 1 + cos θ = 2cos²(θ/2), R = √(4F²cos²(θ/2)) = 2F cos(θ/2).",
+          "explanation_hi": "चरण 1: R = √(F² + F² + 2F² cos θ) = √(2F²(1 + cos θ))। चरण 2: 1 + cos θ = 2cos²(θ/2) रखने पर R = √(4F²cos²(θ/2)) = 2F cos(θ/2)।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": "Q52",
+          "question_en": "If three coplanar concurrent forces acting at a point 'O' are in equilibrium with angles 120° (opposite T1), 150° (opposite T2), and 90° (opposite T3), then the ratios T1/T2 and T1/T3 respectively are:",
+          "question_hi": "यदि बिंदु 'O' पर कार्य करने वाले तीन समतलीय संगामी बल संतुलन में हैं और T1, T2, T3 के विपरीत कोण क्रमशः 120°, 150° और 90° हैं, तो अनुपात T1/T2 और T1/T3 क्रमशः क्या होंगे?",
+          "options": {
+            "A": {
+              "en": "√3 and √3/2",
+              "hi": "√3 और √3/2"
+            },
+            "B": {
+              "en": "√(3/2) and √3",
+              "hi": "√(3/2) और √3"
+            },
+            "C": {
+              "en": "1 and 1/2",
+              "hi": "1 और 1/2"
+            },
+            "D": {
+              "en": "1/2 and 1",
+              "hi": "1/2 और 1"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By Lami's Theorem, T1/sin 120° = T2/sin 150° = T3/sin 90°. Step 2: T1/T2 = (√3/2)/(1/2) = √3. Step 3: T1/T3 = (√3/2)/1 = √3/2.",
+          "explanation_hi": "चरण 1: लामी प्रमेय से T1/sin 120° = T2/sin 150° = T3/sin 90°। चरण 2: T1/T2 = (√3/2)/(1/2) = √3। चरण 3: T1/T3 = (√3/2)/1 = √3/2।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 16
+        },
+        {
+          "id": "Q53",
+          "question_en": "Two forces act at an angle of 120°. If the greater force is 50 N and their resultant is perpendicular to the smaller force, the smaller force is:",
+          "question_hi": "दो बल 120° के कोण पर कार्य करते हैं। यदि बड़ा बल 50 N है और उनका परिणामी छोटे बल के लंबवत है, तो छोटा बल कितना होगा?",
+          "options": {
+            "A": {
+              "en": "20 N",
+              "hi": "20 N"
+            },
+            "B": {
+              "en": "25 N",
+              "hi": "25 N"
+            },
+            "C": {
+              "en": "30 N",
+              "hi": "30 N"
+            },
+            "D": {
+              "en": "35 N",
+              "hi": "35 N"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Since resultant is perpendicular to smaller force Q, Q + P·cos 120° = 0. Step 2: Q + 50 × (-0.5) = 0 => Q = 25 N.",
+          "explanation_hi": "चरण 1: चूँकि परिणामी छोटे बल Q के लंबवत है, इसलिए Q + P·cos 120° = 0। चरण 2: Q + 50 × (-1/2) = 0 => Q = 25 N।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 17
+        },
+        {
+          "id": "Q54",
+          "question_en": "A weight of 1000 N is supported by two chains making angles of 30° and 60° with the horizontal respectively. What will be the tension in Chain-1 and Chain-2 respectively?",
+          "question_hi": "1000 N का एक भार क्षैतिज से क्रमशः 30° और 60° का कोण बनाने वाली दो चेनों द्वारा लटकाया गया है। चेन-1 और चेन-2 में तनाव क्रमशः क्या होगा?",
+          "options": {
+            "A": {
+              "en": "500 N; 866 N",
+              "hi": "500 N; 866 N"
+            },
+            "B": {
+              "en": "500 N; 433 N",
+              "hi": "500 N; 433 N"
+            },
+            "C": {
+              "en": "1000 N; 866 N",
+              "hi": "1000 N; 866 N"
+            },
+            "D": {
+              "en": "1000 N; 433 N",
+              "hi": "1000 N; 433 N"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By Lami's theorem, 1000/sin 90° = T1/sin 150° = T2/sin 120°. Step 2: T1 = 1000 × 0.5 = 500 N. Step 3: T2 = 1000 × 0.866 = 866 N.",
+          "explanation_hi": "चरण 1: लामी प्रमेय से 1000/sin 90° = T1/sin 150° = T2/sin 120°। चरण 2: T1 = 1000 × 0.5 = 500 N। चरण 3: T2 = 1000 × 0.866 = 866 N।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 17
+        },
+        {
+          "id": "Q55",
+          "question_en": "Four forces P, 2P, 3P & 4P act along the sides of a square, taken in order. The resultant force is:",
+          "question_hi": "एक वर्ग की भुजाओं के अनुदिश क्रमशः चार बल P, 2P, 3P और 4P कार्य कर रहे हैं। इनका परिणामी बल क्या होगा?",
+          "options": {
+            "A": {
+              "en": "zero",
+              "hi": "शून्य"
+            },
+            "B": {
+              "en": "√5 P",
+              "hi": "√5 P"
+            },
+            "C": {
+              "en": "2√2 P",
+              "hi": "2√2 P"
+            },
+            "D": {
+              "en": "2P",
+              "hi": "2P"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: ΣH = 3P - P = 2P. Step 2: ΣV = 4P - 2P = 2P. Step 3: R = √((2P)² + (2P)²) = √(8P²) = 2√2 P.",
+          "explanation_hi": "चरण 1: ΣH = 3P - P = 2P। चरण 2: ΣV = 4P - 2P = 2P। चरण 3: R = √((2P)² + (2P)²) = 2√2 P।",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 19
+        },
+        {
+          "id": "Q56",
+          "question_en": "Two equal forces are acting at a point with an angle of 60° between them. The magnitude of each force, if the resultant force is 36 N, is:",
+          "question_hi": "दो बराबर बल किसी बिंदु पर 60° के कोण पर कार्य कर रहे हैं। यदि परिणामी बल 36 N है, तो प्रत्येक बल का परिमाण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "15.63 N",
+              "hi": "15.63 N"
+            },
+            "B": {
+              "en": "25.12 N",
+              "hi": "25.12 N"
+            },
+            "C": {
+              "en": "20.78 N",
+              "hi": "20.78 N"
+            },
+            "D": {
+              "en": "17.89 N",
+              "hi": "17.89 N"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: R = √(P² + P² + 2P² cos 60°) = P√3. Step 2: P√3 = 36 => P = 36/1.732 = 20.78 N.",
+          "explanation_hi": "चरण 1: R = P√3। चरण 2: P√3 = 36 => P = 36 / 1.732 = 20.78 N।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": "Q57",
+          "question_en": "A drum weighing 60 N and holding 40 kgf of water is raised from a well by means of a wheel and axle with an effort of 120 N. Its mechanical advantage (MA) will be:",
+          "question_hi": "60 N भार का एक ड्रम जिसमें 40 kgf पानी भरा है, को एक व्हील और एक्सल से 120 N प्रयास (effort) लगाकर कुएँ से उठाया जाता है। इसका यांत्रिक लाभ (MA) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.83",
+              "hi": "0.83"
+            },
+            "B": {
+              "en": "4.5",
+              "hi": "4.5"
+            },
+            "C": {
+              "en": "3.77",
+              "hi": "3.77"
+            },
+            "D": {
+              "en": "3",
+              "hi": "3"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Total load W = 60 + (40 × 9.81) = 452.4 N. Step 2: Effort P = 120 N. Step 3: MA = W/P = 452.4/120 = 3.77.",
+          "explanation_hi": "चरण 1: कुल भार W = 60 + (40 × 9.81) = 452.4 N। चरण 2: प्रयास P = 120 N। चरण 3: MA = W/P = 452.4/120 = 3.77।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45 pm",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 15
+        },
+        {
+          "id": "Q58",
+          "question_en": "An electric light fixture weighing 200 N is supported by two wires. If the angles from Lami's theorem are 155°, 130° and 75° (opposite 200 N), determine the tensile force T1 in wire BC:",
+          "question_hi": "200 N भार वाला एक इलेक्ट्रिक लाइट फिक्स्चर दो तारों से लटका है। यदि लामी प्रमेय के अनुसार कोण 155° (T1 के विपरीत), 130° और 75° (200 N के विपरीत) हैं, तो तार BC में तनाव T1 ज्ञात करें:",
+          "options": {
+            "A": {
+              "en": "20 N",
+              "hi": "20 N"
+            },
+            "B": {
+              "en": "87.5 N",
+              "hi": "87.5 N"
+            },
+            "C": {
+              "en": "158.6 N",
+              "hi": "158.6 N"
+            },
+            "D": {
+              "en": "120 N",
+              "hi": "120 N"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: T1/sin 155° = 200/sin 75°. Step 2: T1 = 200 × (sin 155° / sin 75°) ≈ 87.5 N.",
+          "explanation_hi": "चरण 1: T1/sin 155° = 200/sin 75°। चरण 2: T1 = 200 × (sin 155° / sin 75°) ≈ 87.5 N।",
+          "exam_name": "RRB Bhopal Section Engineer",
+          "exam_year": "2002",
+          "exam_date": "24.11.2002",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": "Q59",
+          "question_en": "The centre of gravity of a quadrant of a circle lies along its central radius at a distance of:",
+          "question_hi": "एक वृत्त के चतुर्थांश (quadrant) का गुरुत्व केंद्र उसकी केंद्रीय त्रिज्या पर केंद्र से कितनी दूरी पर स्थित होता है?",
+          "options": {
+            "A": {
+              "en": "0.3 R",
+              "hi": "0.3 R"
+            },
+            "B": {
+              "en": "0.424 R",
+              "hi": "0.424 R"
+            },
+            "C": {
+              "en": "0.5 R",
+              "hi": "0.5 R"
+            },
+            "D": {
+              "en": "0.6 R",
+              "hi": "0.6 R"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: x̄ = ȳ = 4R/(3π). Step 2: Distance along central radius = √(x̄² + ȳ²) = (4R/(3π))√2 ≈ 0.600 R.",
+          "explanation_hi": "चरण 1: x̄ = ȳ = 4R/(3π)। चरण 2: केंद्रीय त्रिज्या पर दूरी = (4R/(3π)) × √2 ≈ 0.6 R।",
+          "exam_name": "Konkan Railway STA / RRB Bangalore SE",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "Q60",
+          "question_en": "Three parallel forces F1, F2 and F3 act on a log in equilibrium. If F1 = 250 N, F3 = 1000 N, and the distance between F1 and F2 is 1.0 m, then what is the distance of F2 from F3?",
+          "question_hi": "तीन समानांतर बल F1 = 250 N, F2 और F3 = 1000 N एक लट्ठे पर संतुलन में कार्य कर रहे हैं। यदि F1 और F2 के बीच की दूरी 1.0 m है, तो F2 की F3 से दूरी क्या होगी?",
+          "options": {
+            "A": {
+              "en": "0.50 m",
+              "hi": "0.50 m"
+            },
+            "B": {
+              "en": "0.25 m",
+              "hi": "0.25 m"
+            },
+            "C": {
+              "en": "0.75 m",
+              "hi": "0.75 m"
+            },
+            "D": {
+              "en": "0.15 m",
+              "hi": "0.15 m"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: F2 = F1 + F3 = 250 + 1000 = 1250 N. Step 2: Taking moments about F1 point: 1000(1 + x) = 1250 × 1 => 1 + x = 1.25 => x = 0.25 m.",
+          "explanation_hi": "चरण 1: F2 = 250 + 1000 = 1250 N। चरण 2: F1 के परितः आघूर्ण लेने पर: 1000(1 + x) = 1250 × 1 => x = 0.25 m।",
+          "exam_name": "RRB SSE/JE (as in PDF)",
+          "exam_year": "Not mentioned",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Advanced",
+          "source_page": 22
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "difficulty": "Advanced",
+      "topic_focus": "Friction, Ladder, Screw Jack & Inclined Plane (Advanced)",
+      "questions": [
+        {
+          "id": "Q61",
+          "question_en": "If 'α' is the helix angle and 'φ' is the angle of friction then, when will the efficiency of a screw jack be maximum?",
+          "question_hi": "यदि 'α' हेलिक्स कोण और 'φ' घर्षण कोण है, तो स्क्रू जैक की दक्षता अधिकतम कब होगी?",
+          "options": {
+            "A": {
+              "en": "α = 90° + φ",
+              "hi": "α = 90° + φ"
+            },
+            "B": {
+              "en": "α = 45° + (φ/2)",
+              "hi": "α = 45° + (φ/2)"
+            },
+            "C": {
+              "en": "α = 45° - (φ/2)",
+              "hi": "α = 45° - (φ/2)"
+            },
+            "D": {
+              "en": "α = 90° - φ",
+              "hi": "α = 90° - φ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Efficiency η = tan α / tan(α + φ). Step 2: Differentiating with respect to α and setting to zero gives maximum efficiency at α = 45° - φ/2.",
+          "explanation_hi": "चरण 1: स्क्रू जैक की दक्षता η = tan α / tan(α + φ)। चरण 2: अधिकतम दक्षता की शर्त α = 45° - (φ/2) होती है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "31.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": "Q62",
+          "question_en": "A 5 m long ladder is resting on a smooth vertical wall with its lower end 3 m from the wall. What should be the coefficient of friction between the ladder and the floor for equilibrium?",
+          "question_hi": "5 m लंबी एक सीढ़ी एक चिकनी ऊर्ध्वाधर दीवार के सहारे टिकी है और इसका निचला सिरा दीवार से 3 m दूर है। संतुलन के लिए सीढ़ी और फर्श के बीच घर्षण गुणांक क्या होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "1/2",
+              "hi": "1/2"
+            },
+            "B": {
+              "en": "3/8",
+              "hi": "3/8"
+            },
+            "C": {
+              "en": "1/3",
+              "hi": "1/3"
+            },
+            "D": {
+              "en": "3/5",
+              "hi": "3/5"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Height on wall BC = √(5² - 3²) = 4 m. Step 2: Taking moments about top end C: 3S = W(1.5) + 4μS. Since S = W, 1.5S = 4μS => μ = 3/8.",
+          "explanation_hi": "चरण 1: दीवार पर ऊँचाई BC = √(25 - 9) = 4 m। चरण 2: ऊपरी सिरे C के परितः आघूर्ण लेने पर 3S = 1.5W + 4μS (जहाँ S = W)। इससे μ = 1.5/4 = 3/8।",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 30
+        },
+        {
+          "id": "Q63",
+          "question_en": "An elephant is stopped by a rope wound twice around the rough trunk of a tree. If the elephant exerts a pull of 1000 kgf, the minimum force required to stop the elephant is (Coefficient of friction between rope and tree is 0.3):",
+          "question_hi": "एक हाथी को पेड़ के खुरदुरे तने के चारों ओर दो बार लिपटी रस्सी से रोका जाता है। यदि हाथी 1000 kgf का बल लगाता है और μ = 0.3 है, तो उसे रोकने के लिए न्यूनतम बल क्या है?",
+          "options": {
+            "A": {
+              "en": "1000 kgf",
+              "hi": "1000 kgf"
+            },
+            "B": {
+              "en": "300 kgf",
+              "hi": "300 kgf"
+            },
+            "C": {
+              "en": "700 kgf",
+              "hi": "700 kgf"
+            },
+            "D": {
+              "en": "23 kgf",
+              "hi": "23 kgf"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For two turns, θ = 4π rad. Step 2: T1/T2 = e^(μθ) => 1000/T2 = e^(0.3×4π). Step 3: T2 ≈ 23.05 kgf ≈ 23 kgf.",
+          "explanation_hi": "चरण 1: दो चक्कर के लिए θ = 4π रेडियन। चरण 2: T1/T2 = e^(μθ) => 1000/T2 = e^(0.3×4π)। चरण 3: T2 ≈ 23 kgf।",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 30
+        },
+        {
+          "id": "Q64",
+          "question_en": "If φ is the limiting angle of friction and α is the angle of inclination of the plane, then the efficiency of the inclined plane for moving a body up the plane with effort parallel to the plane is:",
+          "question_hi": "यदि φ सीमांत घर्षण कोण और α नत तल का झुकाव कोण है, तो तल के समानांतर प्रयास लगाकर पिंड को ऊपर ले जाने में नत तल की दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "(sin α · cos φ)/sin(α + φ)",
+              "hi": "(sin α · cos φ)/sin(α + φ)"
+            },
+            "B": {
+              "en": "(sin α · cos φ)/sin(α - φ)",
+              "hi": "(sin α · cos φ)/sin(α - φ)"
+            },
+            "C": {
+              "en": "sin(α + φ)/(sin α · cos φ)",
+              "hi": "sin(α + φ)/(sin α · cos φ)"
+            },
+            "D": {
+              "en": "sin(α - φ)/(sin α · cos φ)",
+              "hi": "sin(α - φ)/(sin α · cos φ)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Ideal effort = W sin α; actual effort P = W sin(α + φ)/cos φ. Step 2: Efficiency η = (W sin α)/P = (sin α cos φ)/sin(α + φ).",
+          "explanation_hi": "चरण 1: आदर्श बल = W sin α; वास्तविक बल P = W sin(α + φ)/cos φ। चरण 2: दक्षता η = (sin α cos φ)/sin(α + φ)।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 30
+        },
+        {
+          "id": "Q65",
+          "question_en": "A block of mass 20 kg is placed on a horizontal surface. μ_s = 0.5 and μ_k = 0.4. What is the minimum horizontal force required so that the block just starts to move? (g = 10 m/s²)",
+          "question_hi": "20 kg द्रव्यमान का ब्लॉक क्षैतिज सतह पर है। μ_s = 0.5 और μ_k = 0.4 हैं। ब्लॉक को ठीक गतिमान करने के लिए न्यूनतम क्षैतिज बल क्या होगा? (g = 10 m/s²)",
+          "options": {
+            "A": {
+              "en": "10 N",
+              "hi": "10 N"
+            },
+            "B": {
+              "en": "8 N",
+              "hi": "8 N"
+            },
+            "C": {
+              "en": "80 N",
+              "hi": "80 N"
+            },
+            "D": {
+              "en": "100 N",
+              "hi": "100 N"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Normal reaction R = mg = 20 × 10 = 200 N. Step 2: To start motion, overcome static friction: F = μ_s × R = 0.5 × 200 = 100 N.",
+          "explanation_hi": "चरण 1: अभिलंब प्रतिक्रिया R = mg = 20 × 10 = 200 N। चरण 2: गति शुरू करने के लिए स्थैतिक घर्षण बल F = μ_s × R = 0.5 × 200 = 100 N।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 31
+        },
+        {
+          "id": "Q66",
+          "question_en": "The coefficient of friction between a box and the surface is 0.20 which prevents the box from sliding. If the box decelerates with 'a' (m/s²), calculate the deceleration (g = 10 m/s²):",
+          "question_hi": "एक बॉक्स और सतह के बीच घर्षण गुणांक 0.20 है। यदि बॉक्स 'a' मंदन से रुकता है, तो मंदन का मान ज्ञात करें (g = 10 m/s²):",
+          "options": {
+            "A": {
+              "en": "2",
+              "hi": "2"
+            },
+            "B": {
+              "en": "2.5",
+              "hi": "2.5"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "3.5",
+              "hi": "3.5"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: ma = μmg => a = μg. Step 2: a = 0.20 × 10 = 2 m/s².",
+          "explanation_hi": "चरण 1: ma = μmg => a = μg। चरण 2: a = 0.20 × 10 = 2 m/s²।",
+          "exam_name": "JMRC JE",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 31
+        },
+        {
+          "id": "Q67",
+          "question_en": "The centre of percussion of a homogeneous uniform rod of length l, pivoted at one end, from the pivot is:",
+          "question_hi": "एक सिरे पर कीलित (pivoted) l लंबाई की एकसमान छड़ का आघात केंद्र (centre of percussion) कील से कितनी दूरी पर होता है?",
+          "options": {
+            "A": {
+              "en": "(√3/2) l",
+              "hi": "(√3/2) l"
+            },
+            "B": {
+              "en": "(2/3) l",
+              "hi": "(2/3) l"
+            },
+            "C": {
+              "en": "(3/4) l",
+              "hi": "(3/4) l"
+            },
+            "D": {
+              "en": "√2 l",
+              "hi": "√2 l"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Distance from pivot OC = h + (k_G²/h). Step 2: For a rod, h = l/2 and k_G² = l²/12. Step 3: OC = l/2 + l/6 = 2l/3.",
+          "explanation_hi": "चरण 1: दूरी OC = h + (k_G²/h)। चरण 2: छड़ के लिए h = l/2 और k_G² = l²/12। चरण 3: OC = l/2 + l/6 = 2l/3।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": "Q68",
+          "question_en": "In a rough plane with an object moving forward, if the friction angle is 30°, what is the coefficient of friction?",
+          "question_hi": "यदि किसी खुरदुरे तल पर घर्षण कोण 30° है, तो घर्षण गुणांक का मान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.422",
+              "hi": "0.422"
+            },
+            "B": {
+              "en": "0.211",
+              "hi": "0.211"
+            },
+            "C": {
+              "en": "0.877",
+              "hi": "0.877"
+            },
+            "D": {
+              "en": "0.577",
+              "hi": "0.577"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: μ = tan φ = tan 30°. Step 2: tan 30° = 1/√3 ≈ 0.577.",
+          "explanation_hi": "चरण 1: μ = tan φ = tan 30°। चरण 2: tan 30° = 1/√3 ≈ 0.577।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45pm",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 29
+        },
+        {
+          "id": "Q69",
+          "question_en": "A spring scale reads 20 N as it pulls a 5.0 kg mass across a table. What is the magnitude of the force exerted by the mass on the spring scale?",
+          "question_hi": "एक स्प्रिंग तुला 5.0 kg के द्रव्यमान को मेज पर खींचते समय 20 N पढ़ती है। द्रव्यमान द्वारा स्प्रिंग तुला पर लगाया गया बल कितना होगा?",
+          "options": {
+            "A": {
+              "en": "4.0 N",
+              "hi": "4.0 N"
+            },
+            "B": {
+              "en": "5.0 N",
+              "hi": "5.0 N"
+            },
+            "C": {
+              "en": "20.0 N",
+              "hi": "20.0 N"
+            },
+            "D": {
+              "en": "49.0 N",
+              "hi": "49.0 N"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By Newton's Third Law, the mass exerts an equal and opposite reaction force on the scale: 20.0 N.",
+          "explanation_hi": "चरण 1: न्यूटन के तीसरे नियम से, द्रव्यमान भी स्प्रिंग तुला पर बराबर और विपरीत बल यानी 20.0 N लगाएगा।",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Advanced",
+          "source_page": 33
+        },
+        {
+          "id": "Q70",
+          "question_en": "In a pulley system where a mass M is supported by 4 upward tension strands of tension T (neglecting pulley mass and friction), the mass M is:",
+          "question_hi": "एक घिरनी निकाय (pulley system) में जहाँ द्रव्यमान M को T तनाव वाली 4 रस्सियों द्वारा ऊपर संभाला गया है, तो द्रव्यमान M क्या होगा?",
+          "options": {
+            "A": {
+              "en": "2T/g",
+              "hi": "2T/g"
+            },
+            "B": {
+              "en": "4T/g",
+              "hi": "4T/g"
+            },
+            "C": {
+              "en": "T/g",
+              "hi": "T/g"
+            },
+            "D": {
+              "en": "T(1+e^4π)/g",
+              "hi": "T(1+e^4π)/g"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: ΣF_y = 0 => T + T + 2T - Mg = 0. Step 2: 4T = Mg => M = 4T/g.",
+          "explanation_hi": "चरण 1: ΣF_y = 0 => 4T - Mg = 0। चरण 2: M = 4T/g।",
+          "exam_name": "JMRC JE",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Advanced",
+          "source_page": 27
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "difficulty": "Advanced",
+      "topic_focus": "Moment of Inertia of Built-up, I, Channel, T Sections (2025 & Earlier)",
+      "questions": [
+        {
+          "id": "Q71",
+          "question_en": "The flange of an I-section is 100 mm wide and 10 mm thick, with moment of inertia I_f about its own centroidal axis. Its centroidal axis is 50 mm from centroidal axis X-X of the I-section. Area moment of inertia of the flange about axis X-X is:",
+          "question_hi": "एक I-सेक्शन का फ्लैंज 100 mm चौड़ा और 10 mm मोटा है, जिसका स्वयं के केंद्रक अक्ष के परितः जड़त्व आघूर्ण I_f है। यह I-सेक्शन के X-X अक्ष से 50 mm दूर है। X-X अक्ष के परितः फ्लैंज का जड़त्व आघूर्ण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "8333 mm^4",
+              "hi": "8333 mm^4"
+            },
+            "B": {
+              "en": "I_f + 25 × 10^5 mm^4",
+              "hi": "I_f + 25 × 10^5 mm^4"
+            },
+            "C": {
+              "en": "I_f - 25 × 10^5 mm^4",
+              "hi": "I_f - 25 × 10^5 mm^4"
+            },
+            "D": {
+              "en": "I_f + 50,000 mm^4",
+              "hi": "I_f + 50,000 mm^4"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Area A = 100 × 10 = 1000 mm². Step 2: By parallel axis theorem, I_xx = I_f + A·d² = I_f + 1000 × 50² = I_f + 25 × 10⁵ mm⁴.",
+          "explanation_hi": "चरण 1: क्षेत्रफल A = 100 × 10 = 1000 mm²। चरण 2: समानांतर अक्ष प्रमेय से I_xx = I_f + A·d² = I_f + 1000 × 2500 = I_f + 25 × 10⁵ mm⁴।",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": "2025",
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 37
+        },
+        {
+          "id": "Q72",
+          "question_en": "A symmetrical channel section has top and bottom flanges of width 100 mm, thickness 10 mm, and web 80 mm high and 10 mm thick. Its centroidal M.I. parallel to flanges is 449.3 × 10⁴ mm⁴. Calculate its M.I. about a parallel axis at the top face of the upper flange:",
+          "question_hi": "एक सममित चैनल सेक्शन के फ्लैंज 100×10 mm और वेब 80×10 mm हैं। फ्लैंज के समानांतर केंद्रक अक्ष पर जड़त्व आघूर्ण 449.3×10⁴ mm⁴ है। ऊपरी फ्लैंज की ऊपरी सतह के समानांतर अक्ष पर जड़त्व आघूर्ण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1149.3 × 10^4",
+              "hi": "1149.3 × 10^4"
+            },
+            "B": {
+              "en": "20.3 × 10^4",
+              "hi": "20.3 × 10^4"
+            },
+            "C": {
+              "en": "1415 × 10^3",
+              "hi": "1415 × 10^3"
+            },
+            "D": {
+              "en": "43,000",
+              "hi": "43,000"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Total area A = 2(100×10) + (80×10) = 2800 mm². Step 2: Distance Y = 80/2 + 10 = 50 mm. Step 3: I = I_c + AY² = 449.3×10⁴ + 2800×2500 = 1149.3 × 10⁴ mm⁴.",
+          "explanation_hi": "चरण 1: कुल क्षेत्रफल A = 2800 mm²। चरण 2: दूरी Y = 40 + 10 = 50 mm। चरण 3: I = 449.3×10⁴ + 2800×2500 = 1149.3 × 10⁴ mm⁴।",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": "2025",
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 37
+        },
+        {
+          "id": "Q73",
+          "question_en": "A symmetrical T-section has flange width 100 mm, thickness 24 mm, web height 84 mm, thickness 20 mm. Its moment of inertia about a vertical axis through its centroid parallel to the web is (in mm⁴):",
+          "question_hi": "एक सममित T-सेक्शन का फ्लैंज 100 mm चौड़ा और 24 mm मोटा है; वेब 84 mm ऊँचा और 20 mm मोटा है। वेब के समानांतर ऊर्ध्वाधर केंद्रक अक्ष पर इसका जड़त्व आघूर्ण (mm⁴ में) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "3840000",
+              "hi": "3840000"
+            },
+            "B": {
+              "en": "2056 × 10^3",
+              "hi": "2056 × 10^3"
+            },
+            "C": {
+              "en": "431 × 10^4",
+              "hi": "431 × 10^4"
+            },
+            "D": {
+              "en": "451 × 10^4",
+              "hi": "451 × 10^4"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: I_flange = (24 × 100³)/12 = 2000 × 10³ mm⁴. Step 2: I_web = (84 × 20³)/12 = 56 × 10³ mm⁴. Step 3: Total I_yy = 2056 × 10³ mm⁴.",
+          "explanation_hi": "चरण 1: I_flange = (24 × 100³)/12 = 2000 × 10³ mm⁴। चरण 2: I_web = (84 × 20³)/12 = 56 × 10³ mm⁴। चरण 3: कुल I_yy = 2056 × 10³ mm⁴।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 38
+        },
+        {
+          "id": "Q74",
+          "question_en": "The radius of gyration about the polar axis of a circular lamina of radius 0.2 m is:",
+          "question_hi": "0.2 m त्रिज्या वाली एक वृत्ताकार लैमिना की ध्रुवीय अक्ष (polar axis) के परितः घूर्णन त्रिज्या (radius of gyration) क्या है?",
+          "options": {
+            "A": {
+              "en": "4.1 cm",
+              "hi": "4.1 cm"
+            },
+            "B": {
+              "en": "0.1 m",
+              "hi": "0.1 m"
+            },
+            "C": {
+              "en": "π cm",
+              "hi": "π cm"
+            },
+            "D": {
+              "en": "0.14 m",
+              "hi": "0.14 m"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For a circular lamina, k = √(J/A) = R/√2. Step 2: k = 0.2 / 1.414 ≈ 0.141 m ≈ 0.14 m.",
+          "explanation_hi": "चरण 1: वृत्ताकार लैमिना के लिए k = R/√2। चरण 2: k = 0.2 / 1.414 ≈ 0.14 m।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "Q75",
+          "question_en": "For a symmetrical T-section, I_xx = 2×10⁷ mm⁴ and I_yy = 1.5×10⁷ mm⁴. The moment of inertia about the centroidal axis normal to the planar area is (in mm⁴):",
+          "question_hi": "एक सममित T-सेक्शन के लिए I_xx = 2×10⁷ mm⁴ और I_yy = 1.5×10⁷ mm⁴ है। तल के लंबवत केंद्रक अक्ष पर जड़त्व आघूर्ण (mm⁴ में) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "2.5 × 10^7",
+              "hi": "2.5 × 10^7"
+            },
+            "B": {
+              "en": "1.33 × 10^7",
+              "hi": "1.33 × 10^7"
+            },
+            "C": {
+              "en": "3.5 × 10^7",
+              "hi": "3.5 × 10^7"
+            },
+            "D": {
+              "en": "0.5 × 10^7",
+              "hi": "0.5 × 10^7"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By perpendicular axis theorem, polar M.I. I_zz = I_xx + I_yy. Step 2: I_zz = (2 + 1.5) × 10⁷ = 3.5 × 10⁷ mm⁴.",
+          "explanation_hi": "चरण 1: लंबवत अक्ष प्रमेय से I_zz = I_xx + I_yy। चरण 2: I_zz = (2 + 1.5) × 10⁷ = 3.5 × 10⁷ mm⁴।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": "Q76",
+          "question_en": "What is the Moment of Inertia of a Quarter circle about its Diametral Axis?",
+          "question_hi": "एक चतुर्थांश वृत्त (quarter circle) का उसके व्यास अक्ष के परितः जड़त्व आघूर्ण क्या होता है?",
+          "options": {
+            "A": {
+              "en": "πd^4/128",
+              "hi": "πd^4/128"
+            },
+            "B": {
+              "en": "πd^4/256",
+              "hi": "πd^4/256"
+            },
+            "C": {
+              "en": "πd^4/64",
+              "hi": "πd^4/64"
+            },
+            "D": {
+              "en": "πd^4/36",
+              "hi": "πd^4/36"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Full circle I_d = πd⁴/64. Step 2: Quarter circle I_d = (1/4) × (πd⁴/64) = πd⁴/256.",
+          "explanation_hi": "चरण 1: पूरे वृत्त का I_d = πd⁴/64। चरण 2: चतुर्थांश वृत्त के लिए I_d = πd⁴/256।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "29.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": "Q77",
+          "question_en": "The moment of inertia of a square of side 'a' about its diagonal is:",
+          "question_hi": "'a' भुजा वाले एक वर्ग का उसके विकर्ण (diagonal) के परितः जड़त्व आघूर्ण क्या होता है?",
+          "options": {
+            "A": {
+              "en": "a^2/12",
+              "hi": "a^2/12"
+            },
+            "B": {
+              "en": "a^3/8",
+              "hi": "a^3/8"
+            },
+            "C": {
+              "en": "a^4/12",
+              "hi": "a^4/12"
+            },
+            "D": {
+              "en": "a^4/16",
+              "hi": "a^4/16"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For a square, I_xx = I_yy = a⁴/12. By symmetry about the diagonal, I_diagonal = a⁴/12.",
+          "explanation_hi": "चरण 1: किसी वर्ग के केंद्र से जाने वाले किसी भी अक्ष (जिसमें विकर्ण भी शामिल है) के परितः जड़त्व आघूर्ण a⁴/12 होता है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 48
+        },
+        {
+          "id": "Q78",
+          "question_en": "The moment of inertia of a hollow circular cross section (inside diameter d and outside diameter D) about a horizontal axis is:",
+          "question_hi": "खोखले वृत्ताकार काट (बाहरी व्यास D, आंतरिक व्यास d) का क्षैतिज अक्ष के परितः जड़त्व आघूर्ण क्या है?",
+          "options": {
+            "A": {
+              "en": "(π/16)(D^4 - d^4)",
+              "hi": "(π/16)(D^4 - d^4)"
+            },
+            "B": {
+              "en": "(π/16)(D^3 - d^3)",
+              "hi": "(π/16)(D^3 - d^3)"
+            },
+            "C": {
+              "en": "(π/32)(D^4 - d^4)",
+              "hi": "(π/32)(D^4 - d^4)"
+            },
+            "D": {
+              "en": "(π/64)(D^4 - d^4)",
+              "hi": "(π/64)(D^4 - d^4)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Subtract inner circular area M.I. from outer: I_xx = πD⁴/64 - πd⁴/64 = (π/64)(D⁴ - d⁴).",
+          "explanation_hi": "चरण 1: बाहरी वृत्त के M.I. में से आंतरिक वृत्त का M.I. घटाने पर I_xx = (π/64)(D⁴ - d⁴)।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 47
+        },
+        {
+          "id": "Q79",
+          "question_en": "The M.I. of a hollow circular section about a central axis perpendicular to the section compared to its M.I. about a horizontal axis is:",
+          "question_hi": "खोखले वृत्ताकार काट का उसके तल के लंबवत केंद्रीय अक्ष पर जड़त्व आघूर्ण, क्षैतिज अक्ष के परितः जड़त्व आघूर्ण की तुलना में कितना होता है?",
+          "options": {
+            "A": {
+              "en": "same",
+              "hi": "समान"
+            },
+            "B": {
+              "en": "double",
+              "hi": "दोगुना"
+            },
+            "C": {
+              "en": "half",
+              "hi": "आधा"
+            },
+            "D": {
+              "en": "four times",
+              "hi": "चार गुना"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: I_zz = I_xx + I_yy = 2·I_xx (since I_xx = I_yy for a circle).",
+          "explanation_hi": "चरण 1: लंबवत अक्ष प्रमेय से I_zz = I_xx + I_yy = 2 × I_xx (दोगुना)।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 47
+        },
+        {
+          "id": "Q80",
+          "question_en": "A symmetrical I-section has centroidal M.I. of 22.34×10⁴ mm⁴. The full rectangular area occupied has M.I. of 65×10⁴ mm⁴. If the two empty spaces on either side of the web are square, what is the height of the web?",
+          "question_hi": "एक सममित I-सेक्शन का केंद्रक जड़त्व आघूर्ण 22.34×10⁴ mm⁴ है और पूरे आयताकार क्षेत्र का 65×10⁴ mm⁴ है। यदि वेब के दोनों ओर खाली स्थान वर्गाकार हैं, तो वेब की ऊँचाई क्या होगी?",
+          "options": {
+            "A": {
+              "en": "50 mm",
+              "hi": "50 mm"
+            },
+            "B": {
+              "en": "55 mm",
+              "hi": "55 mm"
+            },
+            "C": {
+              "en": "40 mm",
+              "hi": "40 mm"
+            },
+            "D": {
+              "en": "30 mm",
+              "hi": "30 mm"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: I_empty = 65×10⁴ - 22.34×10⁴ = 42.66×10⁴ mm⁴. Step 2: 2 × (a⁴/12) = 42.66×10⁴ => a⁴ = 255.96×10⁴ => a ≈ 40 mm.",
+          "explanation_hi": "चरण 1: खाली भाग का M.I. = (65 - 22.34)×10⁴ = 42.66×10⁴। चरण 2: a⁴/6 = 42.66×10⁴ => a ≈ 40 mm।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 39
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "difficulty": "Advanced",
+      "topic_focus": "Projectile Motion & Kinematics (Advanced Numericals)",
+      "questions": [
+        {
+          "id": "Q81",
+          "question_en": "A person standing on a tower of height 60 m throws an object upwards with a velocity of 40 m/s at an angle of 30° to horizontal. Find the total time taken to reach maximum height and fall to the ground (take g = 10 m/s²):",
+          "question_hi": "60 m ऊँचे टावर से एक वस्तु 40 m/s के वेग से क्षैतिज से 30° पर ऊपर फेंकी जाती है। अधिकतम ऊँचाई पहुँचकर जमीन पर गिरने का कुल समय ज्ञात करें (g = 10 m/s²):",
+          "options": {
+            "A": {
+              "en": "3 s",
+              "hi": "3 s"
+            },
+            "B": {
+              "en": "20 s",
+              "hi": "20 s"
+            },
+            "C": {
+              "en": "6 s",
+              "hi": "6 s"
+            },
+            "D": {
+              "en": "16 s",
+              "hi": "16 s"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Vertical velocity u_y = 40 sin 30° = 20 m/s. Step 2: Time to max height t1 = 20/10 = 2 s; extra height h = 20²/(2×10) = 20 m. Step 3: Total fall H = 60 + 20 = 80 m; 80 = 0.5×10×t2² => t2 = 4 s. Step 4: Total T = 2 + 4 = 6 s.",
+          "explanation_hi": "चरण 1: ऊर्ध्वाधर वेग = 20 m/s। चरण 2: ऊपर जाने का समय t1 = 2 s, अतिरिक्त ऊँचाई = 20 m। चरण 3: कुल ऊँचाई 80 m से गिरने का समय t2 = 4 s। चरण 4: कुल समय T = 2 + 4 = 6 s।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 50
+        },
+        {
+          "id": "Q82",
+          "question_en": "A particle is projected at such an angle with the horizontal that the maximum height attained is one-fourth of the horizontal range. The angle of projection should be:",
+          "question_hi": "एक कण को ऐसे कोण पर प्रक्षेपित किया जाता है कि उसकी अधिकतम ऊँचाई उसके क्षैतिज परास की एक-चौथाई हो। प्रक्षेपण कोण क्या होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "30°",
+              "hi": "30°"
+            },
+            "B": {
+              "en": "45°",
+              "hi": "45°"
+            },
+            "C": {
+              "en": "60°",
+              "hi": "60°"
+            },
+            "D": {
+              "en": "15°",
+              "hi": "15°"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: H = R/4 => (u² sin²α)/(2g) = (1/4)(u² sin 2α)/g. Step 2: sin α = cos α => tan α = 1 => α = 45°.",
+          "explanation_hi": "चरण 1: H = R/4 रखने पर sin α = cos α आता है। चरण 2: tan α = 1 => α = 45°।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 51
+        },
+        {
+          "id": "Q83",
+          "question_en": "Range of a projectile is equal to height of projectile when angle of projection is:",
+          "question_hi": "किस प्रक्षेपण कोण पर किसी प्रक्षेप्य का क्षैतिज परास उसकी अधिकतम ऊँचाई के बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "tan^-1(4)",
+              "hi": "tan^-1(4)"
+            },
+            "B": {
+              "en": "tan^-1(2)",
+              "hi": "tan^-1(2)"
+            },
+            "C": {
+              "en": "tan^-1(1)",
+              "hi": "tan^-1(1)"
+            },
+            "D": {
+              "en": "none of above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: R = H => (u² sin 2α)/g = (u² sin²α)/(2g). Step 2: 2 sin α cos α = sin²α / 2 => tan α = 4 => α = tan⁻¹(4).",
+          "explanation_hi": "चरण 1: R = H रखने पर 2 sin α cos α = (sin²α)/2। चरण 2: tan α = 4 => α = tan⁻¹(4)।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 54
+        },
+        {
+          "id": "Q84",
+          "question_en": "A projectile fired at 45° attains a maximum height of 40 m. Its range will be:",
+          "question_hi": "45° कोण पर दागा गया एक प्रक्षेप्य 40 m की अधिकतम ऊँचाई प्राप्त करता है। उसका क्षैतिज परास क्या होगा?",
+          "options": {
+            "A": {
+              "en": "20 m",
+              "hi": "20 m"
+            },
+            "B": {
+              "en": "40 m",
+              "hi": "40 m"
+            },
+            "C": {
+              "en": "80 m",
+              "hi": "80 m"
+            },
+            "D": {
+              "en": "160 m",
+              "hi": "160 m"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: At α = 45°, R = 4·H_max. Step 2: R = 4 × 40 = 160 m.",
+          "explanation_hi": "चरण 1: 45° पर R = 4 × H_max होता है। चरण 2: R = 4 × 40 = 160 m।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 53
+        },
+        {
+          "id": "Q85",
+          "question_en": "The direction of projectile for the range to be maximum on an inclined plane of 30° to horizontal should be:",
+          "question_hi": "क्षैतिज से 30° झुके नत तल पर अधिकतम परास के लिए प्रक्षेपण की दिशा क्या होनी चाहिए?",
+          "options": {
+            "A": {
+              "en": "30° with vertical",
+              "hi": "ऊर्ध्वाधर से 30°"
+            },
+            "B": {
+              "en": "45° with vertical",
+              "hi": "ऊर्ध्वाधर से 45°"
+            },
+            "C": {
+              "en": "60° with vertical",
+              "hi": "ऊर्ध्वाधर से 60°"
+            },
+            "D": {
+              "en": "none of the above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Max range angle from horizontal α = 45° + β/2 = 45° + 15° = 60°. Step 2: Angle with vertical = 90° - 60° = 30°.",
+          "explanation_hi": "चरण 1: क्षैतिज से कोण α = 45° + 30°/2 = 60°। चरण 2: ऊर्ध्वाधर से कोण = 90° - 60° = 30°।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 53
+        },
+        {
+          "id": "Q86",
+          "question_en": "A ball is projected vertically upward with a certain velocity. It takes 40 seconds for its upward journey. The time taken for its downward journey is:",
+          "question_hi": "एक गेंद ऊर्ध्वाधर ऊपर की ओर फेंकी जाती है और ऊपर जाने में 40 सेकंड लेती है। नीचे आने में कितना समय लगेगा?",
+          "options": {
+            "A": {
+              "en": "10 s",
+              "hi": "10 s"
+            },
+            "B": {
+              "en": "20 s",
+              "hi": "20 s"
+            },
+            "C": {
+              "en": "30 s",
+              "hi": "30 s"
+            },
+            "D": {
+              "en": "40 s",
+              "hi": "40 s"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Ignoring air resistance, time of ascent equals time of descent = 40 s.",
+          "explanation_hi": "चरण 1: वायु प्रतिरोध को नगण्य मानने पर ऊपर जाने का समय = नीचे आने का समय = 40 s।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 53
+        },
+        {
+          "id": "Q87",
+          "question_en": "A bucket of water of 50 kg is lifted vertically upwards with a uniform acceleration of 0.5 m/s² (g = 10 m/s²). Calculate the tension in the rope:",
+          "question_hi": "50 kg पानी की बाल्टी 0.5 m/s² के एकसमान त्वरण से ऊपर खींची जा रही है (g = 10 m/s²)। रस्सी में तनाव ज्ञात करें:",
+          "options": {
+            "A": {
+              "en": "525 N",
+              "hi": "525 N"
+            },
+            "B": {
+              "en": "475 N",
+              "hi": "475 N"
+            },
+            "C": {
+              "en": "25 N",
+              "hi": "25 N"
+            },
+            "D": {
+              "en": "52.5 N",
+              "hi": "52.5 N"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: T - mg = ma => T = m(g + a). Step 2: T = 50(10 + 0.5) = 525 N.",
+          "explanation_hi": "चरण 1: T = m(g + a)। चरण 2: T = 50 × 10.5 = 525 N।",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 55
+        },
+        {
+          "id": "Q88",
+          "question_en": "A car starts from rest and accelerates uniformly to 72 km/h over 500 m. If a further acceleration raises the speed to 90 km/h in 10 seconds, the further distance moved by the car is:",
+          "question_hi": "एक कार 72 km/h की चाल से आगे 10 सेकंड में त्वरित होकर 90 km/h की चाल प्राप्त करती है। इन 10 सेकंड में तय की गई दूरी क्या होगी?",
+          "options": {
+            "A": {
+              "en": "225 m",
+              "hi": "225 m"
+            },
+            "B": {
+              "en": "200 m",
+              "hi": "200 m"
+            },
+            "C": {
+              "en": "150 m",
+              "hi": "150 m"
+            },
+            "D": {
+              "en": "250 m",
+              "hi": "250 m"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: u = 72 km/h = 20 m/s; v = 90 km/h = 25 m/s. Step 2: a = (25 - 20)/10 = 0.5 m/s². Step 3: s = 20×10 + 0.5×0.5×100 = 225 m.",
+          "explanation_hi": "चरण 1: u = 20 m/s, v = 25 m/s। चरण 2: a = (25-20)/10 = 0.5 m/s²। चरण 3: s = 200 + 25 = 225 m।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 56
+        },
+        {
+          "id": "Q89",
+          "question_en": "If a ball dropped from a height of 2.25 m on a smooth floor attains a bounce height of 1.00 m, the coefficient of restitution is:",
+          "question_hi": "2.25 m ऊँचाई से गिराई गई गेंद फर्श से टकराकर 1.00 m उछलती है। प्रत्यावस्थान गुणांक (e) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "B": {
+              "en": "0.50",
+              "hi": "0.50"
+            },
+            "C": {
+              "en": "0.67",
+              "hi": "0.67"
+            },
+            "D": {
+              "en": "0.33",
+              "hi": "0.33"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: e = √(h2/h1). Step 2: e = √(1.00 / 2.25) = 1 / 1.5 = 0.67.",
+          "explanation_hi": "चरण 1: e = √(h2/h1)। चरण 2: e = √(1/2.25) = 1/1.5 = 0.67।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 56
+        },
+        {
+          "id": "Q90",
+          "question_en": "Calculate the power (in kW) required by the engine of a car travelling at constant speed of 50 m/s if wind drag F_D = 20v (in N):",
+          "question_hi": "50 m/s की नियत चाल से चल रही कार के लिए इंजन की आवश्यक शक्ति (kW में) क्या होगी यदि वायु कर्षण F_D = 20v (N में) हो?",
+          "options": {
+            "A": {
+              "en": "20",
+              "hi": "20"
+            },
+            "B": {
+              "en": "25",
+              "hi": "25"
+            },
+            "C": {
+              "en": "50",
+              "hi": "50"
+            },
+            "D": {
+              "en": "75",
+              "hi": "75"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: F_D = 20 × 50 = 1000 N. Step 2: Power P = F_D × v = 1000 × 50 = 50,000 W = 50 kW.",
+          "explanation_hi": "चरण 1: F_D = 20 × 50 = 1000 N। चरण 2: P = 1000 × 50 = 50,000 W = 50 kW।",
+          "exam_name": "RRB Bangalore Material Engg.",
+          "exam_year": "2004",
+          "exam_date": "21.11.2004",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 57
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "difficulty": "Advanced",
+      "topic_focus": "Rotation, SHM, Energy & Momentum (Advanced)",
+      "questions": [
+        {
+          "id": "Q91",
+          "question_en": "A cylinder of mass 'M' and radius 'R' rolls down an inclined plane of inclination 'θ'. What is the linear acceleration of the axis of the cylinder?",
+          "question_hi": "M द्रव्यमान और R त्रिज्या का एक ठोस बेलन θ झुकाव वाले नत तल पर लुढ़कता है। बेलन की अक्ष का रैखिक त्वरण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "g sin θ",
+              "hi": "g sin θ"
+            },
+            "B": {
+              "en": "(1/3) g sin θ",
+              "hi": "(1/3) g sin θ"
+            },
+            "C": {
+              "en": "(2/3) g sin θ",
+              "hi": "(2/3) g sin θ"
+            },
+            "D": {
+              "en": "3 g sin θ",
+              "hi": "3 g sin θ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: a = (g sin θ) / (1 + I/(MR²)). Step 2: For solid cylinder, I = (1/2)MR². Step 3: a = (g sin θ) / (1 + 1/2) = (2/3) g sin θ.",
+          "explanation_hi": "चरण 1: a = (g sin θ) / (1 + I/(MR²))। चरण 2: ठोस बेलन के लिए I = MR²/2। चरण 3: a = (2/3) g sin θ।",
+          "exam_name": "JMRC JE / RRB Allahabad JE-II",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 60
+        },
+        {
+          "id": "Q92",
+          "question_en": "A thin circular ring of mass 100 kg and radius 2 m is subjected to a tangential force of 300 N at its periphery. The angular acceleration of the ring will be:",
+          "question_hi": "100 kg द्रव्यमान और 2 m त्रिज्या के एक पतले वृत्ताकार छल्ले की परिधि पर 300 N का स्पर्शरेखीय बल लगाया जाता है। छल्ले का कोणीय त्वरण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1.0 rad/sec^2",
+              "hi": "1.0 rad/sec^2"
+            },
+            "B": {
+              "en": "1.5 rad/sec^2",
+              "hi": "1.5 rad/sec^2"
+            },
+            "C": {
+              "en": "2.0 rad/sec^2",
+              "hi": "2.0 rad/sec^2"
+            },
+            "D": {
+              "en": "2.5 rad/sec^2",
+              "hi": "2.5 rad/sec^2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Tangential acceleration a = F/m = 300/100 = 3 m/s². Step 2: Angular acceleration α = a/r = 3/2 = 1.5 rad/s².",
+          "explanation_hi": "चरण 1: a = F/m = 300/100 = 3 m/s²। चरण 2: α = a/r = 3/2 = 1.5 rad/s²।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 65
+        },
+        {
+          "id": "Q93",
+          "question_en": "A train crosses a tunnel in 30 seconds. Its entry and exit speeds are 36 km/h and 54 km/h respectively. With constant acceleration, the length of the tunnel is:",
+          "question_hi": "एक ट्रेन 30 सेकंड में एक सुरंग पार करती है। प्रवेश और निकास पर चाल क्रमशः 36 km/h और 54 km/h है। नियत त्वरण पर सुरंग की लंबाई क्या होगी?",
+          "options": {
+            "A": {
+              "en": "350 m",
+              "hi": "350 m"
+            },
+            "B": {
+              "en": "360 m",
+              "hi": "360 m"
+            },
+            "C": {
+              "en": "375 m",
+              "hi": "375 m"
+            },
+            "D": {
+              "en": "400 m",
+              "hi": "400 m"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: u = 10 m/s, v = 15 m/s, t = 30 s. Step 2: s = ((u+v)/2) × t = (25/2) × 30 = 375 m.",
+          "explanation_hi": "चरण 1: u = 10 m/s, v = 15 m/s, t = 30 s। चरण 2: दूरी s = ((10+15)/2) × 30 = 375 m।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 65
+        },
+        {
+          "id": "Q94",
+          "question_en": "A ball of 2 kg drops vertically onto the floor with a velocity of 20 m/s and rebounds with 10 m/s. Impulse acting on the ball during contact will be:",
+          "question_hi": "2 kg की गेंद 20 m/s वेग से फर्श पर गिरती है और 10 m/s वेग से वापस उछलती है। संपर्क के दौरान गेंद पर लगने वाला आवेग (impulse) क्या होगा?",
+          "options": {
+            "A": {
+              "en": "20",
+              "hi": "20"
+            },
+            "B": {
+              "en": "40",
+              "hi": "40"
+            },
+            "C": {
+              "en": "60",
+              "hi": "60"
+            },
+            "D": {
+              "en": "30",
+              "hi": "30"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Impulse = m(v2 - v1) = 2 × (10 - (-20)) = 2 × 30 = 60 kg·m/s.",
+          "explanation_hi": "चरण 1: आवेग = m(v2 - v1) = 2 × (10 - (-20)) = 60 kg·m/s।",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 66
+        },
+        {
+          "id": "Q95",
+          "question_en": "A bullet of 0.03 kg mass moving with a speed of 400 m/s penetrates 12 cm into a block of wood. Force exerted by the wood block on the bullet is:",
+          "question_hi": "400 m/s की चाल से चलती 0.03 kg की गोली लकड़ी के ब्लॉक में 12 cm धँस जाती है। लकड़ी द्वारा गोली पर लगाया गया बल क्या होगा?",
+          "options": {
+            "A": {
+              "en": "10 kN",
+              "hi": "10 kN"
+            },
+            "B": {
+              "en": "20 kN",
+              "hi": "20 kN"
+            },
+            "C": {
+              "en": "25 kN",
+              "hi": "25 kN"
+            },
+            "D": {
+              "en": "30 kN",
+              "hi": "30 kN"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: a = u²/(2s) = 400² / (2 × 0.12) = 666,666.67 m/s². Step 2: F = ma = 0.03 × 666,666.67 = 20,000 N = 20 kN.",
+          "explanation_hi": "चरण 1: a = u²/(2s) = 160000 / 0.24 = 666,666.67 m/s²। चरण 2: F = ma = 0.03 × 666,666.67 = 20 kN।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 67
+        },
+        {
+          "id": "Q96",
+          "question_en": "The angle turned by a wheel while it starts from rest and accelerates at a constant rate of 3 rad/s² for 20 sec is:",
+          "question_hi": "एक पहिया विराम अवस्था से 3 rad/s² के कोणीय त्वरण से 20 सेकंड तक घूमता है। तय किया गया कुल कोण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "900 rad",
+              "hi": "900 rad"
+            },
+            "B": {
+              "en": "600 rad",
+              "hi": "600 rad"
+            },
+            "C": {
+              "en": "1200 rad",
+              "hi": "1200 rad"
+            },
+            "D": {
+              "en": "300 rad",
+              "hi": "300 rad"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: θ = ω0·t + (1/2)α·t². Step 2: θ = 0 + 0.5 × 3 × 20² = 600 rad.",
+          "explanation_hi": "चरण 1: θ = 0 + (1/2)α·t²। चरण 2: θ = 0.5 × 3 × 400 = 600 rad।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 68
+        },
+        {
+          "id": "Q97",
+          "question_en": "When a circular disc rolls down an inclined plane, the fraction of its total energy associated with its rotation is:",
+          "question_hi": "जब एक वृत्ताकार डिस्क किसी नत तल पर लुढ़कती है, तो उसकी कुल ऊर्जा का कितना भाग घूर्णी ऊर्जा होता है?",
+          "options": {
+            "A": {
+              "en": "1/2",
+              "hi": "1/2"
+            },
+            "B": {
+              "en": "1/3",
+              "hi": "1/3"
+            },
+            "C": {
+              "en": "1/4",
+              "hi": "1/4"
+            },
+            "D": {
+              "en": "2/3",
+              "hi": "2/3"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Translational KE = (1/2)mR²ω²; Rotational KE = (1/4)mR²ω². Step 2: Ratio = (1/4) / (1/4 + 1/2) = 1/3.",
+          "explanation_hi": "चरण 1: रैखिक KE = (1/2)mR²ω²; घूर्णी KE = (1/4)mR²ω²। चरण 2: अनुपात = (1/4)/(3/4) = 1/3।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Advanced",
+          "source_page": 72
+        },
+        {
+          "id": "Q98",
+          "question_en": "The potential energy of a particle executing SHM varies sinusoidally. If the frequency of oscillation of the particle is n, that of potential energy is:",
+          "question_hi": "सरल आवर्त गति (SHM) करते कण की दोलन आवृत्ति n है, तो उसकी स्थितिज ऊर्जा की आवृत्ति क्या होगी?",
+          "options": {
+            "A": {
+              "en": "n/2",
+              "hi": "n/2"
+            },
+            "B": {
+              "en": "n/√2",
+              "hi": "n/√2"
+            },
+            "C": {
+              "en": "n",
+              "hi": "n"
+            },
+            "D": {
+              "en": "2n",
+              "hi": "2n"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: PE = (1/2)kA² sin²(ωt) = (1/4)kA²(1 - cos 2ωt). Step 2: Therefore, frequency of PE is 2n.",
+          "explanation_hi": "चरण 1: PE में cos(2ωt) पद आता है। चरण 2: इसलिए स्थितिज ऊर्जा की आवृत्ति 2n होती है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Advanced",
+          "source_page": 71
+        },
+        {
+          "id": "Q99",
+          "question_en": "Two bodies m1 and m2 (m1 > m2) have the same kinetic energy. Then their momentum p1 and p2 satisfy:",
+          "question_hi": "दो पिंडों m1 और m2 (m1 > m2) की गतिज ऊर्जा समान है। उनके संवेग p1 और p2 में क्या संबंध होगा?",
+          "options": {
+            "A": {
+              "en": "p1 = p2",
+              "hi": "p1 = p2"
+            },
+            "B": {
+              "en": "p1 > p2",
+              "hi": "p1 > p2"
+            },
+            "C": {
+              "en": "p1 < p2",
+              "hi": "p1 < p2"
+            },
+            "D": {
+              "en": "p1 = -p2",
+              "hi": "p1 = -p2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: p = √(2m·KE). Step 2: Since KE is equal and m1 > m2, p1 > p2.",
+          "explanation_hi": "चरण 1: p = √(2m·KE)। चरण 2: KE समान है और m1 > m2, इसलिए p1 > p2।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Momentum",
+          "difficulty": "Advanced",
+          "source_page": 75
+        },
+        {
+          "id": "Q100",
+          "question_en": "A rubber ball strikes a wall and rebounds. A lead ball of the same mass and velocity strikes the same wall and falls down. Which statement is correct?",
+          "question_hi": "एक रबर की गेंद दीवार से टकराकर लौटती है, जबकि उसी द्रव्यमान और वेग की सीसे की गेंद टकराकर नीचे गिर जाती है। कौन सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "both undergo an equal change in momentum",
+              "hi": "दोनों में संवेग परिवर्तन बराबर होता है"
+            },
+            "B": {
+              "en": "the momentum of rubber ball is less than that of lead ball",
+              "hi": "रबर की गेंद का संवेग सीसे से कम होता है"
+            },
+            "C": {
+              "en": "the change in momentum suffered by lead ball is less than that of rubber ball",
+              "hi": "सीसे की गेंद में संवेग परिवर्तन रबर की गेंद से कम होता है"
+            },
+            "D": {
+              "en": "behaviour of lead ball and rubber ball is unpredictable",
+              "hi": "व्यवहार अनिश्चित है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Lead ball Δp = 0 - mv = -mv (magnitude mv). Step 2: Rubber ball Δp = -mv - mv = -2mv (magnitude 2mv). Thus lead ball has less change in momentum.",
+          "explanation_hi": "चरण 1: सीसे की गेंद का संवेग परिवर्तन = -mv। चरण 2: रबर की गेंद का संवेग परिवर्तन = -2mv। अतः सीसे की गेंद का संवेग परिवर्तन कम होता है।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Momentum",
+          "difficulty": "Advanced",
+          "source_page": 76
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Friction",
+      "General Conditions of Equilibrium",
+      "Law of Conservation of Energy",
+      "Law of Conservation of Momentum",
+      "Law of Forces and Analysis",
+      "Law of Motion",
+      "Moment",
+      "Moment of Inertia and Radius of Gyration",
+      "Motion of Projectile"
+    ]
+  }
+}

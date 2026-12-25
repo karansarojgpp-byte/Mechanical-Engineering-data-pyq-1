@@ -1,0 +1,1706 @@
+{
+  "part": "Part 6 (Sets 26–30)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers.PDF",
+  "sets": [
+    {
+      "set_number": 26,
+      "difficulty": "Medium",
+      "topic_focus": "Law of Forces, Equilibrium & Moment (Unasked PYQs)",
+      "questions": [
+        {
+          "id": "Q251",
+          "question_en": "Choose the CORRECT option regarding the effect of forces acting on a body:",
+          "question_hi": "Kisi pind par lagne wale balon ke prabhav ke bare mein sahi vikalp chunein:",
+          "options": {
+            "A": {
+              "en": "Introduces internal stress",
+              "hi": "Aantarik pratibal (internal stress) utpann karta hai"
+            },
+            "B": {
+              "en": "Balance the other forces acting on it",
+              "hi": "Is par lagne wale anya balon ko santulit karta hai"
+            },
+            "C": {
+              "en": "Retard its motion",
+              "hi": "Iski gati ko mand (retard) karta hai"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "Sabhi vikalp sahi hain"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A force acting on a body can introduce internal stresses, balance other forces to maintain equilibrium, move a stationary body, retard or stop motion, or change shape/direction.",
+          "explanation_hi": "Step 1: Bal pind mein internal stress paida kar sakta hai, dusre balon ko santulit kar sakta hai, aur gati ko mand ya rok sakta hai. Isliye sabhi vikalp sahi hain.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": "Q252",
+          "question_en": "What is the effect of force applied on a rigid body?",
+          "question_hi": "Ek dridh pind (rigid body) par lagaye gaye bal ka kya prabhav hota hai?",
+          "options": {
+            "A": {
+              "en": "acceleration",
+              "hi": "twaran (acceleration)"
+            },
+            "B": {
+              "en": "retardation",
+              "hi": "mandan (retardation)"
+            },
+            "C": {
+              "en": "changing direction of motion",
+              "hi": "gati ki disha badalna"
+            },
+            "D": {
+              "en": "all of the above",
+              "hi": "upari sabhi"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: On a rigid body, an external force can cause acceleration, retardation, or a change in the direction of motion.",
+          "explanation_hi": "Step 1: Ek rigid body par bal lagane se acceleration, retardation ya gati ki disha mein badlav ho sakta hai.",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": "Q253",
+          "question_en": "Forces are called concurrent when their lines of action meet at:",
+          "question_hi": "Bal sangami (concurrent) tab kehlate hain jab unki kriya-rekhayein (lines of action) milti hain:",
+          "options": {
+            "A": {
+              "en": "One point",
+              "hi": "Ek bindu par"
+            },
+            "B": {
+              "en": "Two points",
+              "hi": "Do binduon par"
+            },
+            "C": {
+              "en": "A Plane",
+              "hi": "Ek tal par"
+            },
+            "D": {
+              "en": "Perpendicular planes",
+              "hi": "Lambvat talon par"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Concurrent forces have lines of action intersecting at a single common point.",
+          "explanation_hi": "Step 1: Sangami balon ki kriya-rekhayein ek hi bindu par milti hain.",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "Q254",
+          "question_en": "A rigid body is subjected to a non-coplanar concurrent force system. For the body to remain in a state of equilibrium:",
+          "question_hi": "Ek rigid body par non-coplanar concurrent force system lag raha hai. Santulan ke liye kya shart hai?",
+          "options": {
+            "A": {
+              "en": "ΣFx = ΣFy = ΣFz = 0",
+              "hi": "ΣFx = ΣFy = ΣFz = 0"
+            },
+            "B": {
+              "en": "ΣMx = ΣMy = 0",
+              "hi": "ΣMx = ΣMy = 0"
+            },
+            "C": {
+              "en": "ΣMy = ΣMz = 0",
+              "hi": "ΣMy = ΣMz = 0"
+            },
+            "D": {
+              "en": "ΣMy × ΣMz = 0",
+              "hi": "ΣMy × ΣMz = 0"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For concurrent forces in 3D space, the net moments about the point of concurrency are zero automatically. Only ΣFx = 0, ΣFy = 0, and ΣFz = 0 are required.",
+          "explanation_hi": "Step 1: 3D mein concurrent forces ke santulan ke liye ΣFx = ΣFy = ΣFz = 0 hona zaroori hai.",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": "Q255",
+          "question_en": "An example of rotational motion is:",
+          "question_hi": "Ghurni gati (rotational motion) ka ek udaharan hai:",
+          "options": {
+            "A": {
+              "en": "Spinning of earth",
+              "hi": "Prithvi ka apni dhuri par ghoomna"
+            },
+            "B": {
+              "en": "Movement of a car on a straight road",
+              "hi": "Seedhi sadak par car ka chalna"
+            },
+            "C": {
+              "en": "Motion of earth around the sun",
+              "hi": "Surya ke charon or prithvi ki gati"
+            },
+            "D": {
+              "en": "Movement of drawer of a table",
+              "hi": "Table ke drawer ka khulna"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Rotational motion is the motion of a body about its own fixed axis, such as the spinning of Earth.",
+          "explanation_hi": "Step 1: Apni hi dhuri (axis) ke paritah ghoomna ghurni gati hai, jaise prithvi ka ghoomna.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "29.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "Q256",
+          "question_en": "According to the principle of moments:",
+          "question_hi": "Aaghurnon ke siddhant (principle of moments) ke anusaar:",
+          "options": {
+            "A": {
+              "en": "If a system of coplanar forces are in equilibrium, then their algebraic sum is zero",
+              "hi": "Sमतलीय balon ke santulan mein unka yog shunya hota hai"
+            },
+            "B": {
+              "en": "Positive and negative couples can be balanced",
+              "hi": "Dhanatmak aur rinatmak couple santulit ho sakte hain"
+            },
+            "C": {
+              "en": "If a system of coplanar forces are in equilibrium, then the algebraic sum of their moments about any point in their plane is zero",
+              "hi": "Sमतलीय balon ke santulan mein tal ke kisi bhi bindu par unke aaghurnon ka yog shunya hota hai"
+            },
+            "D": {
+              "en": "The algebraic sum of the moments of any two forces about any point is equal to the moment of the resultant about the same point",
+              "hi": "Do balon ke aaghurnon ka yog parinami ke aaghurn ke barabar hota hai"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For rotational equilibrium of coplanar forces, the sum of clockwise and anti-clockwise moments about any point in the plane is zero.",
+          "explanation_hi": "Step 1: Santulan mein tal ke kisi bhi bindu ke paritah sabhi aaghurnon ka beejganitiya yog shunya hota hai.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Basic",
+          "source_page": 21
+        },
+        {
+          "id": "Q257",
+          "question_en": "Varignon's theorem of moments states that if a number of coplanar forces acting on a particle are in equilibrium, then:",
+          "question_hi": "Varignon ke pramey ke anusaar yadi kai samtaliya bal kisi kan par lag rahe hon, to:",
+          "options": {
+            "A": {
+              "en": "Their algebraic sum is zero",
+              "hi": "Unka beejganitiya yog shunya hota hai"
+            },
+            "B": {
+              "en": "Their lines of action are at equal distance",
+              "hi": "Unki kriya-rekhayein saman doori par hoti hain"
+            },
+            "C": {
+              "en": "The algebraic sum of their moments about any point in their plane is zero",
+              "hi": "Kisi bindu par unke aaghurnon ka yog shunya hota hai"
+            },
+            "D": {
+              "en": "The algebraic sum of their moments about any point is equal to the moment of their resultant force about the same point",
+              "hi": "Kisi bindu par unke aaghurnon ka yog usi bindu par parinami bal ke aaghurn ke barabar hota hai"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Varignon's theorem specifically states that ΣM_O (of forces) = M_O (of resultant).",
+          "explanation_hi": "Step 1: Varignon ke pramey ke anusaar sabhi balon ke aaghurnon ka yog usi bindu par parinami bal ke aaghurn ke barabar hota hai.",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": "Q258",
+          "question_en": "When two equal, opposite and parallel forces with different lines of action act on a body, they constitute a:",
+          "question_hi": "Jab do barabar, vipreet aur samantar bal alag-alag kriya-rekhaon par kisi pind par lagte hain, to ve kya banate hain?",
+          "options": {
+            "A": {
+              "en": "Moment",
+              "hi": "Moment"
+            },
+            "B": {
+              "en": "Couple",
+              "hi": "Couple (Bal-yugm)"
+            },
+            "C": {
+              "en": "Inertia",
+              "hi": "Inertia"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Equal, opposite, and parallel forces acting along different lines of action form a couple (C = F × a).",
+          "explanation_hi": "Step 1: Do barabar, vipreet aur samantar bal alag kriya-rekha par ek couple (C = F × a) banate hain.",
+          "exam_name": "RRB Mumbai C&G SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Couple",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "Q259",
+          "question_en": "Which theorem states: 'If a body is in equilibrium under the action of three concurrent forces, each force is proportional to the sine of the angle between the other two forces'?",
+          "question_hi": "Kaun sa pramey kehta hai ki 'तीन संगामी बलों के संतुलन में प्रत्येक बल अन्य दो बलों के बीच के कोण की ज्या (sine) के समानुपाती होता है'?",
+          "options": {
+            "A": {
+              "en": "Varignon's theorem",
+              "hi": "Varignon's theorem"
+            },
+            "B": {
+              "en": "Lami's theorem",
+              "hi": "Lami's theorem"
+            },
+            "C": {
+              "en": "Parallelogram law of forces",
+              "hi": "Parallelogram law of forces"
+            },
+            "D": {
+              "en": "Transmissibility of forces",
+              "hi": "Transmissibility of forces"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Lami's theorem gives P/sin α = Q/sin β = R/sin γ for three coplanar concurrent forces in equilibrium.",
+          "explanation_hi": "Step 1: Yah Lami's theorem ka kathan hai (P/sin α = Q/sin β = R/sin γ).",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "31.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Basic",
+          "source_page": 24
+        },
+        {
+          "id": "Q260",
+          "question_en": "Which theorem is used for the equilibrium of a body applied with three concurrent coplanar forces?",
+          "question_hi": "Teen sangami samtaliya balon ke adheen kisi pind ke santulan ke liye kaun sa pramey upyog hota hai?",
+          "options": {
+            "A": {
+              "en": "Pythagoras theorem",
+              "hi": "Pythagoras theorem"
+            },
+            "B": {
+              "en": "Hamilton theorem",
+              "hi": "Hamilton theorem"
+            },
+            "C": {
+              "en": "Lami's theorem",
+              "hi": "Lami's theorem"
+            },
+            "D": {
+              "en": "Varignon's theorem",
+              "hi": "Varignon's theorem"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Lami's theorem relates the magnitudes of three coplanar concurrent forces keeping a body in static equilibrium.",
+          "explanation_hi": "Step 1: Teen samtaliya sangami balon ke santulan ke liye Lami's theorem upyog kiya jata hai.",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Basic",
+          "source_page": 26
+        }
+      ]
+    },
+    {
+      "set_number": 27,
+      "difficulty": "Medium",
+      "topic_focus": "Equilibrium & Friction (Unasked PYQs)",
+      "questions": [
+        {
+          "id": "Q261",
+          "question_en": "The forces which meet at one point and have their lines of action in different planes are called:",
+          "question_hi": "Ve bal jo ek bindu par milte hain aur jinki kriya-rekhayein alag-alag talon mein hoti hain, kya kehlate hain?",
+          "options": {
+            "A": {
+              "en": "coplanar non-concurrent forces",
+              "hi": "coplanar non-concurrent forces"
+            },
+            "B": {
+              "en": "non-coplanar concurrent forces",
+              "hi": "non-coplanar concurrent forces"
+            },
+            "C": {
+              "en": "non-coplanar non-concurrent forces",
+              "hi": "non-coplanar non-concurrent forces"
+            },
+            "D": {
+              "en": "intersecting forces",
+              "hi": "intersecting forces"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Meeting at one point = concurrent. Step 2: Different planes = non-coplanar.",
+          "explanation_hi": "Step 1: Ek bindu par milna = concurrent; alag-alag tal = non-coplanar.",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Basic",
+          "source_page": 26
+        },
+        {
+          "id": "Q262",
+          "question_en": "A body is acted upon by a force system. In general, how can it be brought to equilibrium?",
+          "question_hi": "Kisi pind par bal nikay lag raha hai. Samanyatah ise santulan mein kaise laya ja sakta hai?",
+          "options": {
+            "A": {
+              "en": "By the application of a force acting on a suitable point on the body",
+              "hi": "Kisi upyukt bindu par ek bal laga kar"
+            },
+            "B": {
+              "en": "By the application of a force acting anywhere along a suitable line",
+              "hi": "Upyukt rekha par kahin bhi ek bal laga kar"
+            },
+            "C": {
+              "en": "By the application of a force acting along a suitable line and a moment along the direction of the force",
+              "hi": "Upyukt rekha ke anudish ek bal aur bal ki disha mein ek aaghurn (moment) laga kar"
+            },
+            "D": {
+              "en": "By the application of a wrench acting anywhere on the body",
+              "hi": "Body par kahin bhi wrench laga kar"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: To achieve general equilibrium (ΣF = 0 and ΣM = 0), both an equilibrant force along a suitable line and a counter-moment are applied.",
+          "explanation_hi": "Step 1: Purna santulan (ΣF = 0 aur ΣM = 0) ke liye ek upyukt bal aur ek aaghurn (moment) dono lagana padta hai.",
+          "exam_name": "RRB Allahabad JE / Chandigarh SE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Medium",
+          "source_page": 26
+        },
+        {
+          "id": "Q263",
+          "question_en": "Concurrent forces are those forces whose lines of action:",
+          "question_hi": "Sangami (concurrent) bal ve hain jinki kriya-rekhayein:",
+          "options": {
+            "A": {
+              "en": "lie on the same line",
+              "hi": "ek hi rekha par hoti hain"
+            },
+            "B": {
+              "en": "meet at one point",
+              "hi": "ek bindu par milti hain"
+            },
+            "C": {
+              "en": "meet on the same plane",
+              "hi": "ek hi tal par milti hain"
+            },
+            "D": {
+              "en": "none of these",
+              "hi": "inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: By definition, concurrent forces intersect at a single common point.",
+          "explanation_hi": "Step 1: Sangami balon ki kriya-rekhayein ek hi bindu par milti hain.",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Basic",
+          "source_page": 27
+        },
+        {
+          "id": "Q264",
+          "question_en": "Limiting force of friction is the:",
+          "question_hi": "Seemant gharshan bal (limiting force of friction) kya hai?",
+          "options": {
+            "A": {
+              "en": "Tangent of angle between normal reaction and resultant",
+              "hi": "Abhilamb pratikriya aur parinami ke beech ke kon ka tan"
+            },
+            "B": {
+              "en": "Ratio of limiting friction and normal reaction",
+              "hi": "Seemant gharshan aur abhilamb pratikriya ka anupat"
+            },
+            "C": {
+              "en": "Friction force acting when the body is just about to move",
+              "hi": "Wah gharshan bal jab pind theek chalne hi wala ho"
+            },
+            "D": {
+              "en": "Friction force acting when the body is in motion",
+              "hi": "Jab pind gati mein ho"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Limiting friction is the maximum static friction force that acts just when a body is about to start sliding.",
+          "explanation_hi": "Step 1: Seemant gharshan adhiktam sthaitik gharshan hai jo pind ke theek chalne se pehle lagta hai.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "31.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 28
+        },
+        {
+          "id": "Q265",
+          "question_en": "A body is pulled up on an inclined plane of inclination 20° to the horizontal. The angle of friction is 17°. The force required to pull the body up is minimum when applied:",
+          "question_hi": "20° jhuke nat tal par ek pind ko upar kheencha ja raha hai. Gharshan kon 17° hai. Upar kheenchne ke liye nyuntam bal kis kon par lagana hoga?",
+          "options": {
+            "A": {
+              "en": "At angle of 20° to the plane",
+              "hi": "Tal se 20° ke kon par"
+            },
+            "B": {
+              "en": "At angle of 17° to the plane",
+              "hi": "Tal se 17° ke kon par"
+            },
+            "C": {
+              "en": "In the horizontal direction",
+              "hi": "Kshaitij disha mein"
+            },
+            "D": {
+              "en": "Along the plane",
+              "hi": "Tal ke anudish"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Pulling force P is minimum when applied at an angle equal to the angle of friction φ (17°) to the inclined plane.",
+          "explanation_hi": "Step 1: Nat tal par upar kheenchne ka bal tab nyuntam hota hai jab use tal se gharshan kon φ (17°) par lagaya jaye.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Medium",
+          "source_page": 29
+        },
+        {
+          "id": "Q266",
+          "question_en": "The maximum inclination of a plane at which a body can remain in equilibrium over the plane entirely by the assistance of friction is called:",
+          "question_hi": "Nat tal ka wah adhiktam jhukav jis par keval gharshan ke sahare koi pind santulan mein reh sake, kya kehlata hai?",
+          "options": {
+            "A": {
+              "en": "Coefficient of Friction",
+              "hi": "Gharshan gunank"
+            },
+            "B": {
+              "en": "Angle of repose",
+              "hi": "Vishram kon (Angle of repose)"
+            },
+            "C": {
+              "en": "Angle of resultant",
+              "hi": "Parinami kon"
+            },
+            "D": {
+              "en": "Angle of friction",
+              "hi": "Gharshan kon"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The maximum inclination angle before sliding begins under self-weight is the angle of repose.",
+          "explanation_hi": "Step 1: Apne bhar ke karan fisalne se pehle ka adhiktam jhukav kon vishram kon (angle of repose) kehlata hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "12:15-2:30 PM",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": "Q267",
+          "question_en": "The friction of a body is high when the coefficient of friction is:",
+          "question_hi": "Kisi pind ka gharshan adhik hota hai jab gharshan gunank (μ) ho:",
+          "options": {
+            "A": {
+              "en": "low",
+              "hi": "kam"
+            },
+            "B": {
+              "en": "average",
+              "hi": "ausat"
+            },
+            "C": {
+              "en": "high",
+              "hi": "adhik (high)"
+            },
+            "D": {
+              "en": "zero",
+              "hi": "shunya"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Since F = μR, friction force F is directly proportional to the coefficient of friction μ.",
+          "explanation_hi": "Step 1: F = μR, isliye μ adhik hone par gharshan bhi adhik hota hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45pm",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": "Q268",
+          "question_en": "The cause of friction between two surfaces is:",
+          "question_hi": "Do satahon ke beech gharshan ka mukhya karan kya hai?",
+          "options": {
+            "A": {
+              "en": "load",
+              "hi": "bhar (load)"
+            },
+            "B": {
+              "en": "the material & roughness",
+              "hi": "padarth aur khurdurapan (material & roughness)"
+            },
+            "C": {
+              "en": "the material",
+              "hi": "keval padarth"
+            },
+            "D": {
+              "en": "roughness",
+              "hi": "keval khurdurapan"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Friction arises from surface roughness (interlocking of asperities) and the properties/adhesion of the contacting materials.",
+          "explanation_hi": "Step 1: Gharshan dono satahon ke padarth aur unke khurdurepan (roughness) ke karan hota hai.",
+          "exam_name": "DMRC JE / RRB Chennai SE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45pm",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": "Q269",
+          "question_en": "When friction comes into action between two running parts of a machine, it results in the production of:",
+          "question_hi": "Machine ke do gatisheel bhagon ke beech gharshan hone se kya utpann hota hai?",
+          "options": {
+            "A": {
+              "en": "light",
+              "hi": "prakash"
+            },
+            "B": {
+              "en": "oil",
+              "hi": "tel"
+            },
+            "C": {
+              "en": "energy",
+              "hi": "urja"
+            },
+            "D": {
+              "en": "heat",
+              "hi": "ushma (heat)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Work done against friction is dissipated as thermal energy (heat).",
+          "explanation_hi": "Step 1: Gharshan ke viruddh kiya gaya karya ushma (heat) ke roop mein utpann hota hai.",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 31
+        },
+        {
+          "id": "Q270",
+          "question_en": "Which of the given formulas is CORRECT for calculating the angle of static friction?",
+          "question_hi": "Sthaitik gharshan kon (angle of static friction) nikalne ka sahi sutra kaun sa hai?",
+          "options": {
+            "A": {
+              "en": "tan^-1(μ_s)",
+              "hi": "tan^-1(μ_s)"
+            },
+            "B": {
+              "en": "sin^-1(μ_s)",
+              "hi": "sin^-1(μ_s)"
+            },
+            "C": {
+              "en": "cos^-1(μ_s)",
+              "hi": "cos^-1(μ_s)"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: tan θ_s = μ_s. Step 2: Therefore, θ_s = tan⁻¹(μ_s).",
+          "explanation_hi": "Step 1: tan θ_s = μ_s => θ_s = tan⁻¹(μ_s).",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 32
+        }
+      ]
+    },
+    {
+      "set_number": 28,
+      "difficulty": "Medium",
+      "topic_focus": "Friction Types & MOI Formulas (Unasked PYQs)",
+      "questions": [
+        {
+          "id": "Q271",
+          "question_en": "A body is resting on a plane inclined at angle 30° to horizontal. What force would be required to slide it down, if μ = 0.3?",
+          "question_hi": "30° jhuke nat tal par ek pind rakha hai. Yadi μ = 0.3 ho, to use neeche fisalne ke liye kitna bal chahiye?",
+          "options": {
+            "A": {
+              "en": "Zero",
+              "hi": "Shunya (Zero)"
+            },
+            "B": {
+              "en": "1 kg",
+              "hi": "1 kg"
+            },
+            "C": {
+              "en": "5 kg",
+              "hi": "5 kg"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Downward gravity component = W sin 30° = 0.5W. Step 2: Max friction = μW cos 30° = 0.3 × 0.866W = 0.259W. Step 3: Since 0.5W > 0.259W, it slides down on its own with zero extra force.",
+          "explanation_hi": "Step 1: Neeche ka bal 0.5W > gharshan bal 0.259W. Step 2: Isliye pind apne aap fislega; atirikt bal = shunya.",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Medium",
+          "source_page": 33
+        },
+        {
+          "id": "Q272",
+          "question_en": "The friction between objects that are stationary is called:",
+          "question_hi": "Sthir (stationary) vastuon ke beech lagne wale gharshan ko kya kehte hain?",
+          "options": {
+            "A": {
+              "en": "static friction",
+              "hi": "static friction"
+            },
+            "B": {
+              "en": "rolling friction",
+              "hi": "rolling friction"
+            },
+            "C": {
+              "en": "kinetic friction",
+              "hi": "kinetic friction"
+            },
+            "D": {
+              "en": "dynamic friction",
+              "hi": "dynamic friction"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: When there is no relative motion between contacting objects, the friction is called static friction.",
+          "explanation_hi": "Step 1: Jab vastuon ke beech koi gati na ho, to gharshan static friction kehlata hai.",
+          "exam_name": "Konkan Railway TA / RRB Bhopal SSE",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 33
+        },
+        {
+          "id": "Q273",
+          "question_en": "Rolling friction is:",
+          "question_hi": "Rolling friction (lotnik gharshan) hota hai:",
+          "options": {
+            "A": {
+              "en": "Lesser than sliding friction",
+              "hi": "Sliding friction se kam"
+            },
+            "B": {
+              "en": "More than sliding friction",
+              "hi": "Sliding friction se adhik"
+            },
+            "C": {
+              "en": "Equal to sliding friction",
+              "hi": "Sliding friction ke barabar"
+            },
+            "D": {
+              "en": "Equal to kinetic friction",
+              "hi": "Kinetic friction ke barabar"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Static friction > Sliding friction > Rolling friction.",
+          "explanation_hi": "Step 1: Static > Sliding > Rolling friction.",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 34
+        },
+        {
+          "id": "Q274",
+          "question_en": "The ratio of limiting friction and normal reaction is known as:",
+          "question_hi": "Seemant gharshan aur abhilamb pratikriya ke anupat ko kya kehte hain?",
+          "options": {
+            "A": {
+              "en": "coefficient of friction",
+              "hi": "gharshan gunank (coefficient of friction)"
+            },
+            "B": {
+              "en": "angle of friction",
+              "hi": "gharshan kon"
+            },
+            "C": {
+              "en": "angle of repose",
+              "hi": "vishram kon"
+            },
+            "D": {
+              "en": "sliding friction",
+              "hi": "sarpil gharshan"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: μ = F_limiting / R_N.",
+          "explanation_hi": "Step 1: μ = F / R_N ko gharshan gunank kehte hain.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 34
+        },
+        {
+          "id": "Q275",
+          "question_en": "Dynamic friction is the friction experienced by a body when the body:",
+          "question_hi": "Gatik gharshan (dynamic friction) pind tab anubhav karta hai jab wah:",
+          "options": {
+            "A": {
+              "en": "is in motion",
+              "hi": "gati mein ho"
+            },
+            "B": {
+              "en": "is at rest",
+              "hi": "viram mein ho"
+            },
+            "C": {
+              "en": "slides over surface",
+              "hi": "satah par fisal raha ho"
+            },
+            "D": {
+              "en": "none of above",
+              "hi": "inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Dynamic (kinetic) friction acts whenever a body is in motion relative to another surface.",
+          "explanation_hi": "Step 1: Gati ki awastha mein lagne wala gharshan dynamic friction kehlata hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 34
+        },
+        {
+          "id": "Q276",
+          "question_en": "The rolling resistance is because of the friction between the:",
+          "question_hi": "Rolling resistance kiske beech gharshan ke karan hota hai?",
+          "options": {
+            "A": {
+              "en": "Wheel rim and tyre",
+              "hi": "Wheel rim aur tyre"
+            },
+            "B": {
+              "en": "Tyre and road surface",
+              "hi": "Tyre aur sadak ki satah"
+            },
+            "C": {
+              "en": "Wheel rim and road surface",
+              "hi": "Wheel rim aur sadak"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Rolling resistance occurs due to deformation/friction at the contact between tyre and road surface.",
+          "explanation_hi": "Step 1: Tyre aur sadak ki satah ke beech sampark ke karan rolling resistance hota hai.",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 36
+        },
+        {
+          "id": "Q277",
+          "question_en": "The value of frictional force for a body moving at constant speed is:",
+          "question_hi": "Niyat chaal (constant speed) se chal rahi vastu par gharshan bal ka maan hota hai:",
+          "options": {
+            "A": {
+              "en": "More than external force",
+              "hi": "Bahya bal se adhik"
+            },
+            "B": {
+              "en": "Equal to the external force",
+              "hi": "Bahya bal ke barabar"
+            },
+            "C": {
+              "en": "Less than the external force",
+              "hi": "Bahya bal se kam"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: At constant speed, net acceleration is 0, so friction force equals the applied external horizontal force.",
+          "explanation_hi": "Step 1: Niyat chaal par net bal shunya hota hai, isliye gharshan bal = bahya bal.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 37
+        },
+        {
+          "id": "Q278",
+          "question_en": "The science which deals with the action of forces on bodies such that the bodies are at rest is called:",
+          "question_hi": "Vigyan ki wah shakha jo viram awastha mein pindon par balon ke prabhav ka adhyayan karti hai, kehlati hai:",
+          "options": {
+            "A": {
+              "en": "Kinematics",
+              "hi": "Kinematics"
+            },
+            "B": {
+              "en": "Statics",
+              "hi": "Statics"
+            },
+            "C": {
+              "en": "Statistics",
+              "hi": "Statistics"
+            },
+            "D": {
+              "en": "Dynamics",
+              "hi": "Dynamics"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Statics deals with bodies at rest (or in equilibrium). Note: The PDF printed '(c) Statistics' as a typo for Statics.",
+          "explanation_hi": "Step 1: Viram awastha mein balon ka adhyayan Statics kehlata hai.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 41
+        },
+        {
+          "id": "Q279",
+          "question_en": "A section made by combining two or more standard sections is known as:",
+          "question_hi": "Do ya do se adhik standard sections ko milakar banaya gaya section kehlata hai:",
+          "options": {
+            "A": {
+              "en": "Compound section",
+              "hi": "Compound section"
+            },
+            "B": {
+              "en": "Built up section",
+              "hi": "Built up section"
+            },
+            "C": {
+              "en": "Standard section",
+              "hi": "Standard section"
+            },
+            "D": {
+              "en": "(a) and (b) both",
+              "hi": "(a) aur (b) dono"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Combining standard sections produces a compound section, also called a built-up section.",
+          "explanation_hi": "Step 1: Isse compound section aur built-up section dono kaha jata hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 45
+        },
+        {
+          "id": "Q280",
+          "question_en": "Moment of inertia is the:",
+          "question_hi": "Jadatva aaghurn (moment of inertia) hota hai:",
+          "options": {
+            "A": {
+              "en": "second moment of force",
+              "hi": "second moment of force"
+            },
+            "B": {
+              "en": "second moment of area",
+              "hi": "second moment of area"
+            },
+            "C": {
+              "en": "second moment of mass",
+              "hi": "second moment of mass"
+            },
+            "D": {
+              "en": "all of these",
+              "hi": "ye sabhi"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Depending on the quantity integrated (mass, area, or force), M.I. is referred to as second moment of mass, area, or force.",
+          "explanation_hi": "Step 1: PDF ke anusaar yeh sabhi sahi hain.",
+          "exam_name": "RRB Malda SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 48
+        }
+      ]
+    },
+    {
+      "set_number": 29,
+      "difficulty": "Advanced",
+      "topic_focus": "MOI (L/Z/Cross), Projectile & Motion Laws (Unasked PYQs)",
+      "questions": [
+        {
+          "id": "Q281",
+          "question_en": "What is the value of moment of inertia of an L-section (leg a, thickness t, centroid distance y from top) about its X-X axis?",
+          "question_hi": "Ek L-section (bhuja a, motai t) ka uske centroidal X-X axis ke about MOI ka formula kya hota hai?",
+          "options": {
+            "A": {
+              "en": "(1/3)[ty^3 - a(a-y)^3 + (a-t)(a+y-t)^3]",
+              "hi": "(1/3)[ty^3 - a(a-y)^3 + (a-t)(a+y-t)^3]"
+            },
+            "B": {
+              "en": "(1/3)[ty^3 - a(a-y)^3 + (a-t)(a-y-t)^3]",
+              "hi": "(1/3)[ty^3 - a(a-y)^3 + (a-t)(a-y-t)^3]"
+            },
+            "C": {
+              "en": "(1/3)[ty^3 + a(a+y)^3 - (a+t)(a-y+t)^3]",
+              "hi": "(1/3)[ty^3 + a(a+y)^3 - (a+t)(a-y+t)^3]"
+            },
+            "D": {
+              "en": "(1/3)[ty^3 + a(a-y)^3 - (a-t)(a-y-t)^3]",
+              "hi": "(1/3)[ty^3 + a(a-y)^3 - (a-t)(a-y-t)^3]"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Splitting the L-section into rectangles relative to X-X axis yields I_xx = (1/3)[ty³ + a(a-y)³ - (a-t)(a-y-t)³].",
+          "explanation_hi": "Step 1: L-section ke liye I_xx = (1/3)[ty³ + a(a-y)³ - (a-t)(a-y-t)³].",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "Q282",
+          "question_en": "What is the moment of inertia of a Z-section (flange width a, total depth b, thickness t, inner width c) about its X-X axis?",
+          "question_hi": "Ek Z-section ka centroidal X-X axis ke about MOI kya hota hai?",
+          "options": {
+            "A": {
+              "en": "[ab^3 - c(b+2t)^3]/12",
+              "hi": "[ab^3 - c(b+2t)^3]/12"
+            },
+            "B": {
+              "en": "[ab^3 - c(b-2t)^3]/12",
+              "hi": "[ab^3 - c(b-2t)^3]/12"
+            },
+            "C": {
+              "en": "[ab^3 + c(b-2t)^3]/12",
+              "hi": "[ab^3 + c(b-2t)^3]/12"
+            },
+            "D": {
+              "en": "[ab^3 + c(b+2t)^3]/12",
+              "hi": "[ab^3 + c(b+2t)^3]/12"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For the given Z-section, I_xx = [ab³ - c(b - 2t)³] / 12.",
+          "explanation_hi": "Step 1: Z-section ke liye I_xx = [ab³ - c(b - 2t)³] / 12.",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 44
+        },
+        {
+          "id": "Q283",
+          "question_en": "According to the parallel axis theorem for a plane area A, the M.I. about axes XX and YY separated by distance r is:",
+          "question_hi": "Kshetrafal A ke liye r doori par sthit samantar akshon XX aur YY ke about M.I. kya hoga?",
+          "options": {
+            "A": {
+              "en": "I_y = I_x + Ar^2",
+              "hi": "I_y = I_x + Ar^2"
+            },
+            "B": {
+              "en": "I_y = I_x - Ar^2",
+              "hi": "I_y = I_x - Ar^2"
+            },
+            "C": {
+              "en": "I_x + I_y = Ar^2",
+              "hi": "I_x + I_y = Ar^2"
+            },
+            "D": {
+              "en": "I_x/I_y = Ar^2",
+              "hi": "I_x/I_y = Ar^2"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By parallel axis theorem, I_y = I_x + A·r².",
+          "explanation_hi": "Step 1: Parallel axis theorem: I_y = I_x + Ar².",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 47
+        },
+        {
+          "id": "Q284",
+          "question_en": "The distance between the point of projection and the point where the projectile strikes the ground is known as:",
+          "question_hi": "Prakshepan bindu aur prakshepya ke zameen par girne ke bindu ke beech ki doori kya kehlati hai?",
+          "options": {
+            "A": {
+              "en": "range",
+              "hi": "paras (range)"
+            },
+            "B": {
+              "en": "height",
+              "hi": "oonchai"
+            },
+            "C": {
+              "en": "time of flight",
+              "hi": "uddayan kal"
+            },
+            "D": {
+              "en": "none of these",
+              "hi": "inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The horizontal distance covered by a projectile is called its range (R = u² sin 2α / g).",
+          "explanation_hi": "Step 1: Kshaitij doori ko paras (range) kehte hain.",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Basic",
+          "source_page": 52
+        },
+        {
+          "id": "Q285",
+          "question_en": "The time of flight of a projectile on a downward inclined plane depends upon:",
+          "question_hi": "Neeche jhuke nat tal (downward inclined plane) par projectile ka uddayan kal kis par nirbhar karta hai?",
+          "options": {
+            "A": {
+              "en": "angle of projection",
+              "hi": "prakshepan kon"
+            },
+            "B": {
+              "en": "angle of inclination of the plane",
+              "hi": "tal ka jhukav kon"
+            },
+            "C": {
+              "en": "both (a) and (b)",
+              "hi": "(a) aur (b) dono"
+            },
+            "D": {
+              "en": "none of these",
+              "hi": "inmein se koi nahi"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: T = [2u sin(α + β)] / (g cos β), so it depends on both α and β.",
+          "explanation_hi": "Step 1: T = [2u sin(α + β)] / (g cos β), isliye dono par nirbhar karta hai.",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Medium",
+          "source_page": 52
+        },
+        {
+          "id": "Q286",
+          "question_en": "Which statement is correct in connection with projectiles?",
+          "question_hi": "Prakshepya (projectiles) ke sambandha mein kaun sa kathan sahi hai?",
+          "options": {
+            "A": {
+              "en": "Path traced by a projectile in space is trajectory",
+              "hi": "Path ko trajectory kehte hain"
+            },
+            "B": {
+              "en": "Velocity with which it is projected is velocity of projection",
+              "hi": "Prakshepan veg"
+            },
+            "C": {
+              "en": "Angle with horizontal at which it is projected is angle of projection",
+              "hi": "Kshaitij kon ko prakshepan kon kehte hain"
+            },
+            "D": {
+              "en": "All of the above",
+              "hi": "Upari sabhi"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: All three definitions (trajectory, velocity of projection, angle of projection) are standard and correct.",
+          "explanation_hi": "Step 1: Teeno paribhashayein sahi hain.",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Basic",
+          "source_page": 54
+        },
+        {
+          "id": "Q287",
+          "question_en": "Newton's Second law of motion gives a relation between force, mass and:",
+          "question_hi": "Newton ka dusra niyam force, mass aur kiske beech sambandh deta hai?",
+          "options": {
+            "A": {
+              "en": "velocity",
+              "hi": "veg"
+            },
+            "B": {
+              "en": "displacement",
+              "hi": "visthapan"
+            },
+            "C": {
+              "en": "acceleration",
+              "hi": "twaran (acceleration)"
+            },
+            "D": {
+              "en": "time",
+              "hi": "samay"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: F = m × a connects force, mass, and acceleration.",
+          "explanation_hi": "Step 1: F = m × a force, mass aur acceleration ka sambandh hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45pm",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 55
+        },
+        {
+          "id": "Q288",
+          "question_en": "Choose the CORRECT equation for velocity in terms of distance (s):",
+          "question_hi": "Doori (s) ke roop mein veg (velocity) ka sahi samikaran chunein:",
+          "options": {
+            "A": {
+              "en": "v = ds/dt",
+              "hi": "v = ds/dt"
+            },
+            "B": {
+              "en": "v = d^2s/dt^2",
+              "hi": "v = d^2s/dt^2"
+            },
+            "C": {
+              "en": "v = ds/dt^2",
+              "hi": "v = ds/dt^2"
+            },
+            "D": {
+              "en": "both b and c",
+              "hi": "b aur c dono"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Velocity is the first derivative of displacement with respect to time: v = ds/dt.",
+          "explanation_hi": "Step 1: Veg = visthapan parivartan ki dar = ds/dt.",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 57
+        },
+        {
+          "id": "Q289",
+          "question_en": "The momentum equation states that the net force acting on a fluid mass is ______ the change in momentum per second in that direction.",
+          "question_hi": "Samveg samikaran ke anusaar taral par lagne wala kul bal prati second samveg parivartan ke ______ hota hai.",
+          "options": {
+            "A": {
+              "en": "Not equal to",
+              "hi": "Barabar nahi"
+            },
+            "B": {
+              "en": "Equal to",
+              "hi": "Barabar (Equal to)"
+            },
+            "C": {
+              "en": "Inversely proportional to",
+              "hi": "Vyutkramanupati"
+            },
+            "D": {
+              "en": "None of the options",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: F = d(mv)/dt, i.e., net force is equal to the rate of change of momentum.",
+          "explanation_hi": "Step 1: F = d(mv)/dt, yani net bal samveg parivartan ki dar ke barabar hota hai.",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 58
+        },
+        {
+          "id": "Q290",
+          "question_en": "Which of the following is an example of a body undergoing translational equilibrium?",
+          "question_hi": "Inmein se kaun sa pind translational equilibrium ka udaharan hai?",
+          "options": {
+            "A": {
+              "en": "a body at rest on a table",
+              "hi": "mez par viram mein rakha pind"
+            },
+            "B": {
+              "en": "a boy travelling in a circular path at constant speed",
+              "hi": "vritakar path par chalta ladka"
+            },
+            "C": {
+              "en": "a body rotating with constant angular speed",
+              "hi": "sthir koniya chaal se ghoomta pind"
+            },
+            "D": {
+              "en": "a body sliding down a frictionless inclined plane",
+              "hi": "chikne nat tal par fisalta pind"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A body at rest on a table has zero net linear force and zero acceleration, so it is in translational equilibrium.",
+          "explanation_hi": "Step 1: Mez par rakhi vastu par net bal shunya hota hai, isliye wah translational equilibrium mein hai.",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 58
+        }
+      ]
+    },
+    {
+      "set_number": 30,
+      "difficulty": "Advanced",
+      "topic_focus": "Kinematics, Energy & Momentum (Unasked PYQs)",
+      "questions": [
+        {
+          "id": "Q291",
+          "question_en": "A block of mass m1 on a smooth inclined plane (angle α) is connected over a smooth pulley to a hanging mass m2 moving vertically downwards. The tension T in the string is:",
+          "question_hi": "Chikne nat tal par m1 aur latakta hua dravyaman m2 ek rassi se jude hain. Rassi mein tanav T kya hoga?",
+          "options": {
+            "A": {
+              "en": "m1 / m2",
+              "hi": "m1 / m2"
+            },
+            "B": {
+              "en": "m1·g sin α",
+              "hi": "m1·g sin α"
+            },
+            "C": {
+              "en": "m1·m2 / (m1 + m2)",
+              "hi": "m1·m2 / (m1 + m2)"
+            },
+            "D": {
+              "en": "[m1·m2·g(1 + sin α)] / (m1 + m2)",
+              "hi": "[m1·m2·g(1 + sin α)] / (m1 + m2)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: T - m1g sin α = m1a and m2g - T = m2a. Step 2: Eliminating 'a' gives T = [m1·m2·g(1 + sin α)] / (m1 + m2).",
+          "explanation_hi": "Step 1: Dono blocks ki samikaran hal karne par T = [m1·m2·g(1 + sin α)] / (m1 + m2).",
+          "exam_name": "JMRC JE",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Advanced",
+          "source_page": 58
+        },
+        {
+          "id": "Q292",
+          "question_en": "The component of a torque converter that allows multiplication of torque is the:",
+          "question_hi": "Torque converter ka kaun sa bhag torque ko gunan (multiply) karta hai?",
+          "options": {
+            "A": {
+              "en": "turbine",
+              "hi": "turbine"
+            },
+            "B": {
+              "en": "impeller",
+              "hi": "impeller"
+            },
+            "C": {
+              "en": "pump",
+              "hi": "pump"
+            },
+            "D": {
+              "en": "stator",
+              "hi": "stator"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The stator redirects fluid returning from the turbine back into the impeller in the direction of rotation, multiplying torque.",
+          "explanation_hi": "Step 1: Stator fluid ki disha badal kar torque multiplication mein madad karta hai.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 60
+        },
+        {
+          "id": "Q293",
+          "question_en": "A solid shaft transmits 44 kW power at 700 rps. Calculate the torque produced:",
+          "question_hi": "700 rps par 44 kW shakti prasarit karne wali shaft mein utpann torque kya hoga?",
+          "options": {
+            "A": {
+              "en": "100 Nm",
+              "hi": "100 Nm"
+            },
+            "B": {
+              "en": "600 Nm",
+              "hi": "600 Nm"
+            },
+            "C": {
+              "en": "60 Nm",
+              "hi": "60 Nm"
+            },
+            "D": {
+              "en": "10 Nm",
+              "hi": "10 Nm"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: P = 2πNT => 44,000 = 2 × (22/7) × 700 × T = 4400T. Step 2: T = 10 N-m.",
+          "explanation_hi": "Step 1: 44,000 = 2 × (22/7) × 700 × T => T = 10 N-m.",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 60
+        },
+        {
+          "id": "Q294",
+          "question_en": "When a body moves round a fixed axis, it will have:",
+          "question_hi": "Jab koi pind ek sthir dhuri ke charon or ghoomta hai, to uski gati hoti hai:",
+          "options": {
+            "A": {
+              "en": "A circular motion",
+              "hi": "Vrittiya gati (circular motion)"
+            },
+            "B": {
+              "en": "A rotary motion",
+              "hi": "Ghurni gati"
+            },
+            "C": {
+              "en": "A translatory motion",
+              "hi": "Sthanantari gati"
+            },
+            "D": {
+              "en": "A swinging motion",
+              "hi": "Jhulne wali gati"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Movement of a body along a circular path around a fixed axis is defined in the PDF as circular motion.",
+          "explanation_hi": "Step 1: PDF ke anusaar sthir axis ke charon or ghoomna circular motion hai.",
+          "exam_name": "DMRC JE / RRB Kolkata Mech.",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 60
+        },
+        {
+          "id": "Q295",
+          "question_en": "Rate of change of momentum is proportional to the:",
+          "question_hi": "Samveg parivartan ki dar kiske samanupati hoti hai?",
+          "options": {
+            "A": {
+              "en": "displacement",
+              "hi": "visthapan"
+            },
+            "B": {
+              "en": "velocity",
+              "hi": "veg"
+            },
+            "C": {
+              "en": "acceleration",
+              "hi": "twaran"
+            },
+            "D": {
+              "en": "impressed force",
+              "hi": "lagaya gaya bal (impressed force)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Newton's second law states F ∝ dp/dt.",
+          "explanation_hi": "Step 1: F ∝ dp/dt, isliye yeh lagaye gaye bal ke samanupati hoti hai.",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 61
+        },
+        {
+          "id": "Q296",
+          "question_en": "When a body falls freely under gravitational force, it possesses:",
+          "question_hi": "Gurutva ke adheen swatantra roop se girte pind mein kaisa bhar hota hai?",
+          "options": {
+            "A": {
+              "en": "maximum weight",
+              "hi": "adhiktam bhar"
+            },
+            "B": {
+              "en": "minimum weight",
+              "hi": "nyuntam bhar"
+            },
+            "C": {
+              "en": "no weight",
+              "hi": "shunya bhar (no weight)"
+            },
+            "D": {
+              "en": "No effect on its weight",
+              "hi": "koi prabhav nahi"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For free fall, a = g, so apparent weight W = m(g - g) = 0.",
+          "explanation_hi": "Step 1: Free fall mein a = g, isliye W = m(g - g) = 0.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 62
+        },
+        {
+          "id": "Q297",
+          "question_en": "The equivalent length of a simple pendulum which gives the same frequency as a compound pendulum is:",
+          "question_hi": "Compound pendulum ke barabar aavritti dene wale saral lolak (simple pendulum) ki tulya lambai kya hai?",
+          "options": {
+            "A": {
+              "en": "h / (K_G^2 + h^2)",
+              "hi": "h / (K_G^2 + h^2)"
+            },
+            "B": {
+              "en": "(K_G^2 + h^2) / h",
+              "hi": "(K_G^2 + h^2) / h"
+            },
+            "C": {
+              "en": "h^2 / (K_G^2 + h^2)",
+              "hi": "h^2 / (K_G^2 + h^2)"
+            },
+            "D": {
+              "en": "(K_G^2 + h^2) / h^2",
+              "hi": "(K_G^2 + h^2) / h^2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Equating simple pendulum frequency √(g/L) to compound pendulum frequency √(gh/(K_G² + h²)) gives L = (K_G² + h²)/h.",
+          "explanation_hi": "Step 1: Tulya lambai L = (K_G² + h²)/h.",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 63
+        },
+        {
+          "id": "Q298",
+          "question_en": "In simple harmonic motion, the ratio between the displacement of mass and its ______ is constant.",
+          "question_hi": "Saral awart gati (SHM) mein visthapan aur uske ______ ka anupat sthir rehta hai.",
+          "options": {
+            "A": {
+              "en": "frequency",
+              "hi": "aavritti"
+            },
+            "B": {
+              "en": "time period",
+              "hi": "awartkal"
+            },
+            "C": {
+              "en": "velocity",
+              "hi": "veg"
+            },
+            "D": {
+              "en": "acceleration",
+              "hi": "twaran (acceleration)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Since a = -ω²y, the ratio y/a = -1/ω² is constant.",
+          "explanation_hi": "Step 1: y/a = -1/ω² sthir rehta hai.",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 64
+        },
+        {
+          "id": "Q299",
+          "question_en": "Which of the following is an equation of linear motion?",
+          "question_hi": "Inmein se kaun si raikhik gati (linear motion) ki samikaran hai?",
+          "options": {
+            "A": {
+              "en": "v = u + a·t",
+              "hi": "v = u + a·t"
+            },
+            "B": {
+              "en": "s = u·t + (1/2)a·t^2",
+              "hi": "s = u·t + (1/2)a·t^2"
+            },
+            "C": {
+              "en": "v^2 = u^2 + 2a·s",
+              "hi": "v^2 = u^2 + 2a·s"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "Ye sabhi"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: All three are the standard kinematic equations of uniformly accelerated linear motion.",
+          "explanation_hi": "Step 1: Teeno raikhik gati ki manak samikaran hain.",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 67
+        },
+        {
+          "id": "Q300",
+          "question_en": "If 'F' is the force acting on the body, 'm' is mass and 'a' is acceleration, then according to Newton's second law:",
+          "question_hi": "Newton ke dusre niyam ke anusaar sahi sambandh kaun sa hai?",
+          "options": {
+            "A": {
+              "en": "F - ma = 0",
+              "hi": "F - ma = 0"
+            },
+            "B": {
+              "en": "F + ma = 0",
+              "hi": "F + ma = 0"
+            },
+            "C": {
+              "en": "F(ma) = 0",
+              "hi": "F(ma) = 0"
+            },
+            "D": {
+              "en": "F/ma = 0",
+              "hi": "F/ma = 0"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: From F = ma, rearranging gives F - ma = 0.",
+          "explanation_hi": "Step 1: F = ma => F - ma = 0.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Basic",
+          "source_page": 71
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Couple",
+      "Friction",
+      "General Conditions of Equilibrium",
+      "Law of Conservation of Energy",
+      "Law of Forces and Analysis",
+      "Law of Motion",
+      "Moment",
+      "Moment of Inertia and Radius of Gyration",
+      "Motion of Projectile"
+    ]
+  }
+}

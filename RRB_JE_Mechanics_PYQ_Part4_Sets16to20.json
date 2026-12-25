@@ -1,0 +1,1707 @@
+{
+  "part": "Part 4 (Sets 16–20)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers.PDF",
+  "sets": [
+    {
+      "set_number": 16,
+      "difficulty": "Medium",
+      "topic_focus": "Law of Forces, Equilibrium & Moment (More PYQs)",
+      "questions": [
+        {
+          "id": "Q151",
+          "question_en": "In the analytical method, how is the resultant force determined when all forces act in the same direction?",
+          "question_hi": "Analytical method mein jab sabhi bal ek hi disha mein lag rahe hon, to resultant force kaise nikala jata hai?",
+          "options": {
+            "A": {
+              "en": "By adding all the forces together",
+              "hi": "Sabhi balon ko aapas mein jod kar"
+            },
+            "B": {
+              "en": "By subtracting the smallest force from the largest",
+              "hi": "Sabse bade bal mein se sabse chhota bal ghata kar"
+            },
+            "C": {
+              "en": "By dividing the total force by the number of forces",
+              "hi": "Kul bal ko balon ki sankhya se bhag dekar"
+            },
+            "D": {
+              "en": "By multiplying all the forces together",
+              "hi": "Sabhi balon ko aapas mein guna karke"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: When all forces act in the same direction (θ = 0°), their magnitudes simply add up: R = F1 + F2 + F3 + ...",
+          "explanation_hi": "Step 1: Jab sabhi bal ek hi disha mein hote hain (θ = 0°), to resultant R = F1 + F2 + F3 + ... hota hai.",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": "2025",
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": "Q152",
+          "question_en": "If two forces act at a right angle (90°), what will be the magnitude of their resultant force?",
+          "question_hi": "Agar do bal 90° (right angle) par lag rahe hon, to unke resultant force ka magnitude kya hoga?",
+          "options": {
+            "A": {
+              "en": "R = F1 + F2",
+              "hi": "R = F1 + F2"
+            },
+            "B": {
+              "en": "R = √(F1^2 + F2^2)",
+              "hi": "R = √(F1^2 + F2^2)"
+            },
+            "C": {
+              "en": "R = 2F1F2 cos θ",
+              "hi": "R = 2F1F2 cos θ"
+            },
+            "D": {
+              "en": "R = F1 - F2",
+              "hi": "R = F1 - F2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: R = √(F1² + F2² + 2F1F2 cos 90°). Step 2: Since cos 90° = 0, R = √(F1² + F2²).",
+          "explanation_hi": "Step 1: R = √(F1² + F2² + 2F1F2 cos 90°). Step 2: cos 90° = 0 hone par R = √(F1² + F2²).",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 12
+        },
+        {
+          "id": "Q153",
+          "question_en": "What is meant by the resolution of a force?",
+          "question_hi": "Resolution of a force ka kya matlab hota hai?",
+          "options": {
+            "A": {
+              "en": "Reducing the magnitude of a force in a given direction",
+              "hi": "Kisi disha mein bal ka magnitude kam karna"
+            },
+            "B": {
+              "en": "Splitting a force into components without changing its effect",
+              "hi": "Bal ko uska prabhav badle bina components mein todna"
+            },
+            "C": {
+              "en": "Changing the direction of a force without altering magnitude",
+              "hi": "Magnitude badle bina disha badalna"
+            },
+            "D": {
+              "en": "Combining multiple forces to form a single resultant",
+              "hi": "Kai balon ko mila kar ek resultant banana"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Resolution of a force means splitting a single force into two perpendicular components (horizontal and vertical) without changing its net effect.",
+          "explanation_hi": "Step 1: Resolution of a force ka matlab ek bal ko uske effect ko badle bina components (P cos θ aur P sin θ) mein todna hai.",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 12
+        },
+        {
+          "id": "Q154",
+          "question_en": "How is the resultant force calculated if two forces act along the same straight line but in opposite directions?",
+          "question_hi": "Agar do bal ek hi seedhi rekha mein par vipreet dishaon mein lag rahe hon, to resultant force kaise nikala jata hai?",
+          "options": {
+            "A": {
+              "en": "R = 2F1F2 cos θ",
+              "hi": "R = 2F1F2 cos θ"
+            },
+            "B": {
+              "en": "R = F1 + F2",
+              "hi": "R = F1 + F2"
+            },
+            "C": {
+              "en": "R = F1 - F2",
+              "hi": "R = F1 - F2"
+            },
+            "D": {
+              "en": "R = √(F1^2 + F2^2)",
+              "hi": "R = √(F1^2 + F2^2)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For opposite directions, θ = 180° and cos 180° = -1. Step 2: R = √(F1² + F2² - 2F1F2) = F1 - F2.",
+          "explanation_hi": "Step 1: Vipreet disha mein θ = 180° aur cos 180° = -1 hota hai. Step 2: R = √(F1 - F2)² = F1 - F2.",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 12
+        },
+        {
+          "id": "Q155",
+          "question_en": "Which of the following happens when two equal and opposite forces are applied at a point on a rigid body?",
+          "question_hi": "Jab ek rigid body ke ek hi point par do barabar aur vipreet bal lagaye jate hain, to kya hota hai?",
+          "options": {
+            "A": {
+              "en": "They cancel each other and have no effect.",
+              "hi": "Ve ek dusre ko cancel kar dete hain aur koi prabhav nahi padta"
+            },
+            "B": {
+              "en": "They produce an additional force on the body.",
+              "hi": "Ve body par ek atirikt bal utpann karte hain"
+            },
+            "C": {
+              "en": "They create rotational motion in the body.",
+              "hi": "Ve body mein rotational motion paida karte hain"
+            },
+            "D": {
+              "en": "They change the magnitude of the original force.",
+              "hi": "Ve original force ka magnitude badal dete hain"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Equal and opposite forces acting at the same point have the same line of action, so their net force is zero and they cancel out.",
+          "explanation_hi": "Step 1: Ek hi point par lagne wale do barabar aur vipreet balon ka net force zero hota hai, isliye ve ek dusre ko cancel kar dete hain.",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": "Q156",
+          "question_en": "What is a characteristic of a coplanar parallel force system?",
+          "question_hi": "Coplanar parallel force system ki kya visheshta hoti hai?",
+          "options": {
+            "A": {
+              "en": "Forces act in the same plane but are not parallel.",
+              "hi": "Bal ek hi plane mein hote hain par parallel nahi hote"
+            },
+            "B": {
+              "en": "Forces act in different planes and are parallel.",
+              "hi": "Bal alag planes mein hote hain aur parallel hote hain"
+            },
+            "C": {
+              "en": "Forces act in the same plane and are parallel.",
+              "hi": "Bal ek hi plane mein hote hain aur parallel hote hain"
+            },
+            "D": {
+              "en": "Forces act in different planes and are not parallel.",
+              "hi": "Bal alag planes mein hote hain aur parallel nahi hote"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Coplanar = same plane. Step 2: Parallel = lines of action are parallel to each other.",
+          "explanation_hi": "Step 1: Coplanar ka matlab ek hi plane aur parallel ka matlab ek dusre ke samantar.",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": "Q157",
+          "question_en": "If 'α' is the angle between two forces P and Q, then the angle made by the direction of the resultant 'θ' relative to force P is given by:",
+          "question_hi": "Agar do balon P aur Q ke beech ka kon 'α' ho, to resultant ka force P se banaya gaya kon 'θ' kya hoga?",
+          "options": {
+            "A": {
+              "en": "θ = tan^-1((Q sin α) / (P + Q cos α))",
+              "hi": "θ = tan^-1((Q sin α) / (P + Q cos α))"
+            },
+            "B": {
+              "en": "θ = cos^-1((P sin α) / (Q + P cos α))",
+              "hi": "θ = cos^-1((P sin α) / (Q + P cos α))"
+            },
+            "C": {
+              "en": "θ = sin^-1((Q sin α) / (Q + P cos α))",
+              "hi": "θ = sin^-1((Q sin α) / (Q + P cos α))"
+            },
+            "D": {
+              "en": "θ = sin^-1((P sin α) / (P + Q cos α))",
+              "hi": "θ = sin^-1((P sin α) / (P + Q cos α))"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: From the parallelogram law, tan θ = (Q sin α) / (P + Q cos α). Step 2: Hence θ = tan⁻¹((Q sin α) / (P + Q cos α)).",
+          "explanation_hi": "Step 1: Parallelogram law ke anusaar tan θ = (Q sin α) / (P + Q cos α). Step 2: Isliye θ = tan⁻¹((Q sin α) / (P + Q cos α)).",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": "Q158",
+          "question_en": "Polygon of forces is useful for computing the resultant of:",
+          "question_hi": "Polygon of forces kiska resultant nikalne mein kaam aata hai?",
+          "options": {
+            "A": {
+              "en": "Concurrent spatial forces",
+              "hi": "Concurrent spatial forces"
+            },
+            "B": {
+              "en": "Coplanar parallel forces",
+              "hi": "Coplanar parallel forces"
+            },
+            "C": {
+              "en": "Coplanar Concurrent forces",
+              "hi": "Coplanar concurrent forces"
+            },
+            "D": {
+              "en": "Coplanar Collinear forces",
+              "hi": "Coplanar collinear forces"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Polygon law is applied to find the resultant of a system of coplanar concurrent forces.",
+          "explanation_hi": "Step 1: Polygon of forces ka upyog coplanar concurrent forces ka resultant nikalne ke liye hota hai.",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": "Q159",
+          "question_en": "Which equilibrium condition is used for two forces acting on a body?",
+          "question_hi": "Kisi body par lagne wale do balon ke equilibrium ke liye kaun si shart zaroori hai?",
+          "options": {
+            "A": {
+              "en": "Same line of action",
+              "hi": "Same line of action"
+            },
+            "B": {
+              "en": "Equal in magnitude",
+              "hi": "Equal in magnitude"
+            },
+            "C": {
+              "en": "Opposite in direction",
+              "hi": "Opposite in direction"
+            },
+            "D": {
+              "en": "All of the above options",
+              "hi": "Upari sabhi vikalp"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For two forces to keep a body in equilibrium, they must be equal in magnitude, opposite in direction, and act along the same line of action.",
+          "explanation_hi": "Step 1: Equilibrium ke liye dono bal pariman mein barabar, disha mein vipreet aur ek hi line of action mein hone chahiye.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "12:15-2:30 PM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": "Q160",
+          "question_en": "According to Lami's theorem:",
+          "question_hi": "Lami's theorem ke anusaar:",
+          "options": {
+            "A": {
+              "en": "the three forces must be equal",
+              "hi": "Teeno bal barabar hone chahiye"
+            },
+            "B": {
+              "en": "the three forces must be at 120° to each other",
+              "hi": "Teeno bal 120° par hone chahiye"
+            },
+            "C": {
+              "en": "the three forces must be in equilibrium",
+              "hi": "Teeno bal equilibrium mein hone chahiye"
+            },
+            "D": {
+              "en": "if the three forces acting at a point are in equilibrium, then each force is proportional to the sine of the angle between the other two",
+              "hi": "Agar ek point par lagne wale teen bal equilibrium mein hain, to har bal baki do ke beech ke kon ke sine ke samanupati hota hai"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Lami's theorem states P/sin α = Q/sin β = R/sin γ for three coplanar concurrent forces in equilibrium.",
+          "explanation_hi": "Step 1: Lami's theorem: P/sin α = Q/sin β = R/sin γ.",
+          "exam_name": "JMRC JE",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 16
+        }
+      ]
+    },
+    {
+      "set_number": 17,
+      "difficulty": "Medium",
+      "topic_focus": "Couple, Equilibrium & Friction (Conceptual & Applied)",
+      "questions": [
+        {
+          "id": "Q161",
+          "question_en": "The resultant force of five coplanar forces can be found out by:",
+          "question_hi": "Paanch coplanar forces ka resultant kiske dwara nikala ja sakta hai?",
+          "options": {
+            "A": {
+              "en": "Law of polygon",
+              "hi": "Law of polygon"
+            },
+            "B": {
+              "en": "Laws of equilibrium",
+              "hi": "Laws of equilibrium"
+            },
+            "C": {
+              "en": "Law of parallelogram",
+              "hi": "Law of parallelogram"
+            },
+            "D": {
+              "en": "Lami's Theorem",
+              "hi": "Lami's Theorem"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For more than two coplanar concurrent forces, the Law of Polygon is used to determine the resultant.",
+          "explanation_hi": "Step 1: Do se adhik coplanar forces ka resultant Law of Polygon se nikala jata hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "12:15-2:30 PM",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "Q162",
+          "question_en": "What term is used for the combined effect of all the forces on a body?",
+          "question_hi": "Kisi body par lagne wale sabhi balon ke sanyukt prabhav ko kya kehte hain?",
+          "options": {
+            "A": {
+              "en": "Load",
+              "hi": "Load"
+            },
+            "B": {
+              "en": "Stress",
+              "hi": "Stress"
+            },
+            "C": {
+              "en": "Strain",
+              "hi": "Strain"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The combined external effect of all forces acting on a body or structure is called Load.",
+          "explanation_hi": "Step 1: Body par lagne wale sabhi balon ke kul prabhav ko Load kehte hain.",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": "Q163",
+          "question_en": "When a body slides down a smooth inclined surface of angle θ, the acceleration (f) of the body is given by:",
+          "question_hi": "Jab ek body θ kon wale chikne inclined plane par neeche fisalti hai, to uska acceleration (f) kya hota hai?",
+          "options": {
+            "A": {
+              "en": "f = g",
+              "hi": "f = g"
+            },
+            "B": {
+              "en": "f = g sin θ",
+              "hi": "f = g sin θ"
+            },
+            "C": {
+              "en": "f = g cos θ",
+              "hi": "f = g cos θ"
+            },
+            "D": {
+              "en": "f = g tan θ",
+              "hi": "f = g tan θ"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Component of weight along the plane = mg sin θ. Step 2: mg sin θ = mf => f = g sin θ.",
+          "explanation_hi": "Step 1: Plane ke parallel force = mg sin θ. Step 2: mg sin θ = mf => f = g sin θ.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Forces and Analysis",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": "Q164",
+          "question_en": "Varignon's theorem is related to:",
+          "question_hi": "Varignon's theorem kisse sambandhit hai?",
+          "options": {
+            "A": {
+              "en": "Principle of moments",
+              "hi": "Principle of moments"
+            },
+            "B": {
+              "en": "Principle of momentum",
+              "hi": "Principle of momentum"
+            },
+            "C": {
+              "en": "Principle of force",
+              "hi": "Principle of force"
+            },
+            "D": {
+              "en": "Principle of inertia",
+              "hi": "Principle of inertia"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Varignon's theorem is the Principle of Moments: algebraic sum of moments of forces about a point equals moment of their resultant about that same point.",
+          "explanation_hi": "Step 1: Varignon's theorem Principle of Moments se sambandhit hai.",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "Q165",
+          "question_en": "A couple consists of:",
+          "question_hi": "Ek couple kisse milkar banta hai?",
+          "options": {
+            "A": {
+              "en": "Two like parallel forces of different magnitudes",
+              "hi": "Alag pariman ke do like parallel forces"
+            },
+            "B": {
+              "en": "Two unlike parallel forces of different magnitudes",
+              "hi": "Alag pariman ke do unlike parallel forces"
+            },
+            "C": {
+              "en": "Two like parallel forces of same magnitude",
+              "hi": "Saman pariman ke do like parallel forces"
+            },
+            "D": {
+              "en": "Two unlike parallel forces of same magnitude",
+              "hi": "Saman pariman ke do unlike parallel forces"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A couple is formed by two equal (same magnitude) and opposite (unlike) parallel forces separated by a finite distance.",
+          "explanation_hi": "Step 1: Couple mein do barabar aur vipreet (unlike) parallel forces alag lines of action par lagte hain.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "12:15-2:30 PM",
+          "question_type": "Couple",
+          "difficulty": "Basic",
+          "source_page": 23
+        },
+        {
+          "id": "Q166",
+          "question_en": "When the position of the body is either at rest or in uniform velocity, then the body is said to be in:",
+          "question_hi": "Jab koi body rest mein ho ya uniform velocity se chal rahi ho, to use kis sthiti mein kaha jata hai?",
+          "options": {
+            "A": {
+              "en": "rest",
+              "hi": "Rest"
+            },
+            "B": {
+              "en": "uniform motion",
+              "hi": "Uniform motion"
+            },
+            "C": {
+              "en": "rotational motion",
+              "hi": "Rotational motion"
+            },
+            "D": {
+              "en": "equilibrium",
+              "hi": "Equilibrium"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: At rest or constant velocity, acceleration a = 0, so net force F = ma = 0. Thus the body is in equilibrium.",
+          "explanation_hi": "Step 1: Rest ya uniform velocity mein acceleration zero hota hai, isliye net force zero hota hai aur body equilibrium mein hoti hai.",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": "Q167",
+          "question_en": "In case of concurrent and coplanar forces, the condition of equilibrium is:",
+          "question_hi": "Concurrent aur coplanar forces ke equilibrium ki shart kya hai?",
+          "options": {
+            "A": {
+              "en": "ΣH = 0, ΣV = 0, ΣM = 0",
+              "hi": "ΣH = 0, ΣV = 0, ΣM = 0"
+            },
+            "B": {
+              "en": "ΣH = 0, ΣV = 0",
+              "hi": "ΣH = 0, ΣV = 0"
+            },
+            "C": {
+              "en": "ΣH = 0, ΣV ≠ 0",
+              "hi": "ΣH = 0, ΣV ≠ 0"
+            },
+            "D": {
+              "en": "ΣH = 0, ΣM = 0",
+              "hi": "ΣH = 0, ΣM = 0"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Since all concurrent forces pass through one point, their net moment about that point is automatically zero. Only ΣH = 0 and ΣV = 0 are needed.",
+          "explanation_hi": "Step 1: Concurrent forces ek hi point se guzarte hain isliye sirf ΣH = 0 aur ΣV = 0 kafi hain.",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Medium",
+          "source_page": 26
+        },
+        {
+          "id": "Q168",
+          "question_en": "The conditions of equilibrium for coplanar non-concurrent forces are:",
+          "question_hi": "Coplanar non-concurrent forces ke liye equilibrium ki shartein kya hain?",
+          "options": {
+            "A": {
+              "en": "ΣH = 0, ΣV = 0",
+              "hi": "ΣH = 0, ΣV = 0"
+            },
+            "B": {
+              "en": "ΣH = 0, ΣM = 0",
+              "hi": "ΣH = 0, ΣM = 0"
+            },
+            "C": {
+              "en": "ΣV = 0, ΣM = 0",
+              "hi": "ΣV = 0, ΣM = 0"
+            },
+            "D": {
+              "en": "ΣV = 0, ΣH = 0, ΣM = 0",
+              "hi": "ΣV = 0, ΣH = 0, ΣM = 0"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For coplanar non-concurrent forces, both net force (ΣH = 0, ΣV = 0) and net moment (ΣM = 0) must be zero.",
+          "explanation_hi": "Step 1: Coplanar non-concurrent forces ke liye ΣV = 0, ΣH = 0 aur ΣM = 0 teeno zaroori hain.",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Medium",
+          "source_page": 27
+        },
+        {
+          "id": "Q169",
+          "question_en": "What are the equilibrium conditions to be satisfied for a particle applied with a system of non-coplanar, concurrent forces?",
+          "question_hi": "Non-coplanar concurrent forces ke equilibrium ke liye kaun si shartein honi chahiye?",
+          "options": {
+            "A": {
+              "en": "ΣFx = 0 & ΣFy = 0",
+              "hi": "ΣFx = 0 & ΣFy = 0"
+            },
+            "B": {
+              "en": "ΣFx = 0, ΣFy = 0, ΣFz = 0, ΣMx = 0, ΣMy = 0 & ΣMz = 0",
+              "hi": "ΣFx=0, ΣFy=0, ΣFz=0, ΣMx=0, ΣMy=0 & ΣMz=0"
+            },
+            "C": {
+              "en": "ΣFx = 0, ΣFy = 0 & ΣMz-axis = 0",
+              "hi": "ΣFx = 0, ΣFy = 0 & ΣMz = 0"
+            },
+            "D": {
+              "en": "ΣFx = 0, ΣFy = 0 & ΣFz = 0",
+              "hi": "ΣFx = 0, ΣFy = 0 & ΣFz = 0"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In 3D space (non-coplanar), concurrent forces require ΣFx = 0, ΣFy = 0, and ΣFz = 0.",
+          "explanation_hi": "Step 1: Non-coplanar concurrent forces ke liye 3D mein ΣFx = 0, ΣFy = 0 aur ΣFz = 0 zaroori hain.",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "General Conditions of Equilibrium",
+          "difficulty": "Medium",
+          "source_page": 26
+        },
+        {
+          "id": "Q170",
+          "question_en": "If angle of friction is zero, the body will experience:",
+          "question_hi": "Agar friction angle zero ho, to body kitna friction feel karegi?",
+          "options": {
+            "A": {
+              "en": "Limiting friction",
+              "hi": "Limiting friction"
+            },
+            "B": {
+              "en": "Zero friction",
+              "hi": "Zero friction"
+            },
+            "C": {
+              "en": "Normal to motion",
+              "hi": "Motion ke normal"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: tan φ = μ = f/R. Step 2: If φ = 0, tan 0° = 0 => f = 0 (zero friction).",
+          "explanation_hi": "Step 1: tan 0° = 0 = f/R => f = 0 (zero friction).",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Friction",
+          "difficulty": "Basic",
+          "source_page": 31
+        }
+      ]
+    },
+    {
+      "set_number": 18,
+      "difficulty": "Advanced",
+      "topic_focus": "Moment of Inertia of Standard & Built-up Sections",
+      "questions": [
+        {
+          "id": "Q171",
+          "question_en": "Moment of inertia of a rectangular section having width (b) and depth (d) about an axis passing through its centre of gravity and parallel to the depth (d) is:",
+          "question_hi": "Width 'b' aur depth 'd' wale rectangular section ka CG se guzarne wale aur depth 'd' ke parallel axis ke about MOI kya hai?",
+          "options": {
+            "A": {
+              "en": "db^3/36",
+              "hi": "db^3/36"
+            },
+            "B": {
+              "en": "db^3/12",
+              "hi": "db^3/12"
+            },
+            "C": {
+              "en": "bd^3/12",
+              "hi": "bd^3/12"
+            },
+            "D": {
+              "en": "bd^3/36",
+              "hi": "bd^3/36"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Parallel to depth (i.e. Y-Y axis), width 'b' is perpendicular to the axis and gets cubed: I_yy = db³/12.",
+          "explanation_hi": "Step 1: Depth 'd' ke parallel (Y-Y axis) ke about MOI = db³/12 hota hai.",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "31.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Medium",
+          "source_page": 42
+        },
+        {
+          "id": "Q172",
+          "question_en": "Built-up sections are also known as:",
+          "question_hi": "Built-up sections ko aur kis naam se jana jata hai?",
+          "options": {
+            "A": {
+              "en": "Standard section",
+              "hi": "Standard section"
+            },
+            "B": {
+              "en": "Compound section",
+              "hi": "Compound section"
+            },
+            "C": {
+              "en": "Both the above",
+              "hi": "Dono"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Built-up sections made by combining standard sections are also called compound sections.",
+          "explanation_hi": "Step 1: Built-up sections ko compound sections bhi kehte hain.",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 42
+        },
+        {
+          "id": "Q173",
+          "question_en": "I-section, channel-section, T-section, L-section and Z-section are known as:",
+          "question_hi": "I-section, channel-section, T-section, L-section aur Z-section kya kehlate hain?",
+          "options": {
+            "A": {
+              "en": "Compound section",
+              "hi": "Compound section"
+            },
+            "B": {
+              "en": "Built up section",
+              "hi": "Built up section"
+            },
+            "C": {
+              "en": "Standard section",
+              "hi": "Standard section"
+            },
+            "D": {
+              "en": "(a) and (b) both",
+              "hi": "(a) aur (b) dono"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Rolled single sections like I, C, T, L, and Z are classified as standard sections.",
+          "explanation_hi": "Step 1: Single rolled sections (I, C, T, L, Z) standard sections kehlate hain.",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 42
+        },
+        {
+          "id": "Q174",
+          "question_en": "Which of the following is the correct expression for second moment of area (using radius of gyration K)?",
+          "question_hi": "Second moment of area ka sahi formula (radius of gyration K ke sath) kya hai?",
+          "options": {
+            "A": {
+              "en": "I = AK^2",
+              "hi": "I = AK^2"
+            },
+            "B": {
+              "en": "I = (AK)^2",
+              "hi": "I = (AK)^2"
+            },
+            "C": {
+              "en": "I = A/K^2",
+              "hi": "I = A/K^2"
+            },
+            "D": {
+              "en": "I = √(A/K^2)",
+              "hi": "I = √(A/K^2)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By definition, I = A·K², where K = √(I/A).",
+          "explanation_hi": "Step 1: Paribhasha ke anusaar I = AK² hota hai.",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 42
+        },
+        {
+          "id": "Q175",
+          "question_en": "Radius of gyration K is equal to:",
+          "question_hi": "Radius of gyration K kiske barabar hota hai?",
+          "options": {
+            "A": {
+              "en": "√(I/A)",
+              "hi": "√(I/A)"
+            },
+            "B": {
+              "en": "√(A/I)",
+              "hi": "√(A/I)"
+            },
+            "C": {
+              "en": "√(IA)",
+              "hi": "√(IA)"
+            },
+            "D": {
+              "en": "(I/A)^2",
+              "hi": "(I/A)^2"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: From I = AK², we get K = √(I/A).",
+          "explanation_hi": "Step 1: I = AK² se K = √(I/A) milta hai.",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 45
+        },
+        {
+          "id": "Q176",
+          "question_en": "What is the value of moment of inertia of a T-section (flange 150×50 mm, web 50×150 mm) about centroidal X-X and Y-Y axes?",
+          "question_hi": "Ek T-section (flange 150×50 mm, web 50×150 mm) ka CG se guzarne wale X-X aur Y-Y axis ke about MOI kya hoga?",
+          "options": {
+            "A": {
+              "en": "53.125×10^6 mm^4, 15.625×10^6 mm^4",
+              "hi": "53.125×10^6 mm^4, 15.625×10^6 mm^4"
+            },
+            "B": {
+              "en": "33.225×10^5 mm^4, 14.325×10^5 mm^4",
+              "hi": "33.225×10^5 mm^4, 14.325×10^5 mm^4"
+            },
+            "C": {
+              "en": "43.225×10^6 mm^4, 55.600×10^6 mm^4",
+              "hi": "43.225×10^6 mm^4, 55.600×10^6 mm^4"
+            },
+            "D": {
+              "en": "30.120×10^6 mm^4, 15.125×10^6 mm^4",
+              "hi": "30.120×10^6 mm^4, 15.125×10^6 mm^4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Centroid from base ȳ = 125 mm. Step 2: I_xx = (150×50³/12 + 7500×50²) + (50×150³/12 + 7500×50²) = 53.125×10⁶ mm⁴. Step 3: I_yy = (50×150³/12) + (150×50³/12) = 15.625×10⁶ mm⁴.",
+          "explanation_hi": "Step 1: ȳ = 125 mm. Step 2: I_xx = 20.3125×10⁶ + 32.8125×10⁶ = 53.125×10⁶ mm⁴. Step 3: I_yy = 14.0625×10⁶ + 1.5625×10⁶ = 15.625×10⁶ mm⁴.",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Advanced",
+          "source_page": 45
+        },
+        {
+          "id": "Q177",
+          "question_en": "Moment of inertia of a hollow rectangular section (outer B×D, inner b×d) about the horizontal centroidal axis is:",
+          "question_hi": "Khokhle aayatakar (hollow rectangular) section (bahari B×D, bhitar b×d) ka horizontal centroidal axis ke about MOI kya hai?",
+          "options": {
+            "A": {
+              "en": "BD^3/12",
+              "hi": "BD^3/12"
+            },
+            "B": {
+              "en": "bd^3/12",
+              "hi": "bd^3/12"
+            },
+            "C": {
+              "en": "(BD^3 - bd^3)/12",
+              "hi": "(BD^3 - bd^3)/12"
+            },
+            "D": {
+              "en": "(BD^2 - bd^2)/12",
+              "hi": "(BD^2 - bd^2)/12"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: I_xx = I_outer - I_inner = BD³/12 - bd³/12 = (BD³ - bd³)/12.",
+          "explanation_hi": "Step 1: I_xx = (BD³ - bd³)/12.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Medium",
+          "source_page": 49
+        },
+        {
+          "id": "Q178",
+          "question_en": "Moment of inertia of a circular section of diameter 'd' about an axis perpendicular to the section (polar axis) is:",
+          "question_hi": "'d' vyas wale circular section ka uske tal ke lambvat axis (polar axis) ke about MOI kya hai?",
+          "options": {
+            "A": {
+              "en": "πd^3/16",
+              "hi": "πd^3/16"
+            },
+            "B": {
+              "en": "πd^3/32",
+              "hi": "πd^3/32"
+            },
+            "C": {
+              "en": "πd^4/32",
+              "hi": "πd^4/32"
+            },
+            "D": {
+              "en": "πd^4/64",
+              "hi": "πd^4/64"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By perpendicular axis theorem, I_zz = I_xx + I_yy = πd⁴/64 + πd⁴/64 = πd⁴/32.",
+          "explanation_hi": "Step 1: I_zz = πd⁴/64 + πd⁴/64 = πd⁴/32.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Medium",
+          "source_page": 49
+        },
+        {
+          "id": "Q179",
+          "question_en": "A polar moment of inertia for a hollow shaft with external diameter D and internal diameter d is given by:",
+          "question_hi": "Hollow shaft (outer D, inner d) ka polar moment of inertia kya hota hai?",
+          "options": {
+            "A": {
+              "en": "π(D^3 - d^3)/32",
+              "hi": "π(D^3 - d^3)/32"
+            },
+            "B": {
+              "en": "π(D^4 - d^4)/32",
+              "hi": "π(D^4 - d^4)/32"
+            },
+            "C": {
+              "en": "π(D^3 - d^3)/16",
+              "hi": "π(D^3 - d^3)/16"
+            },
+            "D": {
+              "en": "π(D^2 - d^2)/8",
+              "hi": "π(D^2 - d^2)/8"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: J = πD⁴/32 - πd⁴/32 = π(D⁴ - d⁴)/32.",
+          "explanation_hi": "Step 1: J = π(D⁴ - d⁴)/32.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Medium",
+          "source_page": 49
+        },
+        {
+          "id": "Q180",
+          "question_en": "Mass moment of inertia has unit of:",
+          "question_hi": "Mass moment of inertia ki unit kya hoti hai?",
+          "options": {
+            "A": {
+              "en": "kg-m^2",
+              "hi": "kg-m^2"
+            },
+            "B": {
+              "en": "kg-m^4",
+              "hi": "kg-m^4"
+            },
+            "C": {
+              "en": "kg/m^2",
+              "hi": "kg/m^2"
+            },
+            "D": {
+              "en": "kg/m^4",
+              "hi": "kg/m^4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Mass moment of inertia I = m·k², whose SI unit is kg·m².",
+          "explanation_hi": "Step 1: I = mk², iski unit kg-m² hoti hai.",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Moment of Inertia and Radius of Gyration",
+          "difficulty": "Basic",
+          "source_page": 50
+        }
+      ]
+    },
+    {
+      "set_number": 19,
+      "difficulty": "Advanced",
+      "topic_focus": "Projectile, Rotation & Laws of Motion (Mixed PYQs)",
+      "questions": [
+        {
+          "id": "Q181",
+          "question_en": "A particle is projected vertically upward with an initial velocity u. If g is the acceleration due to gravity, the height h attained by it is:",
+          "question_hi": "Prarambhik veg u se seedha upar fenke gaye kan ki adhiktam oonchai h kya hogi?",
+          "options": {
+            "A": {
+              "en": "h = 2u^2/g",
+              "hi": "h = 2u^2/g"
+            },
+            "B": {
+              "en": "h = u^2/g",
+              "hi": "h = u^2/g"
+            },
+            "C": {
+              "en": "h = u^2/(2g)",
+              "hi": "h = u^2/(2g)"
+            },
+            "D": {
+              "en": "h = u^2/(4g)",
+              "hi": "h = u^2/(4g)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Using v² = u² - 2gh with v = 0 at max height gives h = u²/(2g).",
+          "explanation_hi": "Step 1: Adhiktam oonchai par v = 0, isliye 0 = u² - 2gh => h = u²/(2g).",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Basic",
+          "source_page": 51
+        },
+        {
+          "id": "Q182",
+          "question_en": "The range of projectile (R) on an upward inclined plane is:",
+          "question_hi": "Upward inclined plane par projectile ki range (R) ka formula kya hota hai?",
+          "options": {
+            "A": {
+              "en": "(g cos^2 β) / (2u^2 sin(α+β) cos α)",
+              "hi": "(g cos^2 β) / (2u^2 sin(α+β) cos α)"
+            },
+            "B": {
+              "en": "(2u^2 sin(α+β) cos α) / (g cos^2 β)",
+              "hi": "(2u^2 sin(α+β) cos α) / (g cos^2 β)"
+            },
+            "C": {
+              "en": "(g cos^2 β) / (2u^2 sin(α-β) cos α)",
+              "hi": "(g cos^2 β) / (2u^2 sin(α-β) cos α)"
+            },
+            "D": {
+              "en": "(2u^2 sin(α-β) cos α) / (g cos^2 β)",
+              "hi": "(2u^2 sin(α-β) cos α) / (g cos^2 β)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Standard formula for range on an upward inclined plane of angle β is R = [2u² sin(α - β) cos α] / (g cos²β).",
+          "explanation_hi": "Step 1: Upward inclined plane par range R = [2u² sin(α - β) cos α] / (g cos²β) hoti hai.",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Advanced",
+          "source_page": 52
+        },
+        {
+          "id": "Q183",
+          "question_en": "The range of a projectile on a downward inclined plane is ______ the range on an upward inclined plane for the same velocity and angle of projection.",
+          "question_hi": "Saman veg aur kon ke liye downward inclined plane par range, upward inclined plane ki tulna mein kaisi hoti hai?",
+          "options": {
+            "A": {
+              "en": "less than",
+              "hi": "Kam (less than)"
+            },
+            "B": {
+              "en": "more than",
+              "hi": "Adhik (more than)"
+            },
+            "C": {
+              "en": "equal to",
+              "hi": "Barabar (equal to)"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "Inmein se koi nahi"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Downward range has sin(α + β) while upward has sin(α - β). Thus R_downward > R_upward.",
+          "explanation_hi": "Step 1: Downward range mein sin(α + β) hota hai, isliye R_D > R_U hota hai.",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Motion of Projectile",
+          "difficulty": "Medium",
+          "source_page": 53
+        },
+        {
+          "id": "Q184",
+          "question_en": "The acceleration of a body is expressed by:",
+          "question_hi": "Kisi body ke acceleration ko kin formulas se likha ja sakta hai?",
+          "options": {
+            "A": {
+              "en": "dv/dt",
+              "hi": "dv/dt"
+            },
+            "B": {
+              "en": "d^2s/dt^2",
+              "hi": "d^2s/dt^2"
+            },
+            "C": {
+              "en": "v(dv/ds)",
+              "hi": "v(dv/ds)"
+            },
+            "D": {
+              "en": "All of the above",
+              "hi": "Upari sabhi"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Acceleration a = dv/dt = d²s/dt² = v(dv/ds).",
+          "explanation_hi": "Step 1: Acceleration a = dv/dt = d²s/dt² = v(dv/ds), sabhi sahi hain.",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 56
+        },
+        {
+          "id": "Q185",
+          "question_en": "The relation F = m × a is based on:",
+          "question_hi": "Relation F = m × a kis niyam par aadharit hai?",
+          "options": {
+            "A": {
+              "en": "Newton's third law of motion",
+              "hi": "Newton ka teesra niyam"
+            },
+            "B": {
+              "en": "D' Alembert's principle",
+              "hi": "D' Alembert's principle"
+            },
+            "C": {
+              "en": "Newton's first law of motion",
+              "hi": "Newton ka pehla niyam"
+            },
+            "D": {
+              "en": "Newton's second law of motion",
+              "hi": "Newton ka dusra niyam"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Newton's second law gives the magnitude of force: F = dp/dt = m·a.",
+          "explanation_hi": "Step 1: Newton ka dusra niyam F = m × a deta hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45pm",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 55
+        },
+        {
+          "id": "Q186",
+          "question_en": "A rubber ball is dropped from a height of 2 m. If there is no loss of velocity after rebounding, the ball will rise to a height of:",
+          "question_hi": "2 m oonchai se girayi gayi rubber ball agar bina veg khoye takra kar wapas uchhale, to kitni oonchai tak jayegi?",
+          "options": {
+            "A": {
+              "en": "1 m",
+              "hi": "1 m"
+            },
+            "B": {
+              "en": "2 m",
+              "hi": "2 m"
+            },
+            "C": {
+              "en": "3 m",
+              "hi": "3 m"
+            },
+            "D": {
+              "en": "4 m",
+              "hi": "4 m"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: h1 = e²·h. For perfectly elastic rebound, e = 1, so h1 = 2 m.",
+          "explanation_hi": "Step 1: e = 1 hone par h1 = h = 2 m.",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 57
+        },
+        {
+          "id": "Q187",
+          "question_en": "The work done by a body in moving down a smooth inclined plane in comparison to being dropped vertically downwards from the same height will be:",
+          "question_hi": "Saman oonchai se chikne inclined plane par fisalne aur seedha neeche girne mein kiye gaye karya ki tulna:",
+          "options": {
+            "A": {
+              "en": "more",
+              "hi": "Adhik"
+            },
+            "B": {
+              "en": "less",
+              "hi": "Kam"
+            },
+            "C": {
+              "en": "equal",
+              "hi": "Barabar (equal)"
+            },
+            "D": {
+              "en": "zero in both cases",
+              "hi": "Dono mein shunya"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Since there is no friction, work done depends only on vertical height (W = mgh) and is equal in both cases.",
+          "explanation_hi": "Step 1: Gharshan na hone par dono sthitiyon mein kiya gaya karya W = mgh barabar hoga.",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 58
+        },
+        {
+          "id": "Q188",
+          "question_en": "What is the unit of angular acceleration?",
+          "question_hi": "Angular acceleration ki SI unit kya hoti hai?",
+          "options": {
+            "A": {
+              "en": "N-m^2",
+              "hi": "N-m^2"
+            },
+            "B": {
+              "en": "m/s",
+              "hi": "m/s"
+            },
+            "C": {
+              "en": "m^2/s^2",
+              "hi": "m^2/s^2"
+            },
+            "D": {
+              "en": "rad/s^2",
+              "hi": "rad/s^2"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Angular acceleration α = dω/dt, so unit is (rad/s)/s = rad/s².",
+          "explanation_hi": "Step 1: Angular acceleration = dω/dt, iski unit rad/s² hoti hai.",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 59
+        },
+        {
+          "id": "Q189",
+          "question_en": "Impulse is:",
+          "question_hi": "Impulse (aaveg) kiske barabar hota hai?",
+          "options": {
+            "A": {
+              "en": "Minimum momentum",
+              "hi": "Nyuntam samveg"
+            },
+            "B": {
+              "en": "Maximum momentum",
+              "hi": "Adhiktam samveg"
+            },
+            "C": {
+              "en": "Average momentum",
+              "hi": "Ausat samveg"
+            },
+            "D": {
+              "en": "Final momentum - Initial momentum",
+              "hi": "Final momentum - Initial momentum"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Impulse = F × t = m·Δv = final momentum - initial momentum.",
+          "explanation_hi": "Step 1: Impulse = F × t = samveg mein parivartan.",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 60
+        },
+        {
+          "id": "Q190",
+          "question_en": "The angular momentum of a system is conserved if there are:",
+          "question_hi": "Kisi system ka angular momentum kab conserved rehta hai?",
+          "options": {
+            "A": {
+              "en": "No forces present",
+              "hi": "Koi bal na ho"
+            },
+            "B": {
+              "en": "No magnetic forces present",
+              "hi": "Koi chumbakiya bal na ho"
+            },
+            "C": {
+              "en": "No net force on the system",
+              "hi": "Net force zero ho"
+            },
+            "D": {
+              "en": "No torques present",
+              "hi": "Koi external torque na ho"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: When net external torque τ = 0, angular momentum L = I·ω remains constant.",
+          "explanation_hi": "Step 1: Jab koi external torque na lage (τ = 0), to I·ω constant rehta hai.",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 60
+        }
+      ]
+    },
+    {
+      "set_number": 20,
+      "difficulty": "Advanced",
+      "topic_focus": "Kinematics, Energy & Momentum (Mixed Final Set)",
+      "questions": [
+        {
+          "id": "Q191",
+          "question_en": "A body is thrown vertically upwards with a velocity of 980 cm/sec. The time it will take to reach the ground will be:",
+          "question_hi": "980 cm/sec veg se seedha upar fenki gayi body ko zameen par wapas aane mein kitna samay lagega?",
+          "options": {
+            "A": {
+              "en": "1 second",
+              "hi": "1 second"
+            },
+            "B": {
+              "en": "2 seconds",
+              "hi": "2 seconds"
+            },
+            "C": {
+              "en": "2.5 seconds",
+              "hi": "2.5 seconds"
+            },
+            "D": {
+              "en": "4 seconds",
+              "hi": "4 seconds"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: u = 980 cm/s = 9.8 m/s. Step 2: T = 2u/g = (2 × 9.8)/9.8 = 2 seconds.",
+          "explanation_hi": "Step 1: u = 9.8 m/s. Step 2: T = (2 × 9.8)/9.8 = 2 seconds.",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 62
+        },
+        {
+          "id": "Q192",
+          "question_en": "A body is thrown up at an angle of 45° with a velocity of 100 m/sec so as to describe a parabola. Its vertical velocity at point of return down will be:",
+          "question_hi": "45° par 100 m/sec se fenki gayi body ka zameen par lautte samay vertical velocity kya hoga?",
+          "options": {
+            "A": {
+              "en": "Zero",
+              "hi": "Zero"
+            },
+            "B": {
+              "en": "130 m/sec",
+              "hi": "130 m/sec"
+            },
+            "C": {
+              "en": "50 m/sec",
+              "hi": "50 m/sec"
+            },
+            "D": {
+              "en": "70.7 m/sec",
+              "hi": "70.7 m/sec"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Vertical velocity at hitting point = u sin 45° = 100 × (1/√2) ≈ 70.7 m/sec.",
+          "explanation_hi": "Step 1: Vertical velocity = 100 × sin 45° ≈ 70.7 m/sec.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Medium",
+          "source_page": 62
+        },
+        {
+          "id": "Q193",
+          "question_en": "The periodic time of a simple pendulum depends on:",
+          "question_hi": "Simple pendulum ka time period kis par nirbhar karta hai?",
+          "options": {
+            "A": {
+              "en": "Mass of bob",
+              "hi": "Bob ke mass par"
+            },
+            "B": {
+              "en": "Amplitude",
+              "hi": "Amplitude par"
+            },
+            "C": {
+              "en": "Length of pendulum",
+              "hi": "Pendulum ki length par"
+            },
+            "D": {
+              "en": "All of the above",
+              "hi": "Upari sabhi par"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: T = 2π√(l/g), so it depends on length 'l' (and gravity 'g'), not on mass or small amplitude.",
+          "explanation_hi": "Step 1: T = 2π√(l/g), isliye yeh pendulum ki length par depend karta hai.",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 63
+        },
+        {
+          "id": "Q194",
+          "question_en": "A rigid body in space has n degrees of freedom, then n is:",
+          "question_hi": "Space mein ek free rigid body ke kitne degree of freedom (DOF) hote hain?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "6",
+              "hi": "6"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A free rigid body in 3D space has 3 translational (x, y, z) and 3 rotational degrees of freedom, total = 6.",
+          "explanation_hi": "Step 1: 3D space mein 3 translational aur 3 rotational milkar kul 6 DOF hote hain.",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 69
+        },
+        {
+          "id": "Q195",
+          "question_en": "0.01 Kilowatt is equal to:",
+          "question_hi": "0.01 Kilowatt kiske barabar hota hai?",
+          "options": {
+            "A": {
+              "en": "10.0 J/sec",
+              "hi": "10.0 J/sec"
+            },
+            "B": {
+              "en": "1.05 J/sec",
+              "hi": "1.05 J/sec"
+            },
+            "C": {
+              "en": "0.10 J/sec",
+              "hi": "0.10 J/sec"
+            },
+            "D": {
+              "en": "0.01 J/sec",
+              "hi": "0.01 J/sec"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: 0.01 kW = 0.01 × 1000 W = 10 W = 10.0 J/sec.",
+          "explanation_hi": "Step 1: 0.01 × 1000 = 10 W = 10.0 J/sec.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 69
+        },
+        {
+          "id": "Q196",
+          "question_en": "What is the concept of Newton's first law of motion?",
+          "question_hi": "Newton ka pehla niyam kya concept deta hai?",
+          "options": {
+            "A": {
+              "en": "Force",
+              "hi": "Force"
+            },
+            "B": {
+              "en": "Internal Energy",
+              "hi": "Internal Energy"
+            },
+            "C": {
+              "en": "Inertia",
+              "hi": "Inertia"
+            },
+            "D": {
+              "en": "Work",
+              "hi": "Work"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Newton's first law is also called the Law of Inertia because it defines inertia.",
+          "explanation_hi": "Step 1: Newton ka pehla niyam inertia ka concept deta hai.",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 69
+        },
+        {
+          "id": "Q197",
+          "question_en": "The angular velocity (in rad/s) of a body rotating at N revolutions per minute is:",
+          "question_hi": "N rpm par ghoomti body ki angular velocity (rad/s mein) kya hogi?",
+          "options": {
+            "A": {
+              "en": "πN/60",
+              "hi": "πN/60"
+            },
+            "B": {
+              "en": "πN/180",
+              "hi": "πN/180"
+            },
+            "C": {
+              "en": "2πN/60",
+              "hi": "2πN/60"
+            },
+            "D": {
+              "en": "2πN/180",
+              "hi": "2πN/180"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: One revolution = 2π rad; 1 min = 60 s. Step 2: Therefore, ω = 2πN/60 rad/s.",
+          "explanation_hi": "Step 1: ω = 2πN/60 rad/s.",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Motion",
+          "difficulty": "Basic",
+          "source_page": 67
+        },
+        {
+          "id": "Q198",
+          "question_en": "When the spring of a watch is wound, it possesses:",
+          "question_hi": "Jab ghadi ki spring mein chabi bhari jati hai, to usme kaun si urja hoti hai?",
+          "options": {
+            "A": {
+              "en": "heat energy",
+              "hi": "Heat energy"
+            },
+            "B": {
+              "en": "kinetic energy",
+              "hi": "Kinetic energy"
+            },
+            "C": {
+              "en": "potential energy",
+              "hi": "Potential energy"
+            },
+            "D": {
+              "en": "wound energy",
+              "hi": "Wound energy"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A wound spring stores elastic potential energy (strain energy).",
+          "explanation_hi": "Step 1: Chabi bhari spring mein potential energy (sthitij urja) store hoti hai.",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Energy",
+          "difficulty": "Basic",
+          "source_page": 73
+        },
+        {
+          "id": "Q199",
+          "question_en": "Which of the following do not have identical dimensions?",
+          "question_hi": "Inmein se kiski dimensions saman NAHI hain?",
+          "options": {
+            "A": {
+              "en": "Momentum and impulse",
+              "hi": "Momentum aur impulse"
+            },
+            "B": {
+              "en": "Torque and energy",
+              "hi": "Torque aur energy"
+            },
+            "C": {
+              "en": "Kinetic energy and potential energy",
+              "hi": "Kinetic energy aur potential energy"
+            },
+            "D": {
+              "en": "Moment of a force and angular momentum",
+              "hi": "Moment of force aur angular momentum"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Moment of force = [ML²T⁻²]; Angular momentum = [ML²T⁻¹]. They are different.",
+          "explanation_hi": "Step 1: Moment of force = [ML²T⁻²], jabki Angular momentum = [ML²T⁻¹].",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Momentum",
+          "difficulty": "Medium",
+          "source_page": 76
+        },
+        {
+          "id": "Q200",
+          "question_en": "Rate of change of moment of momentum represents the:",
+          "question_hi": "Rate of change of moment of momentum kise darshata hai?",
+          "options": {
+            "A": {
+              "en": "Torque applied by the fluid",
+              "hi": "Torque"
+            },
+            "B": {
+              "en": "Work done by the fluid",
+              "hi": "Work done"
+            },
+            "C": {
+              "en": "Power developed by the fluid",
+              "hi": "Power"
+            },
+            "D": {
+              "en": "Force exerted by fluid",
+              "hi": "Force"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Moment of momentum is angular momentum. Its rate of change equals Torque.",
+          "explanation_hi": "Step 1: Moment of momentum ke badalne ki dar ko Torque kehte hain.",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Law of Conservation of Momentum",
+          "difficulty": "Medium",
+          "source_page": 74
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Couple",
+      "Friction",
+      "General Conditions of Equilibrium",
+      "Law of Conservation of Energy",
+      "Law of Conservation of Momentum",
+      "Law of Forces and Analysis",
+      "Law of Motion",
+      "Moment",
+      "Moment of Inertia and Radius of Gyration",
+      "Motion of Projectile"
+    ]
+  }
+}
