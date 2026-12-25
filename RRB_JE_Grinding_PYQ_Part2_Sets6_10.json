@@ -1,0 +1,1718 @@
+{
+  "part": 2,
+  "sets_included": "Sets 6-10",
+  "questions": [
+    {
+      "id": 51,
+      "set_number": 6,
+      "question_en": "Which of the following expressions can determine the longitudinal feed rate in 'Through Feed Centreless Grinding'? (If the diameter of the regulating wheel = D, r.p.m. of the regulating wheel = N, angle of inclination of the regulating wheel = θ)",
+      "question_hi": "'थ्रू फीड सेंटरलेस ग्राइंडिंग' में अनुदैर्ध्य फीड दर (longitudinal feed rate) किस सूत्र से ज्ञात की जाती है? (यदि रेगुलेटिंग व्हील का व्यास = D, r.p.m. = N, झुकाव कोण = θ हो)",
+      "options": {
+        "A": {
+          "en": "Longitudinal feed rate = π × D × N × sin(θ)",
+          "hi": "Longitudinal feed rate = π × D × N × sin(θ)"
+        },
+        "B": {
+          "en": "Longitudinal feed rate = π × D × N × cos(θ)",
+          "hi": "Longitudinal feed rate = π × D × N × cos(θ)"
+        },
+        "C": {
+          "en": "Longitudinal feed rate = [π × D × N] / cos(θ)",
+          "hi": "Longitudinal feed rate = [π × D × N] / cos(θ)"
+        },
+        "D": {
+          "en": "Longitudinal feed rate = [π × D × N] / sin(θ)",
+          "hi": "Longitudinal feed rate = [π × D × N] / sin(θ)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: The peripheral velocity of the regulating wheel is v = π × D × N. Step 2: When tilted by an angle θ, the axial (longitudinal) component of velocity is v × sin(θ) = π × D × N × sin(θ).",
+      "explanation_hi": "Step 1: रेगुलेटिंग व्हील की परिधीय गति (peripheral velocity) π × D × N होती है। Step 2: कोण θ पर झुकाने से आगे बढ़ने वाली फीड दर π × D × N × sin(θ) हो जाती है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "9:00 AM - 11:00 AM",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Medium",
+      "source_page": 1
+    },
+    {
+      "id": 52,
+      "set_number": 6,
+      "question_en": "A concentration of 100 means _____ carat of grit per 1 cm³ of grinding wheel volume.",
+      "question_hi": "100 के कंसंट्रेशन (concentration) का मतलब प्रति 1 cm³ ग्राइंडिंग व्हील आयतन में _____ कैरेट ग्रिट होता है।",
+      "options": {
+        "A": {
+          "en": "3.3",
+          "hi": "3.3"
+        },
+        "B": {
+          "en": "2.2",
+          "hi": "2.2"
+        },
+        "C": {
+          "en": "5.5",
+          "hi": "5.5"
+        },
+        "D": {
+          "en": "4.4",
+          "hi": "4.4"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: In diamond/superabrasive wheels, concentration is defined by the carat weight of abrasive per cm³. Step 2: By standard definition, a concentration of 100 equals 4.4 carat/cm³.",
+      "explanation_hi": "Step 1: डायमंड/सुपरएब्रेसिव व्हील में कंसंट्रेशन को प्रति cm³ में कैरेट वजन से मापते हैं। Step 2: मानक परिभाषा के अनुसार 100 कंसंट्रेशन = 4.4 कैरेट प्रति cm³ होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Medium",
+      "source_page": 3
+    },
+    {
+      "id": 53,
+      "set_number": 6,
+      "question_en": "A Grinding wheel of 150 mm diameter is rotating at 3000 r.p.m. The grinding speed is",
+      "question_hi": "150 mm व्यास वाला एक ग्राइंडिंग व्हील 3000 r.p.m. पर घूम रहा है। इसकी ग्राइंडिंग गति (speed) कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "7.5π m/s",
+          "hi": "7.5π m/s"
+        },
+        "B": {
+          "en": "15π m/s",
+          "hi": "15π m/s"
+        },
+        "C": {
+          "en": "45π m/s",
+          "hi": "45π m/s"
+        },
+        "D": {
+          "en": "450π m/s",
+          "hi": "450π m/s"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Given D = 150 mm, N = 3000 rpm. Step 2: Formula v = (π × D × N) / (1000 × 60). Step 3: v = (π × 150 × 3000) / 60000 = 450000π / 60000 = 7.5π m/s.",
+      "explanation_hi": "Step 1: दिया है D = 150 mm, N = 3000 rpm। Step 2: सूत्र v = (π × D × N) / (1000 × 60)। Step 3: v = (π × 150 × 3000) / 60000 = 7.5π m/s।",
+      "exam_name": "RRB JE",
+      "exam_year": "2015",
+      "exam_date": "26.08.2015",
+      "shift": "Shift III",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Medium",
+      "source_page": 3
+    },
+    {
+      "id": 54,
+      "set_number": 6,
+      "question_en": "Running wheel of 200 mm diameter is having peripheral speed of 30 m/s. What is the speed of grinding wheel in revolutions per minute (rpm)?",
+      "question_hi": "200 mm व्यास वाले व्हील की परिधीय गति 30 m/s है। ग्राइंडिंग व्हील की गति r.p.m. में क्या होगी?",
+      "options": {
+        "A": {
+          "en": "2866",
+          "hi": "2866"
+        },
+        "B": {
+          "en": "5730",
+          "hi": "5730"
+        },
+        "C": {
+          "en": "11460",
+          "hi": "11460"
+        },
+        "D": {
+          "en": "95",
+          "hi": "95"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Given v = 30 m/s, D = 200 mm. Step 2: v = (π × D × N) / (1000 × 60) => N = (30 × 60000) / (π × 200). Step 3: N = 9000 / 3.14 ≈ 2866 rpm.",
+      "explanation_hi": "Step 1: दिया है v = 30 m/s, D = 200 mm। Step 2: N = (30 × 1000 × 60) / (π × 200)। Step 3: N = 9000 / 3.14 ≈ 2866 rpm।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Medium",
+      "source_page": 4
+    },
+    {
+      "id": 55,
+      "set_number": 6,
+      "question_en": "The width of the grinding contact in a horizontal surface grinding machine is 15 mm, the real depth of cut is 10 µm and the work speed is 300 mm/s. The material removal rate is-",
+      "question_hi": "एक हॉरिजॉन्टल सरफेस ग्राइंडिंग मशीन में संपर्क की चौड़ाई 15 mm, कट की गहराई 10 µm और वर्क स्पीड 300 mm/s है। मटेरियल रिमूवल रेट (MRR) क्या होगा?",
+      "options": {
+        "A": {
+          "en": "25 mm³/s",
+          "hi": "25 mm³/s"
+        },
+        "B": {
+          "en": "35 mm³/s",
+          "hi": "35 mm³/s"
+        },
+        "C": {
+          "en": "15 mm³/s",
+          "hi": "15 mm³/s"
+        },
+        "D": {
+          "en": "45 mm³/s",
+          "hi": "45 mm³/s"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Given B = 15 mm, depth h = 10 µm = 10 × 10⁻³ mm = 0.01 mm, v = 300 mm/s. Step 2: MRR = B × h × v = 15 × 0.01 × 300. Step 3: MRR = 45 mm³/s.",
+      "explanation_hi": "Step 1: दिया है B = 15 mm, h = 10 µm = 0.01 mm, v = 300 mm/s। Step 2: MRR = B × h × v = 15 × 0.01 × 300। Step 3: MRR = 45 mm³/s।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 56,
+      "set_number": 6,
+      "question_en": "What does 'V' represent in this conventional abrasive wheel given by '51 A 60 K 5 V 05'?",
+      "question_hi": "ग्राइंडिंग व्हील के पदनाम '51 A 60 K 5 V 05' में 'V' क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Grade",
+          "hi": "ग्रेड"
+        },
+        "B": {
+          "en": "Bond type",
+          "hi": "बॉन्ड टाइप (Bond type)"
+        },
+        "C": {
+          "en": "Grit size",
+          "hi": "ग्रिट साइज"
+        },
+        "D": {
+          "en": "Abrasive type",
+          "hi": "एब्रेसिव टाइप"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Break down '51 A 60 K 5 V 05': 51 (Mfg prefix), A (Abrasive), 60 (Grit), K (Grade), 5 (Structure), V (Bond), 05 (Mfg symbol). Step 2: 'V' stands for Vitrified Bond (Bond type).",
+      "explanation_hi": "Step 1: मार्किंग देखें: A = एब्रेसिव, 60 = ग्रिट, K = ग्रेड, 5 = स्ट्रक्चर, V = बॉन्ड। Step 2: इसलिए 'V' बॉन्ड टाइप (Vitrified) दर्शाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 57,
+      "set_number": 6,
+      "question_en": "In grinding wheel marked with A-48-L-7-V-25, what does L refer to?",
+      "question_hi": "A-48-L-7-V-25 मार्किंग वाले ग्राइंडिंग व्हील में 'L' क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Abrasive type",
+          "hi": "एब्रेसिव टाइप"
+        },
+        "B": {
+          "en": "Manufacturer code",
+          "hi": "निर्माता कोड"
+        },
+        "C": {
+          "en": "Wheel hardness",
+          "hi": "व्हील की कठोरता (Wheel hardness)"
+        },
+        "D": {
+          "en": "Wheel structure",
+          "hi": "व्हील स्ट्रक्चर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Standard order: Abrasive (A) - Grain size (48) - Grade/Hardness (L) - Structure (7) - Bond (V). Step 2: 'L' refers to Grade or Wheel hardness (Medium grade).",
+      "explanation_hi": "Step 1: क्रम: A (एब्रेसिव) - 48 (ग्रेन साइज) - L (ग्रेड/हार्डनेस) - 7 (स्ट्रक्चर) - V (बॉन्ड)। Step 2: इसलिए 'L' व्हील की कठोरता (hardness) दर्शाता है।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Medium",
+      "source_page": 10
+    },
+    {
+      "id": 58,
+      "set_number": 6,
+      "question_en": "In the grinding wheel of A60 G7 B23, B stands for",
+      "question_hi": "ग्राइंडिंग व्हील A60 G7 B23 में 'B' किसके लिए आता है?",
+      "options": {
+        "A": {
+          "en": "Resinoid bond",
+          "hi": "रेजिनॉइड बॉन्ड (Resinoid bond)"
+        },
+        "B": {
+          "en": "Rubber bond",
+          "hi": "रबर बॉन्ड"
+        },
+        "C": {
+          "en": "Shellac bond",
+          "hi": "शेलैक बॉन्ड"
+        },
+        "D": {
+          "en": "Silicate Bond",
+          "hi": "सिलिकेट बॉन्ड"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Bond symbols: V = Vitrified, E = Shellac, B = Resinoid, R = Rubber, S = Silicate. Step 2: Thus, 'B' represents Resinoid bond.",
+      "explanation_hi": "Step 1: बॉन्ड प्रतीक: V = Vitrified, E = Shellac, B = Resinoid, R = Rubber, S = Silicate। Step 2: इसलिए 'B' रेजिनॉइड बॉन्ड को दर्शाता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Medium",
+      "source_page": 11
+    },
+    {
+      "id": 59,
+      "set_number": 6,
+      "question_en": "A grinding wheel is specified by C 70 G 7 R 23. Here C stands for:",
+      "question_hi": "एक ग्राइंडिंग व्हील को C 70 G 7 R 23 से दर्शाया गया है। यहाँ 'C' क्या है?",
+      "options": {
+        "A": {
+          "en": "Aluminium oxide",
+          "hi": "एल्युमीनियम ऑक्साइड"
+        },
+        "B": {
+          "en": "Silicon carbide",
+          "hi": "सिलिकॉन कार्बाइड (Silicon carbide)"
+        },
+        "C": {
+          "en": "Diamond",
+          "hi": "हीरा"
+        },
+        "D": {
+          "en": "Cubic boron nitride",
+          "hi": "क्यूबिक बोरॉन नाइट्राइड"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: In abrasive wheel marking, 'A' stands for Aluminium Oxide and 'C' stands for Silicon Carbide. Step 2: Therefore, 'C' stands for Silicon carbide.",
+      "explanation_hi": "Step 1: ग्राइंडिंग व्हील मार्किंग में 'A' = एल्युमीनियम ऑक्साइड और 'C' = सिलिकॉन कार्बाइड। Step 2: इसलिए 'C' सिलिकॉन कार्बाइड है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 60,
+      "set_number": 6,
+      "question_en": "The cutting speed is equal to (Where, D = diameter of job in mm, N = Spindle or job speed in rpm)",
+      "question_hi": "कटिंग स्पीड (cutting speed) किसके बराबर होती है? (जहाँ D = जॉब का व्यास mm में, N = स्पिंडल गति rpm में है)",
+      "options": {
+        "A": {
+          "en": "πDN/1000",
+          "hi": "πDN/1000"
+        },
+        "B": {
+          "en": "2DN/1000",
+          "hi": "2DN/1000"
+        },
+        "C": {
+          "en": "πDN/75",
+          "hi": "πDN/75"
+        },
+        "D": {
+          "en": "πDN/4500",
+          "hi": "πDN/4500"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Convert diameter from mm to m by dividing by 1000. Step 2: Multiply circumference (πD/1000) by speed in rpm (N) to get v = πDN/1000 m/min.",
+      "explanation_hi": "Step 1: व्यास को mm से मीटर में बदलने के लिए 1000 से भाग दें। Step 2: कटिंग स्पीड v = πDN/1000 मीटर/मिनट होती है।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Medium",
+      "source_page": 6
+    },
+    {
+      "id": 61,
+      "set_number": 7,
+      "question_en": "Match List-I with List-II and select the correct answer:\nList-I: A. Quick return mechanism, B. Apron mechanism, C. Indexing mechanism, D. Regulating wheel\nList-II: 1. Lathe, 2. Milling machine, 3. Shaper, 4. Centreless grinding",
+      "question_hi": "सूची-I का सूची-II से मिलान करें और सही उत्तर चुनें:\nसूची-I: A. क्विक रिटर्न मैकेनिज्म, B. एप्रन मैकेनिज्म, C. इंडेक्सिंग मैकेनिज्म, D. रेगुलेटिंग व्हील\nसूची-II: 1. लेथ, 2. मिलिंग मशीन, 3. शेपर, 4. सेंटरलेस ग्राइंडिंग",
+      "options": {
+        "A": {
+          "en": "A-3, B-2, C-1, D-4",
+          "hi": "A-3, B-2, C-1, D-4"
+        },
+        "B": {
+          "en": "A-2, B-3, C-4, D-1",
+          "hi": "A-2, B-3, C-4, D-1"
+        },
+        "C": {
+          "en": "A-4, B-2, C-3, D-1",
+          "hi": "A-4, B-2, C-3, D-1"
+        },
+        "D": {
+          "en": "A-3, B-1, C-2, D-4",
+          "hi": "A-3, B-1, C-2, D-4"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Quick return → Shaper (3). Step 2: Apron mechanism → Lathe (1). Step 3: Indexing mechanism → Milling machine (2). Step 4: Regulating wheel → Centreless grinding (4). Correct code: 3-1-2-4.",
+      "explanation_hi": "Step 1: क्विक रिटर्न → शेपर (3)। Step 2: एप्रन → लेथ (1)। Step 3: इंडेक्सिंग → मिलिंग (2)। Step 4: रेगुलेटिंग व्हील → सेंटरलेस ग्राइंडिंग (4)। सही क्रम: 3-1-2-4।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Advanced",
+      "source_page": 3
+    },
+    {
+      "id": 62,
+      "set_number": 7,
+      "question_en": "Among the conventional machining processes, maximum specific energy is consumed in",
+      "question_hi": "पारंपरिक मशीनिंग प्रक्रियाओं में से सबसे अधिक विशिष्ट ऊर्जा (specific energy) किसमें खर्च होती है?",
+      "options": {
+        "A": {
+          "en": "Turning",
+          "hi": "टर्निंग"
+        },
+        "B": {
+          "en": "Drilling",
+          "hi": "ड्रिलिंग"
+        },
+        "C": {
+          "en": "Planing",
+          "hi": "प्लेनिंग"
+        },
+        "D": {
+          "en": "Grinding",
+          "hi": "ग्राइंडिंग (Grinding)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Specific energy = Power / MRR. Step 2: Grinding grains have large negative rake angles and involve rubbing and ploughing before shearing, which consumes much more energy per unit volume removed than turning or drilling.",
+      "explanation_hi": "Step 1: विशिष्ट ऊर्जा = पावर / MRR। Step 2: ग्राइंडिंग के एब्रेसिव कणों का नेगेटिव रेक एंगल होता है और रगड़ (rubbing/ploughing) के कारण ऊर्जा सबसे ज़्यादा खर्च होती है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Advanced",
+      "source_page": 3
+    },
+    {
+      "id": 63,
+      "set_number": 7,
+      "question_en": "The grinding wheel is considered better, if the grinding ratio is",
+      "question_hi": "ग्राइंडिंग व्हील को बेहतर माना जाता है, यदि ग्राइंडिंग अनुपात (grinding ratio) हो:",
+      "options": {
+        "A": {
+          "en": "maximum",
+          "hi": "अधिकतम (maximum)"
+        },
+        "B": {
+          "en": "very low",
+          "hi": "बहुत कम"
+        },
+        "C": {
+          "en": "average",
+          "hi": "औसत"
+        },
+        "D": {
+          "en": "minimum",
+          "hi": "न्यूनतम"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Grinding ratio (G) = Volume of material removed / Volume of wheel wear. Step 2: A higher (maximum) G-ratio indicates less wheel wear and higher productivity.",
+      "explanation_hi": "Step 1: ग्राइंडिंग रेशियो (G) = हटाए गए मेटल का आयतन / घिसे हुए व्हील का आयतन। Step 2: G जितना अधिक होगा, व्हील उतना कम घिसेगा और बेहतर माना जाएगा।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Advanced",
+      "source_page": 6
+    },
+    {
+      "id": 64,
+      "set_number": 7,
+      "question_en": "The correct sequence of processes for getting smooth surface is as follows: (I-Grinding, II-Honing, III-Burnishing, IV-Buffing)",
+      "question_hi": "चिकनी सतह प्राप्त करने के लिए प्रक्रियाओं का सही क्रम क्या है? (I-Grinding, II-Honing, III-Burnishing, IV-Buffing)",
+      "options": {
+        "A": {
+          "en": "I → IV → II → III",
+          "hi": "I → IV → II → III"
+        },
+        "B": {
+          "en": "I → II → III → IV",
+          "hi": "I → II → III → IV"
+        },
+        "C": {
+          "en": "I → II → IV → III",
+          "hi": "I → II → IV → III"
+        },
+        "D": {
+          "en": "I → IV → III → II",
+          "hi": "I → IV → III → II"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Order from rougher to finest finish: Grinding (I) → Honing (II) → Burnishing (III) → Buffing (IV). Step 2: Buffing produces the final high-luster mirror finish.",
+      "explanation_hi": "Step 1: सबसे खुरदरे से सबसे चिकनी सतह का क्रम: ग्राइंडिंग (I) → होनिंग (II) → बर्निशिंग (III) → बफिंग (IV)।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Advanced",
+      "source_page": 5
+    },
+    {
+      "id": 65,
+      "set_number": 7,
+      "question_en": "Part of universal grinding machine which can be swivelled with respect to table travel is",
+      "question_hi": "यूनिवर्सल ग्राइंडिंग मशीन का वह भाग जिसे टेबल ट्रैवल के सापेक्ष घुमाया (swivel) जा सकता है:",
+      "options": {
+        "A": {
+          "en": "Grinding wheel",
+          "hi": "ग्राइंडिंग व्हील"
+        },
+        "B": {
+          "en": "Table",
+          "hi": "टेबल"
+        },
+        "C": {
+          "en": "Head stock",
+          "hi": "हेड स्टॉक (Head stock)"
+        },
+        "D": {
+          "en": "Table slide",
+          "hi": "टेबल स्लाइड"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A universal cylindrical grinder allows extra flexibility over plain grinders. Step 2: Its headstock can be swivelled on its base with respect to table travel.",
+      "explanation_hi": "Step 1: यूनिवर्सल ग्राइंडिंग मशीन में टेपर आदि ग्राइंड करने की सुविधा होती है। Step 2: इसमें हेड स्टॉक को टेबल के सापेक्ष घुमाया (swivel) जा सकता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Advanced",
+      "source_page": 5
+    },
+    {
+      "id": 66,
+      "set_number": 7,
+      "question_en": "Grinding speed (surface meter per minute) used for grinding plain carbon steel is-",
+      "question_hi": "प्लेन कार्बन स्टील की ग्राइंडिंग के लिए ग्राइंडिंग स्पीड (मीटर प्रति मिनट) कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "250-500",
+          "hi": "250-500"
+        },
+        "B": {
+          "en": "500-900",
+          "hi": "500-900"
+        },
+        "C": {
+          "en": "1000-1500",
+          "hi": "1000-1500"
+        },
+        "D": {
+          "en": "1500-2000",
+          "hi": "1500-2000"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Grinding operates at much higher surface speeds than turning or milling. Step 2: For plain carbon steel, standard grinding speed is 1500–2000 m/min.",
+      "explanation_hi": "Step 1: ग्राइंडिंग की सतह गति टर्निंग से बहुत अधिक होती है। Step 2: प्लेन कार्बन स्टील के लिए यह 1500–2000 m/min होती है।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Principle of Grinding Operation",
+      "difficulty": "Advanced",
+      "source_page": 5
+    },
+    {
+      "id": 67,
+      "set_number": 7,
+      "question_en": "The operation which is done to make periphery of grinding wheel concentric with its axis to recover its lost shape is known as-",
+      "question_hi": "ग्राइंडिंग व्हील की परिधि को उसकी धुरी (axis) के साथ संकेंद्रित (concentric) करके उसका आकार ठीक करने की क्रिया क्या कहलाती है?",
+      "options": {
+        "A": {
+          "en": "Loading",
+          "hi": "लोडिंग"
+        },
+        "B": {
+          "en": "Glazing",
+          "hi": "ग्लेजिंग"
+        },
+        "C": {
+          "en": "Truing",
+          "hi": "ट्रूइंग (Truing)"
+        },
+        "D": {
+          "en": "Dressing",
+          "hi": "ड्रेसिंग"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Dressing sharpens the wheel. Step 2: Truing restores the wheel's geometric shape and makes its periphery concentric with the spindle axis.",
+      "explanation_hi": "Step 1: ड्रेसिंग से धार तेज की जाती है। Step 2: ट्रूइंग (Truing) से व्हील को उसकी धुरी के संकेंद्रित (concentric) और गोल किया जाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 68,
+      "set_number": 7,
+      "question_en": "Which of the following indicates the amount of superabrasive grit in grinding wheel?",
+      "question_hi": "ग्राइंडिंग व्हील में सुपरएब्रेसिव ग्रिट की मात्रा किसके द्वारा दर्शाई जाती है?",
+      "options": {
+        "A": {
+          "en": "Grade",
+          "hi": "ग्रेड"
+        },
+        "B": {
+          "en": "Structure",
+          "hi": "स्ट्रक्चर"
+        },
+        "C": {
+          "en": "Concentration",
+          "hi": "कंसंट्रेशन (Concentration)"
+        },
+        "D": {
+          "en": "Grit",
+          "hi": "ग्रिट"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Conventional wheels use 'Structure' number. Step 2: Superabrasive wheels (Diamond/CBN) use 'Concentration' (25, 50, 75, 100) to indicate the amount of grit.",
+      "explanation_hi": "Step 1: साधारण व्हील में स्ट्रक्चर नंबर होता है। Step 2: डायमंड/CBN सुपरएब्रेसिव व्हील में कंसंट्रेशन (25, 50, 75, 100) ग्रिट की मात्रा बताता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 69,
+      "set_number": 7,
+      "question_en": "Which of the following indicates the open structure of the grinding wheel?",
+      "question_hi": "निम्नलिखित में से कौन सी संख्या ग्राइंडिंग व्हील के ओपन स्ट्रक्चर (open structure) को दर्शाती है?",
+      "options": {
+        "A": {
+          "en": "5",
+          "hi": "5"
+        },
+        "B": {
+          "en": "12",
+          "hi": "12"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "1",
+          "hi": "1"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Dense structure = 1 to 8; Open structure = 9 to 15 or higher. Step 2: Among the options, 12 represents an open structure.",
+      "explanation_hi": "Step 1: डेंस स्ट्रक्चर = 1 से 8; ओपन स्ट्रक्चर = 9 से 15 या अधिक। Step 2: दिए गए विकल्पों में 12 ओपन स्ट्रक्चर दर्शाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "1st Shift",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Advanced",
+      "source_page": 9
+    },
+    {
+      "id": 70,
+      "set_number": 7,
+      "question_en": "Which of the following movements of the grinding wheel is possible in a chucking-type internal grinder?",
+      "question_hi": "चकिंग-टाइप इंटरनल ग्राइंडर में ग्राइंडिंग व्हील की कौन सी गति संभव है?",
+      "options": {
+        "A": {
+          "en": "Only rotational movement",
+          "hi": "केवल घूर्णन गति"
+        },
+        "B": {
+          "en": "Both rotational and reciprocating movement",
+          "hi": "घूर्णन और प्रत्यागामी (reciprocating) दोनों गतियां"
+        },
+        "C": {
+          "en": "Only reciprocating movement",
+          "hi": "केवल प्रत्यागामी गति"
+        },
+        "D": {
+          "en": "Only vibrational movement",
+          "hi": "केवल कंपन गति"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: In a chucking-type internal grinder, the wheel rotates at high speed to cut metal. Step 2: It also reciprocates back and forth along the hole axis to grind the entire bore length.",
+      "explanation_hi": "Step 1: चकिंग-टाइप इंटरनल ग्राइंडर में व्हील काटने के लिए घूमता है। Step 2: पूरे छेद को ग्राइंड करने के लिए यह आगे-पीछे (reciprocating) गति भी करता है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "9:00 AM - 11:00 AM",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Advanced",
+      "source_page": 7
+    },
+    {
+      "id": 71,
+      "set_number": 8,
+      "question_en": "Surface finish produced by electrochemical grinding on 'Tungsten carbide' can be expected to be the order of _____ micron.",
+      "question_hi": "टंगस्टन कार्बाइड पर इलेक्ट्रोकेमिकल ग्राइंडिंग से प्राप्त सरफेस फिनिश लगभग _____ माइक्रोन होती है।",
+      "options": {
+        "A": {
+          "en": "0.1 to 0.2",
+          "hi": "0.1 से 0.2"
+        },
+        "B": {
+          "en": "0.2 to 0.4",
+          "hi": "0.2 से 0.4"
+        },
+        "C": {
+          "en": "0.4 to 0.8",
+          "hi": "0.4 से 0.8"
+        },
+        "D": {
+          "en": "0.8 to 0.9",
+          "hi": "0.8 से 0.9"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Electrochemical grinding combines electrolytic dissolution with gentle abrasive action. Step 2: On tungsten carbide, it produces a surface finish of 0.2 to 0.4 micron.",
+      "explanation_hi": "Step 1: इलेक्ट्रोकेमिकल ग्राइंडिंग में इलेक्ट्रोलाइट और एब्रेसिव दोनों का उपयोग होता है। Step 2: टंगस्टन कार्बाइड पर यह 0.2 से 0.4 माइक्रोन की फिनिश देती है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Advanced",
+      "source_page": 10
+    },
+    {
+      "id": 72,
+      "set_number": 8,
+      "question_en": "In electrochemical grinding process, the material removal rate is inversely proportional to-",
+      "question_hi": "इलेक्ट्रोकेमिकल ग्राइंडिंग प्रक्रिया में मटेरियल रिमूवल रेट (MRR) किसके व्युत्क्रमानुपाती (inversely proportional) होता है?",
+      "options": {
+        "A": {
+          "en": "Both density of the workpiece material and supply current",
+          "hi": "वर्कपीस के घनत्व और सप्लाई करंट दोनों के"
+        },
+        "B": {
+          "en": "Density of the workpiece material",
+          "hi": "वर्कपीस सामग्री के घनत्व (Density) के"
+        },
+        "C": {
+          "en": "Total supply current",
+          "hi": "कुल सप्लाई करंट के"
+        },
+        "D": {
+          "en": "Feed rate of electrode",
+          "hi": "इलेक्ट्रोड की फीड दर के"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Formula: (MRR)_v = (e × I) / (F × ρ). Step 2: Here ρ is the density of the workpiece material, which is in the denominator. Hence MRR is inversely proportional to density.",
+      "explanation_hi": "Step 1: सूत्र: (MRR)_v = (e × I) / (F × ρ)। Step 2: इसमें घनत्व (ρ) हर में है, इसलिए MRR वर्कपीस के घनत्व के व्युत्क्रमानुपाती होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Electroplating and Metal Coating Process",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 73,
+      "set_number": 8,
+      "question_en": "Which of the following processes produces the minimum surface roughness on workpieces?",
+      "question_hi": "निम्नलिखित में से कौन सी प्रक्रिया वर्कपीस पर न्यूनतम सरफेस रफनेस (minimum surface roughness) उत्पन्न करती है?",
+      "options": {
+        "A": {
+          "en": "Superfinishing",
+          "hi": "सुपरफिनिशिंग (Superfinishing)"
+        },
+        "B": {
+          "en": "Grinding",
+          "hi": "ग्राइंडिंग"
+        },
+        "C": {
+          "en": "Lapping",
+          "hi": "लैपिंग"
+        },
+        "D": {
+          "en": "Honing",
+          "hi": "होनिंग"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Compare finishing processes: Grinding > Honing > Lapping > Superfinishing in terms of roughness. Step 2: Superfinishing produces the smoothest surface with minimum roughness.",
+      "explanation_hi": "Step 1: फिनिशिंग की तुलना करने पर सुपरफिनिशिंग सबसे चिकनी सतह देती है। Step 2: इसलिए इसमें सरफेस रफनेस न्यूनतम होती है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "2:30 PM - 4:30 PM",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 74,
+      "set_number": 8,
+      "question_en": "In machine lapping, for hard materials, a pressure up to _____ is applied.",
+      "question_hi": "मशीन लैपिंग में कठोर सामग्री के लिए _____ तक का दबाव लगाया जाता है।",
+      "options": {
+        "A": {
+          "en": "1 N/mm²",
+          "hi": "1 N/mm²"
+        },
+        "B": {
+          "en": "0.02 N/mm²",
+          "hi": "0.02 N/mm²"
+        },
+        "C": {
+          "en": "0.05 N/mm²",
+          "hi": "0.05 N/mm²"
+        },
+        "D": {
+          "en": "0.5 N/mm²",
+          "hi": "0.5 N/mm²"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Lapping pressure for soft materials is up to 0.02 N/mm². Step 2: For hard materials, pressure up to 0.5 N/mm² is applied.",
+      "explanation_hi": "Step 1: नरम सामग्री के लिए लैपिंग प्रेशर 0.02 N/mm² तक होता है। Step 2: कठोर सामग्री के लिए 0.5 N/mm² तक का दबाव लगाया जाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 75,
+      "set_number": 8,
+      "question_en": "Generally, the material of the lap should be _____ material.",
+      "question_hi": "आमतौर पर लैप (lap) की सामग्री वर्कपीस की सामग्री से कैसी होनी चाहिए?",
+      "options": {
+        "A": {
+          "en": "Greater than the workpiece",
+          "hi": "वर्कपीस से कठोर"
+        },
+        "B": {
+          "en": "Softer than the workpiece",
+          "hi": "वर्कपीस से नरम (Softer than the workpiece)"
+        },
+        "C": {
+          "en": "Equal to the workpiece",
+          "hi": "वर्कपीस के बराबर"
+        },
+        "D": {
+          "en": "Very harder than the workpiece",
+          "hi": "वर्कपीस से बहुत कठोर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: In lapping, abrasive grains must embed into the lap rather than the workpiece. Step 2: Therefore, the lap material should always be softer than the workpiece.",
+      "explanation_hi": "Step 1: लैपिंग में एब्रेसिव कणों को लैप में धंसना होता है ताकि वर्कपीस न घिसे। Step 2: इसलिए लैप हमेशा वर्कपीस से नरम (softer) होना चाहिए।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 76,
+      "set_number": 8,
+      "question_en": "Which one of the following abrasives is used for lapping gauges?",
+      "question_hi": "गेज (gauges) की लैपिंग के लिए निम्नलिखित में से किस एब्रेसिव का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Boron Carbide",
+          "hi": "बोरॉन कार्बाइड (Boron Carbide)"
+        },
+        "B": {
+          "en": "Diamond",
+          "hi": "हीरा"
+        },
+        "C": {
+          "en": "Silicon Carbide",
+          "hi": "सिलिकॉन कार्बाइड"
+        },
+        "D": {
+          "en": "Aluminium Oxide",
+          "hi": "एल्युमीनियम ऑक्साइड"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Dies and gauges require extremely hard abrasives for precision lapping. Step 2: Boron carbide (B4C) is specifically used for lapping dies and gauges.",
+      "explanation_hi": "Step 1: डाइ और गेज की सटीक लैपिंग के लिए बहुत कठोर एब्रेसिव चाहिए। Step 2: इसके लिए बोरॉन कार्बाइड (Boron Carbide) का उपयोग होता है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 14
+    },
+    {
+      "id": 77,
+      "set_number": 8,
+      "question_en": "Honing process gives surface finish of what order?",
+      "question_hi": "होनिंग (honing) प्रक्रिया लगभग किस स्तर की सरफेस फिनिश देती है?",
+      "options": {
+        "A": {
+          "en": "10 µm (CLA)",
+          "hi": "10 µm (CLA)"
+        },
+        "B": {
+          "en": "1.0 µm (CLA)",
+          "hi": "1.0 µm (CLA)"
+        },
+        "C": {
+          "en": "0.1 µm (CLA)",
+          "hi": "0.1 µm (CLA)"
+        },
+        "D": {
+          "en": "0.01 µm (CLA)",
+          "hi": "0.01 µm (CLA)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Honing is a precision micro-finishing operation. Step 2: It gives a surface finish of the order of 0.01 µm (CLA) as per the official key.",
+      "explanation_hi": "Step 1: होनिंग एक अत्यंत सटीक फिनिशिंग प्रक्रिया है। Step 2: यह लगभग 0.01 µm (CLA) की सरफेस फिनिश देती है।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 14
+    },
+    {
+      "id": 78,
+      "set_number": 8,
+      "question_en": "Abrasives are not used in",
+      "question_hi": "निम्नलिखित में से किस प्रक्रिया में एब्रेसिव का उपयोग नहीं होता है?",
+      "options": {
+        "A": {
+          "en": "Buffing process",
+          "hi": "बफिंग प्रक्रिया"
+        },
+        "B": {
+          "en": "Burnishing process",
+          "hi": "बर्निशिंग प्रक्रिया (Burnishing process)"
+        },
+        "C": {
+          "en": "Polishing process",
+          "hi": "पॉलिशिंग प्रक्रिया"
+        },
+        "D": {
+          "en": "Super finishing process",
+          "hi": "सुपरफिनिशिंग प्रक्रिया"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Buffing, polishing, and superfinishing remove material using fine abrasives. Step 2: Burnishing is a rubbing/plastic deformation process with a hard smooth tool and uses no abrasives.",
+      "explanation_hi": "Step 1: बफिंग, पॉलिशिंग और सुपरफिनिशिंग में एब्रेसिव का उपयोग होता है। Step 2: बर्निशिंग में एक चिकने कठोर टूल से दबाकर सतह चमकाई जाती है, इसमें एब्रेसिव नहीं लगते।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Structure and Selection of Grinding Wheel",
+      "difficulty": "Advanced",
+      "source_page": 11
+    },
+    {
+      "id": 79,
+      "set_number": 8,
+      "question_en": "Which of the following teeth does a broach have?",
+      "question_hi": "एक ब्रोच (broach) में निम्नलिखित में से कौन से दांत (teeth) होते हैं?",
+      "options": {
+        "A": {
+          "en": "Semi finishing teeth",
+          "hi": "सेमी-फिनिशिंग दांत"
+        },
+        "B": {
+          "en": "All of the options",
+          "hi": "ये सभी (All of the options)"
+        },
+        "C": {
+          "en": "Roughing teeth",
+          "hi": "रफिंग दांत"
+        },
+        "D": {
+          "en": "Finishing teeth",
+          "hi": "फिनिशिंग दांत"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: A broach completes roughing and finishing in one pass. Step 2: It has three tooth zones: roughing teeth, semi-finishing teeth, and finishing teeth.",
+      "explanation_hi": "Step 1: ब्रोच एक ही पास में रफिंग और फिनिशिंग पूरा करता है। Step 2: इसमें रफिंग, सेमी-फिनिशिंग और फिनिशिंग तीनों प्रकार के दांत होते हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30.08.2019",
+      "shift": "Not mentioned",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 80,
+      "set_number": 8,
+      "question_en": "In production engineering, gear hobbing is a",
+      "question_hi": "प्रोडक्शन इंजीनियरिंग में गियर हॉबिंग (gear hobbing) एक _____ है।",
+      "options": {
+        "A": {
+          "en": "surface finishing process",
+          "hi": "सर्फेस फिनिशिंग प्रक्रिया"
+        },
+        "B": {
+          "en": "primary shaping process",
+          "hi": "प्राइमरी शेपिंग प्रक्रिया"
+        },
+        "C": {
+          "en": "joining process",
+          "hi": "जॉइनिंग प्रक्रिया"
+        },
+        "D": {
+          "en": "machining process",
+          "hi": "मशीनिंग प्रक्रिया (machining process)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Gear hobbing uses a rotating hob cutter with teeth to generate gear profiles by cutting away metal. Step 2: Hence, it is a machining process.",
+      "explanation_hi": "Step 1: गियर हॉबिंग में हॉब कटर द्वारा धातु काटकर गियर के दांत बनाए जाते हैं। Step 2: इसलिए यह एक मशीनिंग प्रक्रिया है।",
+      "exam_name": "RRB JE (Re-Exam)",
+      "exam_year": "2025",
+      "exam_date": "04.06.2025",
+      "shift": "Not mentioned",
+      "question_type": "Honing, Lapping, Finishing, Super finishing process",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 81,
+      "set_number": 9,
+      "question_en": "Which of the following is the opposite of electroplating?",
+      "question_hi": "इलेक्ट्रोप्लेटिंग निम्नलिखित में से किसके विपरीत है?",
+      "options": {
+        "A": {
+          "en": "Galvanic cell",
+          "hi": "गैल्वेनिक सेल (Galvanic cell)"
+        },
+        "B": {
+          "en": "Battery charging",
+          "hi": "बैटरी चार्जिंग"
+        },
+        "C": {
+          "en": "Fuel cell",
+          "hi": "फ्यूल सेल"
+        },
+        "D": {
+          "en": "Electrolysis",
+          "hi": "इलेक्ट्रोलिसिस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Electroplating consumes external electrical energy to drive a non-spontaneous chemical reaction. Step 2: A galvanic cell uses a spontaneous redox reaction to produce electrical energy—the opposite principle.",
+      "explanation_hi": "Step 1: इलेक्ट्रोप्लेटिंग में बाहर से बिजली देकर रासायनिक क्रिया कराई जाती है। Step 2: गैल्वेनिक सेल में रासायनिक क्रिया से बिजली बनती है, जो इसका उल्टा है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "2:30 PM - 4:30 PM",
+      "question_type": "Electroplating and Metal Coating Process",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 82,
+      "set_number": 9,
+      "question_en": "Which of the following galvanizing process is not recommended for complex shapes?",
+      "question_hi": "जटिल आकार (complex shapes) वाले पुर्जों के लिए कौन सी गैल्वनाइजिंग प्रक्रिया की सलाह नहीं दी जाती है?",
+      "options": {
+        "A": {
+          "en": "Hot dip galvanizing",
+          "hi": "हॉट डिप गैल्वनाइजिंग (Hot dip galvanizing)"
+        },
+        "B": {
+          "en": "Flow galvanizing",
+          "hi": "फ्लो गैल्वनाइजिंग"
+        },
+        "C": {
+          "en": "Sherardizing",
+          "hi": "शेराडाइजिंग"
+        },
+        "D": {
+          "en": "Electroplating galvanizing",
+          "hi": "इलेक्ट्रोप्लेटिंग गैल्वनाइजिंग"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: In hot dip galvanizing, molten zinc can pool in crevices and clog fine threads. Step 2: Therefore, it is not recommended for complex/intricate shapes (Sherardizing is preferred instead).",
+      "explanation_hi": "Step 1: हॉट डिप गैल्वनाइजिंग में पिघला जिंक जटिल कोनों और चूड़ियों (threads) में जमा हो सकता है। Step 2: इसलिए यह जटिल आकार के लिए उपयुक्त नहीं है।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Electroplating and Metal Coating Process",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 83,
+      "set_number": 9,
+      "question_en": "Sherardising is _____",
+      "question_hi": "शेराडाइजिंग (Sherardising) एक _____ है।",
+      "options": {
+        "A": {
+          "en": "A zinc diffusion process",
+          "hi": "जिंक डिफ्यूजन प्रक्रिया (zinc diffusion process)"
+        },
+        "B": {
+          "en": "An oxidising process used for aluminium and magnesium articles",
+          "hi": "एल्युमीनियम के लिए ऑक्सीडाइजिंग प्रक्रिया"
+        },
+        "C": {
+          "en": "A process used for making thin phosphate coating on steel",
+          "hi": "स्टील पर फॉस्फेट कोटिंग की प्रक्रिया"
+        },
+        "D": {
+          "en": "Coating of zinc by hot dipping",
+          "hi": "हॉट डिपिंग द्वारा जिंक कोटिंग"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Sherardising heats steel parts with zinc dust/vapor. Step 2: Zinc diffuses into the surface, forming a corrosion-resistant alloy layer.",
+      "explanation_hi": "Step 1: शेराडाइजिंग में स्टील के पुर्जों को जिंक पाउडर/वाष्प के साथ गर्म किया जाता है। Step 2: यह एक जिंक डिफ्यूजन प्रक्रिया है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Electroplating and Metal Coating Process",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 84,
+      "set_number": 9,
+      "question_en": "Anodising is _____",
+      "question_hi": "एनोडाइजिंग (Anodising) एक _____ है।",
+      "options": {
+        "A": {
+          "en": "A zinc diffusion process",
+          "hi": "जिंक डिफ्यूजन प्रक्रिया"
+        },
+        "B": {
+          "en": "An oxidising process used for aluminium and magnesium articles",
+          "hi": "एल्युमीनियम और मैग्नीशियम वस्तुओं के लिए ऑक्सीडाइजिंग प्रक्रिया"
+        },
+        "C": {
+          "en": "A process used for making thin phosphate coating on steel",
+          "hi": "स्टील पर फॉस्फेट कोटिंग प्रक्रिया"
+        },
+        "D": {
+          "en": "Coating of zinc by hot dipping",
+          "hi": "हॉट डिपिंग द्वारा जिंक कोटिंग"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Anodising uses electrolytic passivation where the workpiece is the anode. Step 2: It creates a thick protective oxide layer on aluminium and magnesium articles.",
+      "explanation_hi": "Step 1: एनोडाइजिंग एक इलेक्ट्रोलाइटिक प्रक्रिया है। Step 2: यह एल्युमीनियम और मैग्नीशियम पर सुरक्षात्मक ऑक्साइड परत बनाने वाली ऑक्सीडाइजिंग प्रक्रिया है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Electroplating and Metal Coating Process",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 85,
+      "set_number": 9,
+      "question_en": "Process of making a thin phosphate coating on steel to act as a base or primer for enamels and paints is known as",
+      "question_hi": "इनेमल और पेंट के लिए बेस या प्राइमर के रूप में स्टील पर पतली फॉस्फेट कोटिंग बनाने की प्रक्रिया कहलाती है:",
+      "options": {
+        "A": {
+          "en": "Prepainting",
+          "hi": "प्रीपेंटिंग"
+        },
+        "B": {
+          "en": "Surface preparing",
+          "hi": "सर्फेस प्रिपेयरिंग"
+        },
+        "C": {
+          "en": "Parkerizing",
+          "hi": "पार्कराइजिंग (Parkerizing)"
+        },
+        "D": {
+          "en": "Anodising",
+          "hi": "एनोडाइजिंग"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Forming a thin iron-phosphate layer on steel protects against rust and helps paint adhere. Step 2: This process is called Parkerizing.",
+      "explanation_hi": "Step 1: स्टील पर आयरन-फॉस्फेट की पतली परत बनाने से पेंट अच्छे से चिपकता है और जंग नहीं लगती। Step 2: इसे पार्कराइजिंग कहते हैं।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Electroplating and Metal Coating Process",
+      "difficulty": "Advanced",
+      "source_page": 18
+    },
+    {
+      "id": 86,
+      "set_number": 9,
+      "question_en": "Plasma gun is made of",
+      "question_hi": "प्लाज्मा गन (Plasma gun) किस धातु की बनी होती है?",
+      "options": {
+        "A": {
+          "en": "Copper",
+          "hi": "तांबा (Copper)"
+        },
+        "B": {
+          "en": "Steel",
+          "hi": "स्टील"
+        },
+        "C": {
+          "en": "Chromium",
+          "hi": "क्रोमियम"
+        },
+        "D": {
+          "en": "Aluminium",
+          "hi": "एल्युमीनियम"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A plasma gun must handle extremely high temperatures and conduct electricity efficiently. Step 2: It is made of copper (usually water-cooled).",
+      "explanation_hi": "Step 1: प्लाज्मा गन को बहुत अधिक गर्मी और करंट सहना होता है। Step 2: इसलिए यह तांबे (Copper) की बनी होती है।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Metal Spraying Wire Process, Powder Process and Applications",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 87,
+      "set_number": 9,
+      "question_en": "Plasma coating is preferred for which metals?",
+      "question_hi": "प्लाज्मा कोटिंग (Plasma coating) किन धातुओं के लिए पसंद की जाती है?",
+      "options": {
+        "A": {
+          "en": "Titanium",
+          "hi": "टाइटेनियम"
+        },
+        "B": {
+          "en": "Chromium",
+          "hi": "क्रोमियम"
+        },
+        "C": {
+          "en": "Carbides",
+          "hi": "कार्बाइड्स"
+        },
+        "D": {
+          "en": "All of the above",
+          "hi": "उपरोक्त सभी (All of the above)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Plasma spraying can melt very high melting-point materials. Step 2: It is preferred for titanium, chromium, and carbides to prevent wear and oxidation.",
+      "explanation_hi": "Step 1: प्लाज्मा स्प्रेइंग बहुत उच्च गलनांक वाली धातुओं को भी पिघला सकता है। Step 2: यह टाइटेनियम, क्रोमियम और कार्बाइड्स सभी के लिए उपयुक्त है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Metal Spraying Wire Process, Powder Process and Applications",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 88,
+      "set_number": 9,
+      "question_en": "Metal spraying is also known as",
+      "question_hi": "मेटल स्प्रेइंग (Metal spraying) को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Spray stabilizing",
+          "hi": "स्प्रे स्टेबलाइजिंग"
+        },
+        "B": {
+          "en": "Spray metallizing",
+          "hi": "स्प्रे मेटलाइजिंग (Spray metallizing)"
+        },
+        "C": {
+          "en": "Spray anodizing",
+          "hi": "स्प्रे एनोडाइजिंग"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Metal spraying deposits molten metal particles onto a substrate. Step 2: It is commonly referred to as spray metallizing.",
+      "explanation_hi": "Step 1: मेटल स्प्रेइंग में पिघली धातु की बूंदों का छिड़काव किया जाता है। Step 2: इसे स्प्रे मेटलाइजिंग भी कहते हैं।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Metal Spraying Wire Process, Powder Process and Applications",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 89,
+      "set_number": 9,
+      "question_en": "Which of the following is powder spraying technique?",
+      "question_hi": "निम्नलिखित में से कौन सी पाउडर स्प्रेइंग तकनीक है?",
+      "options": {
+        "A": {
+          "en": "Plasma spraying",
+          "hi": "प्लाज्मा स्प्रेइंग (Plasma spraying)"
+        },
+        "B": {
+          "en": "Centrifugal spraying",
+          "hi": "सेंट्रीफ्यूगल स्प्रेइंग"
+        },
+        "C": {
+          "en": "(a) and (b) both",
+          "hi": "(a) और (b) दोनों"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Powder spraying feeds coating material in powder form into a heat source. Step 2: Plasma spraying is a primary powder spraying technique.",
+      "explanation_hi": "Step 1: पाउडर स्प्रेइंग में धातु को पाउडर के रूप में फीड किया जाता है। Step 2: प्लाज्मा स्प्रेइंग एक मुख्य पाउडर स्प्रेइंग तकनीक है।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Metal Spraying Wire Process, Powder Process and Applications",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 90,
+      "set_number": 9,
+      "question_en": "Which of these methods uses a filler wire at a high-temperature flame?",
+      "question_hi": "इनमें से किस विधि में उच्च तापमान वाली लौ (flame) पर फिलर वायर का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Hot dipping",
+          "hi": "हॉट डिपिंग"
+        },
+        "B": {
+          "en": "Metal spraying",
+          "hi": "मेटल स्प्रेइंग (Metal spraying)"
+        },
+        "C": {
+          "en": "Vapour plating",
+          "hi": "वेपर प्लेटिंग"
+        },
+        "D": {
+          "en": "Cementation",
+          "hi": "सीमेंटेशन"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Wire-type metal spraying feeds a metal filler wire into an oxy-acetylene flame. Step 2: Compressed air then atomizes and sprays the molten metal.",
+      "explanation_hi": "Step 1: वायर-टाइप मेटल स्प्रेइंग में फिलर वायर को तेज लौ में पिघलाया जाता है। Step 2: फिर हवा से इसे सतह पर स्प्रे कर दिया जाता है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Metal Spraying Wire Process, Powder Process and Applications",
+      "difficulty": "Advanced",
+      "source_page": 20
+    },
+    {
+      "id": 91,
+      "set_number": 10,
+      "question_en": "A varnish is a mixture of _____ and oil.",
+      "question_hi": "वार्निश (varnish) _____ और तेल का मिश्रण है।",
+      "options": {
+        "A": {
+          "en": "Resin",
+          "hi": "रेजिन (Resin)"
+        },
+        "B": {
+          "en": "Pigment",
+          "hi": "पिगमेंट"
+        },
+        "C": {
+          "en": "Turpentine",
+          "hi": "तारपीन"
+        },
+        "D": {
+          "en": "Soyabean",
+          "hi": "सोयाबीन"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Varnish is a transparent protective finish without pigment. Step 2: It is primarily a blend of resin, drying oil, drier, and solvent.",
+      "explanation_hi": "Step 1: वार्निश एक पारदर्शी कोटिंग है जिसमें रंग (पिगमेंट) नहीं होता। Step 2: यह मुख्य रूप से रेजिन (Resin) और तेल का मिश्रण है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 92,
+      "set_number": 10,
+      "question_en": "A mixture of oil and pigment in water is known as",
+      "question_hi": "पानी में तेल और पिगमेंट के मिश्रण को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Enamel",
+          "hi": "इनेमल"
+        },
+        "B": {
+          "en": "Emulsion",
+          "hi": "इमल्शन (Emulsion)"
+        },
+        "C": {
+          "en": "Shellac",
+          "hi": "शेलैक"
+        },
+        "D": {
+          "en": "Lacquer",
+          "hi": "लैकर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: In an emulsion, drying oil and pigment particles are suspended in water. Step 2: As water evaporates, the oil and pigment form a protective film.",
+      "explanation_hi": "Step 1: पानी में तेल और पिगमेंट के सस्पेंशन को इमल्शन (Emulsion) कहते हैं। Step 2: पानी सूखने पर तेल और पिगमेंट की परत जम जाती है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 93,
+      "set_number": 10,
+      "question_en": "There are some important types of coatings that contain little or no pigment, commonly called",
+      "question_hi": "कुछ महत्वपूर्ण कोटिंग्स जिनमें बहुत कम या बिल्कुल पिगमेंट नहीं होता, उन्हें आमतौर पर क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Clear coats",
+          "hi": "क्लियर कोट्स (Clear coats)"
+        },
+        "B": {
+          "en": "Clears",
+          "hi": "क्लियर्स (Clears)"
+        },
+        "C": {
+          "en": "Both (a) and (b)",
+          "hi": "(a) और (b) दोनों"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Transparent coatings with little or no pigment protect the underlying color/metal. Step 2: They are called both clear coats and clears.",
+      "explanation_hi": "Step 1: बिना पिगमेंट वाली पारदर्शी कोटिंग्स को क्लियर कोट्स या क्लियर्स दोनों कहा जाता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 94,
+      "set_number": 10,
+      "question_en": "Oil based paints are made with",
+      "question_hi": "ऑयल बेस्ड पेंट (Oil based paints) किससे बनाए जाते हैं?",
+      "options": {
+        "A": {
+          "en": "Either alkyd or linseed",
+          "hi": "या तो एल्किड या अलसी का तेल (linseed)"
+        },
+        "B": {
+          "en": "Monomers or oligomers",
+          "hi": "मोनोमर्स या ओलिगोमर्स"
+        },
+        "C": {
+          "en": "Polymers",
+          "hi": "पॉलिमर्स"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Oil paint suspends pigment particles in a drying oil. Step 2: Commonly, alkyd resin or linseed oil is used.",
+      "explanation_hi": "Step 1: ऑयल पेंट में पिगमेंट को सुखाने वाले तेल में मिलाया जाता है। Step 2: इसमें मुख्य रूप से एल्किड या अलसी (linseed) तेल का उपयोग होता है।",
+      "exam_name": "Konkan Railway STA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 95,
+      "set_number": 10,
+      "question_en": "Which of the following is a disadvantage of oil-based paint?",
+      "question_hi": "निम्नलिखित में से कौन सा ऑयल-बेस्ड पेंट का नुकसान (disadvantage) है?",
+      "options": {
+        "A": {
+          "en": "It is very hard to clean up after painting",
+          "hi": "पेंटिंग के बाद साफ करना बहुत मुश्किल होता है"
+        },
+        "B": {
+          "en": "It needs also a solvent for thinning paint during use",
+          "hi": "उपयोग के दौरान पतला करने के लिए सॉल्वेंट चाहिए"
+        },
+        "C": {
+          "en": "Contains high volatile organic compound and takes a long time to dry",
+          "hi": "इसमें उच्च VOC होता है और सूखने में लंबा समय लगता है"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "ये सभी (All of these)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Oil paints require solvents for thinning and cleanup, emit VOCs, and dry slowly. Step 2: All listed statements are disadvantages.",
+      "explanation_hi": "Step 1: ऑयल पेंट को पतला और साफ करने के लिए सॉल्वेंट चाहिए, इसमें VOC होता है और यह देर से सूखता है। Step 2: इसलिए 'ये सभी' सही उत्तर है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 96,
+      "set_number": 10,
+      "question_en": "Which of the following is the mechanism by which organic coatings dry?",
+      "question_hi": "निम्नलिखित में से किस प्रक्रिया द्वारा ऑर्गेनिक कोटिंग्स सूखती हैं?",
+      "options": {
+        "A": {
+          "en": "Evaporation",
+          "hi": "वाष्पीकरण (Evaporation)"
+        },
+        "B": {
+          "en": "Oxidation",
+          "hi": "ऑक्सीकरण (Oxidation)"
+        },
+        "C": {
+          "en": "Polymerization",
+          "hi": "पॉलिमराइजेशन (Polymerization)"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "ये सभी (All of these)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Depending on formulation, organic coatings harden through solvent evaporation, oil oxidation, or resin polymerization. Step 2: Hence, all of these are correct.",
+      "explanation_hi": "Step 1: ऑर्गेनिक कोटिंग्स वाष्पीकरण, ऑक्सीकरण और पॉलिमराइजेशन तीनों तरीकों से सूखती हैं। Step 2: इसलिए 'ये सभी' सही है।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 97,
+      "set_number": 10,
+      "question_en": "Bituminous paints are made of",
+      "question_hi": "बिटुमिनस पेंट (Bituminous paints) किससे बनाए जाते हैं?",
+      "options": {
+        "A": {
+          "en": "Bitumen",
+          "hi": "बिटुमेन"
+        },
+        "B": {
+          "en": "Coal tar",
+          "hi": "कोल तार"
+        },
+        "C": {
+          "en": "Mineral spirit or naphtha",
+          "hi": "मिनरल स्पिरिट या नेफ्था"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "ये सभी (All of these)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Bituminous paints dissolve bitumen or coal tar in solvents like mineral spirit or naphtha. Step 2: Therefore, all of these are constituents.",
+      "explanation_hi": "Step 1: बिटुमिनस पेंट में बिटुमेन या कोल तार को मिनरल स्पिरिट या नेफ्था में घोला जाता है। Step 2: इसलिए 'ये सभी' सही है।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 98,
+      "set_number": 10,
+      "question_en": "Which of the following properties belong to bituminous paints?",
+      "question_hi": "बिटुमिनस पेंट के निम्नलिखित में से कौन से गुण होते हैं?",
+      "options": {
+        "A": {
+          "en": "It has good adhesive properties",
+          "hi": "इसमें अच्छे आसंजन (adhesive) गुण होते हैं"
+        },
+        "B": {
+          "en": "It resists harsh chemicals and UV light",
+          "hi": "यह कठोर रसायनों और यूवी लाइट का प्रतिरोध करता है"
+        },
+        "C": {
+          "en": "The coverage per litre depends upon the porosity of the surface",
+          "hi": "प्रति लीटर कवरेज सतह की सरंध्रता (porosity) पर निर्भर करता है"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "ये सभी (All of these)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Bituminous paints adhere well, resist chemicals/UV (depending on formulation), and their coverage depends on surface porosity. Step 2: All of these are true.",
+      "explanation_hi": "Step 1: बिटुमिनस पेंट में अच्छी पकड़, केमिकल प्रतिरोध और सतह के अनुसार कवरेज के गुण होते हैं। Step 2: इसलिए 'ये सभी' सही उत्तर है।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 99,
+      "set_number": 10,
+      "question_en": "Lacquer is",
+      "question_hi": "लैकर (Lacquer) क्या है?",
+      "options": {
+        "A": {
+          "en": "Synthetic resins",
+          "hi": "सिंथेटिक रेजिन (Synthetic resins)"
+        },
+        "B": {
+          "en": "Epoxy",
+          "hi": "एपॉक्सी"
+        },
+        "C": {
+          "en": "Polyester",
+          "hi": "पॉलिएस्टर"
+        },
+        "D": {
+          "en": "Poly-urethanes",
+          "hi": "पॉलीयुरेथेन"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Lacquer provides a hard, shiny finish on wood or metal. Step 2: It is based on synthetic resins (often nitrocellulose-based) dissolved in volatile solvents.",
+      "explanation_hi": "Step 1: लैकर लकड़ी या धातु पर एक सख्त और चमकदार कोटिंग देता है। Step 2: यह सिंथेटिक रेजिन से बनाया जाता है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 100,
+      "set_number": 10,
+      "question_en": "Uses of bituminous paint include:",
+      "question_hi": "बिटुमिनस पेंट का उपयोग कहाँ किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Water structure",
+          "hi": "जल संरचनाएं (Water structure)"
+        },
+        "B": {
+          "en": "Concrete and portable tanks",
+          "hi": "कंक्रीट और पोर्टेबल टैंक"
+        },
+        "C": {
+          "en": "Railings, fences and gates",
+          "hi": "रेलिंग, बाड़ और गेट"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "ये सभी (All of these)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Because bituminous paint is waterproof and corrosion-resistant, it protects exposed and submerged structures. Step 2: It is used on water structures, tanks, railings, fences, and gates.",
+      "explanation_hi": "Step 1: वाटरप्रूफ और जंग-रोधी होने के कारण यह पानी और खुले वातावरण में बहुत उपयोगी है। Step 2: इसका उपयोग जल संरचनाओं, टैंकों, रेलिंग और गेट सभी पर होता है।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "difficulty": "Advanced",
+      "source_page": 22
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Electroplating and Metal Coating Process",
+      "Honing, Lapping, Finishing, Super finishing process",
+      "Metal Spraying Wire Process, Powder Process and Applications",
+      "Organic Coating-Oil base, Enamels, Bituminous, Rubber base",
+      "Principle of Grinding Operation",
+      "Structure and Selection of Grinding Wheel"
+    ]
+  }
+}
