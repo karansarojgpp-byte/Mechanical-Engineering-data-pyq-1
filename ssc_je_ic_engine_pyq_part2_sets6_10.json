@@ -1,0 +1,1701 @@
+{
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(5).PDF",
+  "part": "Part 2 (Sets 6-10)",
+  "sets": [
+    {
+      "set_number": 6,
+      "set_title": "Set 6 - Advanced (Introduction & Air Standard Cycles)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": 51,
+          "question_en": "Which of the following is the assumption of Air Standard Cycles?",
+          "question_hi": "निम्नलिखित में से कौन-सी, वायु मानक चक्र की धारणा है?",
+          "options": {
+            "A": {
+              "en": "The working medium has variable specific heat with varying temperature",
+              "hi": "कार्यशील माध्यम में परिवर्ती तापमान के साथ परिवर्तनशील विशिष्ट ऊष्मा होती है"
+            },
+            "B": {
+              "en": "The working medium is assumed to be a real gas",
+              "hi": "कार्यशील माध्यम को वास्तविक गैस माना जाता है"
+            },
+            "C": {
+              "en": "Some heat is assumed to be rejected to a constant low temperature sink",
+              "hi": "यह माना जाता है कि कुछ ऊष्मा को स्थिर निम्न तापमान वाले सिंक में अस्वीकृत कर दिया जाता है"
+            },
+            "D": {
+              "en": "Heat is assumed to be supplied from chemical reactions during the cycle",
+              "hi": "यह माना जाता है कि चक्र के दौरान रासायनिक अभिक्रियाओं से ऊष्मा की आपूर्ति होती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Air standard cycles assume air is an ideal gas with constant specific heats and all processes are internally reversible.\nStep 2: Heat is added from a high-temperature source (not chemical reaction) and some heat is rejected to a constant low-temperature sink.",
+          "explanation_hi": "Step 1: वायु मानक चक्र में हवा को स्थिर विशिष्ट ऊष्मा वाली आदर्श गैस माना जाता है।\nStep 2: इसमें माना जाता है कि कुछ ऊष्मा स्थिर निम्न तापमान वाले सिंक में अस्वीकृत (reject) कर दी जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": 52,
+          "question_en": "Which of the following options is correct about four-stroke engines when compared with two-stroke engines?",
+          "question_hi": "निम्नलिखित में से कौन सा विकल्प द्वि-स्ट्रोक इंजन की तुलना में चार-स्ट्रोक इंजन के बारे में सही है?",
+          "options": {
+            "A": {
+              "en": "Thermal efficiency is higher",
+              "hi": "तापीय दक्षता अधिक होती है"
+            },
+            "B": {
+              "en": "The thermodynamic cycle is completed in two strokes of the piston or in one revolution of the crankshaft",
+              "hi": "ऊष्मागतिक चक्र पिस्टन के दो स्ट्रोक में या क्रैंकशाफ्ट के एक चक्कर में पूरा होता है"
+            },
+            "C": {
+              "en": "Lower volumetric efficiency due to lesser time taken for mixture intake",
+              "hi": "मिश्रण अंतर्ग्रहण में कम समय लगने के कारण निम्न आयतनमितीय दक्षता"
+            },
+            "D": {
+              "en": "Light weight and simplicity due to absence of the valve actuating mechanism",
+              "hi": "वाल्व प्रवर्तक तंत्र की अनुपस्थिति के कारण हल्का वजन और सरलता"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Four-stroke engines have dedicated intake and exhaust strokes, minimizing unburnt fuel loss during scavenging.\nStep 2: Therefore, thermal efficiency is higher in four-stroke engines compared to two-stroke engines.",
+          "explanation_hi": "Step 1: चार-स्ट्रोक इंजन में चार्ज का नुकसान कम होता है क्योंकि चूषण और निकास अलग स्ट्रोक में होते हैं।\nStep 2: इसलिए दो-स्ट्रोक की तुलना में चार-स्ट्रोक इंजन की तापीय दक्षता अधिक होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": 53,
+          "question_en": "In air standard cycle analysis of IC engines, which of the following statements is correct?",
+          "question_hi": "IC इंजनों के वायु मानक चक्र विश्लेषण में, निम्नलिखित में से कौन-सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Specific heats (Cp, Cv) of air vary with temperature",
+              "hi": "वायु की विशिष्ट ऊष्मा (Cp, Cv) तापमान के साथ परिवर्तित होती है"
+            },
+            "B": {
+              "en": "There will be a sudden change in chemical equilibrium of the working fluid",
+              "hi": "कार्यकारी तरल के रासायनिक साम्य में एक अकस्मात् परिवर्तन होगा"
+            },
+            "C": {
+              "en": "There are no intake or exhaust processes",
+              "hi": "कोई प्रवेश या निकास प्रक्रियाएँ नहीं होंगी"
+            },
+            "D": {
+              "en": "Compression and expansion processes are considered as irreversible",
+              "hi": "सम्पीडन तथा प्रसार प्रक्रियाएँ अप्रतिवर्ती रूप में मानी जाएँगी"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Air standard cycle treats the engine as a closed cycle with a fixed mass of air.\nStep 2: Consequently, there are no intake or exhaust processes.",
+          "explanation_hi": "Step 1: वायु मानक चक्र को एक बंद चक्र (closed cycle) माना जाता है जिसमें वायु का द्रव्यमान स्थिर रहता है।\nStep 2: इसलिए इसमें कोई प्रवेश (intake) या निकास (exhaust) प्रक्रिया नहीं होती।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 6
+        },
+        {
+          "id": 54,
+          "question_en": "For the same operating maximum pressure and temperature, which cycle will have the highest efficiency?",
+          "question_hi": "समान प्रचालन अधिकतम दबाव और तापमान के लिए कौन सा चक्र उच्चतम दक्षता वाला होगा?",
+          "options": {
+            "A": {
+              "en": "Diesel cycle",
+              "hi": "डीजल चक्र"
+            },
+            "B": {
+              "en": "Dual cycle",
+              "hi": "ड्यूल चक्र"
+            },
+            "C": {
+              "en": "Otto cycle",
+              "hi": "आटो चक्र"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: When comparing Otto, Dual, and Diesel cycles at the same maximum pressure and temperature, heat rejection is similar on a T-S diagram.\nStep 2: The Diesel cycle encloses the largest area (maximum heat addition and work output), so eta_Diesel > eta_Dual > eta_Otto.",
+          "explanation_hi": "Step 1: समान अधिकतम दाब और तापमान पर T-S आरेख में डीजल चक्र का क्षेत्रफल सबसे ज़्यादा होता है।\nStep 2: इसलिए दक्षता क्रम: Diesel > Dual > Otto होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 11
+        },
+        {
+          "id": 55,
+          "question_en": "The accumulation of carbon in a cylinder results in increase of:",
+          "question_hi": "सिलिण्डर में कार्बन के संचय होने के परिणामस्वरूप निम्न में से किसमें वृद्धि होती है?",
+          "options": {
+            "A": {
+              "en": "clearance volume",
+              "hi": "निकासी मात्रा"
+            },
+            "B": {
+              "en": "volumetric efficiency",
+              "hi": "अनुमापी दक्षता"
+            },
+            "C": {
+              "en": "ignition time",
+              "hi": "प्रज्वलन समय"
+            },
+            "D": {
+              "en": "effective compression ratio",
+              "hi": "प्रभावी संपीडन अनुपात"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Carbon deposits occupy space inside the clearance volume, reducing V_c.\nStep 2: Since r_c = 1 + (V_s / V_c), decreasing V_c increases the effective compression ratio.",
+          "explanation_hi": "Step 1: सिलेंडर में कार्बन जमा होने से अवकाश आयतन (clearance volume) कम हो जाता है।\nStep 2: सूत्र r_c = 1 + (V_s / V_c) के अनुसार V_c घटने पर प्रभावी संपीडन अनुपात बढ़ जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 11
+        },
+        {
+          "id": 56,
+          "question_en": "Which of the following factors does NOT contribute towards detonation in an engine?",
+          "question_hi": "निम्नलिखित में से कौन सा कारक इंजन में विस्फोट (detonation) की दिशा में योगदान नहीं देता है?",
+          "options": {
+            "A": {
+              "en": "Engine overheating",
+              "hi": "इंजन ओवरहीटिंग"
+            },
+            "B": {
+              "en": "High compression ratio",
+              "hi": "उच्च संपीडन अनुपात"
+            },
+            "C": {
+              "en": "Stoichiometric fuel mixture",
+              "hi": "रससमीकरणमितीय ईंधन मिश्रण"
+            },
+            "D": {
+              "en": "Wrong spark plug",
+              "hi": "गलत स्पार्क प्लग"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Engine overheating, excessively high compression ratio, and wrong spark plugs trigger premature auto-ignition (detonation).\nStep 2: A chemically correct (stoichiometric) fuel mixture ensures proper, controlled combustion without causing detonation.",
+          "explanation_hi": "Step 1: ओवरहीटिंग, उच्च संपीडन अनुपात और गलत स्पार्क प्लग डेटोनेशन को बढ़ाते हैं।\nStep 2: रससमीकरणमितीय (stoichiometric) मिश्रण आदर्श दहन करता है और डेटोनेशन में योगदान नहीं देता।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 11
+        },
+        {
+          "id": 57,
+          "question_en": "Which of the following sequence is TRUE for same compression ratio and added heat?",
+          "question_hi": "निम्नलिखित में से कौन सा अनुक्रम समान संपीडन अनुपात और जोड़ी गई ऊष्मा के लिए सत्य है?",
+          "options": {
+            "A": {
+              "en": "eta_diesel > eta_otto",
+              "hi": "eta_diesel > eta_otto"
+            },
+            "B": {
+              "en": "eta_diesel < eta_otto",
+              "hi": "eta_diesel < eta_otto"
+            },
+            "C": {
+              "en": "eta_diesel = eta_otto",
+              "hi": "eta_diesel = eta_otto"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: At the same compression ratio and heat input, the Otto cycle rejects less heat than the Diesel cycle.\nStep 2: Hence eta_Otto > eta_Dual > eta_Diesel (i.e., eta_diesel < eta_otto).",
+          "explanation_hi": "Step 1: समान संपीडन अनुपात और समान ऊष्मा योग पर ऑटो चक्र की दक्षता डीजल चक्र से अधिक होती है।\nStep 2: इसलिए eta_diesel < eta_otto सत्य है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": 58,
+          "question_en": "Two stroke engines are used more frequently in two wheelers due to which of the following reasons?",
+          "question_hi": "दो पहिया वाहनों में दो स्ट्रोक इंजन का उपयोग निम्नलिखित में से किस कारण से किया जाता है?",
+          "options": {
+            "A": {
+              "en": "exhaust is less",
+              "hi": "निकास (एक्सॉस्ट) कम होता है"
+            },
+            "B": {
+              "en": "higher thermal efficiency",
+              "hi": "उच्च तापीय दक्षता"
+            },
+            "C": {
+              "en": "higher power to weight ratio",
+              "hi": "उच्च शक्ति-भार अनुपात"
+            },
+            "D": {
+              "en": "less friction",
+              "hi": "कम घर्षण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A 2-stroke engine delivers one power stroke per crankshaft revolution and lacks heavy valve gear.\nStep 2: This gives it a compact size and a higher power-to-weight ratio, ideal for two-wheelers.",
+          "explanation_hi": "Step 1: 2-स्ट्रोक इंजन में हर चक्कर में एक पावर स्ट्रोक मिलता है और यह हल्का होता है।\nStep 2: इसलिए इसका शक्ति-भार अनुपात (power to weight ratio) अधिक होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": 59,
+          "question_en": "If in a diesel engine petrol is used then the engine will:",
+          "question_hi": "यदि डीज़ल इंजन में पेट्रोल का प्रयोग किया जाता है तो इंजन:",
+          "options": {
+            "A": {
+              "en": "run at high speed",
+              "hi": "उच्च गति पर चलेगा"
+            },
+            "B": {
+              "en": "run with high knocking",
+              "hi": "उच्च अपस्फोटन के साथ चलेगा"
+            },
+            "C": {
+              "en": "run at low speed",
+              "hi": "निम्न गति पर चलेगा"
+            },
+            "D": {
+              "en": "explode",
+              "hi": "विस्फोटित हो जाएगा"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Diesel engines have a very high compression ratio (16–22), creating high air temperature.\nStep 2: Petrol has a low flash point and high self-ignition temperature, leading to delayed violent auto-ignition and severe knocking.",
+          "explanation_hi": "Step 1: डीजल इंजन का संपीडन अनुपात बहुत उच्च होता है।\nStep 2: इसमें पेट्रोल डालने पर इंजन चलेगा तो सही लेकिन बहुत ज़्यादा अपस्फोटन (knocking) के साथ।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 15
+        },
+        {
+          "id": 60,
+          "question_en": "Which process(es) is/are NOT involved in an air standard dual combustion cycle? (I: Isentropic, II: Constant volume, III: Constant pressure, IV: Isothermal)",
+          "question_hi": "इनमें कौन प्रक्रम किसी वायु मानक द्वि-दहन चक्र में शामिल नहीं है? (I: समएन्ट्रॉपिक, II: स्थिर आयतन, III: स्थिर दाब, IV: समतापी)",
+          "options": {
+            "A": {
+              "en": "I only",
+              "hi": "केवल I"
+            },
+            "B": {
+              "en": "IV only",
+              "hi": "केवल IV"
+            },
+            "C": {
+              "en": "I and II only",
+              "hi": "केवल I तथा II"
+            },
+            "D": {
+              "en": "II and III only",
+              "hi": "केवल II तथा III"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A dual cycle has 5 processes: 2 isentropic, 2 constant volume, and 1 constant pressure.\nStep 2: Isothermal (IV) is not part of the dual cycle.",
+          "explanation_hi": "Step 1: ड्यूल चक्र में 2 समएन्ट्रॉपिक, 2 स्थिर आयतन और 1 स्थिर दाब प्रक्रम होते हैं।\nStep 2: समतापी प्रक्रम (IV) इसमें शामिल नहीं होता।",
+          "exam_name": "SSC JE",
+          "exam_year": "2012",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 15
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "set_title": "Set 7 - Advanced (Spark Ignition & Otto Cycle)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": 61,
+          "question_en": "Which of the following statements is true about an SI engine in comparison to a CI engine?",
+          "question_hi": "CI इंजन की तुलना में SI इंजन के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "The operating speed is very high",
+              "hi": "प्रचालन चाल बहुत अधिक होती है"
+            },
+            "B": {
+              "en": "The air-fuel ratio is high",
+              "hi": "वायु-ईंधन अनुपात अधिक होता है"
+            },
+            "C": {
+              "en": "The compression ratio is comparatively high",
+              "hi": "संपीडन अनुपात तुलनात्मक रूप से अधिक होता है"
+            },
+            "D": {
+              "en": "The cost of running is comparatively low",
+              "hi": "चलाने की लागत तुलनात्मक रूप से कम होती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: SI (petrol) engines are lighter and have lower compression ratios than CI (diesel) engines.\nStep 2: Therefore, SI engines operate at much higher speeds.",
+          "explanation_hi": "Step 1: SI (पेट्रोल) इंजन हल्के होते हैं और उनका संपीडन अनुपात कम होता है।\nStep 2: इसलिए उनकी प्रचालन चाल (operating speed) बहुत अधिक होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": 62,
+          "question_en": "In the battery ignition system for SI engines, with increase in the speed, the:",
+          "question_hi": "SI इंजनों के लिए बैटरी प्रज्वलन तंत्र में, चाल में वृद्धि के साथ:",
+          "options": {
+            "A": {
+              "en": "sparking voltage remains the same",
+              "hi": "स्पार्किंग वोल्टेज समान रहता है"
+            },
+            "B": {
+              "en": "sparking voltage first increases and then becomes constant",
+              "hi": "स्पार्किंग वोल्टेज पहले बढ़ता है और फिर स्थिर हो जाता है"
+            },
+            "C": {
+              "en": "sparking voltage drops",
+              "hi": "स्पार्किंग वोल्टेज गिर जाता है"
+            },
+            "D": {
+              "en": "sparking voltage increases",
+              "hi": "स्पार्किंग वोल्टेज बढ़ जाता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: At higher speeds, the contact breaker stays closed for a shorter time.\nStep 2: The primary coil builds up less current/magnetic energy, causing the secondary sparking voltage to drop.",
+          "explanation_hi": "Step 1: चाल बढ़ने पर प्राइमरी कॉइल को चार्ज होने के लिए कम समय मिलता है।\nStep 2: इसलिए बैटरी प्रज्वलन तंत्र में स्पार्किंग वोल्टेज गिर जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": 63,
+          "question_en": "Which of the following statements is true about quantity governing?",
+          "question_hi": "मात्रा नियंत्रण (quantity governing) के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "The compression ratio varies with charge supplied",
+              "hi": "संपीडन अनुपात, आपूर्ति किए गए चार्ज के साथ बदलता रहता है"
+            },
+            "B": {
+              "en": "The mixture strength remains the same with variation in the speed of the engine",
+              "hi": "इंजन की चाल में परिवर्तन के साथ मिश्रण का सामर्थ्य समान रहता है"
+            },
+            "C": {
+              "en": "This method is mostly preferred for diesel engines",
+              "hi": "डीजल इंजनों के लिए इस पद्धति को अधिकतर वरीयता दी जाती है"
+            },
+            "D": {
+              "en": "Due to quantity governing, the engine efficiency is altered",
+              "hi": "मात्रा नियंत्रण के कारण इंजन की दक्षता बदल जाती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Quantity governing (used in petrol/SI engines) controls the total amount of air-fuel mixture entering the cylinder via a throttle valve.\nStep 2: The air-fuel ratio (mixture strength) remains constant across varying speeds.",
+          "explanation_hi": "Step 1: मात्रा नियंत्रण (पेट्रोल इंजन में प्रयुक्त) मिश्रण की मात्रा को नियंत्रित करता है।\nStep 2: इसमें इंजन की चाल बदलने पर भी वायु-ईंधन अनुपात (मिश्रण का सामर्थ्य) समान रहता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": 64,
+          "question_en": "In practice, the pressure rise in an SI engine during combustion is lower than that in an air-standard Otto cycle for the same heat input because of:",
+          "question_hi": "वास्तव में, एक SI इंजन में दहन के दौरान दाब वृद्धि समान ऊष्मा इनपुट के लिए एक वायु मानक ऑटो चक्र की तुलना में कम होता है, क्योंकि:",
+          "options": {
+            "A": {
+              "en": "detonation in the farther regions from the spark plug",
+              "hi": "स्पार्क प्लग से कुछ आगे के क्षेत्र में डिटोनेशन"
+            },
+            "B": {
+              "en": "leakage past the piston rings",
+              "hi": "पिस्टन रिंगों से लीकेज का होना"
+            },
+            "C": {
+              "en": "resistance to flow in the air filter",
+              "hi": "वायु फिल्टर में प्रवाह का प्रतिरोध"
+            },
+            "D": {
+              "en": "variable specific heat and dissociation",
+              "hi": "परिवर्ती विशिष्ट ऊष्मा तथा विघटन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Real gases at high temperatures have increasing specific heats and undergo endothermic dissociation.\nStep 2: Both absorb energy that would otherwise raise temperature and pressure, reducing peak pressure rise.",
+          "explanation_hi": "Step 1: वास्तविक SI इंजन में उच्च तापमान पर गैसों की विशिष्ट ऊष्मा बदलती है और उनका विघटन (dissociation) होता है।\nStep 2: इससे अधिकतम दाब वृद्धि वायु मानक चक्र की तुलना में कम होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": 65,
+          "question_en": "An engine based on a standard Otto cycle with air (gamma = 1.4) has cylinder diameter 5 cm and stroke length 7.5 cm. If clearance volume is 88.15 cc and heat supplied per kg of air per cycle is 900 kJ/kg, then work output (in kJ) per kg of air is:",
+          "question_hi": "एक मानक ओटो चक्र पर आधारित इंजन, 1.4 विशिष्ट ऊष्मा अनुपात वाली हवा के साथ संचालित है जिसके सिलिंडर का व्यास 5 cm और स्ट्रोक की लंबाई 7.5 cm है। अगर अवकाश आयतन 88.15 cc है और 900 kJ/kg ऊष्मा की आपूर्ति है, तो प्रति किलो हवा में कार्य का उत्पादन (kJ में) क्या है?",
+          "options": {
+            "A": {
+              "en": "-291.6",
+              "hi": "-291.6"
+            },
+            "B": {
+              "en": "0",
+              "hi": "0"
+            },
+            "C": {
+              "en": "291.6",
+              "hi": "291.6"
+            },
+            "D": {
+              "en": "1800",
+              "hi": "1800"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Swept volume V_s = (pi/4) * 5^2 * 7.5 = 147.26 cc.\nStep 2: r_c = 1 + (147.26 / 88.15) = 2.67.\nStep 3: eta = 1 - (1 / 2.67^0.4) = 1 - 0.6755 = 0.3245 (32.45%).\nStep 4: W = eta * Q_s = 0.3245 * 900 ≈ 291.6 kJ/kg.",
+          "explanation_hi": "Step 1: V_s = (pi/4) * 5^2 * 7.5 = 147.26 cc।\nStep 2: r_c = 1 + (147.26 / 88.15) = 2.67।\nStep 3: eta = 1 - (1 / 2.67^0.4) = 0.3245।\nStep 4: W = 0.3245 * 900 ≈ 291.6 kJ/kg।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": 66,
+          "question_en": "Which gas will produce the highest efficiency in an ideal Otto cycle for same compression ratio?",
+          "question_hi": "कौन सी गैस एक आदर्श ओटो चक्र में समान संपीडन अनुपात के लिए उच्चतम दक्षता का उत्पादन करेगी?",
+          "options": {
+            "A": {
+              "en": "Air",
+              "hi": "हवा"
+            },
+            "B": {
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाइऑक्साइड"
+            },
+            "C": {
+              "en": "Helium",
+              "hi": "हीलियम"
+            },
+            "D": {
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Otto efficiency eta = 1 - (1 / r_c^(gamma - 1)). For fixed r_c, higher gamma gives higher efficiency.\nStep 2: Helium is monatomic (gamma = 1.67), higher than air/oxygen (1.4) or CO2 (1.3).",
+          "explanation_hi": "Step 1: समान संपीडन अनुपात पर जिस गैस का रूद्धोष्म सूचकांक (gamma) अधिक होता है, उसकी दक्षता अधिक होती है।\nStep 2: हीलियम एकपरमाणुक गैस है (gamma = 1.67), इसलिए यह उच्चतम दक्षता देगी।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": 67,
+          "question_en": "In an Otto cycle, air is compressed from 3 litres to 2.4 litres from a starting pressure of 1.5 kg/cm^2. The net output per cycle is 400 kJ. What is the mean effective pressure (MPa) of the cycle?",
+          "question_hi": "एक ऑटो चक्र में 1.5 kg/cm^2 के प्रारंभिक दबाव से हवा 3 लीटर से 2.4 लीटर तक संकुचित हो जाती है। प्रति चक्र कुल उत्पाद 400 kJ है। तो माध्य प्रभावी दबाव (MPa में) क्या है?",
+          "options": {
+            "A": {
+              "en": "500",
+              "hi": "500"
+            },
+            "B": {
+              "en": "567",
+              "hi": "567"
+            },
+            "C": {
+              "en": "667",
+              "hi": "667"
+            },
+            "D": {
+              "en": "700",
+              "hi": "700"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Swept volume V_s = 3 - 2.4 = 0.6 L = 0.0006 m^3.\nStep 2: P_m = W / V_s = 400 kJ / 0.0006 m^3 = 666,667 kPa ≈ 667 MPa.",
+          "explanation_hi": "Step 1: स्वेप्ट आयतन V_s = 3 - 2.4 = 0.6 लीटर = 0.0006 m^3।\nStep 2: P_m = W / V_s = (400 * 1000) / 0.0006 = 666.67 MPa ≈ 667 MPa।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": 68,
+          "question_en": "An ideal gas with heat capacity ratio of 2 is used in an ideal Otto cycle which operates between minimum and maximum temperatures of 200 K and 1800 K. What is the compression ratio of the cycle for maximum work output?",
+          "question_hi": "तापीय धारिता अनुपात 2 वाली आदर्श गैस का प्रयोग आदर्श ओटो चक्र में किया जाता है, जो 200 K और 1800 K न्यूनतम और अधिकतम तापमान के बीच संचालित हो रहा है। अधिकतम कार्य उत्पादन के लिए चक्र का संपीडन अनुपात क्या है?",
+          "options": {
+            "A": {
+              "en": "1.5",
+              "hi": "1.5"
+            },
+            "B": {
+              "en": "2",
+              "hi": "2"
+            },
+            "C": {
+              "en": "3",
+              "hi": "3"
+            },
+            "D": {
+              "en": "4",
+              "hi": "4"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For maximum work output, r_c = (T_max / T_min)^(1 / (2 * (gamma - 1))).\nStep 2: T_max / T_min = 1800 / 200 = 9. Exponent = 1 / (2 * (2 - 1)) = 1/2.\nStep 3: r_c = 9^(1/2) = 3.",
+          "explanation_hi": "Step 1: अधिकतम कार्य के लिए सूत्र: r_c = (T_max / T_min)^(1 / (2*(gamma - 1)))।\nStep 2: r_c = (1800 / 200)^(1/2) = sqrt(9) = 3।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Morning",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 28
+        },
+        {
+          "id": 69,
+          "question_en": "The minimum cranking speed in case of petrol engine is about:",
+          "question_hi": "पेट्रोल इंजन के मामले में न्यूनतम क्रैंकिंग गति लगभग होती है:",
+          "options": {
+            "A": {
+              "en": "half the operating speed",
+              "hi": "संचालन गति का आधा"
+            },
+            "B": {
+              "en": "one-fourth of operating speed",
+              "hi": "संचालन गति का एक-चौथाई"
+            },
+            "C": {
+              "en": "250-300 rpm",
+              "hi": "250-300 rpm"
+            },
+            "D": {
+              "en": "60-80 rpm",
+              "hi": "60-80 rpm"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: To draw enough air-fuel mixture and initiate combustion during starting, a minimum cranking speed is required.\nStep 2: For petrol engines, this is typically 60–80 rpm.",
+          "explanation_hi": "Step 1: इंजन चालू करने के लिए एक न्यूनतम क्रैंकिंग गति की ज़रूरत होती है।\nStep 2: पेट्रोल इंजन के लिए यह लगभग 60-80 rpm होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 29
+        },
+        {
+          "id": 70,
+          "question_en": "The chemically correct stoichiometric ratio for petrol is:",
+          "question_hi": "पेट्रोल के लिए रासायनिक दृष्टि से सही तात्विक (stoichiometric) अनुपात क्या है?",
+          "options": {
+            "A": {
+              "en": "11:1",
+              "hi": "11:1"
+            },
+            "B": {
+              "en": "14.8:1",
+              "hi": "14.8:1"
+            },
+            "C": {
+              "en": "15:1",
+              "hi": "15:1"
+            },
+            "D": {
+              "en": "18:1",
+              "hi": "18:1"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The stoichiometric air-fuel ratio provides the exact amount of air needed for complete combustion of fuel.\nStep 2: For petrol, according to the SSC JE key in the PDF, it is 14.8:1 (commonly also cited around 14.7:1).",
+          "explanation_hi": "Step 1: स्टोइकियोमेट्रिक अनुपात में ईंधन के पूर्ण दहन के लिए बिल्कुल सही मात्रा में हवा होती है।\nStep 2: PDF के अनुसार पेट्रोल के लिए यह अनुपात 14.8:1 है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 32
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "set_title": "Set 8 - Advanced (CI Engine & Diesel Cycle)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": 71,
+          "question_en": "In an I.C. engine, when the primary circuit in the coil ignition system breaks, the voltage produced across the secondary terminal is in the range of:",
+          "question_hi": "एक आई.सी. इंजन में जब कुंडली प्रज्वलन तंत्र में प्राथमिक परिपथ टूट जाता है, तो द्वितीयक टर्मिनल पर उत्पन्न वोल्टता ...... की सीमा में होती है:",
+          "options": {
+            "A": {
+              "en": "800 V to 1200 V",
+              "hi": "800 V से 1200 V"
+            },
+            "B": {
+              "en": "8000 V to 12,000 V",
+              "hi": "8000 V से 12,000 V"
+            },
+            "C": {
+              "en": "80 V to 120 V",
+              "hi": "80 V से 120 V"
+            },
+            "D": {
+              "en": "2000 V to 5000 V",
+              "hi": "2000 V से 5000 V"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Breaking the primary circuit collapses the magnetic field rapidly.\nStep 2: This induces a high voltage in the secondary winding in the range of 8,000 V to 12,000 V to fire the spark plug.",
+          "explanation_hi": "Step 1: प्राथमिक परिपथ टूटने पर चुंबकीय क्षेत्र तेज़ी से समाप्त होता है।\nStep 2: इससे द्वितीयक टर्मिनल पर 8000 V से 12,000 V तक की उच्च वोल्टता उत्पन्न होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 35
+        },
+        {
+          "id": 72,
+          "question_en": "Which of the following does NOT describe the Diesel cycle?",
+          "question_hi": "निम्नलिखित में से कौन-सा डीजल चक्र का वर्णन नहीं करता है?",
+          "options": {
+            "A": {
+              "en": "Constant volume heat addition",
+              "hi": "नियत आयतन ऊष्मा योजन"
+            },
+            "B": {
+              "en": "High compression ratio",
+              "hi": "उच्च संपीडन अनुपात"
+            },
+            "C": {
+              "en": "Limited maximum temperature",
+              "hi": "सीमित अधिकतम तापमान"
+            },
+            "D": {
+              "en": "No spark plug needed",
+              "hi": "किसी स्पार्क प्लग की आवश्यकता नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The Diesel cycle uses high compression ratio, no spark plug, and adds heat at constant pressure.\nStep 2: Constant volume heat addition occurs in the Otto cycle, not the Diesel cycle.",
+          "explanation_hi": "Step 1: डीजल चक्र में ऊष्मा स्थिर दाब पर दी जाती है।\nStep 2: नियत आयतन पर ऊष्मा योजन ऑटो चक्र में होता है, डीजल चक्र में नहीं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 35
+        },
+        {
+          "id": 73,
+          "question_en": "The efficiency of an ideal diesel engine does NOT directly depend on:",
+          "question_hi": "एक आदर्श डीजल इंजन की दक्षता किस पर सीधा निर्भर नहीं करती है?",
+          "options": {
+            "A": {
+              "en": "the cut-off ratio",
+              "hi": "कट-ऑफ अनुपात"
+            },
+            "B": {
+              "en": "the compression ratio",
+              "hi": "सम्पीडन अनुपात"
+            },
+            "C": {
+              "en": "the fluid pressure",
+              "hi": "तरल दाब"
+            },
+            "D": {
+              "en": "the isentropic index",
+              "hi": "रूद्धोष्म गुणांक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: eta_Diesel = 1 - (1 / r_c^(gamma - 1)) * [(rho^gamma - 1) / (gamma * (rho - 1))].\nStep 2: It depends only on r_c, rho, and gamma—not directly on fluid pressure.",
+          "explanation_hi": "Step 1: डीजल चक्र की दक्षता केवल संपीडन अनुपात (r_c), कट-ऑफ अनुपात (rho) और रूद्धोष्म गुणांक (gamma) पर निर्भर करती है।\nStep 2: यह तरल दाब (fluid pressure) पर सीधा निर्भर नहीं करती।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 37
+        },
+        {
+          "id": 74,
+          "question_en": "The fourth stage of the compression ignition process is:",
+          "question_hi": "सम्पीडन प्रज्वलन इंजन का चौथा स्टेज होता है:",
+          "options": {
+            "A": {
+              "en": "burning on the expansion stroke",
+              "hi": "प्रसार स्ट्रोक पर जलना"
+            },
+            "B": {
+              "en": "ignition delay period",
+              "hi": "प्रज्वलन विलम्ब अवधि"
+            },
+            "C": {
+              "en": "period of controlled combustion",
+              "hi": "नियंत्रित दहन की अवधि"
+            },
+            "D": {
+              "en": "period of rapid or uncontrolled combustion",
+              "hi": "तीव्र या अनियंत्रित दहन की अवधि"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: CI combustion stages are: (1) Ignition delay, (2) Rapid/uncontrolled combustion, (3) Controlled combustion, (4) After-burning.\nStep 2: The fourth stage is after-burning on the expansion stroke.",
+          "explanation_hi": "Step 1: CI इंजन में दहन के चार चरण: प्रज्वलन विलम्ब -> तीव्र दहन -> नियंत्रित दहन -> प्रसार स्ट्रोक पर जलना।\nStep 2: इसलिए चौथा चरण 'प्रसार स्ट्रोक पर जलना' है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 37
+        },
+        {
+          "id": 75,
+          "question_en": "The air fuel ratios used in a compression ignition engine lie in the range of:",
+          "question_hi": "एक सम्पीडन प्रज्वलन इंजन में वायु-ईंधन का अनुपात ...... के परास में रहता है:",
+          "options": {
+            "A": {
+              "en": "6 to 14",
+              "hi": "6 से 14"
+            },
+            "B": {
+              "en": "18 to 25",
+              "hi": "18 से 25"
+            },
+            "C": {
+              "en": "40 to 48",
+              "hi": "40 से 48"
+            },
+            "D": {
+              "en": "28 to 36",
+              "hi": "28 से 36"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: CI engines always run lean (excess air) to avoid smoke and ensure complete combustion.\nStep 2: Under normal loaded conditions, the air-fuel ratio typically lies in the 18:1 to 25:1 range.",
+          "explanation_hi": "Step 1: CI (डीजल) इंजन अतिरिक्त हवा (lean mixture) पर चलते हैं।\nStep 2: इनका सामान्य वायु-ईंधन अनुपात 18 से 25 के बीच रहता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 37
+        },
+        {
+          "id": 76,
+          "question_en": "Which statement is incorrect with regard to the ignition delay period in a diesel engine?",
+          "question_hi": "डीजल इंजन में प्रज्वलन विलंब अवधि के संबंध में कौन सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "It is high for a high-cetane number fuel",
+              "hi": "यह एक उच्च-सीटेन क्रमांक वाले ईंधन के लिए उच्च है"
+            },
+            "B": {
+              "en": "It depends on the temperature and pressure in the cylinder",
+              "hi": "यह सिलेंडर में ताप और दाब पर निर्भर करता है"
+            },
+            "C": {
+              "en": "It is the time between injection of diesel into the cylinder and its ignition",
+              "hi": "यह सिलेंडर में डीजल डालने और उसके प्रज्वलन के बीच का समय होता है"
+            },
+            "D": {
+              "en": "It is less for lower self-ignition temperature of the fuel",
+              "hi": "यह ईंधन के निम्न स्व-प्रज्वलन ताप के लिए कम होता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Higher cetane number means better auto-ignition quality.\nStep 2: Therefore, a high-cetane fuel has a SHORT (low) ignition delay period, not a high one.",
+          "explanation_hi": "Step 1: उच्च सीटेन संख्या का मतलब है ईंधन जल्दी आग पकड़ेगा।\nStep 2: इसलिए उच्च सीटेन ईंधन के लिए प्रज्वलन विलंब कम होता है, न कि उच्च।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 39
+        },
+        {
+          "id": 77,
+          "question_en": "In CI engines the ignition delay period is counted from the start of injection to the:",
+          "question_hi": "CI इंजन में प्रज्वलन विलंब अवधि की गणना इंजेक्शन के आरंभ से ...... तक की जाती है:",
+          "options": {
+            "A": {
+              "en": "start of controlled combustion",
+              "hi": "नियंत्रित दहन के आरंभ"
+            },
+            "B": {
+              "en": "end of combustion",
+              "hi": "दहन के अंत"
+            },
+            "C": {
+              "en": "start of after burning",
+              "hi": "आफ्टर बर्निंग के आरंभ"
+            },
+            "D": {
+              "en": "point where the pressure-time curve separates from the motoring curve",
+              "hi": "उस बिंदु, जहाँ दाब-समय वक्र मोटरिंग वक्र से अलग होता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Ignition delay ends when noticeable combustion begins and pressure rises above pure compression.\nStep 2: On a P-theta diagram, this is where the firing curve separates from the motoring curve.",
+          "explanation_hi": "Step 1: प्रज्वलन विलंब इंजेक्शन शुरू होने से लेकर वास्तविक दहन शुरू होने तक का समय है।\nStep 2: इसे उस बिंदु तक मापा जाता है जहाँ दाब-समय वक्र मोटरिंग वक्र से अलग होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": 78,
+          "question_en": "What will be the effect on the thermal efficiency of the diesel cycle if the compression ratio is fixed and the cut off ratio is increased?",
+          "question_hi": "यदि संपीडन अनुपात स्थायी हो और कट ऑफ अनुपात में वृद्धि की जाए तो डीजल चक्र की ऊष्मीय दक्षता पर क्या असर होगा?",
+          "options": {
+            "A": {
+              "en": "Decreases",
+              "hi": "घटता है"
+            },
+            "B": {
+              "en": "Increases",
+              "hi": "बढ़ता है"
+            },
+            "C": {
+              "en": "Zero",
+              "hi": "शून्य"
+            },
+            "D": {
+              "en": "May increase or decrease",
+              "hi": "बढ़ या घट भी सकती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The cut-off factor [(rho^gamma - 1) / (gamma * (rho - 1))] increases as rho increases.\nStep 2: Since it is subtracted from 1, increasing cut-off ratio decreases thermal efficiency.",
+          "explanation_hi": "Step 1: डीजल चक्र की दक्षता सूत्र में कट-ऑफ अनुपात (rho) बढ़ने पर घटने वाला पद बढ़ता है।\nStep 2: इसलिए संपीडन अनुपात स्थिर रहने पर कट-ऑफ बढ़ाने से दक्षता घटती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Evening",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 40
+        },
+        {
+          "id": 79,
+          "question_en": "For a 4-stroke diesel engine, the compression ratio is 31:1 and the cut-off ratio is 3:1. What is its expansion ratio?",
+          "question_hi": "एक 4 स्ट्रोक वाले डीज़ल इंजन के लिए, संपीडन अनुपात 31:1 है और विच्छेद अनुपात 3:1 है। विस्तार अनुपात कितना है?",
+          "options": {
+            "A": {
+              "en": "7:1",
+              "hi": "7:1"
+            },
+            "B": {
+              "en": "10.5:1",
+              "hi": "10.5:1"
+            },
+            "C": {
+              "en": "13:1",
+              "hi": "13:1"
+            },
+            "D": {
+              "en": "19:1",
+              "hi": "19:1"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Expansion ratio r_e = r_c / rho.\nStep 2: r_e = 31 / 3 = 10.33:1 (closest given option: 10.5:1).",
+          "explanation_hi": "Step 1: विस्तार अनुपात = संपीडन अनुपात / कट-ऑफ अनुपात।\nStep 2: 31 / 3 = 10.33:1 (निकटतम विकल्प 10.5:1)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 48
+        },
+        {
+          "id": 80,
+          "question_en": "Which element regulates the pressure strokes in the fuel injection pump of a diesel engine?",
+          "question_hi": "डीजल इंजन के ईंधन अंतःक्षेपण पम्प में कौन सा अवयव दाब के आघातों को नियंत्रित करता है?",
+          "options": {
+            "A": {
+              "en": "Pump shaft",
+              "hi": "पम्प शैफ्ट"
+            },
+            "B": {
+              "en": "Lift of plunger",
+              "hi": "निमज्जक की लिफ्ट"
+            },
+            "C": {
+              "en": "Needle valve",
+              "hi": "सुई वाल्व"
+            },
+            "D": {
+              "en": "Control rack",
+              "hi": "नियंत्रण रैक"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In a jerk-type fuel injection pump, the plunger rotates via a pinion engaged with a control rack.\nStep 2: The control rack regulates the effective stroke and quantity of fuel delivered.",
+          "explanation_hi": "Step 1: डीजल इंजन के ईंधन इंजेक्शन पम्प में नियंत्रण रैक (control rack) प्लंजर को घुमाता है।\nStep 2: इससे दाब के आघात और ईंधन की मात्रा नियंत्रित होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 49
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "set_title": "Set 9 - Advanced (Fuels, Ignition & Dynamometers)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": 81,
+          "question_en": "Brake power may be measured with the use of a/an:",
+          "question_hi": "ब्रेक शक्ति को ...... के उपयोग से मापा जा सकता है:",
+          "options": {
+            "A": {
+              "en": "speedometer",
+              "hi": "स्पीडोमीटर"
+            },
+            "B": {
+              "en": "eddy current dynamometer",
+              "hi": "भंवर धारा डायनेमोमीटर"
+            },
+            "C": {
+              "en": "bomb calorimeter",
+              "hi": "बम कैलोरीमीटर"
+            },
+            "D": {
+              "en": "Saybolt viscometer",
+              "hi": "सेबोल्ट विस्कोमीटर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Brake power is the usable shaft power at the crankshaft, measured by applying a braking torque.\nStep 2: Dynamometers (like the eddy current dynamometer) are used to measure brake power.",
+          "explanation_hi": "Step 1: ब्रेक शक्ति को मापने के लिए डायनेमोमीटर का उपयोग होता है।\nStep 2: दिए गए विकल्पों में भंवर धारा डायनेमोमीटर (eddy current dynamometer) सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 49
+        },
+        {
+          "id": 82,
+          "question_en": "Which of the following statements is true for magneto ignition system?",
+          "question_hi": "मैग्नेटो प्रज्वलन प्रणाली के लिए निम्नलिखित में से कौन-सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "It is simpler in construction than coil ignition system",
+              "hi": "कॉइल प्रज्वलन प्रणाली की तुलना में इसका निर्माण सरल होता है"
+            },
+            "B": {
+              "en": "More frequent maintenance is required compared to coil ignition system",
+              "hi": "कॉइल प्रज्वलन प्रणाली की तुलना में बार-बार अनुरक्षण की आवश्यकता होती है"
+            },
+            "C": {
+              "en": "The efficiency of the system improves as the engine speed increases",
+              "hi": "इंजन की चाल बढ़ने पर प्रणाली की दक्षता में सुधार होता है"
+            },
+            "D": {
+              "en": "Its intensity of spark is very good even at low speed",
+              "hi": "इसकी स्पार्क की तीव्रता कम चाल पर भी बहुत अच्छी होती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A magneto generates voltage proportional to the rate of cutting magnetic flux (engine speed).\nStep 2: As engine speed rises, spark voltage and efficiency improve.",
+          "explanation_hi": "Step 1: मैग्नेटो की बिजली बनाने की क्षमता इंजन की चाल के साथ बढ़ती है।\nStep 2: इसलिए इंजन की चाल बढ़ने पर इस प्रणाली की दक्षता में सुधार होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Advanced",
+          "source_page": 50
+        },
+        {
+          "id": 83,
+          "question_en": "The ignition coil of an IC engine stores the energy in its:",
+          "question_hi": "IC इंजन की इग्निशन कॉइल ऊर्जा को अपने ...... में संग्रहीत करती है:",
+          "options": {
+            "A": {
+              "en": "magnetic field",
+              "hi": "चुंबकीय क्षेत्र"
+            },
+            "B": {
+              "en": "resistor",
+              "hi": "प्रतिरोधक"
+            },
+            "C": {
+              "en": "capacitor",
+              "hi": "संधारित्र"
+            },
+            "D": {
+              "en": "electric field",
+              "hi": "विद्युत क्षेत्र"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: An ignition coil acts like an inductor/transformer.\nStep 2: Inductors store electrical energy in their magnetic field.",
+          "explanation_hi": "Step 1: इग्निशन कॉइल एक इंडक्टर की तरह काम करती है।\nStep 2: इसलिए यह ऊर्जा को अपने चुंबकीय क्षेत्र (magnetic field) में जमा करती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 50
+        },
+        {
+          "id": 84,
+          "question_en": "The ratio of the actual brake thermal efficiency obtained from an engine to the theoretical efficiency of the engine cycle is called:",
+          "question_hi": "किसी इंजन से प्राप्त वास्तविक ब्रेक ऊष्मीय दक्षता का इंजन चक्र की सैद्धांतिक दक्षता से अनुपात ...... कहलाता है:",
+          "options": {
+            "A": {
+              "en": "relative efficiency",
+              "hi": "सापेक्ष दक्षता"
+            },
+            "B": {
+              "en": "scavenging efficiency",
+              "hi": "अपमार्जन दक्षता"
+            },
+            "C": {
+              "en": "brake thermal efficiency",
+              "hi": "ब्रेक ऊष्मीय दक्षता"
+            },
+            "D": {
+              "en": "combustion efficiency",
+              "hi": "दहन दक्षता"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Relative efficiency measures how close the actual engine performs to the ideal theoretical cycle.\nStep 2: eta_relative = eta_actual / eta_theoretical.",
+          "explanation_hi": "Step 1: वास्तविक ऊष्मीय दक्षता और सैद्धांतिक (आदर्श) दक्षता का अनुपात सापेक्ष दक्षता कहलाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 50
+        },
+        {
+          "id": 85,
+          "question_en": "Brake power involves determination of the:",
+          "question_hi": "ब्रेक शक्ति में ...... का निर्धारण शामिल है:",
+          "options": {
+            "A": {
+              "en": "piston indicator",
+              "hi": "पिस्टन संकेतक"
+            },
+            "B": {
+              "en": "inertia and displacement of the shaft",
+              "hi": "शाफ्ट के जड़त्व और विस्थापन"
+            },
+            "C": {
+              "en": "pressure and piston displacement",
+              "hi": "दाब और पिस्टन विस्थापन"
+            },
+            "D": {
+              "en": "torque and angular speed of the shaft",
+              "hi": "शाफ्ट के बलाघूर्ण और कोणीय चाल"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Brake power BP = (2 * pi * N * T) / 60 = T * omega.\nStep 2: It requires measuring torque (T) and angular speed (omega).",
+          "explanation_hi": "Step 1: सूत्र BP = (2 * pi * N * T) / 60।\nStep 2: इसमें शाफ्ट के बलाघूर्ण (torque) और कोणीय चाल (angular speed) का निर्धारण होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "07/08/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 51
+        },
+        {
+          "id": 86,
+          "question_en": "Using Willan's line, ...... power of an engine is calculated.",
+          "question_hi": "विलियम्स लाइन का प्रयोग करके एक इंजन के ...... शक्ति की गणना की जाती है:",
+          "options": {
+            "A": {
+              "en": "frictional",
+              "hi": "घर्षण"
+            },
+            "B": {
+              "en": "theoretical indicated",
+              "hi": "सैद्धान्तिक सूचित"
+            },
+            "C": {
+              "en": "indicated",
+              "hi": "सूचित"
+            },
+            "D": {
+              "en": "brake",
+              "hi": "ब्रेक"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Willan's line plots fuel consumption against brake power at constant speed for CI engines.\nStep 2: Extrapolating the straight line to zero fuel consumption gives frictional power (FP).",
+          "explanation_hi": "Step 1: विलियम्स लाइन विधि में ईंधन खपत और ब्रेक शक्ति का ग्राफ खींचा जाता है।\nStep 2: इसे पीछे बढ़ाने पर इंजन की घर्षण शक्ति (frictional power) मिलती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Advanced",
+          "source_page": 52
+        },
+        {
+          "id": 87,
+          "question_en": "The Morse test is used to determine:",
+          "question_hi": "मोर्स टेस्ट का प्रयोग ...... के निर्धारण में किया जाता है:",
+          "options": {
+            "A": {
+              "en": "brake power",
+              "hi": "ब्रेक शक्ति"
+            },
+            "B": {
+              "en": "coulomb loss",
+              "hi": "कूलम्ब हानि"
+            },
+            "C": {
+              "en": "specific power",
+              "hi": "विशिष्ट शक्ति"
+            },
+            "D": {
+              "en": "friction power",
+              "hi": "घर्षण शक्ति"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The Morse test cuts off one cylinder at a time in a multi-cylinder engine while keeping speed constant.\nStep 2: It determines the indicated power of each cylinder and thereby the engine's friction power (FP = IP - BP).",
+          "explanation_hi": "Step 1: मोर्स टेस्ट मल्टी-सिलिंडर इंजनों में किया जाता है।\nStep 2: इसका उपयोग घर्षण शक्ति (friction power) ज्ञात करने में होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Advanced",
+          "source_page": 52
+        },
+        {
+          "id": 88,
+          "question_en": "The mechanical efficiency in a four stroke engine is:",
+          "question_hi": "चार स्ट्रोक इंजन में यांत्रिक दक्षता होती है:",
+          "options": {
+            "A": {
+              "en": "BP * IP",
+              "hi": "BP * IP"
+            },
+            "B": {
+              "en": "BP - IP",
+              "hi": "BP - IP"
+            },
+            "C": {
+              "en": "BP + IP",
+              "hi": "BP + IP"
+            },
+            "D": {
+              "en": "BP / IP",
+              "hi": "BP / IP"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Mechanical efficiency compares useful power delivered at the crankshaft (BP) to power developed inside the cylinder (IP).\nStep 2: eta_m = BP / IP.",
+          "explanation_hi": "Step 1: यांत्रिक दक्षता = क्रैंकशाफ्ट पर प्राप्त ब्रेक शक्ति / सिलेंडर में उत्पन्न सूचित शक्ति।\nStep 2: सूत्र: BP / IP।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 52
+        },
+        {
+          "id": 89,
+          "question_en": "The anti-knock value of a gasoline engine is defined in terms of a/an:",
+          "question_hi": "गैसोलीन इंजन के एंटी-नॉक मान (anti-knock value) को ...... के संदर्भ में परिभाषित किया गया है:",
+          "options": {
+            "A": {
+              "en": "Knock number",
+              "hi": "नॉक संख्या"
+            },
+            "B": {
+              "en": "Crook number",
+              "hi": "क्रुक संख्या"
+            },
+            "C": {
+              "en": "Octane number",
+              "hi": "ऑक्टेन संख्या"
+            },
+            "D": {
+              "en": "Cetane number",
+              "hi": "सीटेन संख्या"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Gasoline (petrol) knock resistance is rated using the octane scale.\nStep 2: Diesel ignition quality is rated using the cetane scale.",
+          "explanation_hi": "Step 1: पेट्रोल/गैसोलीन इंजन के एंटी-नॉक मान को ऑक्टेन संख्या (Octane number) से परिभाषित किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 53
+        },
+        {
+          "id": 90,
+          "question_en": "Ethyl fluid is used:",
+          "question_hi": "इथाइल ईंधन (Ethyl fluid) का उपयोग किस लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "to increase the octane rating of the fuel",
+              "hi": "ईंधन की ऑक्टेन रेटिंग में वृद्धि करने के लिए"
+            },
+            "B": {
+              "en": "to increase the cetane rating of the fuel",
+              "hi": "ईंधन की सीटेन रेटिंग में वृद्धि करने के लिए"
+            },
+            "C": {
+              "en": "as a defrosting agent",
+              "hi": "डिफ्रॉस्ट अभिकर्मक के रूप में"
+            },
+            "D": {
+              "en": "as a superior type of fluid compared to others",
+              "hi": "अन्य की तुलना में सर्वश्रेष्ठ प्रकार का ईंधन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Ethyl fluid contains tetraethyl lead (TEL).\nStep 2: It is added as an anti-knock additive to increase the octane rating of petrol.",
+          "explanation_hi": "Step 1: इथाइल फ्लूइड (टेट्राएथाइल लेड) का उपयोग पेट्रोल में नॉकिंग कम करने के लिए होता है।\nStep 2: यह ईंधन की ऑक्टेन रेटिंग बढ़ाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 56
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "set_title": "Set 10 - Advanced (Mixed Review & Concepts)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": 91,
+          "question_en": "The knock rating of an SI engine is determined by matching the performance of the engine with a mixture of:",
+          "question_hi": "SI इंजन की नॉक रेटिंग ...... के मिश्रण के साथ इंजन के प्रदर्शन का मिलान करके निर्धारित की जाती है:",
+          "options": {
+            "A": {
+              "en": "cetane and alpha-methylnaphthalene",
+              "hi": "सीटेन और अल्फा-मेथिलनेफ्थालीन"
+            },
+            "B": {
+              "en": "cetane and benzene",
+              "hi": "सीटेन और बेंजीन"
+            },
+            "C": {
+              "en": "iso-octane and n-heptane",
+              "hi": "आइसो-ऑक्टेन और n-हेप्टेन"
+            },
+            "D": {
+              "en": "iso-octane and alpha-methylnaphthalene",
+              "hi": "आइसो-ऑक्टेन और अल्फा-मेथिलनेफ्थालीन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The SI engine knock rating is the octane number.\nStep 2: It matches the fuel against a blend of iso-octane (100) and n-heptane (0).",
+          "explanation_hi": "Step 1: SI इंजन की नॉक रेटिंग ऑक्टेन संख्या होती है।\nStep 2: इसके लिए आइसो-ऑक्टेन (100) और n-हेप्टेन (0) के मिश्रण से तुलना की जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 54
+        },
+        {
+          "id": 92,
+          "question_en": "The major constituents of a fuel are:",
+          "question_hi": "एक ईंधन के प्रमुख घटक हैं:",
+          "options": {
+            "A": {
+              "en": "carbon, hydrogen and oxygen",
+              "hi": "कार्बन, हाइड्रोजन और ऑक्सीजन"
+            },
+            "B": {
+              "en": "carbon, hydrogen, oxygen and nitrogen",
+              "hi": "कार्बन, हाइड्रोजन, ऑक्सीजन और नाइट्रोजन"
+            },
+            "C": {
+              "en": "carbon, oxygen, hydrogen, nitrogen, phosphorus and sulphur",
+              "hi": "कार्बन, ऑक्सीजन, हाइड्रोजन, नाइट्रोजन, फास्फोरस और सल्फर"
+            },
+            "D": {
+              "en": "carbon and hydrogen",
+              "hi": "कार्बन और हाइड्रोजन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Almost all hydrocarbon fuels consist primarily of carbon and hydrogen.\nStep 2: Other elements like sulphur, oxygen, or nitrogen appear only in small/trace amounts.",
+          "explanation_hi": "Step 1: सभी हाइड्रोकार्बन ईंधनों के प्रमुख घटक कार्बन और हाइड्रोजन होते हैं।\nStep 2: अन्य तत्व बहुत कम मात्रा में पाए जाते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 49
+        },
+        {
+          "id": 93,
+          "question_en": "The self ignition temperature of diesel is ...... as compared to that of petrol.",
+          "question_hi": "डीजल की स्वतः प्रज्वलन का तापमान पेट्रोल की तुलना में ...... है:",
+          "options": {
+            "A": {
+              "en": "higher",
+              "hi": "उच्चतर"
+            },
+            "B": {
+              "en": "lower",
+              "hi": "कम"
+            },
+            "C": {
+              "en": "same",
+              "hi": "समान"
+            },
+            "D": {
+              "en": "Cannot be determined",
+              "hi": "ज्ञात नहीं किया जा सकता"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Diesel self-ignites at about 180–210°C.\nStep 2: Petrol self-ignites at about 250–280°C, so diesel has a lower self-ignition temperature.",
+          "explanation_hi": "Step 1: डीजल का स्वतः प्रज्वलन तापमान (~180-210°C) पेट्रोल (~250-280°C) से कम होता है।\nStep 2: इसी कारण डीजल इंजन में स्पार्क प्लग की जरूरत नहीं पड़ती।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 56
+        },
+        {
+          "id": 94,
+          "question_en": "Diesel fuel, compared to petrol is:",
+          "question_hi": "डीज़ल ईंधन, पेट्रोल की तुलना में:",
+          "options": {
+            "A": {
+              "en": "less difficult to ignite",
+              "hi": "ज्वलित करना कम कठिन है"
+            },
+            "B": {
+              "en": "just about the same difficult to ignite",
+              "hi": "ज्वलित करना समान रूप से कठिन है"
+            },
+            "C": {
+              "en": "more difficult to ignite",
+              "hi": "ज्वलित करना अधिक कठिन है"
+            },
+            "D": {
+              "en": "highly ignitable",
+              "hi": "अत्यधिक ज्वलनशील है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Diesel is less volatile and has a much higher flash point (~50°C) than petrol (-43°C).\nStep 2: Therefore, at ambient conditions, diesel is more difficult to ignite with an external flame.",
+          "explanation_hi": "Step 1: डीजल का फ्लैश पॉइंट पेट्रोल की तुलना में काफी उच्च होता है और यह कम वाष्पशील है।\nStep 2: इसलिए इसे बाहर से ज्वलित करना अधिक कठिन होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 56
+        },
+        {
+          "id": 95,
+          "question_en": "The following volume (in m^3) of air is required for consuming 1 liter of fuel by a four stroke engine:",
+          "question_hi": "चार स्ट्रोक वाले इंजन द्वारा 1 लीटर ईंधन का उपभोग करने के लिए हवा के निम्नलिखित आयतन (m^3 में) की आवश्यकता होती है:",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "2.5",
+              "hi": "2.5"
+            },
+            "C": {
+              "en": "5 to 6",
+              "hi": "5 से 6"
+            },
+            "D": {
+              "en": "9 to 10",
+              "hi": "9 से 10"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: 1 litre of petrol weighs ~0.75 kg. At ~15:1 air-fuel ratio, it needs ~11.25 kg of air.\nStep 2: Since air density is ~1.2 kg/m^3, volume ≈ 11.25 / 1.2 ≈ 9.4 m^3 (9 to 10 m^3).",
+          "explanation_hi": "Step 1: 1 लीटर ईंधन के लिए लगभग 11 kg हवा चाहिए।\nStep 2: हवा के घनत्व से भाग देने पर इसका आयतन लगभग 9 से 10 m^3 आता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Advanced",
+          "source_page": 9
+        },
+        {
+          "id": 96,
+          "question_en": "The mean effective pressure of an engine denotes the:",
+          "question_hi": "एक इंजन का माध्य प्रभावी दबाव ...... दर्शाता है:",
+          "options": {
+            "A": {
+              "en": "average pressure",
+              "hi": "औसत दबाव"
+            },
+            "B": {
+              "en": "instantaneous pressure",
+              "hi": "तात्कालिक दबाव"
+            },
+            "C": {
+              "en": "maximum pressure",
+              "hi": "अधिकतम दबाव"
+            },
+            "D": {
+              "en": "minimum pressure",
+              "hi": "न्यूनतम दबाव"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Mean effective pressure (MEP) is a hypothetical constant pressure acting over the swept volume.\nStep 2: It equals the average pressure during the power stroke that produces the same net work per cycle.",
+          "explanation_hi": "Step 1: माध्य प्रभावी दबाव (MEP) प्रति चक्र कार्य को स्वेप्ट आयतन से भाग देने पर मिलता है।\nStep 2: यह कार्यकारी स्ट्रोक के औसत दबाव को दर्शाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": 97,
+          "question_en": "The silencer of an IC engine:",
+          "question_hi": "एक आई.सी. इंजन का रव शामक (साइलेंसर):",
+          "options": {
+            "A": {
+              "en": "reduces noise",
+              "hi": "रव को कम करता है"
+            },
+            "B": {
+              "en": "decreases brake specific fuel consumption",
+              "hi": "ब्रेक विशिष्ट ईंधन खपत को कम करता है"
+            },
+            "C": {
+              "en": "increases brake specific fuel consumption",
+              "hi": "ब्रेक विशिष्ट ईंधन खपत को बढ़ाता है"
+            },
+            "D": {
+              "en": "has no effect on efficiency",
+              "hi": "इसका दक्षता पर कोई प्रभाव नहीं होता"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A silencer (muffler) uses baffles and chambers in the exhaust pipe.\nStep 2: Its primary purpose is to reduce exhaust gas noise.",
+          "explanation_hi": "Step 1: साइलेंसर निकास पाइप में लगा होता है।\nStep 2: इसका मुख्य काम निकास गैसों के शोर (noise) को कम करना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 98,
+          "question_en": "1 ton of refrigeration is equal to:",
+          "question_hi": "1 टन प्रशीतन किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "620 kJ/min",
+              "hi": "620 kJ/min"
+            },
+            "B": {
+              "en": "420 kJ/min",
+              "hi": "420 kJ/min"
+            },
+            "C": {
+              "en": "210 kJ/min",
+              "hi": "210 kJ/min"
+            },
+            "D": {
+              "en": "21 kJ/min",
+              "hi": "21 kJ/min"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: 1 TR is the heat removed to melt 1 short ton (2000 lb) of ice at 0°C in 24 hours.\nStep 2: In SI units, this equals approximately 210 kJ/min (3.5 kW).",
+          "explanation_hi": "Step 1: 1 टन प्रशीतन (1 TR) = 3.5 kW।\nStep 2: मिनट में: 3.5 * 60 = 210 kJ/min।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 99,
+          "question_en": "Number of working strokes per minute for a two stroke cycle engine as compared to speed of the engine in rpm, is:",
+          "question_hi": "दो स्ट्रोक साइकिल इंजन के लिए प्रति मिनट कार्यकारी स्ट्रोकों की संख्या, rpm में इंजन की चाल की तुलना में होती है:",
+          "options": {
+            "A": {
+              "en": "half",
+              "hi": "आधी"
+            },
+            "B": {
+              "en": "double",
+              "hi": "दुगुनी"
+            },
+            "C": {
+              "en": "same",
+              "hi": "उतनी ही"
+            },
+            "D": {
+              "en": "four times",
+              "hi": "चार गुणा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A 2-stroke engine produces one power (working) stroke every single revolution of the crankshaft.\nStep 2: Therefore, working strokes per minute = speed in RPM (same).",
+          "explanation_hi": "Step 1: दो-स्ट्रोक इंजन में क्रैंकशाफ्ट के हर चक्कर में एक पावर स्ट्रोक होता है।\nStep 2: इसलिए प्रति मिनट कार्यकारी स्ट्रोक की संख्या इंजन के RPM के बराबर (उतनी ही) होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2011",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": 100,
+          "question_en": "For the same inlet condition and compression ratio, the efficiency of an Otto cycle is:",
+          "question_hi": "समान अंतर्गम स्थिति और संपीडन अनुपात के लिए ऑटो चक्र की दक्षता कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "lower than that of the diesel cycle",
+              "hi": "डीजल चक्र की दक्षता से कम"
+            },
+            "B": {
+              "en": "lower than or equal to that of the diesel cycle",
+              "hi": "डीजल चक्र की दक्षता से कम या बराबर"
+            },
+            "C": {
+              "en": "higher than that of the diesel cycle",
+              "hi": "डीजल चक्र की दक्षता से अधिक"
+            },
+            "D": {
+              "en": "higher than or equal to that of the diesel cycle",
+              "hi": "डीजल चक्र की दक्षता से अधिक या बराबर"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Comparing Otto and Diesel cycles at the same compression ratio, eta_Otto = 1 - (1 / r_c^(gamma - 1)), while eta_Diesel multiplies the subtracted term by a cut-off factor > 1.\nStep 2: Thus, Otto cycle efficiency is higher than Diesel cycle efficiency.",
+          "explanation_hi": "Step 1: समान संपीडन अनुपात पर डीजल चक्र में कट-ऑफ फैक्टर 1 से बड़ा होता है, जिससे उसकी दक्षता घट जाती है।\nStep 2: इसलिए ऑटो चक्र की दक्षता डीजल चक्र की दक्षता से अधिक होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 16
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Compression Ignition Engine",
+      "Fuels, Testing and Performance",
+      "Introduction to Internal Combustion Engine",
+      "Spark Ignition Engine"
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(5).PDF",
+  "part": "Part 6 (Set 22 - Final Available Text Questions)",
+  "sets": [
+    {
+      "set_number": 22,
+      "set_title": "Set 22 - Medium to Advanced (Fuels & Engine Testing)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": 211,
+          "question_en": "Which of the following is the lightest and most volatile liquid fuel?",
+          "question_hi": "निम्नलिखित में से कौन सा सबसे हल्का और सबसे वाष्पशील द्रव ईंधन है?",
+          "options": {
+            "A": {
+              "en": "Only A (6:1)",
+              "hi": "केवल A (6:1)"
+            },
+            "B": {
+              "en": "Only B (9:1)",
+              "hi": "केवल B (9:1)"
+            },
+            "C": {
+              "en": "Only C (12:1)",
+              "hi": "केवल C (12:1)"
+            },
+            "D": {
+              "en": "Only D (15:1)",
+              "hi": "केवल D (15:1)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Petrol has a stoichiometric air-fuel ratio of about 15:1.\nStep 2: It has a lower specific gravity (0.75) than diesel (0.85), making it the lightest and most volatile liquid fuel among the given options.",
+          "explanation_hi": "Step 1: पेट्रोल का रासायनिक वायु-ईंधन अनुपात लगभग 15:1 होता है।\nStep 2: इसका विशिष्ट गुरुत्व (0.75) डीजल (0.85) से कम होता है, इसलिए यह सबसे हल्का और वाष्पशील है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 55
+        },
+        {
+          "id": 212,
+          "question_en": "An engine indicator is used to determine the following:",
+          "question_hi": "इंजन सूचक (Engine indicator) निम्न निर्धारित करता है:",
+          "options": {
+            "A": {
+              "en": "speed",
+              "hi": "गति"
+            },
+            "B": {
+              "en": "temperature",
+              "hi": "तापमान"
+            },
+            "C": {
+              "en": "volume of cylinder",
+              "hi": "सिलिंडर का आयतन"
+            },
+            "D": {
+              "en": "none of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: An engine indicator plots the P-V diagram inside the cylinder.\nStep 2: It is used to determine indicated mean effective pressure (IMEP) and indicated power (IP), not speed, temperature, or volume alone.",
+          "explanation_hi": "Step 1: इंजन सूचक सिलेंडर के अंदर का P-V आरेख बनाता है।\nStep 2: इसका प्रयोग माध्य प्रभावी दाब (MEP) और सूचित शक्ति (IP) निकालने में होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 56
+        },
+        {
+          "id": 213,
+          "question_en": "The brake power of an engine can be measured by using a rope brake dynamometer. It is given by the expression (where D = drum diameter, W = weight, S = spring scale reading, N = speed in rpm):",
+          "question_hi": "किसी इंजन की ब्रेक पॉवर को रोप ब्रेक डायनेमोमीटर का उपयोग करके मापा जा सकता है। यह निम्नलिखित में से किस व्यंजक द्वारा दिया गया है? (जहाँ D = ब्रेक ड्रम का व्यास, W = भार, S = स्प्रिंग स्केल रीडिंग, N = rpm में चाल):",
+          "options": {
+            "A": {
+              "en": "DN(W - S)",
+              "hi": "DN(W - S)"
+            },
+            "B": {
+              "en": "DN(W + S)",
+              "hi": "DN(W + S)"
+            },
+            "C": {
+              "en": "pi * DN(W + S)",
+              "hi": "pi * DN(W + S)"
+            },
+            "D": {
+              "en": "pi * DN(W - S)",
+              "hi": "pi * DN(W - S)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Net braking force = (W - S). Drum radius R = D / 2.\nStep 2: Torque T = (W - S) * (D / 2).\nStep 3: Brake power BP = (2 * pi * N * T) / 60 = [pi * D * N * (W - S)] / 60 (proportional to pi*DN(W-S)).",
+          "explanation_hi": "Step 1: प्रभावी बल = (W - S), त्रिज्या = D / 2।\nStep 2: बलाघूर्ण T = (W - S) * D / 2।\nStep 3: ब्रेक शक्ति BP = 2 * pi * N * T = pi * D * N * (W - S) (इकाई रूपांतरण के साथ)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 51
+        },
+        {
+          "id": 214,
+          "question_en": "Calorific value of a fuel is based on:",
+          "question_hi": "ईंधन का ऊष्मीय मूल्य इस पर आधारित होता है:",
+          "options": {
+            "A": {
+              "en": "1 kg of fuel",
+              "hi": "1 किलो ईंधन"
+            },
+            "B": {
+              "en": "1 kg/m^3 of fuel",
+              "hi": "1 kg/m^3 ईंधन"
+            },
+            "C": {
+              "en": "1 m^3 of fuel",
+              "hi": "1 m^3 ईंधन"
+            },
+            "D": {
+              "en": "its specific volume",
+              "hi": "इसकी विशिष्ट मात्रा"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For solid and liquid fuels, calorific value is measured per 1 kg of fuel (kJ/kg).\nStep 2: For gaseous fuels, it is measured per 1 m^3 of fuel (kJ/m^3). Note: the PDF mentions both (a, c) apply depending on fuel phase.",
+          "explanation_hi": "Step 1: ठोस और द्रव ईंधनों के लिए ऊष्मीय मान 1 kg ईंधन पर आधारित होता है।\nStep 2: गैसीय ईंधनों के लिए यह 1 m^3 पर आधारित होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 55
+        },
+        {
+          "id": 215,
+          "question_en": "Morse test is used to find (from the 2020 Shift-I paper listing):",
+          "question_hi": "मोर्स परीक्षण का प्रयोग ...... को ज्ञात करने के लिए किया जाता है:",
+          "options": {
+            "A": {
+              "en": "thermal efficiency",
+              "hi": "ऊष्मीय दक्षता"
+            },
+            "B": {
+              "en": "indicated power",
+              "hi": "सूचित शक्ति"
+            },
+            "C": {
+              "en": "compression ratio",
+              "hi": "सम्पीडन अनुपात"
+            },
+            "D": {
+              "en": "volumetric efficiency",
+              "hi": "आयतनिक दक्षता"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The Morse test cuts off cylinders one by one in a multi-cylinder engine to find each cylinder's indicated power (IP).\nStep 2: From total IP and measured BP, friction power (FP = IP - BP) is also obtained.",
+          "explanation_hi": "Step 1: मोर्स टेस्ट में एक-एक करके सिलेंडर बंद करके प्रत्येक की सूचित शक्ति (indicated power) निकाली जाती है।\nStep 2: इसके बाद FP = IP - BP से घर्षण शक्ति ज्ञात की जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 52
+        },
+        {
+          "id": 216,
+          "question_en": "Which of the following statements is INCORRECT for work output of an ideal Otto cycle?",
+          "question_hi": "एक आदर्श ओटो चक्र में किये कार्य के लिए निम्न में से कौन सा कथन असत्य है?",
+          "options": {
+            "A": {
+              "en": "Decreases with an increase in adiabatic index",
+              "hi": "रूद्धोष्म सूचकांक में वृद्धि के साथ घटता है"
+            },
+            "B": {
+              "en": "Decreases with an increase in compression ratio",
+              "hi": "संपीडन अनुपात में वृद्धि के साथ घटता है"
+            },
+            "C": {
+              "en": "Increases with an increase in pressure ratio",
+              "hi": "दबाव अनुपात में वृद्धि के साथ बढ़ता है"
+            },
+            "D": {
+              "en": "Both decreases with an increase in adiabatic index and decreases with an increase in compression ratio",
+              "hi": "दोनों रूद्धोष्म सूचकांक में वृद्धि के साथ घटता है और संपीडन अनुपात में वृद्धि के साथ घटता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Otto cycle efficiency and net work output INCREASE with increasing compression ratio (r_c) and adiabatic index (gamma).\nStep 2: Therefore, both statements A and B are incorrect, making D the right choice.",
+          "explanation_hi": "Step 1: ऑटो चक्र में किया गया कार्य संपीडन अनुपात (r_c) और रूद्धोष्म सूचकांक (gamma) बढ़ने पर बढ़ता है।\nStep 2: इसलिए विकल्प A और B दोनों असत्य हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 26
+        },
+        {
+          "id": 217,
+          "question_en": "Which of the following statements is TRUE for work output of an ideal Otto cycle?",
+          "question_hi": "एक आदर्श ओटो चक्र में किये कार्य के लिए निम्न में से कौन सा कथन सत्य है?",
+          "options": {
+            "A": {
+              "en": "Increases with an increase in adiabatic index",
+              "hi": "रूद्धोष्म सूचकांक में वृद्धि के साथ बढ़ता है"
+            },
+            "B": {
+              "en": "Increases with an increase in compression ratio",
+              "hi": "संपीडन अनुपात में वृद्धि के साथ बढ़ता है"
+            },
+            "C": {
+              "en": "Increases with an increase in pressure ratio",
+              "hi": "दबाव अनुपात में वृद्धि के साथ बढ़ता है"
+            },
+            "D": {
+              "en": "All option are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Work output of an ideal Otto cycle rises when adiabatic index (gamma), compression ratio (r_c), or pressure ratio (r_p) increases.\nStep 2: Hence, all options are correct.",
+          "explanation_hi": "Step 1: आदर्श ऑटो चक्र का कार्य रूद्धोष्म सूचकांक, संपीडन अनुपात और दबाव अनुपात तीनों के बढ़ने पर बढ़ता है।\nStep 2: इसलिए सभी विकल्प सही हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Medium",
+          "source_page": 29
+        },
+        {
+          "id": 218,
+          "question_en": "The air standard efficiency of an ideal Diesel cycle (p = fuel cut-off ratio, gamma = adiabatic index, r = compression ratio) is:",
+          "question_hi": "एक हवा मानक डीजल चक्र में p ईंधन कट ऑफ अनुपात है, gamma रुद्धोष्म सूचकांक और r संपीडन अनुपात है। चक्र की हवा मानक दक्षता क्या होगी?",
+          "options": {
+            "A": {
+              "en": "1 - [ (1 / (gamma * r^gamma)) * ((p^gamma - 1) / (p - 1)) ]",
+              "hi": "1 - [ (1 / (gamma * r^gamma)) * ((p^gamma - 1) / (p - 1)) ]"
+            },
+            "B": {
+              "en": "1 - [ (1 / (gamma * r^(gamma - 1))) * ((p^(gamma - 1) - 1) / (p - 1)) ]",
+              "hi": "1 - [ (1 / (gamma * r^(gamma - 1))) * ((p^(gamma - 1) - 1) / (p - 1)) ]"
+            },
+            "C": {
+              "en": "1 - [ (1 / (gamma * r^(gamma - 1))) * ((p^gamma - 1) / (p - 1)) ]",
+              "hi": "1 - [ (1 / (gamma * r^(gamma - 1))) * ((p^gamma - 1) / (p - 1)) ]"
+            },
+            "D": {
+              "en": "1 - [ (1 / (gamma * r^gamma)) * ((p^(gamma - 1) - 1) / (p - 1)) ]",
+              "hi": "1 - [ (1 / (gamma * r^gamma)) * ((p^(gamma - 1) - 1) / (p - 1)) ]"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Recall the standard Diesel cycle air-standard efficiency formula.\nStep 2: eta = 1 - [ (1 / (gamma * r^(gamma - 1))) * ((p^gamma - 1) / (p - 1)) ].",
+          "explanation_hi": "Step 1: डीजल चक्र की वायु मानक दक्षता का मानक सूत्र विकल्प C में दिया गया है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 44
+        },
+        {
+          "id": 219,
+          "question_en": "The mean effective pressure of Otto cycle is given by:",
+          "question_hi": "ऑटो चक्र का माध्य प्रभावी दबाव ...... द्वारा दिया जाता है।",
+          "options": {
+            "A": {
+              "en": "P1 * r_k * (r_p - 1) * (r_k^(gamma - 1) - 1) / [(gamma - 1) * (r_k - 1)]",
+              "hi": "P1 * r_k * (r_p - 1) * (r_k^(gamma - 1) - 1) / [(gamma - 1) * (r_k - 1)]"
+            },
+            "B": {
+              "en": "P1 * r_k * (r_p - 1) * (r_k^(gamma + 1) - 1) / [(gamma + 1) * (r_k - 1)]",
+              "hi": "P1 * r_k * (r_p - 1) * (r_k^(gamma + 1) - 1) / [(gamma + 1) * (r_k - 1)]"
+            },
+            "C": {
+              "en": "P1 * r_k * (r_p + 1) * (r_k^(gamma - 1) - 1) / [(gamma - 1) * (r_k + 1)]",
+              "hi": "P1 * r_k * (r_p + 1) * (r_k^(gamma - 1) - 1) / [(gamma - 1) * (r_k + 1)]"
+            },
+            "D": {
+              "en": "P1 * r_k * (r_p - 1) * (r_k^(gamma - 1) + 1) / [(gamma - 1) * (r_k - 1)]",
+              "hi": "P1 * r_k * (r_p - 1) * (r_k^(gamma - 1) + 1) / [(gamma - 1) * (r_k - 1)]"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: P_m = Work done / Swept volume.\nStep 2: For an Otto cycle, this simplifies to P1 * r_k * (r_p - 1) * (r_k^(gamma - 1) - 1) / [(gamma - 1) * (r_k - 1)].",
+          "explanation_hi": "Step 1: ऑटो चक्र के लिए माध्य प्रभावी दाब का मानक सूत्र विकल्प A है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": 220,
+          "question_en": "In an Otto cycle, r is the compression ratio and gamma is the adiabatic index. Which relation defines the air standard efficiency?",
+          "question_hi": "एक ऑटो चक्र में r संपीडन अनुपात है और gamma रुद्धोष्म सूचकांक है। कौन-सा समीकरण हवा मानक दक्षता को परिभाषित करता है?",
+          "options": {
+            "A": {
+              "en": "eta = 1 - 1 / r^(gamma - 1)",
+              "hi": "eta = 1 - 1 / r^(gamma - 1)"
+            },
+            "B": {
+              "en": "eta = 1 - 1 / r^gamma",
+              "hi": "eta = 1 - 1 / r^gamma"
+            },
+            "C": {
+              "en": "eta = 1 - 1 / (r^gamma + 1)",
+              "hi": "eta = 1 - 1 / (r^gamma + 1)"
+            },
+            "D": {
+              "en": "eta = 1 - 1 / r^(gamma + 1)",
+              "hi": "eta = 1 - 1 / r^(gamma + 1)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Standard air-standard efficiency formula for Otto cycle is eta = 1 - 1 / r^(gamma - 1).",
+          "explanation_hi": "Step 1: ऑटो चक्र की दक्षता का सही सूत्र 1 - 1 / r^(gamma - 1) होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "23/01/2018",
+          "shift": "Evening",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Basic",
+          "source_page": 28
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 1,
+    "total_questions": 10,
+    "types_covered": [
+      "Compression Ignition Engine",
+      "Fuels, Testing and Performance",
+      "Spark Ignition Engine"
+    ]
+  }
+}

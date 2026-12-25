@@ -1,0 +1,1700 @@
+{
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(5)(2).PDF",
+  "part": "Part 8 (Sets 24-28)",
+  "sets": [
+    {
+      "set_number": 24,
+      "set_title": "Set 24 - Basic to Medium (Fuels, Testing & Engine Cooling)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": 227,
+          "question_en": "Which of the following represents the CORRECT graph for relation between efficiency (η) and compression ratio (r_k)?",
+          "question_hi": "निम्नलिखित में कौन-सा आलेख दक्षता (η) और संपीडन अनुपात (r_k) के बीच सही रूप से वर्णन कर रहा है?",
+          "options": {
+            "A": {
+              "en": "Linearly increasing straight line",
+              "hi": "रेखीय रूप से बढ़ती सीधी रेखा"
+            },
+            "B": {
+              "en": "Increases to a peak then drops sharply",
+              "hi": "एक शिखर तक बढ़ता है फिर तेजी से गिरता है"
+            },
+            "C": {
+              "en": "Constant horizontal line",
+              "hi": "स्थिर क्षैतिज रेखा"
+            },
+            "D": {
+              "en": "Curved line increasing rapidly at first and then tending to become flat/constant",
+              "hi": "वक्र रेखा जो पहले तेजी से बढ़ती है और फिर एक निश्चित सीमा के बाद लगभग स्थिर हो जाती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Otto efficiency η = 1 - (1 / r_c^(γ - 1)).\nStep 2: As compression ratio increases, efficiency rises rapidly at first, then the rate of increase slows down and flattens out.",
+          "explanation_hi": "Step 1: ऑटो चक्र दक्षता η = 1 - (1 / r_c^(γ - 1))।\nStep 2: संपीडन अनुपात बढ़ाने पर दक्षता पहले तेजी से बढ़ती है और एक निश्चित सीमा के बाद लगभग नियत (flat) हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": 228,
+          "question_en": "Alcohol, which is a liquid fuel, is obtained from:",
+          "question_hi": "शराब (एल्कोहल), जो एक तरल ईंधन है, इससे प्राप्त होता है:",
+          "options": {
+            "A": {
+              "en": "the distillation of crude oil",
+              "hi": "कच्चे तेल का डिस्टिलेशन"
+            },
+            "B": {
+              "en": "vegetable matters by the fermentation process",
+              "hi": "किण्वन प्रक्रिया द्वारा वनस्पति सामग्री"
+            },
+            "C": {
+              "en": "destructive distillation of coal",
+              "hi": "कोयले का डेसट्रक्टिव डिस्टिलेशन"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Alcohol fuels like ethanol are produced biologically.\nStep 2: They are obtained from vegetable matter (sugars/starches) through fermentation.",
+          "explanation_hi": "Step 1: एल्कोहल (जैसे इथेनॉल) एक जैविक तरल ईंधन है।\nStep 2: यह किण्वन (fermentation) प्रक्रिया द्वारा वनस्पति सामग्री से प्राप्त होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": 229,
+          "question_en": "The diesel oil is obtained during distillation process between the temperature limits:",
+          "question_hi": "डीजल तेल किस तापमान की सीमा के बीच आसवन प्रक्रिया के दौरान प्राप्त होता है?",
+          "options": {
+            "A": {
+              "en": "100°C to 200°C",
+              "hi": "100°C से 200°C"
+            },
+            "B": {
+              "en": "200°C to 300°C",
+              "hi": "200°C से 300°C"
+            },
+            "C": {
+              "en": "360°C to 475°C",
+              "hi": "360°C से 475°C"
+            },
+            "D": {
+              "en": "500°C to 675°C",
+              "hi": "500°C से 675°C"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: During fractional distillation of crude oil, petrol comes off around 65°C–220°C and kerosene around 220°C–345°C.\nStep 2: According to the PDF answer key, diesel oil is obtained between 360°C and 475°C.",
+          "explanation_hi": "Step 1: कच्चे तेल के आसवन में पेट्रोल 65°C–220°C और केरोसीन 220°C–345°C पर निकलता है।\nStep 2: डीजल तेल 360°C से 475°C की सीमा के बीच प्राप्त होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": 230,
+          "question_en": "A two stroke IC engine has a stroke length of 120 mm and cylinder diameter 80 mm. Its mean effective pressure is 4 × 10^5 N/m^2 and the crankshaft speed is 1500 rpm. What is its indicated power (in kW)?",
+          "question_hi": "एक दो आघातिक (स्ट्रोक) इंजन की स्ट्रोक लेंथ 120 मि.मी. और सिलिंडर व्यास 80 मि.मी. है। इसका माध्य प्रभावी दाब 4 × 10^5 N/m^2 है और क्रैंकशाफ्ट गति 1500 आर.पी.एम. है। इसकी इंगित शक्ति (किलोवॉट में) क्या होगी?",
+          "options": {
+            "A": {
+              "en": "1.92",
+              "hi": "1.92"
+            },
+            "B": {
+              "en": "24.12",
+              "hi": "24.12"
+            },
+            "C": {
+              "en": "60.3",
+              "hi": "60.3"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Area A = (π/4) × d^2 = (π/4) × (0.08)^2 = 0.005026 m^2.\nStep 2: For 2-stroke, n = N = 1500 rpm. L = 0.12 m, K = 1.\nStep 3: IP = (P_mi × L × A × n × K) / (60 × 1000) = (400000 × 0.12 × 0.005026 × 1500) / 60000 ≈ 6.03 kW, which is not in A, B, or C.",
+          "explanation_hi": "Step 1: क्षेत्रफल A = (π/4) × (0.08)^2 = 0.005026 m^2।\nStep 2: दो-स्ट्रोक के लिए n = N = 1500 rpm, L = 0.12 m।\nStep 3: IP = (4×10^5 × 0.12 × 0.005026 × 1500) / 60000 ≈ 6.03 kW, जो विकल्पों में नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "03/03/2017",
+          "shift": "10 am",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": 231,
+          "question_en": "Air standard efficiency of a diesel cycle is dependent upon: A. Ratio of specific heats, B. Cut off ratio, C. Adiabatic compression ratio",
+          "question_hi": "डीजल चक्र की वायु मानक दक्षता किस पर निर्भर करती है? A. विशिष्ट ऊष्मा का अनुपात, B. कट ऑफ अनुपात, C. रूद्धोष्म संपीड़न अनुपात",
+          "options": {
+            "A": {
+              "en": "only A",
+              "hi": "केवल A"
+            },
+            "B": {
+              "en": "only B",
+              "hi": "केवल B"
+            },
+            "C": {
+              "en": "only C",
+              "hi": "केवल C"
+            },
+            "D": {
+              "en": "A, B and C",
+              "hi": "A, B और C"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: η_Diesel = 1 - [1 / (r_c^(γ - 1))] × [(ρ^γ - 1) / (γ × (ρ - 1))].\nStep 2: Clearly, it depends on all three: γ (ratio of specific heats), ρ (cut-off ratio), and r_c (compression ratio).",
+          "explanation_hi": "Step 1: डीजल चक्र दक्षता सूत्र में γ, ρ और r_c तीनों आते हैं।\nStep 2: इसलिए यह A, B और C तीनों पर निर्भर करती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "02/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": 232,
+          "question_en": "Indicated power of a 4-stroke engine is equal to (where p = mean effective pressure, L = stroke, A = area of piston and N = r.p.m. of engine):",
+          "question_hi": "4-स्ट्रोक इंजन की सूचित शक्ति होती है (जहाँ p = माध्य प्रभावी दाब, L = स्ट्रोक, A = पिस्टन का क्षेत्रफल और N = इंजन का r.p.m.):",
+          "options": {
+            "A": {
+              "en": "pLAN",
+              "hi": "pLAN के बराबर"
+            },
+            "B": {
+              "en": "3pLAN",
+              "hi": "3pLAN के बराबर"
+            },
+            "C": {
+              "en": "pLAN/2",
+              "hi": "pLAN/2 के बराबर"
+            },
+            "D": {
+              "en": "4pLAN",
+              "hi": "4pLAN के बराबर"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In a 4-stroke engine, there is one power stroke per two crankshaft revolutions (n = N/2).\nStep 2: Hence, IP is proportional to p × L × A × (N/2) = pLAN/2.",
+          "explanation_hi": "Step 1: 4-स्ट्रोक इंजन में दो चक्कर में एक पावर स्ट्रोक होता है, इसलिए n = N/2।\nStep 2: अतः सूचित शक्ति pLAN/2 के बराबर होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2007",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": 233,
+          "question_en": "Morse test is used for multi-cylinder spark ignition engine to determine:",
+          "question_hi": "मोर्स परीक्षण का प्रयोग बहु-बेलन स्फुलिंग प्रज्वलन इंजन पर क्या ज्ञात करने के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Thermal efficiency",
+              "hi": "तापीय दक्षता"
+            },
+            "B": {
+              "en": "Mechanical efficiency",
+              "hi": "यांत्रिक दक्षता"
+            },
+            "C": {
+              "en": "Volumetric efficiency",
+              "hi": "आयतनिक दक्षता"
+            },
+            "D": {
+              "en": "Relative efficiency",
+              "hi": "आपेक्षिक दक्षता"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The Morse test determines each cylinder's indicated power (IP) and total IP.\nStep 2: With measured brake power (BP), mechanical efficiency (BP / IP) is determined.",
+          "explanation_hi": "Step 1: मोर्स परीक्षण से बहु-सिलेंडर इंजन की सूचित शक्ति (IP) ज्ञात की जाती है।\nStep 2: BP/IP के अनुपात से यांत्रिक दक्षता (Mechanical efficiency) निकाली जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2008",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": 234,
+          "question_en": "For the same compression ratio:",
+          "question_hi": "समान संपीडन अनुपात के लिए:",
+          "options": {
+            "A": {
+              "en": "Otto cycle is more efficient than the Diesel cycle",
+              "hi": "डीजल चक्र की अपेक्षा ऑटो चक्र अधिक दक्ष होता है"
+            },
+            "B": {
+              "en": "Diesel cycle is more efficient than the Otto cycle",
+              "hi": "ऑटो चक्र की अपेक्षा डीजल चक्र अधिक दक्ष होता है"
+            },
+            "C": {
+              "en": "both Otto and Diesel cycles are equally efficient",
+              "hi": "ऑटो और डीजल चक्र दोनों बराबर दक्ष होते हैं"
+            },
+            "D": {
+              "en": "compression ratio has nothing to do with efficiency",
+              "hi": "संपीडन अनुपात का दक्षता के साथ कोई सम्बन्ध नहीं है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For the same compression ratio, η_Otto > η_Dual > η_Diesel.\nStep 2: Therefore, the Otto cycle is more efficient than the Diesel cycle.",
+          "explanation_hi": "Step 1: समान संपीडन अनुपात के लिए डीजल चक्र की दक्षता ऑटो चक्र से कम होती है।\nStep 2: इसलिए ऑटो चक्र अधिक दक्ष होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2009",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": 235,
+          "question_en": "Morse test is conducted on:",
+          "question_hi": "मोर्स परीक्षण किस पर किया जाता है?",
+          "options": {
+            "A": {
+              "en": "vertical engines",
+              "hi": "ऊर्ध्वाधर इंजनों पर"
+            },
+            "B": {
+              "en": "horizontal engines",
+              "hi": "क्षैतिज इंजनों पर"
+            },
+            "C": {
+              "en": "single cylinder engines",
+              "hi": "एकल सिलिंडर इंजनों पर"
+            },
+            "D": {
+              "en": "multi cylinder engines",
+              "hi": "बहु सिलिंडर इंजनों पर"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The Morse test requires cutting off one cylinder at a time while keeping the engine running.\nStep 2: This is only possible on multi-cylinder engines.",
+          "explanation_hi": "Step 1: मोर्स परीक्षण में एक-एक करके सिलेंडर को बंद (cut-off) किया जाता है।\nStep 2: इसलिए यह केवल बहु-सिलिंडर (multi-cylinder) इंजनों पर किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": 236,
+          "question_en": "Octane number of iso-octane is:",
+          "question_hi": "आइसो-ऑक्टेन की ऑक्टेन संख्या है:",
+          "options": {
+            "A": {
+              "en": "50",
+              "hi": "50"
+            },
+            "B": {
+              "en": "70",
+              "hi": "70"
+            },
+            "C": {
+              "en": "0",
+              "hi": "0"
+            },
+            "D": {
+              "en": "100",
+              "hi": "100"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: On the octane scale, n-heptane = 0 and iso-octane = 100.",
+          "explanation_hi": "Step 1: ऑक्टेन पैमाने पर n-हेप्टेन को 0 और आइसो-ऑक्टेन को 100 माना जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Morning",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 4
+        }
+      ]
+    },
+    {
+      "set_number": 25,
+      "set_title": "Set 25 - Basic to Medium (Fuels & Engine Cooling Systems)",
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": 237,
+          "question_en": "The commercially available petrol in India has an octane rating of:",
+          "question_hi": "भारत में वाणिज्यिक रूप से उपलब्ध पेट्रोल का ऑक्टेन निर्धारण है:",
+          "options": {
+            "A": {
+              "en": "40-50",
+              "hi": "40-50"
+            },
+            "B": {
+              "en": "60-75",
+              "hi": "60-75"
+            },
+            "C": {
+              "en": "85-90",
+              "hi": "85-90"
+            },
+            "D": {
+              "en": "30-36",
+              "hi": "30-36"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Per the PDF answer key, commercial petrol in India has an octane rating of 85–90.",
+          "explanation_hi": "Step 1: PDF के अनुसार भारत में वाणिज्यिक रूप से उपलब्ध पेट्रोल की ऑक्टेन संख्या 85–90 होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": 238,
+          "question_en": "Which of the following fuel has maximum resistance to detonation?",
+          "question_hi": "निम्नलिखित में से किस ईंधन में अधिकतम अधिस्फोटन प्रतिरोध होता है?",
+          "options": {
+            "A": {
+              "en": "toluene",
+              "hi": "टॉलूईन"
+            },
+            "B": {
+              "en": "iso-octane",
+              "hi": "आइसो-ऑक्टेन"
+            },
+            "C": {
+              "en": "n-heptane",
+              "hi": "n-हेप्टेन"
+            },
+            "D": {
+              "en": "benzene",
+              "hi": "बेंजीन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Iso-octane has an octane number of 100, representing maximum knock resistance among standard reference fuels.",
+          "explanation_hi": "Step 1: आइसो-ऑक्टेन की ऑक्टेन संख्या 100 होती है, इसलिए इसमें अधिकतम अधिस्फोटन (detonation) प्रतिरोध होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 239,
+          "question_en": "The indicator on engine is used to determine:",
+          "question_hi": "इंजन में क्या निर्धारित करने के लिए सूचक (indicator) का प्रयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Speed",
+              "hi": "गति"
+            },
+            "B": {
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            "C": {
+              "en": "IHP and BHP",
+              "hi": "IHP और BHP"
+            },
+            "D": {
+              "en": "BHP",
+              "hi": "BHP"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Per the PDF SSC JE key, an engine indicator is selected for determining IHP (and option C lists IHP and BHP).",
+          "explanation_hi": "Step 1: PDF उत्तर कुंजी के अनुसार विकल्प C (IHP और BHP) सही माना गया है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 240,
+          "question_en": "For complete burning of 1 kg of carbon, the air required will be about:",
+          "question_hi": "1 kg कार्बन के पूर्ण ज्वलन के लिए लगभग कितनी वायु की आवश्यकता होगी?",
+          "options": {
+            "A": {
+              "en": "3.67 kg",
+              "hi": "3.67 kg"
+            },
+            "B": {
+              "en": "13.7 kg",
+              "hi": "13.7 kg"
+            },
+            "C": {
+              "en": "11.6 kg",
+              "hi": "11.6 kg"
+            },
+            "D": {
+              "en": "14.5 kg",
+              "hi": "14.5 kg"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: C + O2 → CO2 (12 kg C requires 32 kg O2).\nStep 2: 1 kg C requires 32/12 = 2.67 kg O2.\nStep 3: Air contains ~23% O2 by mass, so air required = 2.67 / 0.23 ≈ 11.6 kg.",
+          "explanation_hi": "Step 1: 12 kg कार्बन के लिए 32 kg ऑक्सीजन चाहिए, यानी 1 kg कार्बन के लिए 2.67 kg O2।\nStep 2: वायु में ऑक्सीजन 23% होती है, अतः आवश्यक वायु = 2.67 / 0.23 ≈ 11.6 kg।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": 241,
+          "question_en": "Morse test is conducted on multicylinder engine to find the engine's:",
+          "question_hi": "बहु-सिलेण्डर वाले इंजन का मोर्स परीक्षण, इंजन के बारे में क्या मालूम करने के लिए किया जाता है?",
+          "options": {
+            "A": {
+              "en": "stroke length",
+              "hi": "आघात लंबाई"
+            },
+            "B": {
+              "en": "emission performance",
+              "hi": "उत्सर्जन निष्पादन"
+            },
+            "C": {
+              "en": "compression ratio",
+              "hi": "संपीडन अनुपात"
+            },
+            "D": {
+              "en": "indicated power",
+              "hi": "सूचित शक्ति"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: By disabling one cylinder at a time and noting the drop in BP, the indicated power (IP) of each cylinder and the whole engine is determined.",
+          "explanation_hi": "Step 1: बहु-सिलेंडर इंजन में मोर्स परीक्षण द्वारा इंजन की सूचित शक्ति (indicated power) ज्ञात की जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fuels, Testing and Performance",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 242,
+          "question_en": "Choose the correct answer: S1: In case of water cooled engine, installation must be at the front of vehicle. S2: In case of air cooled engine, installation must be at the front of vehicle.",
+          "question_hi": "सही उत्तर चुनिए: S1: पानी शीतलन इंजन के मामले में स्थापना वाहन के सामने होनी चाहिए। S2: वायु शीतलन इंजन के मामले में स्थापना वाहन के सामने होनी चाहिए।",
+          "options": {
+            "A": {
+              "en": "S1 and S2 both are correct",
+              "hi": "S1 और S2 दोनों सही हैं"
+            },
+            "B": {
+              "en": "S1 is incorrect but S2 is correct",
+              "hi": "S1 गलत है लेकिन S2 सही है"
+            },
+            "C": {
+              "en": "S1 is correct but S2 is incorrect",
+              "hi": "S1 सही है लेकिन S2 गलत है"
+            },
+            "D": {
+              "en": "S1 and S2 both are incorrect",
+              "hi": "S1 और S2 दोनों गलत हैं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Water-cooled engines can be mounted at the front, middle, or rear using pipes to the radiator (S1 incorrect).\nStep 2: Air-cooled engines require direct airflow over the fins, so front mounting is essential (S2 correct).",
+          "explanation_hi": "Step 1: जल शीतलन इंजन को वाहन के सामने लगाना जरूरी नहीं है (S1 गलत)।\nStep 2: वायु शीतलन इंजन में सीधे हवा लगनी चाहिए, इसलिए उसे सामने लगाया जाता है (S2 सही)।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": 243,
+          "question_en": "Which of the following is NOT a type of radiator core arrangement?",
+          "question_hi": "निम्नलिखित में से कौन-सा रेडिएटर कोर व्यवस्था का एक प्रकार नहीं है?",
+          "options": {
+            "A": {
+              "en": "Honey comb",
+              "hi": "हनी कॉम्ब"
+            },
+            "B": {
+              "en": "Tubular",
+              "hi": "ट्यूबलर"
+            },
+            "C": {
+              "en": "Cellular",
+              "hi": "सेलुलर"
+            },
+            "D": {
+              "en": "Syphon",
+              "hi": "साइफन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Common radiator cores are tubular, cellular, and honeycomb.\nStep 2: Syphon (thermosyphon) is a cooling circulation method, not a core arrangement.",
+          "explanation_hi": "Step 1: रेडिएटर कोर के प्रकार ट्यूबलर, सेलुलर और हनी कॉम्ब हैं।\nStep 2: साइफन (syphon) रेडिएटर कोर का प्रकार नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 244,
+          "question_en": "Which of the following is NOT a component of the water-cooling system with radiator?",
+          "question_hi": "निम्नलिखित में से कौन-सा विकल्प रेडिएटर वाली जल-शीतलन प्रणाली का घटक नहीं है?",
+          "options": {
+            "A": {
+              "en": "Thermostat",
+              "hi": "तापस्थापी"
+            },
+            "B": {
+              "en": "Centrifugal pump",
+              "hi": "अपकेन्द्री पंप"
+            },
+            "C": {
+              "en": "Condenser",
+              "hi": "संघनित्र"
+            },
+            "D": {
+              "en": "Fan",
+              "hi": "पंखा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Water-cooling systems use a thermostat, centrifugal water pump, radiator, and cooling fan.\nStep 2: A condenser is used in steam power plants and refrigeration cycles, not engine water cooling.",
+          "explanation_hi": "Step 1: जल-शीतलन प्रणाली में थर्मोस्टेट, पंप, रेडिएटर और पंखा होते हैं।\nStep 2: संघनित्र (condenser) इसका घटक नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 245,
+          "question_en": "Compared to Air cooling system of an engine, the compressed Water cooled engine has:",
+          "question_hi": "हवा शीतलन प्रणाली इंजन की तुलना में, संपीडित जल शीतलन इंजन में:",
+          "options": {
+            "A": {
+              "en": "Higher fuel consumption",
+              "hi": "अधिक ईंधन खपत होती है"
+            },
+            "B": {
+              "en": "Same fuel consumption",
+              "hi": "समान ईंधन खपत होती है"
+            },
+            "C": {
+              "en": "Lower fuel consumption",
+              "hi": "कम ईंधन खपत होती है"
+            },
+            "D": {
+              "en": "No effect on fuel consumption",
+              "hi": "ईंधन खपत पर कोई प्रभाव नहीं पड़ता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Water cooling maintains more uniform, controlled operating temperatures.\nStep 2: This lowers heat losses and results in lower fuel consumption for the same output.",
+          "explanation_hi": "Step 1: जल शीतलन में ऊष्मा हानि कम और एकसमान शीतलन होता है।\nStep 2: इसलिए ईंधन की खपत कम होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 246,
+          "question_en": "Which of the following is NOT a type of wet sump lubrication system?",
+          "question_hi": "निम्नलिखित में से कौन-सा विकल्प क्लेदित सम्प स्नेहन प्रणाली का एक प्रकार नहीं है?",
+          "options": {
+            "A": {
+              "en": "Pump lubrication system",
+              "hi": "पंप स्नेहन प्रणाली"
+            },
+            "B": {
+              "en": "Splash lubrication system",
+              "hi": "उच्छाल स्नेहन प्रणाली"
+            },
+            "C": {
+              "en": "Pressure lubrication system",
+              "hi": "दाब स्नेहन प्रणाली"
+            },
+            "D": {
+              "en": "Mist lubricating system",
+              "hi": "फुहार स्नेहन प्रणाली"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Wet sump systems include splash, pressure, and pump systems.\nStep 2: Mist lubrication mixes oil directly with petrol in 2-stroke engines and is not a wet sump system.",
+          "explanation_hi": "Step 1: वेट सम्प प्रणाली में उच्छाल, दाब और पंप स्नेहन आते हैं।\nStep 2: फुहार/धुंध (Mist) स्नेहन प्रणाली वेट सम्प का प्रकार नहीं है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 6
+        }
+      ]
+    },
+    {
+      "set_number": 26,
+      "set_title": "Set 26 - Medium (Cooling Systems & Supercharging)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": 247,
+          "question_en": "A cooling system is essentially required in internal combustion engines to:",
+          "question_hi": "आंतरिक दहन इंजनों में ...... के लिए शीतलन प्रणाली अनिवार्य रूप से आवश्यक होती है:",
+          "options": {
+            "A": {
+              "en": "keep the engine very hot or very cool",
+              "hi": "इंजन को बहुत गर्म या बहुत ठंडा रखने"
+            },
+            "B": {
+              "en": "remove heat at a faster rate when engine is hot",
+              "hi": "इंजन गर्म होने पर तेज गति से ऊष्मा को हटाने"
+            },
+            "C": {
+              "en": "remove about 70% of heat generated in the combustion chamber",
+              "hi": "दहन कक्ष में उत्पन्न 70% ऊष्मा को हटाने"
+            },
+            "D": {
+              "en": "remove heat at a faster rate when the engine is cool",
+              "hi": "इंजन ठंडा होने पर तेज गति से ऊष्मा को हटाने"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: An IC engine needs to warm up quickly and avoid overheating during operation.\nStep 2: The cooling system removes excess heat rapidly when the engine gets hot.",
+          "explanation_hi": "Step 1: शीतलन प्रणाली का काम इंजन के गर्म होने पर अतिरिक्त ऊष्मा को तेज गति से हटाना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2024",
+          "exam_date": "05/06/2024",
+          "shift": "1pm-3pm",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 248,
+          "question_en": "In a thermosyphon cooling system, the water flows through the system:",
+          "question_hi": "थर्मोसाइफन शीतलन प्रणाली में, प्रणाली के माध्यम से पानी बहता है:",
+          "options": {
+            "A": {
+              "en": "with the help of a turbine",
+              "hi": "टरबाइन की सहायता से"
+            },
+            "B": {
+              "en": "with the help of a compressor",
+              "hi": "संपीडक की सहायता से"
+            },
+            "C": {
+              "en": "with the help of pump",
+              "hi": "पंप की सहायता से"
+            },
+            "D": {
+              "en": "automatically",
+              "hi": "स्वतः"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Thermosyphon cooling uses no pump.\nStep 2: Hot water rises and cool water sinks automatically due to density difference.",
+          "explanation_hi": "Step 1: थर्मोसाइफन शीतलन में पंप नहीं होता; पानी घनत्व के अंतर के कारण स्वतः बहता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 249,
+          "question_en": "Which of the following is the effect of super cooling?",
+          "question_hi": "निम्नलिखित में से कौन-सा सुपर शीतलन (super cooling) का प्रभाव है?",
+          "options": {
+            "A": {
+              "en": "It decreases compressor work",
+              "hi": "यह संपीडक के कार्य को कम करता है"
+            },
+            "B": {
+              "en": "It decreases COP",
+              "hi": "यह सीओपी घटाता है"
+            },
+            "C": {
+              "en": "It increases refrigeration effect",
+              "hi": "यह प्रशीतन प्रभाव को बढ़ाता है"
+            },
+            "D": {
+              "en": "It increases compressor work",
+              "hi": "यह संपीडक के कार्य को बढ़ाता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Sub-cooling (super cooling) the refrigerant below saturation temperature lowers enthalpy entering the evaporator.\nStep 2: This increases the refrigeration effect (and COP) while compressor work remains unchanged.",
+          "explanation_hi": "Step 1: सुपर कूलिंग से प्रशीतन प्रभाव (refrigeration effect) और COP बढ़ता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": 250,
+          "question_en": "Thermostat is used in a water cooled engine to maintain the:",
+          "question_hi": "थर्मोस्टेट का उपयोग जल शीतित इंजन में ...... बनाए रखने के लिए किया जाता है:",
+          "options": {
+            "A": {
+              "en": "mass of the cooling water",
+              "hi": "शीतलक पानी का द्रव्यमान"
+            },
+            "B": {
+              "en": "volume of the cooling water",
+              "hi": "शीतलक पानी का आयतन"
+            },
+            "C": {
+              "en": "pressure of the cooling water",
+              "hi": "शीतलक पानी का दाब"
+            },
+            "D": {
+              "en": "temperature of the cooling water",
+              "hi": "शीतलक पानी का तापमान"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A thermostat valve controls water flow to the radiator.\nStep 2: It maintains the cooling water at an optimal operating temperature (~80°C).",
+          "explanation_hi": "Step 1: थर्मोस्टेट का मुख्य कार्य शीतलक पानी के तापमान को लगभग 80°C पर बनाए रखना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 251,
+          "question_en": "In a thermosyphon cooling system, the water flows through the system due to:",
+          "question_hi": "थर्मोसाइफन शीतलन प्रणाली में, प्रणाली के माध्यम से पानी ...... के कारण बहता है:",
+          "options": {
+            "A": {
+              "en": "entropy differences",
+              "hi": "एंट्रॉपी अंतर"
+            },
+            "B": {
+              "en": "internal energy differences",
+              "hi": "आंतरिक ऊर्जा अंतर"
+            },
+            "C": {
+              "en": "density differences",
+              "hi": "घनत्व अंतर"
+            },
+            "D": {
+              "en": "volume differences",
+              "hi": "आयतन अंतर"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Heated water becomes less dense and rises to the radiator top; cooled water becomes denser and sinks.\nStep 2: Thus circulation happens due to density differences.",
+          "explanation_hi": "Step 1: गर्म और ठंडे पानी के घनत्व में अंतर (density difference) के कारण पानी का परिसंचरण होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 252,
+          "question_en": "Air cooling is mostly preferred for:",
+          "question_hi": "वायु शीतलन ...... के लिए मुख्यतः उपयोगी है:",
+          "options": {
+            "A": {
+              "en": "heavy trucks",
+              "hi": "भारी ट्रक"
+            },
+            "B": {
+              "en": "buses",
+              "hi": "बस"
+            },
+            "C": {
+              "en": "motorcycles",
+              "hi": "मोटर साइकिल"
+            },
+            "D": {
+              "en": "multi-utility vehicles",
+              "hi": "बहुउपयोगी वाहन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Air cooling is simple, light, and best suited for small engines exposed to airstream.\nStep 2: Motorcycles and scooters commonly use air cooling.",
+          "explanation_hi": "Step 1: वायु शीतलन छोटे इंजनों (जैसे मोटर साइकिल, स्कूटर) के लिए मुख्यतः उपयोगी है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 253,
+          "question_en": "Why do engines need to be cooled?",
+          "question_hi": "इंजनों को शीतलित करने की आवश्यकता क्यों होती है?",
+          "options": {
+            "A": {
+              "en": "To regulate mass transfer",
+              "hi": "द्रव्यमान स्थानान्तरण को नियंत्रित करने के लिए"
+            },
+            "B": {
+              "en": "To reduce ignition temperature",
+              "hi": "प्रज्वलन तापमान को कम करने के लिए"
+            },
+            "C": {
+              "en": "To avoid pre-ignition and knocking",
+              "hi": "पूर्व-प्रज्वलन तथा नॉकिंग को रोकने के लिए"
+            },
+            "D": {
+              "en": "To improve compression volume",
+              "hi": "सम्पीडन आयतन को सुधारने के लिए"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Excessive cylinder temperature causes fuel to auto-ignite early.\nStep 2: Cooling prevents pre-ignition, knocking, and engine damage.",
+          "explanation_hi": "Step 1: पूर्व-प्रज्वलन तथा नॉकिंग को रोकने के लिए इंजनों को ठंडा करना जरूरी होता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 254,
+          "question_en": "Air-cooled engine's efficiency is ...... than water-cooled engine for the same power rating:",
+          "question_hi": "समान पॉवर रेटिंग के लिए वायु-शीतित इंजन की दक्षता जल शीतित इंजन की दक्षता से ...... होती है:",
+          "options": {
+            "A": {
+              "en": "More or less depends upon operation",
+              "hi": "अधिक या कम, संचालन पर निर्भर करता है"
+            },
+            "B": {
+              "en": "Same",
+              "hi": "समान"
+            },
+            "C": {
+              "en": "less",
+              "hi": "कम"
+            },
+            "D": {
+              "en": "more",
+              "hi": "अधिक"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Water-cooled engines use forced convection and control temperature much more uniformly.\nStep 2: Therefore, an air-cooled engine has lower efficiency than a water-cooled engine.",
+          "explanation_hi": "Step 1: समान पॉवर रेटिंग पर वायु-शीतित इंजन की दक्षता जल शीतित इंजन से कम होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "11/12/2020",
+          "shift": "Shift-I",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": 255,
+          "question_en": "Circulating water around the cylinder, which helps the air to cool during compression, is called:",
+          "question_hi": "सिलिण्डर के चारों तरफ सर्कुलेटिंग पानी जो संपीडन के दौरान वायु को ठण्डा करने में सहायता करता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "oil jacketing",
+              "hi": "आयल जैकेटिंग"
+            },
+            "B": {
+              "en": "pack jacketing",
+              "hi": "पैक जैकेटिंग"
+            },
+            "C": {
+              "en": "flow jacketing",
+              "hi": "फ्लो जैकेटिंग"
+            },
+            "D": {
+              "en": "water jacketing",
+              "hi": "वाटर जैकेटिंग"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Hollow passages around the cylinder block carry coolant water.\nStep 2: This arrangement is called water jacketing.",
+          "explanation_hi": "Step 1: सिलेंडर के चारों तरफ पानी प्रवाहित करने की व्यवस्था को वाटर जैकेटिंग कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 256,
+          "question_en": "Thermostat comes into operation at temperatures of about ...... in automobile water cooling systems:",
+          "question_hi": "ऑटोमोबाइल वॉटर कूलिंग सिस्टम में थर्मोस्टैट का प्रचालन लगभग ...... तापमान पर होता है:",
+          "options": {
+            "A": {
+              "en": "80°C",
+              "hi": "80°C"
+            },
+            "B": {
+              "en": "40°C",
+              "hi": "40°C"
+            },
+            "C": {
+              "en": "20°C",
+              "hi": "20°C"
+            },
+            "D": {
+              "en": "60°C",
+              "hi": "60°C"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: When the engine starts cold, the thermostat stays closed to allow quick warming.\nStep 2: It opens at about 80°C to let water circulate through the radiator.",
+          "explanation_hi": "Step 1: जब पानी का तापमान लगभग 80°C पहुँचता है, तो थर्मोस्टेट खुल जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "set_number": 27,
+      "set_title": "Set 27 - Medium to Advanced (Cooling, Supercharging & Heat Exchange)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": 257,
+          "question_en": "A water cooling system consists of a fan used to draw:",
+          "question_hi": "जल शीतलन प्रणाली में ...... खींचने के लिए पंखे का उपयोग किया जाता है:",
+          "options": {
+            "A": {
+              "en": "lubrication oil",
+              "hi": "लुब्रिकेशन ऑयल"
+            },
+            "B": {
+              "en": "coolant",
+              "hi": "शीतलक"
+            },
+            "C": {
+              "en": "water from the pump",
+              "hi": "पंप से पानी"
+            },
+            "D": {
+              "en": "air through the radiator",
+              "hi": "रेडिएटर के माध्यम से हवा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The cooling fan pulls outside air across the radiator tubes/fins to cool the hot water.",
+          "explanation_hi": "Step 1: जल शीतलन प्रणाली में पंखा रेडिएटर के माध्यम से हवा खींचकर पानी को ठंडा करता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "28/10/2020",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 258,
+          "question_en": "Select the incorrect statement about an air cooled IC engine:",
+          "question_hi": "वायु शीतित IC इंजन के बारे में निम्नलिखित में से गलत कथन का चयन करें:",
+          "options": {
+            "A": {
+              "en": "The air is blown over the fins",
+              "hi": "वायु फिन्स के ऊपर प्रवाहित होती है"
+            },
+            "B": {
+              "en": "The heat is dissipated to atmosphere by convection from fins placed on cylinder walls",
+              "hi": "ऊष्मा सिलेंडर की दीवारों पर लगाए गए फिन्स से संवहन द्वारा वातावरण में अंतरित होती है"
+            },
+            "C": {
+              "en": "Radiation plays a significant role in the dissipation of heat",
+              "hi": "विकिरण, ऊष्मा के क्षय में महत्वपूर्ण भूमिका निभाता है"
+            },
+            "D": {
+              "en": "The excess heat of combustion is conducted through the cylinder wall to the exterior of the wall",
+              "hi": "दहन की अतिरिक्त ऊष्मा सिलेंडर की दीवार के माध्यम से बाहरी हिस्से में संचालित होती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In air-cooled IC engines, heat moves by conduction through cylinder walls and convection from fins.\nStep 2: Radiation plays a negligible role.",
+          "explanation_hi": "Step 1: वायु शीतित इंजन में ऊष्मा चालन और संवहन से निकलती है।\nStep 2: विकिरण (radiation) की इसमें कोई खास भूमिका नहीं होती।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": 259,
+          "question_en": "Which of the following is an advantage of the liquid cooling system as compared to air cooling system for an IC Engine?",
+          "question_hi": "निम्नलिखित में से कौन सा इंजन के लिए वायु शीतलन प्रणाली की तुलना में द्रव शीतलन प्रणाली का लाभ है?",
+          "options": {
+            "A": {
+              "en": "Light in weight",
+              "hi": "भार में हल्का होना"
+            },
+            "B": {
+              "en": "Power absorbed by the pump is considerable",
+              "hi": "पंप द्वारा अवशोषित शक्ति की पर्याप्तता"
+            },
+            "C": {
+              "en": "Uniform cooling",
+              "hi": "एकसमान शीतलन"
+            },
+            "D": {
+              "en": "Low cost",
+              "hi": "कम लागत"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Liquids have higher specific heat than air.\nStep 2: This enables more uniform cooling around cylinder walls and head.",
+          "explanation_hi": "Step 1: द्रव शीतलन प्रणाली का मुख्य लाभ एकसमान शीतलन (Uniform cooling) प्रदान करना है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 260,
+          "question_en": "Which of the following engine cooling systems is commonly employed in heavy trucks?",
+          "question_hi": "निम्नलिखित में से कौन सी इंजन कूलिंग प्रणाली आमतौर पर भारी ट्रकों में उपयोग की जाती है?",
+          "options": {
+            "A": {
+              "en": "Forced-circulation system",
+              "hi": "प्रेरित-संचलन प्रणाली"
+            },
+            "B": {
+              "en": "Thermosyphon system",
+              "hi": "थर्मोसाइफन प्रणाली"
+            },
+            "C": {
+              "en": "Evaporative cooling system",
+              "hi": "वाष्पीकरणीय शीतलन प्रणाली"
+            },
+            "D": {
+              "en": "Air cooling system with fins",
+              "hi": "फिन्स युक्त एयर कूलिंग सिस्टम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Heavy-duty engines generate a lot of heat and require reliable pump-driven coolant flow.\nStep 2: Forced-circulation water cooling is standard in heavy trucks and buses.",
+          "explanation_hi": "Step 1: भारी ट्रकों और बसों में प्रेरित-संचलन प्रणाली (forced-circulation system) का उपयोग किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-I",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 261,
+          "question_en": "Which of the following is TRUE for supercharging?",
+          "question_hi": "सुपरचार्जिंग के लिए निम्न में से कौन सा सत्य है?",
+          "options": {
+            "A": {
+              "en": "Supplying higher density of air at intake than the surrounding",
+              "hi": "आस-पास की तुलना में प्रवेश पर हवा का घनत्व अधिक आपूर्ति"
+            },
+            "B": {
+              "en": "Providing forced cool air at intake",
+              "hi": "प्रवेश पर शांत ठंडी हवा प्रदान करना"
+            },
+            "C": {
+              "en": "Raising exhaust pressure",
+              "hi": "निकास दबाव बढ़ाना"
+            },
+            "D": {
+              "en": "Supplying excess fuel for raising load",
+              "hi": "भार बढ़ाने के लिए अतिरिक्त ईंधन की आपूर्ति"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Supercharging supplies intake air/charge at a pressure and density higher than the surrounding atmosphere.",
+          "explanation_hi": "Step 1: वायुमंडल से अधिक घनत्व पर हवा की आपूर्ति करना ही सुपरचार्जिंग कहलाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 262,
+          "question_en": "The reason for supercharging in any engine is to:",
+          "question_hi": "किसी भी इंजन में सुपरचार्जिंग का कारण निम्न में से क्या होता है?",
+          "options": {
+            "A": {
+              "en": "increase efficiency",
+              "hi": "क्षमता वृद्धि"
+            },
+            "B": {
+              "en": "increase power",
+              "hi": "ऊर्जा/शक्ति में वृद्धि"
+            },
+            "C": {
+              "en": "reduce weight and bulk for a given output",
+              "hi": "दिए गए आउटपुट के लिए कम भार और आकार"
+            },
+            "D": {
+              "en": "effect fuel economy",
+              "hi": "ईंधन की किफायत प्रभावित करना"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Higher intake air density lets more fuel burn per cycle.\nStep 2: Thus the primary reason for supercharging is to increase power output.",
+          "explanation_hi": "Step 1: सुपरचार्जिंग से इंजन की शक्ति (power) में वृद्धि होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": 263,
+          "question_en": "The temperature (in °C) of interior surface of cylinder wall in normal operation is not allowed to exceed:",
+          "question_hi": "सामान्य संचालन में सिलेंडर की दीवार की आंतरिक सतह के तापमान (°C में) को पार करने की अनुमति नहीं है:",
+          "options": {
+            "A": {
+              "en": "80",
+              "hi": "80"
+            },
+            "B": {
+              "en": "120",
+              "hi": "120"
+            },
+            "C": {
+              "en": "180",
+              "hi": "180"
+            },
+            "D": {
+              "en": "240",
+              "hi": "240"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Excess wall temperature burns off the lubricating oil film.\nStep 2: In normal operation, interior cylinder wall temperature should not exceed 180°C.",
+          "explanation_hi": "Step 1: सामान्य संचालन में सिलेंडर की दीवार की आंतरिक सतह का तापमान 180°C से अधिक नहीं होना चाहिए।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": 264,
+          "question_en": "What happens when supercharging is done for spark ignition engines?",
+          "question_hi": "स्फुलिंग प्रज्वलन (SI) इंजन में सुपरचार्जिंग किये जाने पर क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Increase knocking",
+              "hi": "नॉकिंग बढ़ जाती है"
+            },
+            "B": {
+              "en": "Decrease knocking",
+              "hi": "नॉकिंग घट जाती है"
+            },
+            "C": {
+              "en": "No effect",
+              "hi": "कोई प्रभाव नहीं"
+            },
+            "D": {
+              "en": "May increase or decrease",
+              "hi": "घट या बढ़ सकती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Supercharging increases pressure and temperature of the compressed air-fuel charge.\nStep 2: In SI engines, this increases the tendency of knocking.",
+          "explanation_hi": "Step 1: सुपरचार्जिंग से SI इंजन में चार्ज का दाब व तापमान बढ़ जाता है, जिससे नॉकिंग बढ़ जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "22/01/2018",
+          "shift": "Evening",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": 265,
+          "question_en": "Which of the following mediums is compressed in a supercharger?",
+          "question_hi": "निम्न में से कौन-सा माध्यम सुपरचार्जर में संकुचित होता है?",
+          "options": {
+            "A": {
+              "en": "Air",
+              "hi": "वायु"
+            },
+            "B": {
+              "en": "Gasoline",
+              "hi": "गैसोलीन"
+            },
+            "C": {
+              "en": "Fuel oil",
+              "hi": "ईंधन तेल"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A supercharger is an air compressor that boosts the density of intake air.",
+          "explanation_hi": "Step 1: सुपरचार्जर में वायु (Air) को संकुचित किया जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Evening",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": 266,
+          "question_en": "Automobile radiator is a heat exchanger of ...... type:",
+          "question_hi": "ऑटोमोबाइल का रेडिएटर ...... प्रकार का हीट एक्सचेंजर होता है:",
+          "options": {
+            "A": {
+              "en": "Counter flow",
+              "hi": "काउंटर प्रवाह"
+            },
+            "B": {
+              "en": "Parallel flow",
+              "hi": "समांतर प्रवाह"
+            },
+            "C": {
+              "en": "Cross flow",
+              "hi": "क्रॉस प्रवाह"
+            },
+            "D": {
+              "en": "Regenerator",
+              "hi": "रिजेनरेटर"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Hot water flows downward through vertical tubes while cool air flows horizontally across them.\nStep 2: Because fluids move perpendicular to each other, it is a cross-flow heat exchanger.",
+          "explanation_hi": "Step 1: इसमें गर्म पानी और ठंडी हवा एक-दूसरे के लंबवत (क्रॉस) बहते हैं।\nStep 2: इसलिए यह क्रॉस प्रवाह प्रकार का हीट एक्सचेंजर है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "01/03/2017",
+          "shift": "10 am",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "set_number": 28,
+      "set_title": "Set 28 - Basic to Medium (Supercharging & Lubrication Systems)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": 267,
+          "question_en": "The atmospheric pressure with rise in altitude decreases:",
+          "question_hi": "ऊँचाई में वृद्धि के साथ वायुमण्डलीय दबाव घटता है:",
+          "options": {
+            "A": {
+              "en": "linearly",
+              "hi": "रैखिक"
+            },
+            "B": {
+              "en": "first slowly and then steeply",
+              "hi": "पहले धीरे-धीरे और फिर तेजी से"
+            },
+            "C": {
+              "en": "first steeply and then gradually",
+              "hi": "पहले तेजी से फिर धीरे-धीरे"
+            },
+            "D": {
+              "en": "unpredictable",
+              "hi": "अप्रत्याशित"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Per the PDF SSC JE key, option (b) 'first slowly and then steeply' is marked correct.",
+          "explanation_hi": "Step 1: PDF उत्तर कुंजी के अनुसार विकल्प B सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Evening",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": 268,
+          "question_en": "The output of a diesel engine can be increased without increasing the engine revolution or size in following way:",
+          "question_hi": "इंजन घूर्णन या आकार को बढ़ाए बिना निम्नलिखित में से किस तरीके द्वारा डीजल इंजन की आउटपुट बढ़ाई जा सकती है?",
+          "options": {
+            "A": {
+              "en": "by feeding more fuel",
+              "hi": "ज्यादा ईंधन देकर"
+            },
+            "B": {
+              "en": "by increasing flywheel size",
+              "hi": "फ्लाई व्हील को बढ़ाकर"
+            },
+            "C": {
+              "en": "by heating incoming air",
+              "hi": "आती हवा को गर्म कर"
+            },
+            "D": {
+              "en": "by supercharging",
+              "hi": "सुपरचार्जिंग द्वारा"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Supercharging packs more air mass into the same cylinder volume.\nStep 2: More fuel can be burnt per cycle, raising output without changing engine speed or size.",
+          "explanation_hi": "Step 1: सुपरचार्जिंग द्वारा आकार या गति बढ़ाए बिना डीजल इंजन का आउटपुट बढ़ाया जा सकता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2017",
+          "exam_date": "04/03/2017",
+          "shift": "2.45 pm",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": 269,
+          "question_en": "What approximate percentage of heat of combustion is lost to the jacket cooling water?",
+          "question_hi": "जैकेट शीतलन जल में लगभग कितने प्रतिशत दहन ऊष्मा की हानि हो जाती है?",
+          "options": {
+            "A": {
+              "en": "5%",
+              "hi": "5%"
+            },
+            "B": {
+              "en": "10%",
+              "hi": "10%"
+            },
+            "C": {
+              "en": "15%",
+              "hi": "15%"
+            },
+            "D": {
+              "en": "25%",
+              "hi": "25%"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In a typical heat balance sheet of an IC engine, roughly 25%–30% of fuel heat is carried away by jacket cooling water.",
+          "explanation_hi": "Step 1: जैकेट शीतलन जल में लगभग 25% दहन ऊष्मा की हानि हो जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 270,
+          "question_en": "In I.C. engine, removing the burnt gases from combustion chamber of engine cylinder is known as:",
+          "question_hi": "आई.सी. इंजन में इंजन सिलेंडर के दहन कक्ष से दग्ध गैसों को निकालने को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "supercharging",
+              "hi": "अधिभरण"
+            },
+            "B": {
+              "en": "detonation",
+              "hi": "अधिस्फोटन"
+            },
+            "C": {
+              "en": "polymerisation",
+              "hi": "बहुलकन"
+            },
+            "D": {
+              "en": "scavenging",
+              "hi": "अपमार्जन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Expelling burnt exhaust gases using fresh incoming air/charge is called scavenging.",
+          "explanation_hi": "Step 1: दहन कक्ष से जली हुई गैसों को बाहर निकालने की क्रिया को अपमार्जन (scavenging) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Evening",
+          "question_type": "Engine Cooling and Supercharging",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 271,
+          "question_en": "Choose the correct answer: S1: High load on engine requires high viscosity lubricating oil. S2: High speed engine requires low viscosity oil.",
+          "question_hi": "सही उत्तर चुनें: S1: इंजन पर उच्च लोड के लिए उच्च श्यानता वाले स्नेहन तेल की आवश्यकता होती है। S2: उच्च चाल इंजन के लिए निम्न श्यानता वाले तेल की आवश्यकता होती है।",
+          "options": {
+            "A": {
+              "en": "S1 is correct but S2 is incorrect",
+              "hi": "S1 सही है लेकिन S2 गलत है"
+            },
+            "B": {
+              "en": "S1 and S2 both are incorrect",
+              "hi": "S1 तथा S2 दोनों गलत हैं"
+            },
+            "C": {
+              "en": "S1 is incorrect but S2 is correct",
+              "hi": "S1 गलत है लेकिन S2 सही है"
+            },
+            "D": {
+              "en": "S1 and S2 both are correct",
+              "hi": "S1 और S2 दोनों सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: High loads squeeze oil films, requiring higher viscosity oil to prevent metal contact (S1 correct).\nStep 2: High speeds need low viscosity oil to minimize viscous drag and flow rapidly (S2 correct).",
+          "explanation_hi": "Step 1: उच्च लोड के लिए गाढ़ा (उच्च श्यानता) और उच्च चाल के लिए पतला (निम्न श्यानता) तेल चाहिए होता है। दोनों कथन सही हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Lubrication",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": 272,
+          "question_en": "In a mist lubricating system, mist of lubricating oil forms when:",
+          "question_hi": "धुंध स्नेहन प्रणाली में, स्नेहक तेल का धुंध बनता है जब:",
+          "options": {
+            "A": {
+              "en": "only fuel vaporises",
+              "hi": "केवल ईंधन वाष्पित होता है"
+            },
+            "B": {
+              "en": "neither oil nor fuel vaporises",
+              "hi": "न तो तेल न ही ईंधन वाष्पित होता है"
+            },
+            "C": {
+              "en": "both oil and fuel vaporise",
+              "hi": "तेल तथा ईंधन दोनों वाष्पित होते हैं"
+            },
+            "D": {
+              "en": "only oil vaporises",
+              "hi": "केवल तेल वाष्पित होता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In 2-stroke engines, oil is premixed with petrol.\nStep 2: Petrol vaporizes easily inside the hot crankcase, leaving fine droplets (mist) of lubricating oil to coat engine parts.",
+          "explanation_hi": "Step 1: धुंध स्नेहन प्रणाली में केवल ईंधन वाष्पित होता है और स्नेहक तेल धुंध (mist) के रूप में बचा रहता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "16/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Lubrication",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": 273,
+          "question_en": "In dry sump lubricating system the capacity of the oil pressure pump compared to oil scavenging pump is always:",
+          "question_hi": "शुष्क संप स्नेहन प्रणाली में ऑयल स्केवेंजिंग पंप की तुलना में ऑयल दाब पंप की क्षमता हमेशा होती है:",
+          "options": {
+            "A": {
+              "en": "Lesser",
+              "hi": "कम"
+            },
+            "B": {
+              "en": "May be lesser or greater",
+              "hi": "कम या ज्यादा हो सकती है"
+            },
+            "C": {
+              "en": "Same",
+              "hi": "बराबर"
+            },
+            "D": {
+              "en": "Greater",
+              "hi": "ज्यादा"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The scavenging pump must keep the sump dry even under steep tilts and foaming.\nStep 2: Therefore, the oil pressure pump capacity is always lesser than the scavenging pump.",
+          "explanation_hi": "Step 1: शुष्क संप प्रणाली में ऑयल दाब पंप की क्षमता स्केवेंजिंग पंप से हमेशा कम होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Lubrication",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": 274,
+          "question_en": "Lubricating oil is insufficient in the case of mist lubricating system when throttle is:",
+          "question_hi": "धुंध स्नेहन प्रणाली के मामले में स्नेहन तेल अपर्याप्त होता है जब थ्रॉटल ...... हो:",
+          "options": {
+            "A": {
+              "en": "50% closed",
+              "hi": "50% बंद"
+            },
+            "B": {
+              "en": "Fully closed",
+              "hi": "पूरी तरह से बंद"
+            },
+            "C": {
+              "en": "Fully open",
+              "hi": "पूरी तरह से खुला"
+            },
+            "D": {
+              "en": "Not depends on the throttle opening",
+              "hi": "थ्रॉटल ओपनिंग पर निर्भर नहीं करता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Oil enters mixed with the fuel.\nStep 2: When the throttle is fully closed (e.g., coasting downhill), fuel flow stops and the engine receives insufficient lubricating oil.",
+          "explanation_hi": "Step 1: जब थ्रॉटल पूरी तरह से बंद होता है तो ईंधन के साथ आने वाला स्नेहक तेल भी अपर्याप्त हो जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Lubrication",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": 275,
+          "question_en": "Which of the following basic component set is required for wet sump lubricating system?",
+          "question_hi": "निम्नलिखित में से कौन-सा मूल घटक सेट वेट सम्प स्नेहक सिस्टम के लिए आवश्यक है?",
+          "options": {
+            "A": {
+              "en": "Oil pump, strainer, pressure regulator, oil filter, breather",
+              "hi": "तेल पंप, छलनी, दाब रेगुलेटर, तेल फिल्टर, ब्रीदर"
+            },
+            "B": {
+              "en": "Oil pump, strainer, temperature regulator, oil filter, breather",
+              "hi": "तेल पंप, छलनी, तापमान रेगुलेटर, तेल फिल्टर, ब्रीदर"
+            },
+            "C": {
+              "en": "Oil compressor, strainer, temperature regulator, oil filter, breather",
+              "hi": "तेल संपीडक, छलनी, तापमान रेगुलेटर, तेल फिल्टर, ब्रीदर"
+            },
+            "D": {
+              "en": "Oil compressor, strainer, pressure regulator, oil filter, breather",
+              "hi": "तेल संपीडक, छलनी, दाब रेगुलेटर, तेल फिल्टर, ब्रीदर"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A wet sump system uses an oil pump (not compressor) and a pressure regulator (not temperature regulator) along with strainer, oil filter, and breather.",
+          "explanation_hi": "Step 1: वेट सम्प स्नेहक प्रणाली में तेल पंप, छलनी, दाब रेगुलेटर, तेल फिल्टर और ब्रीदर आवश्यक होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2022",
+          "exam_date": "14/11/2022",
+          "shift": "Shift-II",
+          "question_type": "Lubrication",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": 276,
+          "question_en": "In a lubrication method, the oil is kept in the crank case sump and splashed by using the end of a connecting rod to various components. This method is called:",
+          "question_hi": "जिस स्नेहन विधि में तेल को क्रैंक केस सम्प में रखा जाता है और संयोजी छड़ के सिरे से विभिन्न घटकों पर छिड़का जाता है, उसे क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Splash lubrication",
+              "hi": "उच्छाल स्नेहन"
+            },
+            "B": {
+              "en": "Pump lubrication",
+              "hi": "पंप स्नेहन"
+            },
+            "C": {
+              "en": "Sump lubrication",
+              "hi": "सम्प स्नेहन"
+            },
+            "D": {
+              "en": "Pressure lubrication",
+              "hi": "दाब स्नेहन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A dipper on the connecting rod big end dips into the sump oil and splashes it onto cylinder walls and bearings.",
+          "explanation_hi": "Step 1: इस विधि को उच्छाल स्नेहन (Splash lubrication) कहते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "11/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Lubrication",
+          "difficulty": "Basic",
+          "source_page": 13
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Engine Cooling and Supercharging",
+      "Fuels, Testing and Performance",
+      "Lubrication"
+    ]
+  }
+}

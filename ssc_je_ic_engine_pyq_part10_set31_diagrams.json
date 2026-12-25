@@ -1,0 +1,196 @@
+{
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(5).PDF",
+  "part": "Part 10 (Set 31 - Bonus Diagram Questions with SVG & image_url)",
+  "sets": [
+    {
+      "set_number": 31,
+      "set_title": "Set 31 - Bonus (Diagram-Based Questions with SVG/Image Placeholder)",
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": 296,
+          "question_en": "In the given T-S diagram of Otto cycle (1-2 isentropic compression, 2-3 vertical-upward curved constant volume heat addition, 3-4 isentropic expansion, 4-1 constant volume heat rejection), which of the following processes is a heat addition process?",
+          "question_hi": "ऑटो चक्र के दिए गए T-S आरेख में (1-2 समएन्ट्रॉपिक संपीडन, 2-3 स्थिर आयतन ऊष्मा योग, 3-4 समएन्ट्रॉपिक प्रसार, 4-1 स्थिर आयतन ऊष्मा निष्कासन), निम्न में से कौन-सी प्रक्रिया ऊष्मा के योग की प्रक्रिया है?",
+          "image_url": "images/q63_otto_ts_diagram.png",
+          "diagram_svg": "<svg viewBox='0 0 260 180' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='150' x2='240' y2='150' stroke='black' stroke-width='2'/><line x1='30' y1='150' x2='30' y2='15' stroke='black' stroke-width='2'/><text x='230' y='168' font-size='12'>S</text><text x='12' y='25' font-size='12'>T</text><line x1='70' y1='130' x2='70' y2='85' stroke='blue' stroke-width='2'/><path d='M70,85 Q120,55 180,30' fill='none' stroke='red' stroke-width='2'/><line x1='180' y1='30' x2='180' y2='95' stroke='blue' stroke-width='2'/><path d='M180,95 Q130,115 70,130' fill='none' stroke='green' stroke-width='2'/><text x='58' y='138' font-size='11'>1</text><text x='58' y='83' font-size='11'>2</text><text x='186' y='32' font-size='11'>3</text><text x='186' y='100' font-size='11'>4</text></svg>",
+          "options": {
+            "A": {
+              "en": "1-2",
+              "hi": "1-2"
+            },
+            "B": {
+              "en": "4-1",
+              "hi": "4-1"
+            },
+            "C": {
+              "en": "2-3",
+              "hi": "2-3"
+            },
+            "D": {
+              "en": "3-4",
+              "hi": "3-4"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: On a T-S diagram, vertical lines represent isentropic (constant entropy) processes (1-2 compression, 3-4 expansion).\nStep 2: Heat addition happens as temperature and entropy both rise along constant-volume curve 2-3.",
+          "explanation_hi": "Step 1: T-S आरेख पर सीधी खड़ी रेखाएँ समएन्ट्रॉपिक प्रक्रम (1-2 और 3-4) दर्शाती हैं।\nStep 2: तापमान और एन्ट्रॉपी दोनों 2-3 के दौरान बढ़ते हैं, इसलिए 2-3 ऊष्मा योग प्रक्रिया है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2023",
+          "exam_date": "09/10/2023",
+          "shift": "1pm-3pm",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 16
+        },
+        {
+          "id": 297,
+          "question_en": "Which of the following P-V diagrams represents the working of an ideal Otto cycle?",
+          "question_hi": "निम्न में से कौन-सा आलेख (P-V) पैमाने पर एक आदर्श ओटो चक्र के कामकाज का प्रतिनिधित्व करता है?",
+          "image_url": "images/q102_otto_pv_diagram.png",
+          "diagram_svg": "<svg viewBox='0 0 260 180' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='150' x2='240' y2='150' stroke='black' stroke-width='2'/><line x1='30' y1='150' x2='30' y2='15' stroke='black' stroke-width='2'/><text x='230' y='168' font-size='12'>V</text><text x='12' y='25' font-size='12'>P</text><path d='M190,130 Q120,120 75,85' fill='none' stroke='blue' stroke-width='2'/><line x1='75' y1='85' x2='75' y2='30' stroke='red' stroke-width='2'/><path d='M75,30 Q120,75 190,105' fill='none' stroke='blue' stroke-width='2'/><line x1='190' y1='105' x2='190' y2='130' stroke='green' stroke-width='2'/><text x='195' y='135' font-size='11'>1</text><text x='62' y='88' font-size='11'>2</text><text x='62' y='32' font-size='11'>3</text><text x='195' y='105' font-size='11'>4</text></svg>",
+          "options": {
+            "A": {
+              "en": "Constant pressure heat addition graph (Diesel cycle)",
+              "hi": "स्थिर दाब ऊष्मा योग ग्राफ (डीजल चक्र)"
+            },
+            "B": {
+              "en": "Dual cycle graph with 5 processes",
+              "hi": "5 प्रक्रम वाला दोहरा चक्र ग्राफ"
+            },
+            "C": {
+              "en": "Carnot cycle graph",
+              "hi": "कार्नोट चक्र ग्राफ"
+            },
+            "D": {
+              "en": "Two vertical constant-volume lines (2-3, 4-1) and two curved adiabatic lines (1-2, 3-4)",
+              "hi": "दो लंबवत स्थिर-आयतन रेखाएँ (2-3, 4-1) और दो वक्र रूद्धोष्म रेखाएँ (1-2, 3-4)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: An ideal Otto cycle consists of two reversible adiabatic processes (1-2 compression, 3-4 expansion).\nStep 2: Heat addition (2-3) and heat rejection (4-1) appear as vertical constant-volume lines on the P-V plane.",
+          "explanation_hi": "Step 1: आदर्श ओटो चक्र में दो प्रतिवर्ती रूद्धोष्म (1-2, 3-4) और दो स्थिर आयतन (2-3, 4-1) प्रक्रम होते हैं।\nStep 2: P-V ग्राफ पर स्थिर आयतन प्रक्रम सीधी खड़ी रेखाओं के रूप में दिखते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 25
+        },
+        {
+          "id": 298,
+          "question_en": "In the standard P-V diagram containing Otto, Diesel, and Dual cycle paths, which denoted path is followed by the Otto cycle?",
+          "question_hi": "नीचे दिए गए P-V आरेख में ओटो चक्र द्वारा कौन-सा रास्ता अनुगमन किया जाता है?",
+          "image_url": "images/q118_otto_pv_path.png",
+          "diagram_svg": "",
+          "options": {
+            "A": {
+              "en": "1-2-4-7-1",
+              "hi": "1-2-4-7-1"
+            },
+            "B": {
+              "en": "1-2-3-5-7-1",
+              "hi": "1-2-3-5-7-1"
+            },
+            "C": {
+              "en": "1-2-6-7-1",
+              "hi": "1-2-6-7-1"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Path 1-2 is isentropic compression.\nStep 2: Path 2-4 is constant volume heat addition, 4-7 is isentropic expansion, and 7-1 is constant volume heat rejection—forming the Otto cycle (1-2-4-7-1).",
+          "explanation_hi": "Step 1: 1-2 रूद्धोष्म संपीडन, 2-4 नियत आयतन पर ऊष्मा योग, 4-7 रूद्धोष्म प्रसार और 7-1 नियत आयतन पर ऊष्मा निष्कासन है।\nStep 2: इसलिए ओटो चक्र का पथ 1-2-4-7-1 है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "27/01/2018",
+          "shift": "Morning",
+          "question_type": "Spark Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 29
+        },
+        {
+          "id": 299,
+          "question_en": "Which denoted path is followed by the Diesel Cycle in the standard P-V diagram?",
+          "question_hi": "नीचे दिए गए P-V आरेख में डीजल चक्र द्वारा कौन-सा पथ लिया जाता है?",
+          "image_url": "images/q171_diesel_pv_path.png",
+          "diagram_svg": "",
+          "options": {
+            "A": {
+              "en": "1-2-4-7-1",
+              "hi": "1-2-4-7-1"
+            },
+            "B": {
+              "en": "1-2-3-5-7-1",
+              "hi": "1-2-3-5-7-1"
+            },
+            "C": {
+              "en": "1-2-6-7-1",
+              "hi": "1-2-6-7-1"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In the combined diagram, 1-2-4-7-1 is Otto cycle and 1-2-3-5-7-1 is Dual cycle.\nStep 2: Path 1-2-6-7-1 has constant-pressure heat addition (2-6), representing the Diesel cycle.",
+          "explanation_hi": "Step 1: 1-2-4-7-1 ऑटो चक्र है और 1-2-3-5-7-1 दोहरा चक्र है।\nStep 2: 1-2-6-7-1 में 2-6 स्थिर दाब पर ऊष्मा योग है, इसलिए यह डीजल चक्र का पथ है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 41
+        },
+        {
+          "id": 300,
+          "question_en": "Which denoted path is followed by the dual cycle in the standard P-V diagram?",
+          "question_hi": "नीचे दिए गए P-V आरेख में दोहरा चक्र द्वारा कौन-सा रास्ता अनुगमन किया जाता है?",
+          "image_url": "images/q185_dual_pv_path.png",
+          "diagram_svg": "",
+          "options": {
+            "A": {
+              "en": "1-2-4-7-1",
+              "hi": "1-2-4-7-1"
+            },
+            "B": {
+              "en": "1-2-3-5-7-1",
+              "hi": "1-2-3-5-7-1"
+            },
+            "C": {
+              "en": "1-2-6-7-1",
+              "hi": "1-2-6-7-1"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Dual cycle has 5 processes: isentropic compression (1-2), constant-volume heat addition (2-3), constant-pressure heat addition (3-5), isentropic expansion (5-7), and constant-volume heat rejection (7-1).\nStep 2: Hence, the Dual cycle path is 1-2-3-5-7-1.",
+          "explanation_hi": "Step 1: दोहरे चक्र में 5 प्रक्रियाएँ होती हैं: 1-2 संपीडन, 2-3 स्थिर आयतन ऊष्मा योग, 3-5 स्थिर दाब ऊष्मा योग, 5-7 प्रसार, 7-1 ऊष्मा निष्कासन।\nStep 2: इसलिए सही पथ 1-2-3-5-7-1 है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "29/01/2018",
+          "shift": "Morning",
+          "question_type": "Compression Ignition Engine",
+          "difficulty": "Advanced",
+          "source_page": 45
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 1,
+    "total_questions": 5,
+    "types_covered": [
+      "Spark Ignition Engine",
+      "Compression Ignition Engine"
+    ]
+  }
+}

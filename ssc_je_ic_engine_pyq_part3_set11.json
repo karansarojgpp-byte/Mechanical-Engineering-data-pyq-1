@@ -1,0 +1,350 @@
+{
+  "source_pdf": "SSC_JE_Mechanical_ENGINEERING_CHAPTERWISE_SOLVED_PAPERS_Hindi_Medium (1)(5).PDF",
+  "part": "Part 3 (Set 11)",
+  "sets": [
+    {
+      "set_number": 11,
+      "set_title": "Set 11 - Medium to Advanced (IC Engine & Spark Ignition Remaining PYQs)",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": 101,
+          "question_en": "Which of the following assumptions is the most relevant in air-standard cycle analysis?",
+          "question_hi": "निम्नलिखित में से कौन सी अवधारणा वायु मानक चक्र विश्लेषण में सबसे अधिक विश्वसनीय है?",
+          "options": {
+            "A": {
+              "en": "All the processes within the cycle are irreversible",
+              "hi": "चक्र के अन्तर्गत सभी प्रक्रम अप्रतिवर्ती है"
+            },
+            "B": {
+              "en": "Working fluid is a fixed mass",
+              "hi": "कार्यकारी तरल का एक स्थिर द्रव्यमान होता है"
+            },
+            "C": {
+              "en": "Specific heat of air changes during the cycle",
+              "hi": "चक्र के दौरान वायु का विशिष्ट ऊष्मा परिवर्तित होता है"
+            },
+            "D": {
+              "en": "Cycle is assumed to be an open cycle",
+              "hi": "चक्र को एक खुला चक्र माना जाता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Air-standard cycles treat the engine as a closed cycle.\nStep 2: A fixed mass of pure dry air acts as the working fluid throughout the cycle with constant specific heat and reversible processes.",
+          "explanation_hi": "Step 1: वायु मानक चक्र को एक बंद चक्र माना जाता है।\nStep 2: इसमें कार्यकारी तरल (शुद्ध शुष्क वायु) का द्रव्यमान स्थिर (fixed mass) रहता है और सभी प्रक्रम प्रतिवर्ती होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2021",
+          "exam_date": "22/03/2021",
+          "shift": "Shift-I",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": 102,
+          "question_en": "Air standard Otto cycle consists of:",
+          "question_hi": "वायु मानक ऑटो चक्र ....... से मिलकर बना होता है।",
+          "options": {
+            "A": {
+              "en": "two constant volumes and two constant entropy processes",
+              "hi": "दो स्थिर आयतन व दो स्थिर एन्ट्रॉपी प्रक्रम"
+            },
+            "B": {
+              "en": "two constant pressures and two constant entropy processes",
+              "hi": "दो स्थिर दाब व दो स्थिर एन्ट्रॉपी प्रक्रम"
+            },
+            "C": {
+              "en": "two adiabatic and two isothermal processes",
+              "hi": "दो रूद्धोष्म व दो समतापी प्रक्रम"
+            },
+            "D": {
+              "en": "two constant pressures and two constant volume processes",
+              "hi": "दो स्थिर दाब व दो स्थिर आयतन प्रक्रम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The ideal Otto cycle has 4 reversible processes.\nStep 2: Two are isentropic (constant entropy) and two are isochoric (constant volume).",
+          "explanation_hi": "Step 1: वायु मानक ऑटो चक्र में 4 प्रक्रम होते हैं।\nStep 2: इनमें दो स्थिर आयतन (V = constant) और दो स्थिर एन्ट्रॉपी (S = constant) प्रक्रम होते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2020",
+          "exam_date": "27/10/2020",
+          "shift": "Shift-I",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 103,
+          "question_en": "Select the incorrect statement from below:",
+          "question_hi": "निम्नलिखित विकल्पों में से गलत कथन का चयन करें।",
+          "options": {
+            "A": {
+              "en": "Piston pin is used to connect piston and the connecting rod",
+              "hi": "पिस्टन और कनेक्टिंग रॉड को जोड़ने के लिए पिस्टन पिन का उपयोग किया जाता है"
+            },
+            "B": {
+              "en": "Piston rings are present to prevent gases of combustion from leaking out",
+              "hi": "दहन की गैसों को बाहर निकलने से रोकने के लिए पिस्टन रिंग मौजूद होते हैं"
+            },
+            "C": {
+              "en": "Suitable thickness of the top of the piston is needed to provide sufficient bearing area for side load",
+              "hi": "साइड लोड के लिए पर्याप्त बियरिंग क्षेत्रफल प्रदान करने के लिए पिस्टन के शीर्ष की उपयुक्त मोटाई आवश्यक होती है"
+            },
+            "D": {
+              "en": "Oil rings are present to seal the combustion space from leakage of oil",
+              "hi": "दहन स्थान को तेल के रिसाव से सील करने के लिए ऑयल रिंग मौजूद होते हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The piston top (crown) thickness is designed to withstand high gas pressure and thermal stresses.\nStep 2: Side thrust/load is borne by the piston skirt, not the top thickness.",
+          "explanation_hi": "Step 1: पिस्टन के शीर्ष की मोटाई दहन गैसों के दाब और तापमान को सहने के लिए दी जाती है।\nStep 2: साइड लोड के लिए पिस्टन स्कर्ट का उपयोग होता है, शीर्ष की मोटाई का नहीं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "25/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": 104,
+          "question_en": "The compression ratio of an IC engine is defined as:",
+          "question_hi": "IC इंजन के संपीडन अनुपात को ....... के रूप में परिभाषित किया जाता है।",
+          "options": {
+            "A": {
+              "en": "Swept volume / Clearance volume",
+              "hi": "प्रसर्पित आयतन / अस्पर्शी आयतन"
+            },
+            "B": {
+              "en": "Clearance volume / Swept volume",
+              "hi": "अस्पर्शी आयतन / प्रसर्पित आयतन"
+            },
+            "C": {
+              "en": "1 + (Swept volume / Clearance volume)",
+              "hi": "1 + (प्रसर्पित आयतन / अस्पर्शी आयतन)"
+            },
+            "D": {
+              "en": "1 + (Clearance volume / Swept volume)",
+              "hi": "1 + (अस्पर्शी आयतन / प्रसर्पित आयतन)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Compression ratio r_c = (V_s + V_c) / V_c.\nStep 2: Splitting the fraction gives r_c = 1 + (V_s / V_c).",
+          "explanation_hi": "Step 1: संपीडन अनुपात = (स्वेप्ट आयतन + अवकाश आयतन) / अवकाश आयतन।\nStep 2: इसे 1 + (स्वेप्ट आयतन / अवकाश आयतन) लिखा जाता है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2019",
+          "exam_date": "27/09/2019",
+          "shift": "Shift-II",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 105,
+          "question_en": "Which of the following factors contribute towards detonation in an engine?",
+          "question_hi": "निम्नलिखित में से कौन सा कारक इंजन में ध्वनि (detonation) के लिए सबसे ज्यादा अभिदायक है?",
+          "options": {
+            "A": {
+              "en": "Engine overheating",
+              "hi": "इंजन अधिक गर्म होना"
+            },
+            "B": {
+              "en": "High compression ratio",
+              "hi": "उच्च संपीडन अनुपात"
+            },
+            "C": {
+              "en": "Lean fuel mixture",
+              "hi": "पतला ईंधन मिश्रण"
+            },
+            "D": {
+              "en": "All option are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Overheating, excessive compression ratio, and lean mixtures raise end-gas temperature and auto-ignition tendency.\nStep 2: Therefore, all listed factors contribute to detonation.",
+          "explanation_hi": "Step 1: इंजन अधिक गर्म होने, उच्च संपीडन अनुपात और पतले ईंधन मिश्रण से अंत-गैस का तापमान बढ़ता है।\nStep 2: इसलिए ये तीनों कारक डेटोनेशन (नॉकिंग) को बढ़ावा देते हैं।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": 106,
+          "question_en": "Which cycle has heat addition process carried at both constant pressure and constant volume?",
+          "question_hi": "किस चक्र में सतत दबाव और सतत आयतन दोनों में ऊष्मा संयोजन प्रक्रिया की जाती है?",
+          "options": {
+            "A": {
+              "en": "Carnot cycle",
+              "hi": "कार्नोट चक्र"
+            },
+            "B": {
+              "en": "Diesel cycle",
+              "hi": "डीजल चक्र"
+            },
+            "C": {
+              "en": "Dual cycle",
+              "hi": "ड्यूल चक्र"
+            },
+            "D": {
+              "en": "Otto cycle",
+              "hi": "ओटो चक्र"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Otto adds heat at constant volume; Diesel adds heat at constant pressure.\nStep 2: The Dual cycle adds heat partly at constant volume and partly at constant pressure.",
+          "explanation_hi": "Step 1: ऑटो चक्र में स्थिर आयतन पर और डीजल चक्र में स्थिर दाब पर ऊष्मा दी जाती है।\nStep 2: ड्यूल चक्र में दोनों (स्थिर आयतन और स्थिर दाब) पर ऊष्मा जोड़ी जाती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "25/01/2018",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 107,
+          "question_en": "Why the study of air standard cycle is processed?",
+          "question_hi": "हवा मानक चक्र के अध्ययन का प्रस्ताव क्यों हुआ?",
+          "options": {
+            "A": {
+              "en": "To simplify analysis of I.C. engine",
+              "hi": "आईसी इंजन के विश्लेषण को आसान बनाने के लिए"
+            },
+            "B": {
+              "en": "To increase the efficiency of I.C. engine",
+              "hi": "आईसी इंजन की दक्षता बढ़ाने के लिए"
+            },
+            "C": {
+              "en": "To know the forces acting on the engine",
+              "hi": "इंजन पर लगने वाले बलों का पता करने के लिए"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Actual IC engine cycles are complex due to combustion, dissociation, and variable fluid properties.\nStep 2: Air-standard cycles use ideal assumptions to simplify thermodynamic analysis.",
+          "explanation_hi": "Step 1: वास्तविक IC इंजन चक्र का विश्लेषण बहुत जटिल होता है।\nStep 2: वायु मानक चक्र की कल्पना विश्लेषण को आसान बनाने के लिए की गई।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 108,
+          "question_en": "Which of the following gas is used as a working medium in air standard cycle?",
+          "question_hi": "निम्नलिखित में से कौन सा गैस वायु मानक चक्र में माध्यम के रूप में प्रयोग किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Ideal gas",
+              "hi": "आदर्श गैस"
+            },
+            "B": {
+              "en": "Natural gas",
+              "hi": "प्राकृतिक गैस"
+            },
+            "C": {
+              "en": "Perfect gas",
+              "hi": "उत्तम गैस"
+            },
+            "D": {
+              "en": "Real gas",
+              "hi": "वास्तविक गैस"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In air standard cycles, air obeys PV = mRT.\nStep 2: Per the SSC JE answer key in the PDF, perfect gas (उत्तम गैस) is selected as the working medium.",
+          "explanation_hi": "Step 1: वायु मानक चक्र में हवा बॉयल व चार्ल्स के नियमों का पालन करती है।\nStep 2: PDF में दिए गए आयोग के उत्तर के अनुसार उत्तम गैस (Perfect gas) सही है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": 109,
+          "question_en": "How does self ignition temperature of petrol compare to that of diesel?",
+          "question_hi": "पेट्रोल का स्वतः प्रज्वलन तापमान डीजल की तुलना में कितना होता है?",
+          "options": {
+            "A": {
+              "en": "Higher",
+              "hi": "उच्चतर"
+            },
+            "B": {
+              "en": "Lower",
+              "hi": "कम"
+            },
+            "C": {
+              "en": "Same",
+              "hi": "समान"
+            },
+            "D": {
+              "en": "Insufficient data",
+              "hi": "अपर्याप्त तथ्य"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Petrol has a self-ignition temperature around 250–280°C.\nStep 2: Diesel has a self-ignition temperature around 210°C, so petrol's is higher.",
+          "explanation_hi": "Step 1: पेट्रोल का स्वतः प्रज्वलन तापमान 250 से 280°C होता है।\nStep 2: डीजल का लगभग 210°C होता है, इसलिए पेट्रोल का अधिक (उच्चतर) है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Morning",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 110,
+          "question_en": "Increasing the compression ratio beyond a certain limit results in:",
+          "question_hi": "एक निश्चित सीमा से परे संपीडन अनुपात बढ़ाने का परिणाम ...... होता है।",
+          "options": {
+            "A": {
+              "en": "delay in fuel burning",
+              "hi": "ईंधन जलने में देरी"
+            },
+            "B": {
+              "en": "engine knocking",
+              "hi": "इंजन खटखटाहट (नॉकिंग)"
+            },
+            "C": {
+              "en": "excessive heat in the engine",
+              "hi": "इंजन में अत्यधिक ऊष्मा"
+            },
+            "D": {
+              "en": "high fuel consumption",
+              "hi": "उच्च ईंधन खपत"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Increasing compression ratio raises cylinder pressure and temperature at the end of compression.\nStep 2: Beyond a certain limit, the unburnt mixture auto-ignites prematurely, causing knocking.",
+          "explanation_hi": "Step 1: संपीडन अनुपात बहुत ज़्यादा बढ़ाने से तापमान व दाब सीमा से ऊपर चला जाता है।\nStep 2: इससे इंजन में खटखटाहट (knocking) की समस्या पैदा होती है।",
+          "exam_name": "SSC JE",
+          "exam_year": "2018",
+          "exam_date": "24/01/2018",
+          "shift": "Evening",
+          "question_type": "Introduction to Internal Combustion Engine",
+          "difficulty": "Basic",
+          "source_page": 10
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 1,
+    "total_questions": 10,
+    "types_covered": [
+      "Introduction to Internal Combustion Engine"
+    ]
+  }
+}
