@@ -1,0 +1,1427 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_en": "Steam Condenser",
+    "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+    "subject_en": "Power Plant Engineering",
+    "subject_hi": "पावर प्लांट इंजीनियरिंग (Power Plant Engineering)",
+    "total_questions": 28,
+    "difficulty_breakdown": {
+      "Basic": 20,
+      "Medium": 8
+    },
+    "types_breakdown": {
+      "Conceptual": 19,
+      "Numerical": 9
+    },
+    "answer_distribution": {
+      "A": 7,
+      "B": 9,
+      "C": 7,
+      "D": 5
+    },
+    "options_balanced": true
+  },
+  "questions": [
+    {
+      "id": "PPE-P2-S06-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Surface vs Jet Condenser",
+      "topic_hi": "सतह बनाम जेट संघनित्र",
+      "question_en": "Why are surface condensers preferred over jet condensers in large modern thermal power plants?",
+      "question_hi": "बड़े आधुनिक थर्मल पावर प्लांट में जेट संघनित्र की तुलना में सतह संघनित्र (surface condenser) को क्यों प्राथमिकता दी जाती है?",
+      "options": {
+        "A": {
+          "en": "Condensate does not mix with cooling water and can be reused directly in the boiler",
+          "hi": "संघनित जल ठंडा करने वाले पानी में नहीं मिलता और सीधे बॉयलर में पुनः उपयोग किया जा सकता है"
+        },
+        "B": {
+          "en": "Jet condensers cannot operate below 100 bar",
+          "hi": "जेट संघनित्र 100 bar से नीचे काम नहीं करते"
+        },
+        "C": {
+          "en": "Surface condensers need no circulating water pump",
+          "hi": "सतह संघनित्र में किसी जल पम्प की आवश्यकता नहीं होती"
+        },
+        "D": {
+          "en": "Surface condensers have lower initial capital cost",
+          "hi": "सतह संघनित्र की प्रारंभिक लागत कम होती है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Surface condenser = shell-and-tube heat exchanger (indirect contact). Step 2: Keeps treated demineralized boiler water separate from raw cooling water. Step 3: Jet condenser mixes both.",
+      "explanation_hi": "Step 1: सतह संघनित्र में भाप और ठंडा पानी अलग-अलग रहते हैं। Step 2: इससे शुद्ध बॉयलर जल दूषित नहीं होता और सीधे फिर उपयोग होता है। Step 3: जेट संघनित्र में दोनों मिल जाते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P2-S06-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Vacuum Efficiency",
+      "topic_hi": "निर्वात दक्षता (Vacuum Efficiency)",
+      "question_en": "In a steam condenser, if the barometric reading is 760 mm Hg, actual vacuum is 700 mm Hg, and partial pressure of steam at condenser temperature is 40 mm Hg, what is the vacuum efficiency?",
+      "question_hi": "एक संघनित्र में बैरोमीटर रीडिंग 760 mm Hg, वास्तविक निर्वात 700 mm Hg और भाप का आंशिक दाब 40 mm Hg है। निर्वात दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "97.2%",
+          "hi": "97.2%"
+        },
+        "B": {
+          "en": "88.5%",
+          "hi": "88.5%"
+        },
+        "C": {
+          "en": "92.1%",
+          "hi": "92.1%"
+        },
+        "D": {
+          "en": "95.0%",
+          "hi": "95.0%"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_vac = Actual vacuum / (Barometric pressure - Saturation steam pressure). Step 2: 700 / (760 - 40) = 700 / 720 = 0.9722 = 97.2%. Step 3: Divide by 720, not 760.",
+      "explanation_hi": "Step 1: दक्षता = वास्तविक निर्वात / (बैरोमीटर दाब - भाप दाब)। Step 2: 700 / (760 - 40) = 700 / 720 = 97.2%। Step 3: हर में 760 नहीं, 720 रखें।",
+      "formula_used": "\\eta_{vac} = \\frac{V_{act}}{P_b - P_s}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P3-S10-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Air Leakage",
+      "topic_hi": "संघनित्र में वायु रिसाव",
+      "question_en": "What is the immediate effect of air leaking into a steam condenser?",
+      "question_hi": "भाप संघनित्र में हवा के रिसाव (air leakage) का तत्काल प्रभाव क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Steam saturation temperature rises above boiler temperature",
+          "hi": "भाप संतृप्ति तापमान बॉयलर तापमान से अधिक हो जाता है"
+        },
+        "B": {
+          "en": "Vacuum drops, heat transfer decreases, and cooling water requirement rises",
+          "hi": "निर्वात गिरता है, ऊष्मा अंतरण घटता है और शीतलन जल की आवश्यकता बढ़ती है"
+        },
+        "C": {
+          "en": "Condensate pump stops needing power",
+          "hi": "कंडेनसेट पम्प को बिजली की आवश्यकता नहीं रहती"
+        },
+        "D": {
+          "en": "Vacuum increases and turbine output rises",
+          "hi": "निर्वात बढ़ता है और टरबाइन आउटपुट बढ़ता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Dalton's law: P_total = P_steam + P_air. Step 2: Extra P_air raises back-pressure (lowers vacuum) and blankets tubes, hurting heat transfer. Step 3: Requires an air extraction pump/ejector.",
+      "explanation_hi": "Step 1: डाल्टन नियम: कुल दाब = भाप दाब + वायु दाब। Step 2: हवा आने से निर्वात घटता है और ऊष्मा अंतरण खराब होता है। Step 3: इसके लिए एयर इजेक्टर लगाते हैं।",
+      "formula_used": "P_c = P_s + P_a",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P3-S10-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Efficiency",
+      "topic_hi": "संघनित्र दक्षता",
+      "question_en": "In a surface condenser, cooling water enters at 20 C and leaves at 35 C. If the saturation temperature corresponding to condenser vacuum is 40 C, what is the condenser efficiency?",
+      "question_hi": "एक सतह संघनित्र में ठंडा पानी 20 C पर प्रवेश करता है और 35 C पर निकलता है। यदि संघनित्र निर्वात का संतृप्ति तापमान 40 C है, तो संघनित्र दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "B": {
+          "en": "75%",
+          "hi": "75%"
+        },
+        "C": {
+          "en": "87.5%",
+          "hi": "87.5%"
+        },
+        "D": {
+          "en": "60%",
+          "hi": "60%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: eta_cond = (T_out - T_in) / (T_sat - T_in). Step 2: (35 - 20) / (40 - 20) = 15 / 20 = 0.75 = 75%. Step 3: Quick ratio 3/4 = 75%.",
+      "explanation_hi": "Step 1: η_cond = (T_out - T_in) / (T_sat - T_in)। Step 2: (35 - 20) / (40 - 20) = 15 / 20 = 75%। Step 3: 3/4 = 75%।",
+      "formula_used": "\\eta_{cond} = \\frac{T_{w,out} - T_{w,in}}{T_{sat} - T_{w,in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P4-S13-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Cooling Tower Range",
+      "topic_hi": "कूलिंग टावर रेंज",
+      "question_en": "Warm water enters a cooling tower at 42 C and leaves at 30 C while ambient wet-bulb temperature is 24 C. What are the cooling tower 'range' and 'approach'?",
+      "question_hi": "एक कूलिंग टावर में गर्म पानी 42 C पर प्रवेश करता है और 30 C पर निकलता है, जबकि परिवेशी वेट-बल्ब तापमान 24 C है। कूलिंग टावर की 'रेंज' और 'अप्रोच' क्रमशः क्या हैं?",
+      "options": {
+        "A": {
+          "en": "Range = 12 C, Approach = 18 C",
+          "hi": "रेंज = 12 C, अप्रोच = 18 C"
+        },
+        "B": {
+          "en": "Range = 6 C, Approach = 12 C",
+          "hi": "रेंज = 6 C, अप्रोच = 12 C"
+        },
+        "C": {
+          "en": "Range = 18 C, Approach = 6 C",
+          "hi": "रेंज = 18 C, अप्रोच = 6 C"
+        },
+        "D": {
+          "en": "Range = 12 C, Approach = 6 C",
+          "hi": "रेंज = 12 C, अप्रोच = 6 C"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Range = T_in - T_out = 42 - 30 = 12 C. Step 2: Approach = T_out - T_wb = 30 - 24 = 6 C. Step 3: Effectiveness = Range / (Range + Approach) = 12/18 = 66.7%.",
+      "explanation_hi": "Step 1: रेंज = प्रवेश ताप - निकास ताप = 42 - 30 = 12 C। Step 2: अप्रोच = निकास ताप - WBT = 30 - 24 = 6 C। Step 3: दक्षता = 12/(12+6) = 66.7%।",
+      "formula_used": "\\text{Range} = T_{in} - T_{out}, \\; \\text{Approach} = T_{out} - T_{wb}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P4-S13-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Barometric Condenser",
+      "topic_hi": "बैरोमेट्रिक संघनित्र",
+      "question_en": "What is the minimum vertical height of the tail pipe above the hotwell in a barometric (high-level) jet condenser to drain water by gravity without an extraction pump?",
+      "question_hi": "बिना निकास पम्प के गुरुत्वाकर्षण द्वारा पानी निकालने के लिए बैरोमेट्रिक (हाई-लेवल) जेट संघनित्र में टेल पाइप की न्यूनतम ऊर्ध्वाधर ऊँचाई लगभग कितनी रखी जाती है?",
+      "options": {
+        "A": {
+          "en": "About 1.0 m",
+          "hi": "लगभग 1.0 m"
+        },
+        "B": {
+          "en": "About 10.3 m",
+          "hi": "लगभग 10.3 m"
+        },
+        "C": {
+          "en": "About 2.5 m",
+          "hi": "लगभग 2.5 m"
+        },
+        "D": {
+          "en": "About 5.0 m",
+          "hi": "लगभग 5.0 m"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Atmospheric pressure supports a 10.33 m column of water. Step 2: Tail pipe > 10.3 m prevents water from being sucked up into the turbine under vacuum. Step 3: Eliminates the need for a condensate extraction pump.",
+      "explanation_hi": "Step 1: वायुमंडलीय दाब लगभग 10.33 m पानी के स्तंभ को संभालता है। Step 2: 10.3 m से अधिक ऊँचाई से पानी निर्वात के कारण ऊपर नहीं चढ़ता। Step 3: इसमें निकास पम्प नहीं लगता।",
+      "formula_used": "H \\ge \\frac{P_{atm}}{\\rho g} \\approx 10.33\\text{ m}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P5-S15-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Hotwell",
+      "topic_hi": "हॉटवेल (Hotwell)",
+      "question_en": "What is stored inside the hotwell of a steam condenser system?",
+      "question_hi": "भाप संघनित्र प्रणाली के हॉटवेल (hotwell) के अंदर क्या जमा रहता है?",
+      "options": {
+        "A": {
+          "en": "Warm condensed steam (condensate) ready to be pumped back to the boiler",
+          "hi": "गर्म संघनित जल (condensate) जिसे बॉयलर में वापस पम्प किया जाना है"
+        },
+        "B": {
+          "en": "Dry flue gas",
+          "hi": "शुष्क फ्लू गैस"
+        },
+        "C": {
+          "en": "Lubricating oil for the turbine",
+          "hi": "टरबाइन के लिए स्नेहक तेल"
+        },
+        "D": {
+          "en": "Pulverised coal dust",
+          "hi": "चूर्णित कोयला धूल"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Condensate leaves condenser -> hotwell -> boiler feed pump. Step 2: Acts as a buffer storage tank for pure warm feedwater. Step 3: Saves fuel because water is already warm.",
+      "explanation_hi": "Step 1: संघनित जल हॉटवेल में जमा होता है और वहाँ से बॉयलर फीड पम्प में जाता है। Step 2: यह शुद्ध गर्म पानी का बफर टैंक है। Step 3: इससे ईंधन की बचत होती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P6-S18-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Air Ejector",
+      "topic_hi": "एयर इजेक्टर",
+      "question_en": "In a steam condenser, what is the role of a steam-jet air ejector?",
+      "question_hi": "भाप संघनित्र में स्टीम-जेट एयर इजेक्टर का क्या कार्य होता है?",
+      "options": {
+        "A": {
+          "en": "To pump liquid coal slurry into the boiler",
+          "hi": "कोयला घोल बॉयलर में पम्प करना"
+        },
+        "B": {
+          "en": "To spray superheated steam into the furnace",
+          "hi": "भट्ठी में अतितापित भाप छिड़कना"
+        },
+        "C": {
+          "en": "To cool the turbine bearing oil",
+          "hi": "टरबाइन बेयरिंग ऑयल ठंडा करना"
+        },
+        "D": {
+          "en": "To continuously extract non-condensable air to maintain high vacuum",
+          "hi": "उच्च निर्वात बनाए रखने के लिए अ-संघननीय वायु को लगातार बाहर निकालना"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Air cannot condense and spoils vacuum. Step 2: High-velocity steam jet entrains air from the condenser and exhausts it. Step 3: Simple, reliable, no moving parts.",
+      "explanation_hi": "Step 1: हवा संघनित नहीं होती और निर्वात बिगाड़ती है। Step 2: स्टीम जेट इजेक्टर हवा को खींचकर बाहर निकालता है। Step 3: इसमें कोई गतिशील भाग नहीं होता।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P6-S18-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Cooling Water Requirement",
+      "topic_hi": "शीतलन जल आवश्यकता",
+      "question_en": "In a surface condenser, if steam enters at enthalpy $h_1 = 2500\\text{ kJ/kg}$ and leaves as condensate at $h_f = 200\\text{ kJ/kg}$, while cooling water temperature rises by $10^\\circ\\text{C}$ ($c_w = 4.2\\text{ kJ/kg-K}$), approximately how much cooling water is needed per kg of steam?",
+      "question_hi": "एक सतह संघनित्र में भाप 2500 kJ/kg पर प्रवेश करती है और 200 kJ/kg पर संघनित जल बनकर निकलती है। यदि शीतलन जल का तापमान 10 C बढ़ता है ($c_w = 4.2\\text{ kJ/kg-K}$), तो प्रति kg भाप लगभग कितना शीतलन जल चाहिए?",
+      "options": {
+        "A": {
+          "en": "12.4 kg",
+          "hi": "12.4 kg"
+        },
+        "B": {
+          "en": "95.2 kg",
+          "hi": "95.2 kg"
+        },
+        "C": {
+          "en": "25.0 kg",
+          "hi": "25.0 kg"
+        },
+        "D": {
+          "en": "54.8 kg",
+          "hi": "54.8 kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: m_w * c_w * delta_T = m_s * (h_1 - h_f). Step 2: m_w / m_s = (2500 - 200) / (4.2 * 10) = 2300 / 42 ≈ 54.8 kg. Step 3: Typical condenser needs ~50–60 kg water per kg steam.",
+      "explanation_hi": "Step 1: m_w × 4.2 × 10 = 1 × (2500 - 200)। Step 2: m_w = 2300 / 42 ≈ 54.8 kg। Step 3: सामान्य संघनित्र में 50–60 kg पानी प्रति kg भाप लगता है।",
+      "formula_used": "\\frac{m_w}{m_s} = \\frac{h_1 - h_f}{c_w \\Delta T_w}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P7-S22-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Evaporative Condenser",
+      "topic_hi": "वाष्पीकरणीय संघनित्र",
+      "question_en": "An evaporative condenser uses which combination of cooling media to condense exhaust steam inside finned coils?",
+      "question_hi": "वाष्पीकरणीय संघनित्र (evaporative condenser) फिन वाली कॉइल के अंदर निकास भाप को संघनित करने के लिए किन दो माध्यमों का उपयोग करता है?",
+      "options": {
+        "A": {
+          "en": "Hot flue gases only",
+          "hi": "केवल गर्म फ्लू गैस"
+        },
+        "B": {
+          "en": "Liquid nitrogen only",
+          "hi": "केवल तरल नाइट्रोजन"
+        },
+        "C": {
+          "en": "Both water spray and air flow over the outside of the coils",
+          "hi": "कॉइल के बाहर पानी का छिड़काव और हवा का प्रवाह दोनों"
+        },
+        "D": {
+          "en": "High-pressure lubricating oil",
+          "hi": "उच्च-दाब स्नेहक तेल"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Thin water film evaporates into moving air stream. Step 2: Latent heat of evaporation removes large heat with very little makeup water. Step 3: Ideal where cooling water is scarce.",
+      "explanation_hi": "Step 1: पानी की पतली परत बहती हवा में वाष्पित होती है। Step 2: वाष्पन की गुप्त ऊष्मा से बहुत कम पानी में प्रभावी शीतलन होता है। Step 3: पानी की कमी वाले क्षेत्रों में उपयुक्त।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P7-S22-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Under-cooling in Condenser",
+      "topic_hi": "संघनित्र में अवशीतलन",
+      "question_en": "Why is excessive under-cooling (subcooling) of condensate below the saturation temperature undesirable in a surface condenser?",
+      "question_hi": "सतह संघनित्र में संतृप्ति तापमान से नीचे संघनित जल (condensate) का अत्यधिक अवशीतलन (under-cooling) अवांछनीय क्यों होता है?",
+      "options": {
+        "A": {
+          "en": "It raises condenser vacuum above 100%",
+          "hi": "यह निर्वात को 100% से अधिक बढ़ाता है"
+        },
+        "B": {
+          "en": "It increases boiler feedwater enthalpy",
+          "hi": "यह फीडवॉटर एन्थैल्पी बढ़ाता है"
+        },
+        "C": {
+          "en": "It stops the turbine immediately",
+          "hi": "यह टरबाइन को तुरंत बंद कर देता है"
+        },
+        "D": {
+          "en": "It wastes extra heat to cooling water that must then be replaced by burning more fuel in the boiler",
+          "hi": "यह ठंडे पानी में अतिरिक्त ऊष्मा व्यर्थ करता है जिसे बॉयलर में अधिक ईंधन जलाकर पूरा करना पड़ता है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Goal of condenser is only phase change (vapour -> saturated liquid). Step 2: Extra cooling lowers feedwater temp entering the boiler, cutting thermal efficiency. Step 3: Regenerative condensers minimize under-cooling.",
+      "explanation_hi": "Step 1: संघनित्र का काम केवल वाष्प को संतृप्त द्रव में बदलना है। Step 2: अतिरिक्त ठंडा करने से बॉयलर को ज्यादा ईंधन जलाना पड़ता है। Step 3: इससे दक्षता घटती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P8-S23-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Jet Condenser Types",
+      "topic_hi": "जेट संघनित्र प्रकार",
+      "question_en": "Which type of steam condenser allows direct contact and mixing between exhaust steam and cooling water?",
+      "question_hi": "किस प्रकार के भाप संघनित्र में निकास भाप और ठंडे पानी के बीच सीधा संपर्क और मिश्रण होता है?",
+      "options": {
+        "A": {
+          "en": "Air-cooled finned surface condenser",
+          "hi": "वायु-शीतित सतह संघनित्र"
+        },
+        "B": {
+          "en": "Jet condenser",
+          "hi": "जेट संघनित्र (Jet condenser)"
+        },
+        "C": {
+          "en": "Shell-and-tube surface condenser",
+          "hi": "शेल-एंड-ट्यूब सतह संघनित्र"
+        },
+        "D": {
+          "en": "Plate heat exchanger condenser",
+          "hi": "प्लेट हीट एक्सचेंजर संघनित्र"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Direct contact = jet condenser (parallel, counter-flow, barometric, ejector). Step 2: Indirect contact = surface condenser. Step 3: Jet condensers have lower cost but contaminate condensate.",
+      "explanation_hi": "Step 1: सीधा संपर्क = जेट संघनित्र। Step 2: अप्रत्यक्ष संपर्क = सतह संघनित्र। Step 3: जेट संघनित्र सस्ता है पर शुद्ध पानी मिल जाता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P9-S26-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Vacuum Correction",
+      "topic_hi": "संघनित्र निर्वात सुधार",
+      "question_en": "In condenser testing, 'corrected vacuum' is referenced to a standard barometric pressure of:",
+      "question_hi": "संघनित्र परीक्षण में 'संशोधित निर्वात' (corrected vacuum) किस मानक बैरोमीटर दाब के सापेक्ष निकाला जाता है?",
+      "options": {
+        "A": {
+          "en": "700 mm of Hg",
+          "hi": "700 mm Hg"
+        },
+        "B": {
+          "en": "760 mm of Hg",
+          "hi": "760 mm Hg"
+        },
+        "C": {
+          "en": "1000 mm of Hg",
+          "hi": "1000 mm Hg"
+        },
+        "D": {
+          "en": "500 mm of Hg",
+          "hi": "500 mm Hg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Corrected vacuum = 760 - (Actual barometric - Actual vacuum). Step 2: Standard sea-level barometer is 760 mm Hg. Step 3: Lets plants at different elevations compare performance fairly.",
+      "explanation_hi": "Step 1: संशोधित निर्वात = 760 - (वास्तविक बैरोमीटर - वास्तविक निर्वात)। Step 2: मानक समुद्र-तल दाब 760 mm Hg है। Step 3: इससे विभिन्न ऊँचाइयों के प्लांट की तुलना होती है।",
+      "formula_used": "V_{corr} = 760 - (P_b - V_{act})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P10-S28-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Surface Condenser Tube Passes",
+      "topic_hi": "सतह संघनित्र पास",
+      "question_en": "Why are surface condensers in large power plants often designed as two-pass rather than single-pass heat exchangers?",
+      "question_hi": "बड़े पावर प्लांट में सतह संघनित्र अक्सर सिंगल-पास के बजाय टू-पास (two-pass) हीट एक्सचेंजर के रूप में क्यों बनाए जाते हैं?",
+      "options": {
+        "A": {
+          "en": "To obtain higher water velocity, better heat transfer, and compact shell length",
+          "hi": "अधिक जल वेग, बेहतर ऊष्मा अंतरण और छोटा आकार प्राप्त करने के लिए"
+        },
+        "B": {
+          "en": "To stop water flow inside the tubes",
+          "hi": "नलियों के अंदर जल प्रवाह रोकने के लिए"
+        },
+        "C": {
+          "en": "To eliminate the cooling tower",
+          "hi": "कूलिंग टावर हटाने के लिए"
+        },
+        "D": {
+          "en": "To mix steam directly with raw water",
+          "hi": "भाप को कच्चे पानी में मिलाने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Two-pass forces cooling water through half the tubes at a time -> higher velocity -> higher heat transfer coefficient. Step 2: Reduces tube fouling and overall length. Step 3: Slightly higher pump head.",
+      "explanation_hi": "Step 1: टू-पास से पानी का वेग बढ़ता है और ऊष्मा अंतरण बेहतर होता है। Step 2: गंदगी कम जमती है और आकार छोटा रहता है। Step 3: पम्प हेड थोड़ा बढ़ता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P11-S30-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Vacuum Unit",
+      "topic_hi": "निर्वात मापन इकाई",
+      "question_en": "What is the absolute pressure inside a condenser if a vacuum gauge reads 680 mm Hg when the local barometer reads 760 mm Hg?",
+      "question_hi": "जब स्थानीय बैरोमीटर रीडिंग 760 mm Hg हो और निर्वात गेज 680 mm Hg दिखाए, तो संघनित्र के अंदर परम दाब (absolute pressure) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "680 mm Hg",
+          "hi": "680 mm Hg"
+        },
+        "B": {
+          "en": "80 mm Hg",
+          "hi": "80 mm Hg"
+        },
+        "C": {
+          "en": "1440 mm Hg",
+          "hi": "1440 mm Hg"
+        },
+        "D": {
+          "en": "40 mm Hg",
+          "hi": "40 mm Hg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: P_abs = P_atm - P_vac. Step 2: 760 - 680 = 80 mm Hg. Step 3: Quick subtraction.",
+      "explanation_hi": "Step 1: P_abs = P_atm - P_vac। Step 2: 760 - 680 = 80 mm Hg। Step 3: सीधे घटाएँ।",
+      "formula_used": "P_{abs} = P_{atm} - P_{vac}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P12-S32-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Mass of Water",
+      "topic_hi": "संघनित्र जल द्रव्यमान",
+      "question_en": "In a surface condenser condensing 1 kg/s of steam with heat rejection of 2100 kJ/kg, if cooling water temperature rises by 10 C ($c_w = 4.2\\text{ kJ/kg-K}$), what is the cooling water flow rate?",
+      "question_hi": "एक सतह संघनित्र में 1 kg/s भाप 2100 kJ/kg ऊष्मा त्याग कर संघनित होती है। यदि शीतलन जल का तापमान 10 C बढ़ता है ($c_w = 4.2\\text{ kJ/kg-K}$), तो जल प्रवाह दर कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "50 kg/s",
+          "hi": "50 kg/s"
+        },
+        "B": {
+          "en": "75 kg/s",
+          "hi": "75 kg/s"
+        },
+        "C": {
+          "en": "60 kg/s",
+          "hi": "60 kg/s"
+        },
+        "D": {
+          "en": "40 kg/s",
+          "hi": "40 kg/s"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: m_w * 4.2 * 10 = 1 * 2100. Step 2: m_w = 2100 / 42 = 50 kg/s. Step 3: Clean exact division (210/42 = 5).",
+      "explanation_hi": "Step 1: m_w × 42 = 2100। Step 2: m_w = 2100 / 42 = 50 kg/s। Step 3: 42 × 5 = 210 देखकर सीधे हल करें।",
+      "formula_used": "\\dot{m}_w = \\frac{\\dot{Q}}{c_w \\Delta T_w}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P13-S34-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Cooling Water Rise",
+      "topic_hi": "संघनित्र जल तापमान वृद्धि",
+      "question_en": "If 1 kg/s of steam rejects 2100 kJ/kg in a surface condenser supplied with 70 kg/s of cooling water ($c_w = 4.2\\text{ kJ/kg-K}$), what is the temperature rise of the cooling water?",
+      "question_hi": "यदि एक सतह संघनित्र में 1 kg/s भाप 2100 kJ/kg ऊष्मा त्यागती है और 70 kg/s ठंडा पानी ($c_w = 4.2\\text{ kJ/kg-K}$) प्रवाहित होता है, तो पानी के तापमान में कितनी वृद्धि होगी?",
+      "options": {
+        "A": {
+          "en": "10.0 C",
+          "hi": "10.0 C"
+        },
+        "B": {
+          "en": "5.0 C",
+          "hi": "5.0 C"
+        },
+        "C": {
+          "en": "7.1 C",
+          "hi": "7.1 C"
+        },
+        "D": {
+          "en": "12.5 C",
+          "hi": "12.5 C"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: delta_T = Q / (m_w * c_w). Step 2: 2100 / (70 * 4.2) = 30 / 4.2 ≈ 7.14 C (~7.1 C). Step 3: Cancel 70 into 2100 first to get 30.",
+      "explanation_hi": "Step 1: ΔT = 2100 / (70 × 4.2)। Step 2: 30 / 4.2 ≈ 7.1 C। Step 3: पहले 70 से 2100 को 30 बार काटें।",
+      "formula_used": "\\Delta T_w = \\frac{\\dot{Q}}{\\dot{m}_w c_w}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P14-S38-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Vacuum Efficiency Numerical",
+      "topic_hi": "निर्वात दक्षता संख्यात्मक",
+      "question_en": "A condenser maintains an actual vacuum of 710 mm Hg when the barometer reads 760 mm Hg. If the partial pressure of steam at condensate temperature is 30 mm Hg, find the vacuum efficiency.",
+      "question_hi": "यदि बैरोमीटर रीडिंग 760 mm Hg, वास्तविक निर्वात 710 mm Hg और भाप का आंशिक दाब 30 mm Hg है, तो निर्वात दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "93.4%",
+          "hi": "93.4%"
+        },
+        "B": {
+          "en": "99.1%",
+          "hi": "99.1%"
+        },
+        "C": {
+          "en": "97.3%",
+          "hi": "97.3%"
+        },
+        "D": {
+          "en": "90.0%",
+          "hi": "90.0%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_vac = V_act / (P_b - P_s). Step 2: 710 / (760 - 30) = 710 / 730 ≈ 0.9726 (~97.3%). Step 3: Never divide by 760 directly.",
+      "explanation_hi": "Step 1: η_vac = 710 / (760 - 30) = 710 / 730। Step 2: 71 / 73 ≈ 97.3%। Step 3: हर में 760 नहीं, 730 रखें।",
+      "formula_used": "\\eta_{vac} = \\frac{V_{act}}{P_b - P_s}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P14-S38-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Cooling Water Entry",
+      "topic_hi": "संघनित्र जल प्रवेश",
+      "question_en": "In a surface condenser, the maximum temperature to which cooling water can theoretically be heated equals the:",
+      "question_hi": "सतह संघनित्र में शीतलन जल को सैद्धांतिक रूप से अधिकतम किस तापमान तक गर्म किया जा सकता है?",
+      "options": {
+        "A": {
+          "en": "Boiler furnace flame temperature",
+          "hi": "बॉयलर भट्ठी ज्वाला तापमान"
+        },
+        "B": {
+          "en": "Critical temperature of water (374.15 C)",
+          "hi": "जल का क्रांतिक तापमान (374.15 C)"
+        },
+        "C": {
+          "en": "Ambient wet-bulb temperature",
+          "hi": "परिवेशी वेट-बल्ब तापमान"
+        },
+        "D": {
+          "en": "Saturation temperature corresponding to condenser absolute pressure",
+          "hi": "संघनित्र परम दाब के संगत संतृप्ति तापमान"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Heat flows from condensing steam at T_sat to cooling water. Step 2: Cooling water exit temp cannot exceed T_sat. Step 3: Basis of condenser efficiency formula.",
+      "explanation_hi": "Step 1: ऊष्मा T_sat पर संघनित भाप से ठंडे पानी में जाती है। Step 2: पानी का निकास तापमान T_sat से अधिक नहीं हो सकता। Step 3: यही संघनित्र दक्षता का आधार है।",
+      "formula_used": "T_{w,out} \\le T_{sat}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P14-S38-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Vacuum Measurement",
+      "topic_hi": "निर्वात मापन",
+      "question_en": "Which instrument is used to measure the vacuum inside a steam condenser?",
+      "question_hi": "भाप संघनित्र के भीतर निर्वात (vacuum) मापने के लिए किस उपकरण का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Tachometer",
+          "hi": "टैकोमीटर"
+        },
+        "B": {
+          "en": "Vacuum gauge (Bourdon type)",
+          "hi": "निर्वात गेज (बोर्डन प्रकार)"
+        },
+        "C": {
+          "en": "Orsat apparatus",
+          "hi": "ओर्सैट उपकरण"
+        },
+        "D": {
+          "en": "Pitot tube",
+          "hi": "पिटोट ट्यूब"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Negative gauge pressure = vacuum gauge. Step 2: Bourdon vacuum gauge reads pressure below atmospheric. Step 3: Combined with barometer reading to get absolute pressure.",
+      "explanation_hi": "Step 1: ऋणात्मक गेज दाब के लिए निर्वात गेज लगता है। Step 2: यह वायुमंडलीय दाब से नीचे का दाब पढ़ता है। Step 3: बैरोमीटर से घटाकर परम दाब निकालते हैं।",
+      "formula_used": "P_{abs} = P_{atm} - P_{vac}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P15-S42-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Surface Condenser Tubes",
+      "topic_hi": "सतह संघनित्र नलियाँ",
+      "question_en": "Which material is most commonly used for surface condenser heat-exchange tubes in thermal power plants?",
+      "question_hi": "थर्मल पावर प्लांट में सतह संघनित्र की ऊष्मा-विनिमय नलियाँ बनाने के लिए सामान्यतः किस धातु का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Cast iron",
+          "hi": "ढलवाँ लोहा"
+        },
+        "B": {
+          "en": "Pure lead",
+          "hi": "शुद्ध सीसा"
+        },
+        "C": {
+          "en": "Brass (Admiralty brass / cupro-nickel)",
+          "hi": "पीतल (एडमिरल्टी ब्रास / क्यूप्रो-निकल)"
+        },
+        "D": {
+          "en": "Mild steel without coating",
+          "hi": "बिना कोटिंग वाला माइल्ड स्टील"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Needs high thermal conductivity and corrosion resistance to cooling water. Step 2: Admiralty brass, aluminium brass, or cupro-nickel (for seawater) are standard. Step 3: Titanium is used in premium coastal plants.",
+      "explanation_hi": "Step 1: उच्च तापीय चालकता और संक्षारण प्रतिरोध जरूरी है। Step 2: एडमिरल्टी ब्रास या क्यूप्रो-निकल सामान्य हैं। Step 3: समुद्री जल के लिए टाइटेनियम भी प्रयुक्त होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P15-S42-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Extraction Pump",
+      "topic_hi": "संघनित्र निकास पम्प",
+      "question_en": "What is the function of the condensate extraction pump (CEP) in a surface condenser plant?",
+      "question_hi": "सतह संघनित्र संयंत्र में कंडेनसेट एक्सट्रैक्शन पम्प (CEP) का क्या कार्य है?",
+      "options": {
+        "A": {
+          "en": "To blow fly ash into the chimney",
+          "hi": "फ्लाई ऐश चिमनी में भेजना"
+        },
+        "B": {
+          "en": "To pump condensed water out of the vacuum condenser into the hotwell/feedwater heaters",
+          "hi": "निर्वात संघनित्र से संघनित जल को निकालकर हॉटवेल/फीडवॉटर हीटर में भेजना"
+        },
+        "C": {
+          "en": "To lubricate turbine bearings",
+          "hi": "टरबाइन बेयरिंग को स्नेहन देना"
+        },
+        "D": {
+          "en": "To inject raw river water into the boiler drum",
+          "hi": "कच्चा नदी जल बॉयलर ड्रम में डालना"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Condenser is below atmospheric pressure. Step 2: CEP overcomes the vacuum to lift pure condensate to the deaerator/hotwell. Step 3: Separate from the main high-pressure boiler feed pump.",
+      "explanation_hi": "Step 1: संघनित्र में निर्वात होता है। Step 2: CEP निर्वात के विरुद्ध शुद्ध संघनित जल बाहर निकालकर डी-एरेटर/हॉटवेल में भेजता है। Step 3: यह मुख्य बॉयलर फीड पम्प से अलग होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P16-S47-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Vacuum Efficiency",
+      "topic_hi": "निर्वात दक्षता",
+      "question_en": "When a condenser has zero air leakage (ideal operation), its vacuum efficiency equals:",
+      "question_hi": "जब किसी संघनित्र में हवा का रिसाव शून्य हो (आदर्श परिचालन), तो उसकी निर्वात दक्षता कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "50%",
+          "hi": "50%"
+        },
+        "B": {
+          "en": "0%",
+          "hi": "0%"
+        },
+        "C": {
+          "en": "100%",
+          "hi": "100%"
+        },
+        "D": {
+          "en": "80%",
+          "hi": "80%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Zero air => actual vacuum = P_b - P_s. Step 2: eta_vac = (P_b - P_s) / (P_b - P_s) = 1.0 = 100%. Step 3: Air leakage lowers it below 100%.",
+      "explanation_hi": "Step 1: हवा न होने पर वास्तविक निर्वात = P_b - P_s। Step 2: अतः दक्षता = 100%। Step 3: हवा रिसाव से यह घटती है।",
+      "formula_used": "\\eta_{vac} = 100\\%",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P16-S47-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Efficiency Formula",
+      "topic_hi": "संघनित्र दक्षता सूत्र",
+      "question_en": "Cooling water enters a condenser at 22 C and leaves at 34 C. If steam condenses at 38 C, find the condenser efficiency.",
+      "question_hi": "एक संघनित्र में शीतलन जल 22 C पर प्रवेश करता है और 34 C पर निकलता है। यदि भाप 38 C पर संघनित हो, तो संघनित्र दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "70%",
+          "hi": "70%"
+        },
+        "B": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "C": {
+          "en": "75%",
+          "hi": "75%"
+        },
+        "D": {
+          "en": "65%",
+          "hi": "65%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta = (34 - 22) / (38 - 22). Step 2: 12 / 16 = 3 / 4 = 75%. Step 3: Simple fraction.",
+      "explanation_hi": "Step 1: η = (34 - 22) / (38 - 22)। Step 2: 12 / 16 = 3/4 = 75%। Step 3: सीधा अनुपात।",
+      "formula_used": "\\eta_{cond} = \\frac{T_{out} - T_{in}}{T_{sat} - T_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P16-S50-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Surface Condenser Benefit",
+      "topic_hi": "सतह संघनित्र लाभ",
+      "question_en": "Which condenser type is universally used in large coal-fired and nuclear thermal power stations?",
+      "question_hi": "बड़े कोयला और परमाणु थर्मल पावर स्टेशनों में मुख्य रूप से किस प्रकार का संघनित्र प्रयुक्त होता है?",
+      "options": {
+        "A": {
+          "en": "Parallel-flow jet condenser",
+          "hi": "समानांतर-प्रवाह जेट संघनित्र"
+        },
+        "B": {
+          "en": "Surface condenser",
+          "hi": "सतह संघनित्र (Surface condenser)"
+        },
+        "C": {
+          "en": "Counter-flow jet condenser",
+          "hi": "प्रति-प्रवाह जेट संघनित्र"
+        },
+        "D": {
+          "en": "Open barometric trough",
+          "hi": "खुला बैरोमेट्रिक ट्रफ"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Large plants need ultra-pure demineralized feedwater. Step 2: Surface condenser keeps condensate completely separate from raw cooling water. Step 3: Allows direct reuse in the boiler.",
+      "explanation_hi": "Step 1: बड़े प्लांट में अति-शुद्ध पानी चाहिए। Step 2: सतह संघनित्र इसे ठंडे पानी से मिलने नहीं देता। Step 3: यही मानक चुनाव है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P16-S51-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Cooling Tower Type",
+      "topic_hi": "कूलिंग टावर प्रकार",
+      "question_en": "Large hyperbolic concrete towers seen at thermal power stations are typically:",
+      "question_hi": "थर्मल पावर स्टेशनों पर दिखने वाले बड़े अतिपरवलयिक कंक्रीट टावर सामान्यतः क्या होते हैं?",
+      "options": {
+        "A": {
+          "en": "Natural-draught cooling towers",
+          "hi": "प्राकृतिक-प्रवात कूलिंग टावर"
+        },
+        "B": {
+          "en": "Boilers",
+          "hi": "बॉयलर"
+        },
+        "C": {
+          "en": "Air compressors",
+          "hi": "वायु संपीडक"
+        },
+        "D": {
+          "en": "Steam turbines",
+          "hi": "भाप टरबाइन"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Hyperbolic shape gives structural strength and accelerates warm moist air upward by buoyancy. Step 2: Zero fan power required. Step 3: Cools condenser circulating water.",
+      "explanation_hi": "Step 1: हाइपरबोलिक आकार मजबूती और प्राकृतिक वायु प्रवाह देता है। Step 2: इसमें पंखे की बिजली नहीं लगती। Step 3: यह संघनित्र का पानी ठंडा करता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P16-S52-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Cooling Water",
+      "topic_hi": "संघनित्र जल ताप",
+      "question_en": "If condenser cooling water inlet temperature increases on a hot summer day, the condenser vacuum will:",
+      "question_hi": "गर्मी के दिन यदि संघनित्र में आने वाले ठंडे पानी का तापमान बढ़ जाए, तो संघनित्र निर्वात:",
+      "options": {
+        "A": {
+          "en": "Decrease (back-pressure rises)",
+          "hi": "घटेगा (बैक-प्रेशर बढ़ेगा)"
+        },
+        "B": {
+          "en": "Stay unchanged",
+          "hi": "स्थिर रहेगा"
+        },
+        "C": {
+          "en": "Become 100%",
+          "hi": "100% हो जाएगा"
+        },
+        "D": {
+          "en": "Increase",
+          "hi": "बढ़ेगा"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Warmer cooling water means higher condensation temperature T_sat. Step 2: Higher T_sat means higher saturation pressure P_sat -> lower vacuum. Step 3: Slightly reduces plant output in summer.",
+      "explanation_hi": "Step 1: गर्म पानी से संघनन तापमान T_sat बढ़ता है। Step 2: अधिक T_sat से दाब बढ़ता है और निर्वात घटता है। Step 3: गर्मी में दक्षता थोड़ी घटती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P16-S53-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Condenser",
+      "chapter_hi": "भाप संघनित्र (Steam Condenser)",
+      "topic_en": "Condenser Vacuum Unit Check",
+      "topic_hi": "निर्वात दबाव संबंध",
+      "question_en": "Which equation correctly relates absolute pressure ($P_{abs}$), atmospheric pressure ($P_{atm}$), and vacuum gauge reading ($P_{vac}$)?",
+      "question_hi": "परम दाब ($P_{abs}$), वायुमंडलीय दाब ($P_{atm}$) और निर्वात गेज रीडिंग ($P_{vac}$) के बीच सही संबंध क्या है?",
+      "options": {
+        "A": {
+          "en": "$P_{abs} = P_{atm} + P_{vac}$",
+          "hi": "$P_{abs} = P_{atm} + P_{vac}$"
+        },
+        "B": {
+          "en": "$P_{atm} = P_{abs} - P_{vac}$",
+          "hi": "$P_{atm} = P_{abs} - P_{vac}$"
+        },
+        "C": {
+          "en": "$P_{abs} = P_{atm} - P_{vac}$",
+          "hi": "$P_{abs} = P_{atm} - P_{vac}$"
+        },
+        "D": {
+          "en": "$P_{vac} = P_{atm} + P_{abs}$",
+          "hi": "$P_{vac} = P_{atm} + P_{abs}$"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Vacuum is pressure BELOW atmospheric. Step 2: P_abs = P_atm - P_vac. Step 3: Always positive and less than P_atm.",
+      "explanation_hi": "Step 1: निर्वात वायुमंडलीय दाब से नीचे मापा जाता है। Step 2: P_abs = P_atm - P_vac। Step 3: परम दाब हमेशा धनात्मक होता है।",
+      "formula_used": "P_{abs} = P_{atm} - P_{vac}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Condenser"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    }
+  ]
+}

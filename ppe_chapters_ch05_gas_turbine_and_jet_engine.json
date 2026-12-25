@@ -1,0 +1,2729 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "chapter_en": "Gas Turbine and Jet Engine",
+    "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+    "subject_en": "Power Plant Engineering",
+    "subject_hi": "पावर प्लांट इंजीनियरिंग (Power Plant Engineering)",
+    "total_questions": 54,
+    "difficulty_breakdown": {
+      "Basic": 30,
+      "Medium": 21,
+      "Advanced": 3
+    },
+    "types_breakdown": {
+      "Conceptual": 34,
+      "Numerical": 19,
+      "Statement": 1
+    },
+    "answer_distribution": {
+      "A": 19,
+      "B": 12,
+      "C": 11,
+      "D": 12
+    },
+    "options_balanced": true
+  },
+  "questions": [
+    {
+      "id": "PPE-P2-S07-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle",
+      "topic_hi": "ब्रेटन चक्र (Brayton Cycle)",
+      "question_en": "An ideal simple open-cycle gas turbine operates on which thermodynamic cycle?",
+      "question_hi": "एक आदर्श सरल ओपन-साइकिल गैस टरबाइन किस ऊष्मागतिकी चक्र पर काम करता है?",
+      "options": {
+        "A": {
+          "en": "Constant-pressure Brayton (Joule) cycle",
+          "hi": "नियत-दाब ब्रेटन (जूल) चक्र"
+        },
+        "B": {
+          "en": "Dual combustion cycle",
+          "hi": "ड्यूअल दहन चक्र"
+        },
+        "C": {
+          "en": "Rankine vapour cycle",
+          "hi": "रैंकिन वाष्प चक्र"
+        },
+        "D": {
+          "en": "Constant-volume Otto cycle",
+          "hi": "नियत-आयतन ऑटो चक्र"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Gas turbine = 2 isentropic + 2 isobaric processes. Step 2: That defines the Brayton (Joule) cycle. Step 3: Rankine is for steam power plants.",
+      "explanation_hi": "Step 1: गैस टरबाइन में 2 समएन्ट्रॉपी और 2 समदाबी प्रक्रम होते हैं। Step 2: इसे ब्रेटन या जूल चक्र कहते हैं। Step 3: रैंकिन चक्र भाप संयंत्रों के लिए है।",
+      "formula_used": "\\eta = 1 - \\frac{1}{r_p^{(\\gamma-1)/\\gamma}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P2-S07-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Efficiency",
+      "topic_hi": "ब्रेटन चक्र दक्षता",
+      "question_en": "An ideal air-standard Brayton cycle operates with a pressure ratio of 16 and gamma = 1.4. What is its thermal efficiency?",
+      "question_hi": "एक आदर्श वायु-मानक ब्रेटन चक्र दाब अनुपात 16 और γ = 1.4 पर काम करता है। इसकी तापीय दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "45.2%",
+          "hi": "45.2%"
+        },
+        "B": {
+          "en": "38.5%",
+          "hi": "38.5%"
+        },
+        "C": {
+          "en": "60.0%",
+          "hi": "60.0%"
+        },
+        "D": {
+          "en": "54.7%",
+          "hi": "54.7%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta = 1 - 1 / r_p^((gamma-1)/gamma). Step 2: (gamma-1)/gamma = 0.4/1.4 = 2/7 = 0.2857; 16^(2/7) = 2^(8/7) ≈ 2.208; eta = 1 - 1/2.208 ≈ 0.547 = 54.7%. Step 3: For quick check, 16^0.25 = 2 (50%), so 16^0.286 is slightly above 50%.",
+      "explanation_hi": "Step 1: η = 1 - 1 / r_p^(2/7)। Step 2: 16^(2/7) ≈ 2.208, इसलिए η = 1 - 1/2.208 ≈ 54.7%। Step 3: 16^0.25 = 2 (50%) होता है, अतः उत्तर 50% से थोड़ा अधिक होगा।",
+      "formula_used": "\\eta = 1 - \\frac{1}{r_p^{(\\gamma-1)/\\gamma}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P2-S07-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Intercooling",
+      "topic_hi": "अंतःशीतलन (Intercooling)",
+      "question_en": "What is the main effect of adding an intercooler between two compression stages of a gas turbine plant?",
+      "question_hi": "गैस टरबाइन संयंत्र के दो संपीडन चरणों के बीच इंटरकूलर लगाने का मुख्य प्रभाव क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Reduces compressor work input and increases net work output",
+          "hi": "संपीडक कार्य खपत को घटाता है और नेट कार्य आउटपुट बढ़ाता है"
+        },
+        "B": {
+          "en": "Increases turbine exhaust temperature",
+          "hi": "टरबाइन निकास तापमान बढ़ाता है"
+        },
+        "C": {
+          "en": "Decreases air density entering the second stage",
+          "hi": "दूसरे चरण में प्रवेश करने वाली हवा का घनत्व घटाता है"
+        },
+        "D": {
+          "en": "Eliminates the combustion chamber",
+          "hi": "दहन कक्ष को समाप्त कर देता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Cooler air = smaller specific volume = less compression work. Step 2: Net work increases, though heat input rises unless combined with regeneration. Step 3: Best paired with a regenerator.",
+      "explanation_hi": "Step 1: ठंडी हवा का आयतन कम होने से संपीडन कार्य घटता है। Step 2: इससे नेट कार्य बढ़ता है। Step 3: इसे रीजेनरेटर के साथ लगाने से दक्षता बढ़ती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 626
+    },
+    {
+      "id": "PPE-P2-S07-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Reheating",
+      "topic_hi": "पुनःतापन (Reheating)",
+      "question_en": "Adding a reheater between the high-pressure and low-pressure turbines of a gas turbine plant mainly serves to:",
+      "question_hi": "गैस टरबाइन के उच्च-दाब और निम्न-दाब टरबाइनों के बीच रीहीटर लगाने का मुख्य उद्देश्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Convert open cycle into diesel cycle",
+          "hi": "ओपन चक्र को डीजल चक्र में बदलना"
+        },
+        "B": {
+          "en": "Reduce the turbine inlet temperature",
+          "hi": "टरबाइन प्रवेश तापमान कम करना"
+        },
+        "C": {
+          "en": "Reduce the compressor pressure ratio",
+          "hi": "संपीडक दाब अनुपात कम करना"
+        },
+        "D": {
+          "en": "Increase the net work output per kg of air",
+          "hi": "प्रति kg वायु नेट कार्य आउटपुट बढ़ाना"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Reheating expands hot gas again at high temperature. Step 2: Increases turbine work and net work output (and raises exhaust T). Step 3: Alone it can slightly lower efficiency unless paired with regeneration.",
+      "explanation_hi": "Step 1: पुनःतापन से गैस उच्च तापमान पर दोबारा फैलती है। Step 2: टरबाइन कार्य और नेट कार्य आउटपुट बढ़ता है। Step 3: निकास तापमान भी बढ़ जाता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 626
+    },
+    {
+      "id": "PPE-P2-S07-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Work Ratio",
+      "topic_hi": "कार्य अनुपात (Work Ratio)",
+      "question_en": "How is the work ratio of a gas turbine plant defined?",
+      "question_hi": "गैस टरबाइन संयंत्र का कार्य अनुपात (work ratio) कैसे परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Heat rejected divided by heat supplied",
+          "hi": "त्यागी गई ऊष्मा / दी गई ऊष्मा"
+        },
+        "B": {
+          "en": "Turbine work divided by compressor work",
+          "hi": "टरबाइन कार्य / संपीडक कार्य"
+        },
+        "C": {
+          "en": "Compressor work divided by heat supplied",
+          "hi": "संपीडक कार्य / दी गई ऊष्मा"
+        },
+        "D": {
+          "en": "Net work output divided by gross turbine work",
+          "hi": "नेट कार्य आउटपुट / कुल टरबाइन कार्य"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Work ratio = W_net / W_t = (W_t - W_c) / W_t = 1 - W_c/W_t. Step 2: Always less than 1; gas turbines have lower work ratio (~0.3–0.4) than steam plants (~0.99). Step 3: Back work ratio is W_c / W_t.",
+      "explanation_hi": "Step 1: कार्य अनुपात = W_net / W_t = 1 - (W_c / W_t)। Step 2: यह हमेशा 1 से कम होता है। Step 3: बैक वर्क अनुपात इसका पूरक W_c / W_t है।",
+      "formula_used": "WR = \\frac{W_t - W_c}{W_t}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P2-S07-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Propulsion",
+      "topic_hi": "जेट प्रणोदन (Jet Propulsion)",
+      "question_en": "Which jet propulsion engine has NO rotating compressor or turbine and works effectively only at high supersonic speeds?",
+      "question_hi": "किस जेट प्रणोदन इंजन में कोई घूमने वाला संपीडक या टरबाइन नहीं होता और यह केवल उच्च सुपरसोनिक गति पर प्रभावी ढंग से काम करता है?",
+      "options": {
+        "A": {
+          "en": "Turbofan engine",
+          "hi": "टर्बोफैन इंजन"
+        },
+        "B": {
+          "en": "Turbojet engine",
+          "hi": "टर्बोजेट इंजन"
+        },
+        "C": {
+          "en": "Ramjet engine",
+          "hi": "रैमजेट इंजन"
+        },
+        "D": {
+          "en": "Turboprop engine",
+          "hi": "टर्बोप्रॉप इंजन"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Ram compression replaces mechanical compressor. Step 2: Ramjet has zero rotating parts and cannot produce static thrust from rest. Step 3: Needs launch boost to reach supersonic speed.",
+      "explanation_hi": "Step 1: रैम संपीडन ही यांत्रिक संपीडक का काम करता है। Step 2: रैमजेट में कोई घूमने वाला भाग नहीं होता। Step 3: यह स्थिर अवस्था से चालू नहीं हो सकता।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P2-S07-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Regenerator Effectiveness",
+      "topic_hi": "रीजेनरेटर प्रभावशीलता",
+      "question_en": "In a gas turbine plant with an ideal regenerator (effectiveness = 100%), heat supplied in the combustion chamber is reduced because:",
+      "question_hi": "आदर्श रीजेनरेटर (प्रभावशीलता = 100%) वाले गैस टरबाइन संयंत्र में दहन कक्ष में दी जाने वाली ऊष्मा कम क्यों हो जाती है?",
+      "options": {
+        "A": {
+          "en": "Hot turbine exhaust preheats the compressed air before combustion",
+          "hi": "गर्म टरबाइन निकास दहन से पहले संपीडित वायु को पूर्व-गर्म करता है"
+        },
+        "B": {
+          "en": "Water is sprayed into the compressor inlet",
+          "hi": "संपीडक प्रवेश पर पानी छिड़का जाता है"
+        },
+        "C": {
+          "en": "The pressure ratio drops to unity",
+          "hi": "दाब अनुपात इकाई हो जाता है"
+        },
+        "D": {
+          "en": "The exhaust is condensed into liquid",
+          "hi": "निकास को द्रव में संघनित किया जाता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Regenerator recovers exhaust waste heat. Step 2: Compressed air enters combustor hotter, cutting fuel needed. Step 3: Boosts thermal efficiency without altering net work.",
+      "explanation_hi": "Step 1: रीजेनरेटर निकास की व्यर्थ ऊष्मा बचाता है। Step 2: हवा पहले से गर्म होकर दहन कक्ष में जाती है, जिससे ईंधन कम लगता है। Step 3: नेट कार्य वही रहता है, दक्षता बढ़ती है।",
+      "formula_used": "\\epsilon = \\frac{T_3 - T_2}{T_5 - T_2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P2-S07-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Optimum Pressure Ratio",
+      "topic_hi": "इष्टतम दाब अनुपात",
+      "question_en": "For fixed minimum ($T_1$) and maximum ($T_3$) temperatures in a Brayton cycle, the pressure ratio for maximum net work output is:",
+      "question_hi": "ब्रेटन चक्र में स्थिर न्यूनतम ($T_1$) और अधिकतम ($T_3$) तापमान के लिए अधिकतम नेट कार्य आउटपुट हेतु दाब अनुपात क्या होता है?",
+      "options": {
+        "A": {
+          "en": "$r_p = \\sqrt{T_3 / T_1}$",
+          "hi": "$r_p = \\sqrt{T_3 / T_1}$"
+        },
+        "B": {
+          "en": "$r_p = (T_3/T_1)^{\\frac{\\gamma}{2(\\gamma-1)}}$",
+          "hi": "$r_p = (T_3/T_1)^{\\frac{\\gamma}{2(\\gamma-1)}}$"
+        },
+        "C": {
+          "en": "$r_p = T_3 / T_1$",
+          "hi": "$r_p = T_3 / T_1$"
+        },
+        "D": {
+          "en": "$r_p = (T_3/T_1)^2$",
+          "hi": "$r_p = (T_3/T_1)^2$"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Condition for max work is T_2 = T_4 = sqrt(T_1 * T_3). Step 2: Since T_2/T_1 = r_p^((gamma-1)/gamma) = (T_3/T_1)^(1/2), solve for r_p. Step 3: Exponent is gamma / (2*(gamma-1)).",
+      "explanation_hi": "Step 1: अधिकतम कार्य के लिए T_2 = T_4 = sqrt(T_1 T_3)। Step 2: दाब अनुपात r_p = (T_3/T_1)^(γ / 2(γ-1))। Step 3: γ=1.4 पर घात 1.75 होती है।",
+      "formula_used": "r_{p,opt} = \\left(\\frac{T_3}{T_1}\\right)^{\\frac{\\gamma}{2(\\gamma-1)}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P2-S07-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Closed vs Open Cycle",
+      "topic_hi": "बंद बनाम खुला चक्र",
+      "question_en": "What is a key advantage of a closed-cycle gas turbine over an open-cycle gas turbine?",
+      "question_hi": "ओपन-साइकिल गैस टरबाइन की तुलना में क्लोज्ड-साइकिल गैस टरबाइन का एक मुख्य लाभ क्या है?",
+      "options": {
+        "A": {
+          "en": "No heat exchanger is required",
+          "hi": "किसी ऊष्मा विनिमयित्र की आवश्यकता नहीं होती"
+        },
+        "B": {
+          "en": "It has zero initial capital cost",
+          "hi": "इसकी प्रारंभिक पूंजी लागत शून्य होती है"
+        },
+        "C": {
+          "en": "Working fluid stays clean, preventing turbine blade erosion and allowing cheaper fuels",
+          "hi": "कार्यकारी तरल साफ रहता है, जिससे ब्लेड कटाव रुकता है और सस्ते ईंधन का उपयोग हो सकता है"
+        },
+        "D": {
+          "en": "It needs no cooling water at all",
+          "hi": "इसमें ठंडे पानी की बिल्कुल आवश्यकता नहीं होती"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: External combustion keeps ash/corrosive gases out of the turbine. Step 2: Any gas (like helium) can be used at higher base pressure. Step 3: Downside is large heat exchangers and cooling water need.",
+      "explanation_hi": "Step 1: बाहरी दहन से राख और संक्षारक गैस टरबाइन में नहीं जातीं। Step 2: ब्लेड सुरक्षित रहते हैं और सस्ते ईंधन चल सकते हैं। Step 3: इसमें बड़े हीट एक्सचेंजर लगते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P2-S07-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Propulsive Efficiency",
+      "topic_hi": "प्रणोदक दक्षता (Propulsive Efficiency)",
+      "question_en": "For a jet engine with flight speed $V_a$ and jet exhaust velocity $V_j$ relative to the aircraft, the ideal propulsive efficiency is:",
+      "question_hi": "विमान की गति $V_a$ और सापेक्ष जेट निकास वेग $V_j$ के लिए जेट इंजन की आदर्श प्रणोदक दक्षता कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "$\\frac{V_a}{V_j}$",
+          "hi": "$\\frac{V_a}{V_j}$"
+        },
+        "B": {
+          "en": "$\\frac{V_j^2 - V_a^2}{V_j^2}$",
+          "hi": "$\\frac{V_j^2 - V_a^2}{V_j^2}$"
+        },
+        "C": {
+          "en": "$\\frac{V_j - V_a}{V_j}$",
+          "hi": "$\\frac{V_j - V_a}{V_j}$"
+        },
+        "D": {
+          "en": "$\\frac{2 V_a}{V_j + V_a}$",
+          "hi": "$\\frac{2 V_a}{V_j + V_a}$"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta_p = 2 / (1 + V_j/V_a) = 2*V_a / (V_j + V_a). Step 2: Approaches 100% when V_j approaches V_a (though thrust approaches zero). Step 3: Remember the factor of 2 in the numerator.",
+      "explanation_hi": "Step 1: η_p = 2*V_a / (V_j + V_a)। Step 2: जब V_j और V_a बराबर होने लगते हैं, दक्षता 100% के करीब पहुँचती है। Step 3: अंश में 2 का गुणांक याद रखें।",
+      "formula_used": "\\eta_p = \\frac{2 V_a}{V_j + V_a}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "24.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P3-S11-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Back Work Ratio",
+      "topic_hi": "ब्रेटन बैक वर्क अनुपात",
+      "question_en": "In a gas turbine plant, the turbine produces 600 kW and the compressor consumes 240 kW. What is the back work ratio (BWR)?",
+      "question_hi": "एक गैस टरबाइन संयंत्र में टरबाइन 600 kW उत्पन्न करता है और संपीडक 240 kW की खपत करता है। बैक वर्क अनुपात (BWR) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        "B": {
+          "en": "0.40",
+          "hi": "0.40"
+        },
+        "C": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "D": {
+          "en": "0.60",
+          "hi": "0.60"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: BWR = W_c / W_t. Step 2: 240 / 600 = 0.40 (40%). Step 3: Work ratio = 1 - BWR = 0.60 (do not mix them up).",
+      "explanation_hi": "Step 1: BWR = W_c / W_t। Step 2: 240 / 600 = 0.40 (40%)। Step 3: कार्य अनुपात = 1 - 0.40 = 0.60 होता है।",
+      "formula_used": "BWR = \\frac{W_c}{W_t}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P4-S13-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Combined Cycle Plant",
+      "topic_hi": "संयुक्त चक्र संयंत्र",
+      "question_en": "In a combined-cycle power plant (CCPP), which cycles serve as the topping cycle and bottoming cycle, respectively?",
+      "question_hi": "संयुक्त चक्र पावर प्लांट (CCPP) में क्रमशः टॉपिंग चक्र (topping cycle) और बॉटमिंग चक्र (bottoming cycle) कौन-से होते हैं?",
+      "options": {
+        "A": {
+          "en": "Rankine topping and Brayton bottoming",
+          "hi": "रैंकिन टॉपिंग और ब्रेटन बॉटमिंग"
+        },
+        "B": {
+          "en": "Brayton (gas turbine) topping and Rankine (steam) bottoming",
+          "hi": "ब्रेटन (गैस टरबाइन) टॉपिंग और रैंकिन (भाप) बॉटमिंग"
+        },
+        "C": {
+          "en": "Otto topping and Diesel bottoming",
+          "hi": "ऑटो टॉपिंग और डीजल बॉटमिंग"
+        },
+        "D": {
+          "en": "Carnot topping and Stirling bottoming",
+          "hi": "कार्नो टॉपिंग और स्टर्लिंग बॉटमिंग"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Gas turbine exhaust is still hot (~500–600 C). Step 2: HRSG uses that exhaust to generate steam for the Rankine bottoming cycle. Step 3: Combined efficiency exceeds 55–60%.",
+      "explanation_hi": "Step 1: गैस टरबाइन का निकास (~500–600 C) अभी भी काफी गर्म होता है। Step 2: इस ऊष्मा से HRSG द्वारा भाप बनाकर रैंकिन चक्र चलाया जाता है। Step 3: संयुक्त दक्षता ~55–60% होती है।",
+      "formula_used": "\\eta_{cc} = \\eta_1 + \\eta_2 - \\eta_1 \\eta_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P4-S13-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Turboprop vs Turbojet",
+      "topic_hi": "टर्बोप्रॉप बनाम टर्बोजेट",
+      "question_en": "For low-to-medium subsonic flight speeds (below ~600 km/h), which aircraft propulsion engine offers the highest propulsive efficiency?",
+      "question_hi": "कम से मध्यम सबसोनिक उड़ान गति (~600 km/h से कम) के लिए कौन-सा विमान प्रणोदन इंजन सर्वाधिक प्रणोदक दक्षता देता है?",
+      "options": {
+        "A": {
+          "en": "Turboprop engine",
+          "hi": "टर्बोप्रॉप इंजन"
+        },
+        "B": {
+          "en": "Scramjet engine",
+          "hi": "स्क्रैमजेट इंजन"
+        },
+        "C": {
+          "en": "Ramjet engine",
+          "hi": "रैमजेट इंजन"
+        },
+        "D": {
+          "en": "Pure turbojet engine",
+          "hi": "शुद्ध टर्बोजेट इंजन"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Propeller accelerates a huge mass of air by a small velocity increment. Step 2: High eta_p at low/medium speeds. Step 3: Turbojet excels at high subsonic/supersonic speeds.",
+      "explanation_hi": "Step 1: प्रोपेलर बड़ी मात्रा में हवा को थोड़ा त्वरित करता है। Step 2: कम/मध्यम गति पर इसकी प्रणोदक दक्षता सबसे अधिक होती है। Step 3: उच्च गति पर टर्बोजेट बेहतर होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P5-S15-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Fuel-Air Ratio",
+      "topic_hi": "गैस टरबाइन वायु-ईंधन अनुपात",
+      "question_en": "Why do open-cycle gas turbines operate with a very high air-fuel ratio (typically 50:1 to 60:1) compared to SI engines (~15:1)?",
+      "question_hi": "SI इंजनों (~15:1) की तुलना में ओपन-साइकिल गैस टरबाइन बहुत अधिक वायु-ईंधन अनुपात (50:1 से 60:1) पर क्यों चलते हैं?",
+      "options": {
+        "A": {
+          "en": "To make the exhaust supersonic inside the combustor",
+          "hi": "दहन कक्ष के भीतर निकास को सुपरसोनिक बनाने के लिए"
+        },
+        "B": {
+          "en": "To dilute hot combustion gases and keep turbine blade temperature within metallurgical limits",
+          "hi": "गर्म दहन गैसों को ठंडा कर टरबाइन ब्लेड तापमान को धातुकर्म सीमा में रखने के लिए"
+        },
+        "C": {
+          "en": "Because aviation fuel contains no carbon",
+          "hi": "क्योंकि विमान ईंधन में कार्बन नहीं होता"
+        },
+        "D": {
+          "en": "To eliminate the need for a compressor",
+          "hi": "संपीडक की आवश्यकता समाप्त करने के लिए"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Stoichiometric burn reaches ~2000 C, which would melt turbine blades. Step 2: Excess dilution air drops turbine inlet temperature to ~900–1200 C. Step 3: Protects the blades.",
+      "explanation_hi": "Step 1: सामान्य दहन का तापमान ~2000 C तक पहुँचता है जो ब्लेड पिघला सकता है। Step 2: अतिरिक्त हवा गैस को ठंडा कर सुरक्षित सीमा में रखती है। Step 3: इससे टरबाइन ब्लेड सुरक्षित रहते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P5-S15-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Engine Thrust",
+      "topic_hi": "जेट इंजन प्रणोद (Thrust)",
+      "question_en": "A jet engine takes in air at 50 kg/s with flight speed 200 m/s and discharges exhaust at 500 m/s relative to the aircraft (ignore fuel mass). What is the net thrust?",
+      "question_hi": "एक जेट इंजन 200 m/s उड़ान गति पर 50 kg/s हवा लेता है और विमान के सापेक्ष 500 m/s वेग से गैस छोड़ता है (ईंधन द्रव्यमान नगण्य)। नेट प्रणोद (thrust) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "10 kN",
+          "hi": "10 kN"
+        },
+        "B": {
+          "en": "15 kN",
+          "hi": "15 kN"
+        },
+        "C": {
+          "en": "35 kN",
+          "hi": "35 kN"
+        },
+        "D": {
+          "en": "25 kN",
+          "hi": "25 kN"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: F = m_dot * (V_j - V_a). Step 2: 50 * (500 - 200) = 50 * 300 = 15,000 N = 15 kN. Step 3: Convert N to kN by dividing by 1000.",
+      "explanation_hi": "Step 1: F = m_dot × (V_j - V_a)। Step 2: 50 × (500 - 200) = 15,000 N = 15 kN। Step 3: N को kN में बदलने के लिए 1000 से भाग दें।",
+      "formula_used": "F = \\dot{m}(V_j - V_a)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P6-S19-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Max Work Temp",
+      "topic_hi": "ब्रेटन अधिकतम कार्य तापमान",
+      "question_en": "In an ideal Brayton cycle operating with minimum temperature $T_1 = 300\\text{ K}$ and maximum temperature $T_3 = 1200\\text{ K}$, what is the compressor exit temperature $T_2$ for maximum net work output?",
+      "question_hi": "न्यूनतम तापमान $T_1 = 300\\text{ K}$ और अधिकतम तापमान $T_3 = 1200\\text{ K}$ के बीच आदर्श ब्रेटन चक्र में अधिकतम नेट कार्य के लिए संपीडक निकास तापमान $T_2$ कितना होगा?",
+      "options": {
+        "A": {
+          "en": "600 K",
+          "hi": "600 K"
+        },
+        "B": {
+          "en": "500 K",
+          "hi": "500 K"
+        },
+        "C": {
+          "en": "750 K",
+          "hi": "750 K"
+        },
+        "D": {
+          "en": "900 K",
+          "hi": "900 K"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: For max net work, T_2 = T_4 = sqrt(T_1 * T_3). Step 2: sqrt(300 * 1200) = sqrt(360,000) = 600 K. Step 3: Geometric mean, not arithmetic mean (750 K).",
+      "explanation_hi": "Step 1: अधिकतम कार्य के लिए T_2 = sqrt(T_1 × T_3)। Step 2: sqrt(300 × 1200) = sqrt(360,000) = 600 K। Step 3: समांतर माध्य (750 K) गलती से न चुनें।",
+      "formula_used": "T_2 = \\sqrt{T_1 T_3}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 626
+    },
+    {
+      "id": "PPE-P6-S19-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Regeneration Limit",
+      "topic_hi": "गैस टरबाइन रीजेनरेशन सीमा",
+      "question_en": "Why can a regenerator NOT improve efficiency in a gas turbine cycle if the pressure ratio is extremely high?",
+      "question_hi": "यदि दाब अनुपात बहुत अधिक हो, तो रीजेनरेटर गैस टरबाइन चक्र की दक्षता क्यों नहीं बढ़ा सकता?",
+      "options": {
+        "A": {
+          "en": "Fuel stops burning inside the combustor",
+          "hi": "दहन कक्ष में ईंधन जलना बंद हो जाता है"
+        },
+        "B": {
+          "en": "Turbine work becomes negative",
+          "hi": "टरबाइन कार्य ऋणात्मक हो जाता है"
+        },
+        "C": {
+          "en": "Pressure ratio drops below 1",
+          "hi": "दाब अनुपात 1 से नीचे गिर जाता है"
+        },
+        "D": {
+          "en": "Compressor exit temperature $T_2$ becomes higher than turbine exhaust temperature $T_4$",
+          "hi": "संपीडक निकास तापमान $T_2$ टरबाइन निकास तापमान $T_4$ से अधिक हो जाता है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Heat flows from hot exhaust (T_4) to cooler compressed air (T_2). Step 2: At high r_p, T_2 > T_4, so heat would flow backward (hurting efficiency). Step 3: Regeneration helps only at low-to-moderate r_p.",
+      "explanation_hi": "Step 1: रीजेनरेशन तभी काम करता है जब T_4 > T_2 हो। Step 2: बहुत अधिक दाब अनुपात पर T_2, T_4 से अधिक हो जाता है। Step 3: इसलिए उच्च दाब अनुपात पर यह लाभ नहीं देता।",
+      "formula_used": "T_4 > T_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P6-S19-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Turbofan Advantage",
+      "topic_hi": "टर्बोफैन का लाभ",
+      "question_en": "Why do modern commercial airliners use high-bypass turbofan engines instead of pure turbojets?",
+      "question_hi": "आधुनिक यात्री विमान शुद्ध टर्बोजेट के बजाय हाई-बाईपास टर्बोफैन इंजन का उपयोग क्यों करते हैं?",
+      "options": {
+        "A": {
+          "en": "Higher propulsive efficiency, lower fuel consumption, and much less noise",
+          "hi": "उच्च प्रणोदक दक्षता, कम ईंधन खपत और बहुत कम शोर"
+        },
+        "B": {
+          "en": "They operate without any turbine",
+          "hi": "वे बिना किसी टरबाइन के चलते हैं"
+        },
+        "C": {
+          "en": "They only work in space vacuum",
+          "hi": "वे केवल अंतरिक्ष निर्वात में काम करते हैं"
+        },
+        "D": {
+          "en": "They require zero air intake",
+          "hi": "उन्हें हवा लेने की आवश्यकता नहीं होती"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Bypass fan accelerates large air mass slowly -> lower exhaust speed -> higher eta_p. Step 2: Lower jet velocity also slashes noise sharply. Step 3: Best for high subsonic cruise (~Mach 0.8).",
+      "explanation_hi": "Step 1: बाईपास फैन अधिक हवा को कम वेग से पीछे भेजता है जिससे प्रणोदक दक्षता बढ़ती है। Step 2: ईंधन खपत और शोर दोनों घटते हैं। Step 3: यात्री विमानों के लिए सर्वोत्तम।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P6-S19-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Scramjet Engine",
+      "topic_hi": "स्क्रैमजेट इंजन",
+      "question_en": "How does a scramjet differ from a conventional ramjet engine?",
+      "question_hi": "स्क्रैमजेट इंजन पारंपरिक रैमजेट इंजन से कैसे भिन्न होता है?",
+      "options": {
+        "A": {
+          "en": "Scramjet works only underwater",
+          "hi": "स्क्रैमजेट केवल पानी के नीचे चलता है"
+        },
+        "B": {
+          "en": "Combustion takes place at supersonic airflow speed inside the scramjet",
+          "hi": "स्क्रैमजेट के भीतर दहन सुपरसोनिक वायु वेग पर होता है"
+        },
+        "C": {
+          "en": "Scramjet runs at zero speed from a runway",
+          "hi": "स्क्रैमजेट रनवे से शून्य गति पर चालू होता है"
+        },
+        "D": {
+          "en": "Scramjet uses a heavy diesel piston",
+          "hi": "स्क्रैमजेट में भारी डीजल पिस्टन होता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Scramjet = Supersonic Combustion Ramjet. Step 2: Ramjet slows air to subsonic before burning; scramjet burns it supersonically. Step 3: Designed for hypersonic flight (Mach > 5).",
+      "explanation_hi": "Step 1: स्क्रैमजेट = सुपरसोनिक कम्बस्शन रैमजेट। Step 2: इसमें दहन सुपरसोनिक गति पर ही होता है। Step 3: यह हाइपरसोनिक (Mach > 5) उड़ान के लिए है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P7-S22-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Starting",
+      "topic_hi": "गैस टरबाइन स्टार्टिंग",
+      "question_en": "Why does a gas turbine power plant require an external starting motor during start-up?",
+      "question_hi": "गैस टरबाइन पावर प्लांट को चालू करते समय बाहरी स्टार्टिंग मोटर की आवश्यकता क्यों होती है?",
+      "options": {
+        "A": {
+          "en": "Because gas turbines cannot run on liquid fuel",
+          "hi": "क्योंकि गैस टरबाइन तरल ईंधन पर नहीं चलते"
+        },
+        "B": {
+          "en": "To boil water in the combustor",
+          "hi": "दहन कक्ष में पानी उबालने के लिए"
+        },
+        "C": {
+          "en": "To cool the generator during shutdown",
+          "hi": "बंद करते समय जनरेटर ठंडा करने के लिए"
+        },
+        "D": {
+          "en": "It is not self-starting; the compressor must reach minimum speed before combustion can sustain rotation",
+          "hi": "यह स्व-प्रारंभ नहीं होता; दहन द्वारा घूर्णन बनाए रखने से पहले संपीडक को न्यूनतम गति तक लाना होता है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: At zero speed there is no airflow or pressure ratio. Step 2: Starting motor spins shaft to ~20–30% speed -> ignite fuel -> turbine becomes self-sustaining. Step 3: Electric motor or small diesel starter is used.",
+      "explanation_hi": "Step 1: शून्य गति पर हवा का प्रवाह और दाब अनुपात नहीं होता। Step 2: स्टार्टिंग मोटर शाफ्ट को 20–30% गति तक घुमाती है, फिर दहन चालू होता है। Step 3: इसके बाद मोटर अलग हो जाती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P7-S22-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Temperature Ratio",
+      "topic_hi": "ब्रेटन चक्र तापमान अनुपात",
+      "question_en": "In an ideal Brayton cycle, if the pressure ratio is $r_p = 8$ and $\\gamma = 1.4$, the ratio $T_2 / T_1$ equals:",
+      "question_hi": "आदर्श ब्रेटन चक्र में यदि दाब अनुपात $r_p = 8$ और $\\gamma = 1.4$ है, तो तापमान अनुपात $T_2 / T_1$ किसके बराबर होगा?",
+      "options": {
+        "A": {
+          "en": "$8^{1.4} \\approx 18.4$",
+          "hi": "$8^{1.4} \\approx 18.4$"
+        },
+        "B": {
+          "en": "$8^{0.286} \\approx 1.81$",
+          "hi": "$8^{0.286} \\approx 1.81$"
+        },
+        "C": {
+          "en": "$8^{0.714} \\approx 4.41$",
+          "hi": "$8^{0.714} \\approx 4.41$"
+        },
+        "D": {
+          "en": "$8^{0.5} \\approx 2.83$",
+          "hi": "$8^{0.5} \\approx 2.83$"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: T_2 / T_1 = r_p^((gamma-1)/gamma). Step 2: (1.4 - 1)/1.4 = 0.4/1.4 = 0.286. Step 3: 8^0.286 = 2^0.857 ≈ 1.81.",
+      "explanation_hi": "Step 1: T_2/T_1 = r_p^((γ-1)/γ)। Step 2: घात = 0.4/1.4 = 0.286। Step 3: 8^0.286 ≈ 1.81।",
+      "formula_used": "\\frac{T_2}{T_1} = r_p^{\\frac{\\gamma-1}{\\gamma}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P8-S24-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Net Work",
+      "topic_hi": "ब्रेटन चक्र नेट कार्य",
+      "question_en": "In a gas turbine plant operating on a Brayton cycle, if the turbine produces 450 kJ/kg and the compressor absorbs 200 kJ/kg while heat added is 500 kJ/kg, what is the thermal efficiency?",
+      "question_hi": "ब्रेटन चक्र पर चलने वाले गैस टरबाइन में यदि टरबाइन 450 kJ/kg कार्य देता है, संपीडक 200 kJ/kg लेता है और दी गई ऊष्मा 500 kJ/kg है, तो तापीय दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "90%",
+          "hi": "90%"
+        },
+        "B": {
+          "en": "50%",
+          "hi": "50%"
+        },
+        "C": {
+          "en": "40%",
+          "hi": "40%"
+        },
+        "D": {
+          "en": "60%",
+          "hi": "60%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: eta = (W_t - W_c) / Q_in. Step 2: (450 - 200) / 500 = 250 / 500 = 0.50 = 50%. Step 3: Never forget to subtract W_c.",
+      "explanation_hi": "Step 1: η = (W_t - W_c) / Q_in। Step 2: (450 - 200) / 500 = 250 / 500 = 50%। Step 3: W_c घटाना न भूलें।",
+      "formula_used": "\\eta = \\frac{W_t - W_c}{Q_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P8-S24-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Compressor Isentropic Efficiency",
+      "topic_hi": "संपीडक समएन्ट्रॉपी दक्षता",
+      "question_en": "If the ideal isentropic temperature rise in a gas turbine compressor is 160 K and the actual temperature rise is 200 K, what is the isentropic efficiency of the compressor?",
+      "question_hi": "यदि गैस टरबाइन संपीडक में आदर्श समएन्ट्रॉपी तापमान वृद्धि 160 K और वास्तविक तापमान वृद्धि 200 K है, तो संपीडक की समएन्ट्रॉपी दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "75%",
+          "hi": "75%"
+        },
+        "B": {
+          "en": "125%",
+          "hi": "125%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "80%",
+          "hi": "80%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta_c = (T_2s - T_1) / (T_2a - T_1). Step 2: 160 / 200 = 0.80 = 80%. Step 3: For compressors, ideal work is smaller than actual work so it goes in the numerator.",
+      "explanation_hi": "Step 1: η_c = आदर्श ताप वृद्धि / वास्तविक ताप वृद्धि। Step 2: 160 / 200 = 80%। Step 3: संपीडक में आदर्श मान ऊपर रहता है।",
+      "formula_used": "\\eta_c = \\frac{T_{2s} - T_1}{T_{2a} - T_1}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 626
+    },
+    {
+      "id": "PPE-P8-S24-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Turbine Isentropic Efficiency",
+      "topic_hi": "टरबाइन समएन्ट्रॉपी दक्षता",
+      "question_en": "In a gas turbine, if the ideal isentropic temperature drop is 400 K and the actual temperature drop is 340 K, what is the turbine isentropic efficiency?",
+      "question_hi": "एक गैस टरबाइन में यदि आदर्श समएन्ट्रॉपी तापमान पतन 400 K और वास्तविक तापमान पतन 340 K है, तो टरबाइन की समएन्ट्रॉपी दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "117%",
+          "hi": "117%"
+        },
+        "B": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "90%",
+          "hi": "90%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_t = Actual drop / Ideal drop = (T_3 - T_4a) / (T_3 - T_4s). Step 2: 340 / 400 = 85 / 100 = 85%. Step 3: For turbines, actual output is smaller than ideal so actual goes in numerator.",
+      "explanation_hi": "Step 1: η_t = वास्तविक पतन / आदर्श पतन। Step 2: 340 / 400 = 85%। Step 3: टरबाइन में वास्तविक मान ऊपर रहता है।",
+      "formula_used": "\\eta_t = \\frac{T_3 - T_{4a}}{T_3 - T_{4s}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 626
+    },
+    {
+      "id": "PPE-P9-S26-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Cycle Statements",
+      "topic_hi": "गैस टरबाइन चक्र कथन",
+      "question_en": "Consider the following statements about a Brayton cycle:\n1. Adding an ideal regenerator increases thermal efficiency at low pressure ratios.\n2. Adding a reheater increases the net work output per kg of air.\nWhich of the statements given above is/are correct?",
+      "question_hi": "ब्रेटन चक्र के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. कम दाब अनुपात पर आदर्श रीजेनरेटर लगाने से तापीय दक्षता बढ़ती है।\n2. रीहीटर लगाने से प्रति kg वायु नेट कार्य आउटपुट बढ़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": {
+          "en": "Only 1",
+          "hi": "केवल 1"
+        },
+        "B": {
+          "en": "Only 2",
+          "hi": "केवल 2"
+        },
+        "C": {
+          "en": "Neither 1 nor 2",
+          "hi": "न तो 1 और न ही 2"
+        },
+        "D": {
+          "en": "Both 1 and 2",
+          "hi": "1 और 2 दोनों"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: When T_4 > T_2 (low r_p), regeneration recovers waste heat and raises eta (1 is true). Step 2: Reheating expands hot gas again, boosting W_net (2 is true). Step 3: Both are correct.",
+      "explanation_hi": "Step 1: कम दाब अनुपात पर T_4 > T_2 रहता है, इसलिए रीजेनरेटर दक्षता बढ़ाता है (1 सही)। Step 2: रीहीटर से टरबाइन कार्य बढ़ता है (2 सही)। Step 3: दोनों कथन सही हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Statement",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 626
+    },
+    {
+      "id": "PPE-P9-S26-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Propulsion Propulsive Power",
+      "topic_hi": "जेट प्रणोदक शक्ति",
+      "question_en": "A jet aircraft flies at 250 m/s with a net engine thrust of 20 kN. What is the propulsive power developed by the engine?",
+      "question_hi": "एक जेट विमान 20 kN के नेट प्रणोद के साथ 250 m/s की गति से उड़ रहा है। इंजन द्वारा विकसित प्रणोदक शक्ति (propulsive power) कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2.5 MW",
+          "hi": "2.5 MW"
+        },
+        "B": {
+          "en": "10.0 MW",
+          "hi": "10.0 MW"
+        },
+        "C": {
+          "en": "7.5 MW",
+          "hi": "7.5 MW"
+        },
+        "D": {
+          "en": "5.0 MW",
+          "hi": "5.0 MW"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Propulsive power = Thrust * Flight speed = F * V_a. Step 2: 20 kN * 250 m/s = 5000 kW = 5.0 MW. Step 3: Clean unit conversion: 1000 kW = 1 MW.",
+      "explanation_hi": "Step 1: P_p = F × V_a। Step 2: 20 kN × 250 m/s = 5000 kW = 5.0 MW। Step 3: 1000 kW = 1 MW।",
+      "formula_used": "P_p = F \\cdot V_a",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P10-S28-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Combustor Pressure",
+      "topic_hi": "गैस टरबाइन दहन कक्ष दाब",
+      "question_en": "In an ideal Brayton cycle, combustion heat addition takes place at:",
+      "question_hi": "एक आदर्श ब्रेटन चक्र में दहन ऊष्मा योग किस अवस्था पर होता है?",
+      "options": {
+        "A": {
+          "en": "Constant volume",
+          "hi": "नियत आयतन (Constant volume)"
+        },
+        "B": {
+          "en": "Constant pressure",
+          "hi": "नियत दाब (Constant pressure)"
+        },
+        "C": {
+          "en": "Constant temperature",
+          "hi": "नियत तापमान (Constant temperature)"
+        },
+        "D": {
+          "en": "Constant entropy",
+          "hi": "नियत एन्ट्रॉपी (Constant entropy)"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Brayton = Joule = constant-pressure cycle. Step 2: Combustor runs at constant pressure (small friction loss in real units). Step 3: Constant volume is the Otto cycle.",
+      "explanation_hi": "Step 1: ब्रेटन चक्र एक नियत-दाब चक्र है। Step 2: दहन कक्ष में ऊष्मा योग नियत दाब पर होता है। Step 3: नियत आयतन ऑटो चक्र में होता है।",
+      "formula_used": "P_2 = P_3",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P10-S28-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Afterburner in Jet Engine",
+      "topic_hi": "जेट इंजन में आफ्टरबर्नर",
+      "question_en": "What is the primary purpose of an afterburner (reheat) fitted behind the turbine of a supersonic fighter turbojet?",
+      "question_hi": "सुपरसोनिक फाइटर टर्बोजेट के टरबाइन के पीछे लगे आफ्टरबर्नर (reheat) का मुख्य उद्देश्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "To produce a large short-term boost in thrust for take-off or combat",
+          "hi": "टेक-ऑफ या युद्ध के लिए थोड़े समय हेतु प्रणोद में भारी वृद्धि करना"
+        },
+        "B": {
+          "en": "To cool exhaust gas before the nozzle",
+          "hi": "नॉजल से पहले गैस ठंडी करना"
+        },
+        "C": {
+          "en": "To maximize cruise fuel economy",
+          "hi": "क्रूज़ ईंधन बचत को अधिकतम करना"
+        },
+        "D": {
+          "en": "To eliminate engine noise",
+          "hi": "इंजन शोर समाप्त करना"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Fuel burns in oxygen-rich turbine exhaust -> raises jet velocity V_j -> boosts thrust. Step 2: High specific fuel consumption, so used only for brief bursts. Step 3: Not used in commercial airliners.",
+      "explanation_hi": "Step 1: टरबाइन निकास में अतिरिक्त ईंधन जलाकर वेग व प्रणोद बढ़ाया जाता है। Step 2: ईंधन खपत बहुत अधिक होती है, अतः थोड़े समय के लिए उपयोग होता है। Step 3: यात्री विमानों में नहीं लगता।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P11-S30-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Pressure Ratio Trend",
+      "topic_hi": "ब्रेटन दाब अनुपात प्रवृत्ति",
+      "question_en": "In an ideal air-standard Brayton cycle, how does thermal efficiency change when the compressor pressure ratio ($r_p$) is increased?",
+      "question_hi": "आदर्श वायु-मानक ब्रेटन चक्र में संपीडक दाब अनुपात ($r_p$) बढ़ाने पर तापीय दक्षता पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "Drops to zero",
+          "hi": "शून्य हो जाती है"
+        },
+        "B": {
+          "en": "Decreases monotonically",
+          "hi": "लगातार घटती है"
+        },
+        "C": {
+          "en": "Increases monotonically",
+          "hi": "लगातार बढ़ती है"
+        },
+        "D": {
+          "en": "Stays constant",
+          "hi": "स्थिर रहती है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta = 1 - 1 / r_p^((gamma-1)/gamma). Step 2: Higher r_p makes the subtracted fraction smaller, raising eta. Step 3: Independent of T_max/T_min for ideal simple Brayton.",
+      "explanation_hi": "Step 1: η = 1 - 1 / r_p^((γ-1)/γ)। Step 2: r_p बढ़ने से घटने वाला पद छोटा होता है, अतः दक्षता बढ़ती है। Step 3: आदर्श सरल चक्र में यह तापमान सीमा से स्वतंत्र है।",
+      "formula_used": "\\eta \\uparrow \\text{ as } r_p \\uparrow",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P11-S30-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Propulsion Relative Efficiency",
+      "topic_hi": "जेट प्रणोदक दक्षता मान",
+      "question_en": "For a jet engine whose exhaust velocity is $V_j = 600\\text{ m/s}$ relative to the aircraft flying at $V_a = 300\\text{ m/s}$, what is the ideal propulsive efficiency?",
+      "question_hi": "यदि विमान की गति $V_a = 300\\text{ m/s}$ और सापेक्ष निकास वेग $V_j = 600\\text{ m/s}$ है, तो जेट इंजन की आदर्श प्रणोदक दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "66.7%",
+          "hi": "66.7%"
+        },
+        "B": {
+          "en": "50.0%",
+          "hi": "50.0%"
+        },
+        "C": {
+          "en": "75.0%",
+          "hi": "75.0%"
+        },
+        "D": {
+          "en": "33.3%",
+          "hi": "33.3%"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_p = 2*V_a / (V_j + V_a). Step 2: (2 * 300) / (600 + 300) = 600 / 900 = 2/3 = 66.7%. Step 3: Easy fraction 2/3.",
+      "explanation_hi": "Step 1: η_p = 2*V_a / (V_j + V_a)। Step 2: 600 / 900 = 2/3 = 66.7%। Step 3: सीधा अनुपात।",
+      "formula_used": "\\eta_p = \\frac{2 V_a}{V_j + V_a}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P12-S32-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Work Ratio",
+      "topic_hi": "ब्रेटन कार्य अनुपात",
+      "question_en": "If a gas turbine produces 500 kW gross turbine work and its compressor requires 200 kW, what is the work ratio?",
+      "question_hi": "यदि एक गैस टरबाइन कुल 500 kW कार्य उत्पन्न करता है और उसका संपीडक 200 kW लेता है, तो कार्य अनुपात (work ratio) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.60",
+          "hi": "0.60"
+        },
+        "B": {
+          "en": "0.40",
+          "hi": "0.40"
+        },
+        "C": {
+          "en": "2.50",
+          "hi": "2.50"
+        },
+        "D": {
+          "en": "0.80",
+          "hi": "0.80"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Work ratio = (W_t - W_c) / W_t. Step 2: (500 - 200) / 500 = 300 / 500 = 0.60. Step 3: Back work ratio is 200/500 = 0.40.",
+      "explanation_hi": "Step 1: कार्य अनुपात = (W_t - W_c) / W_t। Step 2: 300 / 500 = 0.60। Step 3: बैक वर्क अनुपात 0.40 है।",
+      "formula_used": "WR = \\frac{W_t - W_c}{W_t}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P12-S32-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Closed-Cycle Gas Turbine Fluid",
+      "topic_hi": "क्लोज्ड-साइकिल गैस टरबाइन तरल",
+      "question_en": "Why is helium sometimes preferred over air in high-temperature closed-cycle gas turbine nuclear plants?",
+      "question_hi": "उच्च-तापमान क्लोज्ड-साइकिल गैस टरबाइन परमाणु संयंत्रों में कभी-कभी हवा के बजाय हीलियम को क्यों प्राथमिकता दी जाती है?",
+      "options": {
+        "A": {
+          "en": "It is cheaper than atmospheric air",
+          "hi": "यह वायुमंडलीय हवा से सस्ता है"
+        },
+        "B": {
+          "en": "It liquefies at room temperature",
+          "hi": "यह कमरे के तापमान पर द्रव बन जाता है"
+        },
+        "C": {
+          "en": "High specific heat, excellent heat transfer, and chemically inert (does not become radioactive)",
+          "hi": "उच्च विशिष्ट ऊष्मा, उत्कृष्ट ऊष्मा अंतरण और रासायनिक रूप से निष्क्रिय होना"
+        },
+        "D": {
+          "en": "It has zero pressure drop",
+          "hi": "इसमें शून्य दाब पतन होता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Helium is monatomic, inert, high C_p (~5.2 kJ/kg-K). Step 2: Does not react with reactor core or corrode turbine blades. Step 3: Compact heat exchangers.",
+      "explanation_hi": "Step 1: हीलियम निष्क्रिय है और इसकी विशिष्ट ऊष्मा अधिक होती है। Step 2: यह रिएक्टर और टरबाइन ब्लेड से अभिक्रिया नहीं करती। Step 3: ऊष्मा अंतरण बहुत अच्छा होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P13-S34-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Cycle Heat Input",
+      "topic_hi": "गैस टरबाइन ऊष्मा इनपुट",
+      "question_en": "In a Brayton cycle, air enters the combustor at 600 K and leaves at 1100 K ($C_p = 1.0\\text{ kJ/kg-K}$). What is the heat supplied per kg of air?",
+      "question_hi": "एक ब्रेटन चक्र में हवा दहन कक्ष में 600 K पर प्रवेश करती है और 1100 K पर निकलती है ($C_p = 1.0\\text{ kJ/kg-K}$)। प्रति kg हवा दी गई ऊष्मा कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "600 kJ/kg",
+          "hi": "600 kJ/kg"
+        },
+        "B": {
+          "en": "400 kJ/kg",
+          "hi": "400 kJ/kg"
+        },
+        "C": {
+          "en": "500 kJ/kg",
+          "hi": "500 kJ/kg"
+        },
+        "D": {
+          "en": "1700 kJ/kg",
+          "hi": "1700 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: q_in = C_p * (T_3 - T_2). Step 2: 1.0 * (1100 - 600) = 500 kJ/kg. Step 3: Direct subtraction.",
+      "explanation_hi": "Step 1: q_in = C_p × (T_3 - T_2)। Step 2: 1.0 × (1100 - 600) = 500 kJ/kg। Step 3: सीधा अंतर निकालें।",
+      "formula_used": "q_{in} = C_p(T_3 - T_2)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P13-S34-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Pulsejet Engine",
+      "topic_hi": "पल्सजेट इंजन",
+      "question_en": "How does a pulsejet engine differ from a ramjet engine?",
+      "question_hi": "पल्सजेट इंजन रैमजेट इंजन से किस प्रकार भिन्न होता है?",
+      "options": {
+        "A": {
+          "en": "Pulsejet uses intermittent combustion with flapper/reed valves and can produce some static thrust",
+          "hi": "पल्सजेट में रुक-रुक कर दहन होता है (वाल्व के साथ) और यह कुछ स्थिर प्रणोद दे सकता है"
+        },
+        "B": {
+          "en": "Pulsejet has a multi-stage axial compressor",
+          "hi": "पल्सजेट में बहु-चरण अक्षीय संपीडक होता है"
+        },
+        "C": {
+          "en": "Pulsejet operates only above Mach 5",
+          "hi": "पल्सजेट केवल Mach 5 से ऊपर चलता है"
+        },
+        "D": {
+          "en": "Pulsejet runs on solid coal",
+          "hi": "पल्सजेट ठोस कोयले पर चलता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Pulsejet = intermittent combustion with shutter valves (can start statically). Step 2: Ramjet = continuous combustion, zero moving parts, needs supersonic forward speed. Step 3: Pulsejet is loud and less efficient.",
+      "explanation_hi": "Step 1: पल्सजेट में रुक-रुक कर दहन होता है और यह स्थिर अवस्था में भी थोड़ा प्रणोद देता है। Step 2: रैमजेट में निरंतर दहन होता है। Step 3: पल्सजेट अधिक शोर करता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P14-S38-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Efficiency Formula",
+      "topic_hi": "ब्रेटन दक्षता सूत्र",
+      "question_en": "An ideal air-standard Brayton cycle has a pressure ratio $r_p = 4$ and $\\gamma = 1.4$ (use $4^{0.286} \\approx 1.486$). What is its approximate thermal efficiency?",
+      "question_hi": "एक आदर्श वायु-मानक ब्रेटन चक्र का दाब अनुपात $r_p = 4$ और $\\gamma = 1.4$ है ($4^{0.286} \\approx 1.486$)। इसकी तापीय दक्षता लगभग कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "40.0%",
+          "hi": "40.0%"
+        },
+        "B": {
+          "en": "28.6%",
+          "hi": "28.6%"
+        },
+        "C": {
+          "en": "32.7%",
+          "hi": "32.7%"
+        },
+        "D": {
+          "en": "48.6%",
+          "hi": "48.6%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta = 1 - 1 / r_p^((gamma-1)/gamma). Step 2: 1 - 1 / 1.486 ≈ 1 - 0.673 = 0.327 = 32.7%. Step 3: Roughly 0.486 / 1.486 ≈ 1/3 ≈ 33%.",
+      "explanation_hi": "Step 1: η = 1 - 1 / 1.486। Step 2: 0.486 / 1.486 ≈ 0.327 = 32.7%। Step 3: अनुमान: ~1/3 यानी 33%।",
+      "formula_used": "\\eta = 1 - \\frac{1}{r_p^{(\\gamma-1)/\\gamma}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P14-S38-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Cycle Work Output",
+      "topic_hi": "गैस टरबाइन कार्य आउटपुट",
+      "question_en": "In a gas turbine plant, air mass flow rate is 10 kg/s, gross turbine work is 420 kJ/kg, and compressor work is 220 kJ/kg. What is the net power output?",
+      "question_hi": "एक गैस टरबाइन संयंत्र में वायु प्रवाह दर 10 kg/s, कुल टरबाइन कार्य 420 kJ/kg और संपीडक कार्य 220 kJ/kg है। नेट शक्ति आउटपुट कितना होगा?",
+      "options": {
+        "A": {
+          "en": "4.2 MW",
+          "hi": "4.2 MW"
+        },
+        "B": {
+          "en": "1.0 MW",
+          "hi": "1.0 MW"
+        },
+        "C": {
+          "en": "3.0 MW",
+          "hi": "3.0 MW"
+        },
+        "D": {
+          "en": "2.0 MW",
+          "hi": "2.0 MW"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: P_net = m_dot * (w_t - w_c). Step 2: 10 * (420 - 220) = 10 * 200 = 2000 kW = 2.0 MW. Step 3: 1000 kW = 1 MW.",
+      "explanation_hi": "Step 1: P_net = m_dot × (w_t - w_c)। Step 2: 10 × 200 = 2000 kW = 2.0 MW। Step 3: 1000 kW = 1 MW।",
+      "formula_used": "P_{net} = \\dot{m}(w_t - w_c)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P14-S38-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Regenerator Effect on Work",
+      "topic_hi": "रीजेनरेटर का कार्य पर प्रभाव",
+      "question_en": "In an ideal Brayton cycle, adding a regenerator (without changing pressure ratio or temperature limits) affects the net work output and thermal efficiency as follows:",
+      "question_hi": "आदर्श ब्रेटन चक्र में बिना दाब अनुपात और तापमान सीमा बदले रीजेनरेटर जोड़ने पर नेट कार्य और तापीय दक्षता पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "Both net work and efficiency double",
+          "hi": "नेट कार्य और दक्षता दोनों दोगुने होते हैं"
+        },
+        "B": {
+          "en": "No effect on efficiency",
+          "hi": "दक्षता पर कोई प्रभाव नहीं पड़ता"
+        },
+        "C": {
+          "en": "Net work decreases, efficiency drops",
+          "hi": "नेट कार्य घटता है, दक्षता गिरती है"
+        },
+        "D": {
+          "en": "Net work unchanged, thermal efficiency increases",
+          "hi": "नेट कार्य अपरिवर्तित रहता है, तापीय दक्षता बढ़ती है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Regenerator only preheats air inside the cycle -> reduces fuel heat Q_in. Step 2: W_t and W_c remain identical so W_net is unchanged. Step 3: Smaller Q_in raises eta.",
+      "explanation_hi": "Step 1: रीजेनरेटर केवल अंदर से हवा गर्म करके ईंधन ऊष्मा घटाता है। Step 2: W_t और W_c वही रहते हैं। Step 3: कम Q_in से दक्षता बढ़ती है।",
+      "formula_used": "\\eta = \\frac{W_{net}}{Q_{in}\\downarrow} \\implies \\eta\\uparrow",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P14-S38-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Intercooling vs Reheating",
+      "topic_hi": "इंटरकूलिंग बनाम रीहीटिंग",
+      "question_en": "What is the primary purpose of employing BOTH intercooling and reheating alongside a regenerator in a stationary gas turbine plant?",
+      "question_hi": "स्थिर गैस टरबाइन संयंत्र में रीजेनरेटर के साथ इंटरकूलिंग और रीहीटिंग दोनों लगाने का मुख्य उद्देश्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "To push the cycle toward an isothermal-heat-addition/rejection Ericsson cycle with high work and efficiency",
+          "hi": "उच्च कार्य और दक्षता के लिए चक्र को एरिक्सन चक्र के करीब ले जाना"
+        },
+        "B": {
+          "en": "To eliminate the generator",
+          "hi": "जनरेटर को हटाने के लिए"
+        },
+        "C": {
+          "en": "To reduce the plant to zero efficiency",
+          "hi": "प्लांट की दक्षता शून्य करने के लिए"
+        },
+        "D": {
+          "en": "To run without any compressor",
+          "hi": "बिना किसी संपीडक के चलाने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Multi-stage intercooling + multi-stage reheating + ideal regeneration -> Ericsson cycle. Step 2: Approaches Carnot efficiency between T_max and T_min. Step 3: Maximizes both specific work and eta.",
+      "explanation_hi": "Step 1: बहु-चरण इंटरकूलिंग + रीहीटिंग + रीजेनरेशन मिलकर एरिक्सन चक्र बनाते हैं। Step 2: इसकी आदर्श दक्षता कार्नो के बराबर होती है। Step 3: कार्य और दक्षता दोनों बढ़ते हैं।",
+      "formula_used": "\\eta_{Ericsson} = \\eta_{Carnot}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P14-S38-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Engine Propulsive Power",
+      "topic_hi": "जेट इंजन प्रणोदक शक्ति",
+      "question_en": "A turbojet produces 15 kN of thrust while flying at 200 m/s. Calculate its propulsive power.",
+      "question_hi": "एक टर्बोजेट 200 m/s की गति से उड़ते हुए 15 kN प्रणोद उत्पन्न करता है। इसकी प्रणोदक शक्ति ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "3.0 MW",
+          "hi": "3.0 MW"
+        },
+        "B": {
+          "en": "1.5 MW",
+          "hi": "1.5 MW"
+        },
+        "C": {
+          "en": "4.5 MW",
+          "hi": "4.5 MW"
+        },
+        "D": {
+          "en": "6.0 MW",
+          "hi": "6.0 MW"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P_p = F * V_a. Step 2: 15 kN * 200 m/s = 3000 kW = 3.0 MW. Step 3: Direct product.",
+      "explanation_hi": "Step 1: P_p = F × V_a। Step 2: 15 × 200 = 3000 kW = 3.0 MW। Step 3: सीधे गुणा करें।",
+      "formula_used": "P_p = F \\cdot V_a",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P14-S38-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Rocket vs Jet Engine",
+      "topic_hi": "रॉकेट बनाम जेट इंजन",
+      "question_en": "Why can a rocket engine operate in outer space where there is no atmosphere, unlike a turbojet engine?",
+      "question_hi": "टर्बोजेट इंजन के विपरीत रॉकेट इंजन बिना वायुमंडल वाले अंतरिक्ष में क्यों काम कर सकता है?",
+      "options": {
+        "A": {
+          "en": "A rocket carries its own oxidizer onboard, whereas a jet engine uses atmospheric air",
+          "hi": "रॉकेट अपना ऑक्सीकारक स्वयं साथ ले जाता है, जबकि जेट इंजन वायुमंडलीय हवा लेता है"
+        },
+        "B": {
+          "en": "A jet engine has no nozzle",
+          "hi": "जेट इंजन में नॉजल नहीं होता"
+        },
+        "C": {
+          "en": "A rocket needs no propellant",
+          "hi": "रॉकेट को किसी प्रणोदक की जरूरत नहीं होती"
+        },
+        "D": {
+          "en": "A rocket runs on electricity only",
+          "hi": "रॉकेट केवल बिजली पर चलता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Jet = air-breathing engine. Step 2: Rocket = non-air-breathing (carries both fuel and oxidizer). Step 3: Works in vacuum.",
+      "explanation_hi": "Step 1: जेट इंजन हवा से ऑक्सीजन लेता है। Step 2: रॉकेट ईंधन और ऑक्सीकारक दोनों साथ रखता है। Step 3: इसलिए अंतरिक्ष में काम करता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P14-S38-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Propulsion Maximum Efficiency",
+      "topic_hi": "अधिकतम प्रणोदक दक्षता शर्त",
+      "question_en": "In an ideal jet engine, maximum propulsive efficiency (100%) is approached mathematically when:",
+      "question_hi": "आदर्श जेट इंजन में गणितीय रूप से अधिकतम प्रणोदक दक्षता (100%) किस स्थिति में प्राप्त होती है?",
+      "options": {
+        "A": {
+          "en": "$V_j = V_a$ (exhaust velocity equals flight velocity)",
+          "hi": "$V_j = V_a$ (निकास वेग विमान गति के बराबर हो)"
+        },
+        "B": {
+          "en": "$V_j = 10 V_a$",
+          "hi": "$V_j = 10 V_a$"
+        },
+        "C": {
+          "en": "$V_j = 0$",
+          "hi": "$V_j = 0$"
+        },
+        "D": {
+          "en": "$V_a = 0$",
+          "hi": "$V_a = 0$"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_p = 2*V_a / (V_j + V_a). Step 2: Putting V_j = V_a gives 2*V_a / 2*V_a = 1 (100%). Step 3: However, thrust F = m_dot*(V_j - V_a) becomes zero at that limit.",
+      "explanation_hi": "Step 1: η_p = 2*V_a / (V_j + V_a)। Step 2: V_j = V_a रखने पर η_p = 1 (100%)। Step 3: पर उस बिंदु पर प्रणोद शून्य हो जाता है।",
+      "formula_used": "\\eta_p = 1 \\text{ when } V_j = V_a",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P15-S43-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Temperature Ratio",
+      "topic_hi": "ब्रेटन तापमान अनुपात",
+      "question_en": "For an ideal air-standard Brayton cycle with $r_p = 1$ (no compression), the thermal efficiency is:",
+      "question_hi": "यदि किसी आदर्श ब्रेटन चक्र में दाब अनुपात $r_p = 1$ हो (कोई संपीडन नहीं), तो उसकी तापीय दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "25%",
+          "hi": "25%"
+        },
+        "B": {
+          "en": "100%",
+          "hi": "100%"
+        },
+        "C": {
+          "en": "0%",
+          "hi": "0%"
+        },
+        "D": {
+          "en": "50%",
+          "hi": "50%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta = 1 - 1 / r_p^((gamma-1)/gamma). Step 2: Put r_p = 1 => 1 - 1/1 = 0%. Step 3: Without pressure ratio, no work loop is enclosed.",
+      "explanation_hi": "Step 1: η = 1 - 1 / r_p^0.286। Step 2: r_p = 1 रखने पर η = 1 - 1 = 0%। Step 3: दाब अनुपात के बिना कार्य नहीं मिलता।",
+      "formula_used": "\\eta(r_p = 1) = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P15-S43-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Regenerator Effectiveness Numerical",
+      "topic_hi": "रीजेनरेटर प्रभावशीलता संख्यात्मक",
+      "question_en": "In a gas turbine with a regenerator, compressed air enters at 400 K and leaves at 640 K while turbine exhaust enters at 700 K. What is the effectiveness of the regenerator?",
+      "question_hi": "एक गैस टरबाइन रीजेनरेटर में संपीडित हवा 400 K पर प्रवेश कर 640 K पर निकलती है, जबकि टरबाइन निकास 700 K पर प्रवेश करता है। रीजेनरेटर की प्रभावशीलता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "60%",
+          "hi": "60%"
+        },
+        "B": {
+          "en": "90%",
+          "hi": "90%"
+        },
+        "C": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "D": {
+          "en": "70%",
+          "hi": "70%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: epsilon = (T_out - T_in) / (T_exhaust - T_in). Step 2: (640 - 400) / (700 - 400) = 240 / 300 = 0.80 = 80%. Step 3: Clean ratio 24/30 = 4/5 = 80%.",
+      "explanation_hi": "Step 1: ε = (640 - 400) / (700 - 400)। Step 2: 240 / 300 = 4/5 = 80%। Step 3: सीधा अनुपात निकालें।",
+      "formula_used": "\\epsilon = \\frac{T_{out} - T_{in}}{T_{exh} - T_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 628
+    },
+    {
+      "id": "PPE-P15-S43-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Open Cycle Gas Turbine Exhaust",
+      "topic_hi": "ओपन साइकिल गैस टरबाइन निकास",
+      "question_en": "Why is an open-cycle gas turbine much lighter per unit power than a steam power plant?",
+      "question_hi": "ओपन-साइकिल गैस टरबाइन प्रति इकाई शक्ति भाप पावर प्लांट से काफी हल्का क्यों होता है?",
+      "options": {
+        "A": {
+          "en": "Its casing is made of plastic",
+          "hi": "इसकी केसिंग प्लास्टिक की बनी होती है"
+        },
+        "B": {
+          "en": "No heavy boiler, condenser, or large cooling water system is needed",
+          "hi": "इसमें भारी बॉयलर, संघनित्र या बड़े शीतलन जल तंत्र की जरूरत नहीं होती"
+        },
+        "C": {
+          "en": "It produces zero heat",
+          "hi": "यह शून्य ऊष्मा उत्पन्न करता है"
+        },
+        "D": {
+          "en": "It runs without any shaft",
+          "hi": "यह बिना किसी शाफ्ट के चलता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Internal combustion eliminates boiler tubes and condensers. Step 2: High power-to-weight ratio makes it ideal for aircraft and emergency peaking units. Step 3: Minimal cooling water requirement.",
+      "explanation_hi": "Step 1: आंतरिक दहन के कारण भारी बॉयलर और संघनित्र नहीं लगते। Step 2: इसलिए शक्ति-भार अनुपात बहुत अधिक होता है। Step 3: विमानों के लिए यही सर्वोत्तम है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P15-S43-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Blade Cooling",
+      "topic_hi": "गैस टरबाइन ब्लेड शीतलन",
+      "question_en": "In modern high-efficiency gas turbines, how are first-stage turbine blades protected from melting at gas inlet temperatures above 1200 C?",
+      "question_hi": "आधुनिक उच्च-दक्षता गैस टरबाइनों में 1200 C से अधिक तापमान पर पहले चरण के ब्लेडों को पिघलने से कैसे बचाया जाता है?",
+      "options": {
+        "A": {
+          "en": "Internal cooling passages and film cooling using compressed air bled from the compressor",
+          "hi": "संपीडक से ली गई हवा से आंतरिक व फिल्म कूलिंग द्वारा"
+        },
+        "B": {
+          "en": "Coating them with pure lead",
+          "hi": "उन पर शुद्ध सीसे की परत चढ़ाकर"
+        },
+        "C": {
+          "en": "Eliminating the combustion chamber",
+          "hi": "दहन कक्ष हटाकर"
+        },
+        "D": {
+          "en": "Spraying diesel fuel on the blades",
+          "hi": "ब्लेडों पर डीजल छिड़ककर"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Bled compressor air flows through hollow blade channels and exits tiny film-cooling holes. Step 2: Forms a protective cool boundary layer around nickel-superalloy blades. Step 3: Allows higher T_3 -> higher efficiency.",
+      "explanation_hi": "Step 1: खोखले ब्लेड में संपीडक की ठंडी हवा बहती है और छोटे छिद्रों से फिल्म कूलिंग बनाती है। Step 2: इससे उच्च तापमान पर भी ब्लेड सुरक्षित रहते हैं। Step 3: दक्षता बढ़ती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P16-S48-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Pressure Ratio 1",
+      "topic_hi": "ब्रेटन दक्षता तुलना",
+      "question_en": "For the same pressure ratio and working fluid, how does the air-standard thermal efficiency of a Brayton cycle compare to an Otto cycle?",
+      "question_hi": "समान दाब अनुपात और कार्यकारी तरल के लिए ब्रेटन चक्र की वायु-मानक दक्षता ऑटो चक्र की तुलना में कैसी होती है?",
+      "options": {
+        "A": {
+          "en": "Equal when compression ratio of Otto equals isentropic compression ratio of Brayton",
+          "hi": "बराबर होती है जब ऑटो का संपीडन अनुपात ब्रेटन के समएन्ट्रॉपी अनुपात के बराबर हो"
+        },
+        "B": {
+          "en": "Always 50% lower",
+          "hi": "हमेशा 50% कम"
+        },
+        "C": {
+          "en": "Always zero",
+          "hi": "हमेशा शून्य"
+        },
+        "D": {
+          "en": "Always double",
+          "hi": "हमेशा दोगुनी"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Otto eta = 1 - 1/r^(gamma-1). Step 2: Brayton eta = 1 - 1/r_p^((gamma-1)/gamma) = 1 - 1/r^(gamma-1) since r_p = r^gamma. Step 3: Mathematically identical formula in terms of r.",
+      "explanation_hi": "Step 1: ऑटो η = 1 - 1/r^(γ-1)। Step 2: ब्रेटन में r_p = r^γ रखने पर वही सूत्र मिलता है। Step 3: संपीडन अनुपात r के रूप में दोनों बराबर हैं।",
+      "formula_used": "\\eta_{Brayton} = \\eta_{Otto}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P16-S48-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Work Ratio Value",
+      "topic_hi": "गैस टरबाइन कार्य अनुपात",
+      "question_en": "Why is a large portion (typically 50–65%) of the gross turbine work consumed by the compressor in a gas turbine plant?",
+      "question_hi": "गैस टरबाइन संयंत्र में कुल टरबाइन कार्य का बड़ा हिस्सा (लगभग 50–65%) संपीडक द्वारा क्यों खर्च हो जाता है?",
+      "options": {
+        "A": {
+          "en": "Because gas turbines have no rotor",
+          "hi": "क्योंकि गैस टरबाइन में रोटर नहीं होता"
+        },
+        "B": {
+          "en": "Because compressing compressible air of large specific volume requires huge work compared to pumping liquid water",
+          "hi": "क्योंकि बड़े विशिष्ट आयतन वाली संपीड्य हवा को दबाने में द्रव पम्प करने से बहुत अधिक कार्य लगता है"
+        },
+        "C": {
+          "en": "Because combustion consumes shaft power",
+          "hi": "क्योंकि दहन शाफ्ट शक्ति खाता है"
+        },
+        "D": {
+          "en": "Because air has zero mass",
+          "hi": "क्योंकि हवा का द्रव्यमान शून्य होता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: w = integral(v dP). Step 2: Air specific volume v is ~1000x larger than liquid water. Step 3: Gives lower work ratio (~0.35–0.50) vs steam plant (~0.99).",
+      "explanation_hi": "Step 1: w = ∫v dP। Step 2: हवा का विशिष्ट आयतन पानी से लगभग 1000 गुना अधिक होता है। Step 3: इसलिए संपीडक भारी कार्य लेता है।",
+      "formula_used": "w = \\int v \\, dP",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P16-S48-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Combustion Chamber Flame Tube",
+      "topic_hi": "दहन कक्ष फ्लेम ट्यूब",
+      "question_en": "In a gas turbine combustion chamber, roughly what percentage of the total air enters the primary zone for near-stoichiometric combustion?",
+      "question_hi": "गैस टरबाइन दहन कक्ष में कुल हवा का लगभग कितना प्रतिशत प्राथमिक क्षेत्र में दहन के लिए जाता है?",
+      "options": {
+        "A": {
+          "en": "About 95%",
+          "hi": "लगभग 95%"
+        },
+        "B": {
+          "en": "100%",
+          "hi": "100%"
+        },
+        "C": {
+          "en": "0%",
+          "hi": "0%"
+        },
+        "D": {
+          "en": "About 20–25%",
+          "hi": "लगभग 20–25%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: ~20–25% primary air burns fuel cleanly. Step 2: Remaining ~75–80% secondary/dilution air cools gases and protects liner walls. Step 3: Keeps flame stable without blowout.",
+      "explanation_hi": "Step 1: ~20–25% हवा दहन में काम आती है। Step 2: शेष ~75–80% हवा तापमान घटाने और दीवारों की सुरक्षा में जाती है। Step 3: लौ स्थिर रहती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 627
+    },
+    {
+      "id": "PPE-P16-S48-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Jet Engine Thrust Formula",
+      "topic_hi": "जेट प्रणोद सूत्र",
+      "question_en": "A jet engine ingests 40 kg/s of air at flight speed 200 m/s and discharges exhaust at 450 m/s relative to the aircraft. What is the net thrust?",
+      "question_hi": "एक जेट इंजन 200 m/s गति पर 40 kg/s हवा लेकर 450 m/s सापेक्ष वेग से गैस छोड़ता है। नेट प्रणोद कितना होगा?",
+      "options": {
+        "A": {
+          "en": "10 kN",
+          "hi": "10 kN"
+        },
+        "B": {
+          "en": "15 kN",
+          "hi": "15 kN"
+        },
+        "C": {
+          "en": "20 kN",
+          "hi": "20 kN"
+        },
+        "D": {
+          "en": "5 kN",
+          "hi": "5 kN"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: F = m_dot * (V_j - V_a). Step 2: 40 * (450 - 200) = 40 * 250 = 10,000 N = 10 kN. Step 3: Divide by 1000 for kN.",
+      "explanation_hi": "Step 1: F = 40 × (450 - 200) = 10,000 N। Step 2: 10 kN। Step 3: सीधा गुणनफल।",
+      "formula_used": "F = \\dot{m}(V_j - V_a)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P16-S48-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Propulsive Efficiency Numerical",
+      "topic_hi": "प्रणोदक दक्षता",
+      "question_en": "A jet flies at 200 m/s with exhaust velocity 600 m/s relative to the aircraft. Calculate the ideal propulsive efficiency.",
+      "question_hi": "यदि विमान की गति 200 m/s और सापेक्ष निकास वेग 600 m/s है, तो आदर्श प्रणोदक दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "40%",
+          "hi": "40%"
+        },
+        "B": {
+          "en": "75%",
+          "hi": "75%"
+        },
+        "C": {
+          "en": "50%",
+          "hi": "50%"
+        },
+        "D": {
+          "en": "66.7%",
+          "hi": "66.7%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_p = 2*V_a / (V_j + V_a). Step 2: 400 / (600 + 200) = 400 / 800 = 0.50 = 50%. Step 3: Clean exact half.",
+      "explanation_hi": "Step 1: η_p = 400 / 800 = 50%। Step 2: सीधा अनुपात। Step 3: 2×V_a ऊपर रखना न भूलें।",
+      "formula_used": "\\eta_p = \\frac{2 V_a}{V_j + V_a}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P16-S50-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Combustor",
+      "topic_hi": "गैस टरबाइन दहन कक्ष",
+      "question_en": "Which fuel is most commonly burned in stationary industrial open-cycle gas turbines for electricity generation?",
+      "question_hi": "बिजली उत्पादन के लिए स्थिर औद्योगिक ओपन-साइकिल गैस टरबाइन में सबसे अधिक कौन-सा ईंधन जलाया जाता है?",
+      "options": {
+        "A": {
+          "en": "Raw lump coal",
+          "hi": "कच्चा कोयला"
+        },
+        "B": {
+          "en": "Wet firewood",
+          "hi": "गीली लकड़ी"
+        },
+        "C": {
+          "en": "Natural gas",
+          "hi": "प्राकृतिक गैस (Natural gas)"
+        },
+        "D": {
+          "en": "Uranium ore",
+          "hi": "यूरेनियम अयस्क"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Clean gas prevents blade erosion and ash fouling. Step 2: Natural gas burns cleanly with fast start-up and low emissions. Step 3: Liquid distillate oil is the backup.",
+      "explanation_hi": "Step 1: साफ ईंधन से टरबाइन ब्लेड सुरक्षित रहते हैं। Step 2: प्राकृतिक गैस सबसे स्वच्छ और प्रमुख ईंधन है। Step 3: बैकअप में डीजल/डिस्टिलेट लगता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P16-S51-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Brayton Cycle Efficiency at 10",
+      "topic_hi": "ब्रेटन दक्षता",
+      "question_en": "In an ideal Brayton cycle, raising the maximum cycle temperature $T_3$ while keeping pressure ratio $r_p$ constant affects efficiency as:",
+      "question_hi": "आदर्श ब्रेटन चक्र में दाब अनुपात $r_p$ स्थिर रखकर अधिकतम तापमान $T_3$ बढ़ाने से तापीय दक्षता पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "Efficiency drops to zero",
+          "hi": "दक्षता शून्य हो जाती है"
+        },
+        "B": {
+          "en": "Thermal efficiency remains unchanged (net work increases)",
+          "hi": "तापीय दक्षता अपरिवर्तित रहती है (नेट कार्य बढ़ता है)"
+        },
+        "C": {
+          "en": "Net work drops to zero",
+          "hi": "नेट कार्य शून्य हो जाता है"
+        },
+        "D": {
+          "en": "Pressure ratio doubles",
+          "hi": "दाब अनुपात दोगुना होता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Ideal Brayton eta = 1 - 1/r_p^((gamma-1)/gamma) depends ONLY on r_p. Step 2: Higher T_3 boosts net work output W_net. Step 3: Real cycles gain eta slightly due to fixed losses.",
+      "explanation_hi": "Step 1: आदर्श ब्रेटन दक्षता केवल r_p पर निर्भर करती है। Step 2: T_3 बढ़ाने से नेट कार्य बढ़ता है। Step 3: दक्षता वही रहती है।",
+      "formula_used": "\\eta = f(r_p)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 625
+    },
+    {
+      "id": "PPE-P16-S52-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Cycle Processes",
+      "topic_hi": "ब्रेटन प्रक्रम",
+      "question_en": "In an ideal Brayton cycle, expansion through the gas turbine is modeled as:",
+      "question_hi": "आदर्श ब्रेटन चक्र में गैस टरबाइन के माध्यम से प्रसार किस प्रक्रम के रूप में माना जाता है?",
+      "options": {
+        "A": {
+          "en": "Isentropic (reversible adiabatic)",
+          "hi": "समएन्ट्रॉपी (उत्क्रमणीय रुद्धोष्म)"
+        },
+        "B": {
+          "en": "Isochoric",
+          "hi": "समआयतनिक"
+        },
+        "C": {
+          "en": "Isothermal",
+          "hi": "समतापी"
+        },
+        "D": {
+          "en": "Isobaric",
+          "hi": "समदाबी"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Ideal Brayton = 2 isentropic (compressor + turbine) and 2 isobaric (combustor + exhaust). Step 2: Entropy stays constant across ideal turbine. Step 3: Friction raises s in real turbines.",
+      "explanation_hi": "Step 1: आदर्श टरबाइन प्रसार समएन्ट्रॉपी होता है। Step 2: एन्ट्रॉपी स्थिर रहती है। Step 3: वास्तविक टरबाइन में घर्षण से एन्ट्रॉपी बढ़ती है।",
+      "formula_used": "s_3 = s_4",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P16-S53-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Gas Turbine and Jet Engine",
+      "chapter_hi": "गैस टरबाइन तथा जेट इंजन (Gas Turbine and Jet Engine)",
+      "topic_en": "Gas Turbine Cycle Name",
+      "topic_hi": "गैस टरबाइन चक्र नाम",
+      "question_en": "The ideal thermodynamic cycle for a gas turbine power plant is also known as the:",
+      "question_hi": "गैस टरबाइन पावर प्लांट के आदर्श ऊष्मागतिकी चक्र को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Joule cycle (Brayton cycle)",
+          "hi": "जूल चक्र (ब्रेटन चक्र)"
+        },
+        "B": {
+          "en": "Otto cycle",
+          "hi": "ऑटो चक्र"
+        },
+        "C": {
+          "en": "Rankine cycle",
+          "hi": "रैंकिन चक्र"
+        },
+        "D": {
+          "en": "Carnot vapour cycle",
+          "hi": "कार्नो वाष्प चक्र"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Brayton = Joule constant-pressure cycle. Step 2: 2 isentropic + 2 isobaric processes. Step 3: Foundation of gas turbines and jet engines.",
+      "explanation_hi": "Step 1: ब्रेटन चक्र को जूल चक्र भी कहते हैं। Step 2: यह नियत-दाब चक्र है। Step 3: गैस टरबाइन व जेट इंजन इसी पर चलते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Gas Turbine and Jet Engine"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    }
+  ]
+}

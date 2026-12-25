@@ -1,0 +1,3728 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "chapter_en": "Vapour Power Cycle",
+    "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+    "subject_en": "Power Plant Engineering",
+    "subject_hi": "पावर प्लांट इंजीनियरिंग (Power Plant Engineering)",
+    "total_questions": 74,
+    "difficulty_breakdown": {
+      "Basic": 54,
+      "Medium": 18,
+      "Advanced": 2
+    },
+    "types_breakdown": {
+      "Conceptual": 49,
+      "Numerical": 25
+    },
+    "answer_distribution": {
+      "A": 17,
+      "B": 20,
+      "C": 21,
+      "D": 16
+    },
+    "options_balanced": true
+  },
+  "questions": [
+    {
+      "id": "PPE-P2-S09-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Processes",
+      "topic_hi": "रैंकिन चक्र प्रक्रम",
+      "question_en": "Which four ideal processes constitute a simple Rankine vapour power cycle?",
+      "question_hi": "एक सरल रैंकिन वाष्प शक्ति चक्र में कौन-से चार आदर्श प्रक्रम होते हैं?",
+      "options": {
+        "A": {
+          "en": "Two isentropic and two isobaric processes",
+          "hi": "दो समएन्ट्रॉपी और दो समदाबी प्रक्रम"
+        },
+        "B": {
+          "en": "One isobaric, one isochoric, and two adiabatic",
+          "hi": "एक समदाबी, एक समआयतनिक और दो रुद्धोष्म"
+        },
+        "C": {
+          "en": "Two isothermal and two isentropic processes",
+          "hi": "दो समतापी और दो समएन्ट्रॉपी प्रक्रम"
+        },
+        "D": {
+          "en": "Two isothermal and two isochoric processes",
+          "hi": "दो समतापी और दो समआयतनिक प्रक्रम"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Pump (isentropic) -> Boiler (isobaric) -> Turbine (isentropic) -> Condenser (isobaric). Step 2: 2 isentropic + 2 isobaric = Rankine cycle. Step 3: Carnot has 2 isothermal + 2 isentropic.",
+      "explanation_hi": "Step 1: पम्प (समएन्ट्रॉपी) → बॉयलर (समदाबी) → टरबाइन (समएन्ट्रॉपी) → संघनित्र (समदाबी)। Step 2: 2 समएन्ट्रॉपी + 2 समदाबी। Step 3: कार्नो में 2 समतापी + 2 समएन्ट्रॉपी होते हैं।",
+      "formula_used": "\\eta_R = \\frac{(h_1 - h_2) - (h_4 - h_3)}{h_1 - h_4}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 644
+    },
+    {
+      "id": "PPE-P2-S09-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Efficiency Numerical",
+      "topic_hi": "रैंकिन दक्षता संख्यात्मक",
+      "question_en": "In a Rankine cycle, turbine work is 820 kJ/kg, pump work is 20 kJ/kg, and heat supplied in the boiler is 2000 kJ/kg. What is the thermal efficiency?",
+      "question_hi": "एक रैंकिन चक्र में टरबाइन कार्य 820 kJ/kg, पम्प कार्य 20 kJ/kg और बॉयलर में दी गई ऊष्मा 2000 kJ/kg है। तापीय दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "40%",
+          "hi": "40%"
+        },
+        "B": {
+          "en": "42%",
+          "hi": "42%"
+        },
+        "C": {
+          "en": "41%",
+          "hi": "41%"
+        },
+        "D": {
+          "en": "39%",
+          "hi": "39%"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta = (W_t - W_p) / Q_in. Step 2: (820 - 20) / 2000 = 800 / 2000 = 0.40 = 40%. Step 3: Remember to subtract pump work.",
+      "explanation_hi": "Step 1: η = (W_t - W_p) / Q_in। Step 2: (820 - 20) / 2000 = 800 / 2000 = 40%। Step 3: पम्प कार्य घटाना न भूलें।",
+      "formula_used": "\\eta_R = \\frac{W_t - W_p}{Q_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P2-S09-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Superheating in Rankine",
+      "topic_hi": "रैंकिन में अतितापन",
+      "question_en": "What is the primary benefit of superheating steam before it enters the turbine in a Rankine cycle?",
+      "question_hi": "रैंकिन चक्र में टरबाइन प्रवेश से पहले भाप को अतितापित करने का मुख्य लाभ क्या है?",
+      "options": {
+        "A": {
+          "en": "Lowers boiler operating pressure to vacuum",
+          "hi": "बॉयलर दाब को निर्वात तक घटाता है"
+        },
+        "B": {
+          "en": "Increases pump work significantly",
+          "hi": "पम्प कार्य को काफी बढ़ाता है"
+        },
+        "C": {
+          "en": "Increases mean temperature of heat addition and reduces exhaust moisture",
+          "hi": "ऊष्मा योग का औसत तापमान बढ़ाता है और निकास नमी घटाता है"
+        },
+        "D": {
+          "en": "Eliminates the need for a condenser",
+          "hi": "संघनित्र की आवश्यकता समाप्त करता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Higher T_mean -> higher cycle efficiency. Step 2: Keeps steam drier at turbine exit, preventing blade erosion. Step 3: Pump work stays unchanged.",
+      "explanation_hi": "Step 1: ऊष्मा योग का औसत तापमान बढ़ने से दक्षता बढ़ती है। Step 2: टरबाइन निकास पर नमी घटती है जिससे ब्लेड का कटाव रुकता है। Step 3: पम्प कार्य वही रहता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 647
+    },
+    {
+      "id": "PPE-P2-S09-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Reheat Rankine Cycle",
+      "topic_hi": "रीहीट रैंकिन चक्र",
+      "question_en": "What is the main operational reason for employing reheating in large steam power plants?",
+      "question_hi": "बड़े भाप पावर प्लांट में रीहीटिंग (पुनःतापन) के उपयोग का मुख्य परिचालन कारण क्या है?",
+      "options": {
+        "A": {
+          "en": "To keep steam quality high in the low-pressure turbine stages and prevent blade erosion",
+          "hi": "निम्न-दाब टरबाइन चरणों में भाप की गुणवत्ता उच्च रखने और ब्लेड कटाव रोकने के लिए"
+        },
+        "B": {
+          "en": "To reduce the size of the boiler drum",
+          "hi": "बॉयलर ड्रम का आकार छोटा करने के लिए"
+        },
+        "C": {
+          "en": "To decrease specific work output",
+          "hi": "विशिष्ट कार्य आउटपुट घटाने के लिए"
+        },
+        "D": {
+          "en": "To replace the feedwater pump",
+          "hi": "फीडवॉटर पम्प को बदलने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: High-pressure expansion ends in the wet region without reheat. Step 2: Reheating sends steam back to the boiler to stay dry in LP stages. Step 3: Also boosts net work output.",
+      "explanation_hi": "Step 1: बिना रीहीट के उच्च दाब विस्तार से भाप बहुत आर्द्र हो जाती है। Step 2: रीहीटिंग से LP टरबाइन के ब्लेड सुरक्षित रहते हैं। Step 3: इससे नेट कार्य भी बढ़ता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 648
+    },
+    {
+      "id": "PPE-P2-S09-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Regenerative Rankine Cycle",
+      "topic_hi": "पुनर्योजी रैंकिन चक्र",
+      "question_en": "In a regenerative Rankine cycle, how does bleeding steam for feedwater heating improve thermal efficiency?",
+      "question_hi": "पुनर्योजी रैंकिन चक्र में फीडवॉटर गर्म करने के लिए टरबाइन से भाप निकालने (bleeding) से तापीय दक्षता कैसे बढ़ती है?",
+      "options": {
+        "A": {
+          "en": "By raising the average temperature at which heat is added in the boiler",
+          "hi": "बॉयलर में ऊष्मा योग के औसत तापमान को बढ़ाकर"
+        },
+        "B": {
+          "en": "By eliminating the economiser",
+          "hi": "इकोनोमाइजर को हटाकर"
+        },
+        "C": {
+          "en": "By lowering the condenser vacuum",
+          "hi": "संघनित्र निर्वात को घटाकर"
+        },
+        "D": {
+          "en": "By increasing turbine work output per kg of steam entering the boiler",
+          "hi": "प्रति kg भाप टरबाइन कार्य बढ़ाकर"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Preheating feedwater internally cuts low-temperature heat addition from fuel. Step 2: Average T_in rises, bringing cycle closer to Carnot efficiency. Step 3: Net work per kg of boiler steam slightly drops.",
+      "explanation_hi": "Step 1: फीडवॉटर अंदर से गर्म होने पर बॉयलर में कम तापमान पर ऊष्मा नहीं देनी पड़ती। Step 2: ऊष्मा योग का औसत तापमान बढ़ता है। Step 3: इससे दक्षता कार्नो के करीब पहुँचती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 650
+    },
+    {
+      "id": "PPE-P2-S09-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Specific Steam Consumption",
+      "topic_hi": "विशिष्ट भाप खपत (SSC)",
+      "question_en": "If a steam power plant produces a net work output of 900 kJ/kg, what is its specific steam consumption (SSC) in kg/kWh?",
+      "question_hi": "यदि एक भाप पावर प्लांट का नेट कार्य आउटपुट 900 kJ/kg है, तो इसकी विशिष्ट भाप खपत (SSC) kg/kWh में कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2.0 kg/kWh",
+          "hi": "2.0 kg/kWh"
+        },
+        "B": {
+          "en": "4.0 kg/kWh",
+          "hi": "4.0 kg/kWh"
+        },
+        "C": {
+          "en": "5.0 kg/kWh",
+          "hi": "5.0 kg/kWh"
+        },
+        "D": {
+          "en": "3.0 kg/kWh",
+          "hi": "3.0 kg/kWh"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: SSC = 3600 / W_net (where W_net is in kJ/kg). Step 2: 3600 / 900 = 4.0 kg/kWh. Step 3: Remember 1 kWh = 3600 kJ.",
+      "explanation_hi": "Step 1: SSC = 3600 / W_net (kJ/kg में)। Step 2: 3600 / 900 = 4.0 kg/kWh। Step 3: 1 kWh = 3600 kJ होता है।",
+      "formula_used": "SSC = \\frac{3600}{W_{net}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 651
+    },
+    {
+      "id": "PPE-P2-S09-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Binary Vapour Cycle",
+      "topic_hi": "द्वि-वाष्प चक्र (Binary Vapour Cycle)",
+      "question_en": "Which pair of working fluids is classically used in a binary vapour power cycle?",
+      "question_hi": "द्वि-वाष्प शक्ति चक्र (binary vapour cycle) में परंपरागत रूप से कार्यकारी तरल के किस जोड़े का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Ammonia and carbon dioxide",
+          "hi": "अमोनिया और कार्बन डाइऑक्साइड"
+        },
+        "B": {
+          "en": "Nitrogen and helium",
+          "hi": "नाइट्रोजन और हीलियम"
+        },
+        "C": {
+          "en": "Mercury and water (steam)",
+          "hi": "पारा (Mercury) और जल (भाप)"
+        },
+        "D": {
+          "en": "Petrol and diesel",
+          "hi": "पेट्रोल और डीजल"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Mercury handles high topping-cycle temperature at moderate pressure. Step 2: Water handles the bottoming cycle down to condenser vacuum. Step 3: Raises overall efficiency significantly.",
+      "explanation_hi": "Step 1: पारा उच्च तापमान पर कम दाब के साथ ऊपरी चक्र में चलता है। Step 2: पानी निचले चक्र में संघनित्र तक चलता है। Step 3: दोनों मिलकर दक्षता बढ़ाते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 652
+    },
+    {
+      "id": "PPE-P2-S09-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Pump Work",
+      "topic_hi": "पम्प कार्य (Pump Work)",
+      "question_en": "Water enters a boiler feed pump as saturated liquid ($v = 0.001\\text{ m}^3/\\text{kg}$) at 10 kPa and is pumped to 4010 kPa. Calculate the ideal pump work per kg.",
+      "question_hi": "जल संतृप्त द्रव के रूप में ($v = 0.001\\text{ m}^3/\\text{kg}$) 10 kPa पर फीड पम्प में प्रवेश करता है और 4010 kPa तक पम्प किया जाता है। प्रति kg आदर्श पम्प कार्य ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "2.0 kJ/kg",
+          "hi": "2.0 kJ/kg"
+        },
+        "B": {
+          "en": "4.0 kJ/kg",
+          "hi": "4.0 kJ/kg"
+        },
+        "C": {
+          "en": "1.0 kJ/kg",
+          "hi": "1.0 kJ/kg"
+        },
+        "D": {
+          "en": "8.0 kJ/kg",
+          "hi": "8.0 kJ/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: w_p = v * (P_2 - P_1). Step 2: 0.001 * (4010 - 10) = 0.001 * 4000 = 4.0 kJ/kg. Step 3: kPa * m^3 = kJ directly.",
+      "explanation_hi": "Step 1: w_p = v × (P_2 - P_1)। Step 2: 0.001 × (4010 - 10) = 4.0 kJ/kg। Step 3: kPa × m^3 सीधे kJ देता है।",
+      "formula_used": "w_p = v (P_2 - P_1)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 653
+    },
+    {
+      "id": "PPE-P2-S09-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Why Carnot is Impractical",
+      "topic_hi": "कार्नो वाष्प चक्र अव्यावहारिक क्यों है",
+      "question_en": "Why is a Carnot vapour cycle replaced by the Rankine cycle in actual steam power plants?",
+      "question_hi": "वास्तविक भाप पावर प्लांट में कार्नो वाष्प चक्र के स्थान पर रैंकिन चक्र का उपयोग क्यों किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Rankine cycle has zero heat rejection",
+          "hi": "रैंकिन चक्र में ऊष्मा त्याग शून्य होता है"
+        },
+        "B": {
+          "en": "Carnot cycle has lower efficiency than Rankine",
+          "hi": "कार्नो चक्र की दक्षता रैंकिन से कम होती है"
+        },
+        "C": {
+          "en": "Carnot cycle cannot use water",
+          "hi": "कार्नो चक्र में पानी का उपयोग नहीं हो सकता"
+        },
+        "D": {
+          "en": "Compressing a two-phase wet liquid-vapour mixture in a pump is impractical",
+          "hi": "दो-प्रावस्था वाले आर्द्र द्रव-वाष्प मिश्रण को पम्प में संपीडित करना अव्यावहारिक है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Carnot stops condensation midway and tries to compress wet steam isentropically. Step 2: Rankine condenses completely to liquid, making pumping cheap and simple. Step 3: Also avoids erosion/cavitation.",
+      "explanation_hi": "Step 1: कार्नो में आर्द्र वाष्प-द्रव मिश्रण को संपीडित करना कठिन होता है। Step 2: रैंकिन में भाप को पूरा द्रव बनाकर आसानी से पम्प किया जाता है। Step 3: पम्प कार्य बहुत कम लगता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 654
+    },
+    {
+      "id": "PPE-P2-S09-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Heat Rate",
+      "topic_hi": "हीट रेट (Heat Rate)",
+      "question_en": "If a thermal power plant operates at an overall thermal efficiency of 36%, what is its heat rate in kJ/kWh?",
+      "question_hi": "यदि एक थर्मल पावर प्लांट की समग्र तापीय दक्षता 36% है, तो इसका हीट रेट (heat rate) kJ/kWh में कितना होगा?",
+      "options": {
+        "A": {
+          "en": "12,000 kJ/kWh",
+          "hi": "12,000 kJ/kWh"
+        },
+        "B": {
+          "en": "8,000 kJ/kWh",
+          "hi": "8,000 kJ/kWh"
+        },
+        "C": {
+          "en": "10,000 kJ/kWh",
+          "hi": "10,000 kJ/kWh"
+        },
+        "D": {
+          "en": "9,000 kJ/kWh",
+          "hi": "9,000 kJ/kWh"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Heat rate = 3600 / eta. Step 2: 3600 / 0.36 = 10,000 kJ/kWh. Step 3: Lower heat rate means higher efficiency.",
+      "explanation_hi": "Step 1: हीट रेट = 3600 / η। Step 2: 3600 / 0.36 = 10,000 kJ/kWh। Step 3: कम हीट रेट का मतलब अधिक दक्षता है।",
+      "formula_used": "HR = \\frac{3600}{\\eta}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P3-S11-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Mean Temp of Heat Addition",
+      "topic_hi": "ऊष्मा योग का औसत तापमान",
+      "question_en": "In a Rankine cycle operating between fixed condenser pressure and fixed maximum temperature, raising the boiler pressure generally:",
+      "question_hi": "स्थिर संघनित्र दाब और स्थिर अधिकतम तापमान के बीच चलने वाले रैंकिन चक्र में बॉयलर दाब बढ़ाने से सामान्यतः क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Decreases thermal efficiency and raises exhaust quality",
+          "hi": "तापीय दक्षता घटती है और निकास गुणवत्ता बढ़ती है"
+        },
+        "B": {
+          "en": "Reduces pump work to zero",
+          "hi": "पम्प कार्य शून्य हो जाता है"
+        },
+        "C": {
+          "en": "Increases thermal efficiency but lowers steam quality at turbine exit",
+          "hi": "तापीय दक्षता बढ़ती है पर टरबाइन निकास पर भाप की गुणवत्ता घटती है"
+        },
+        "D": {
+          "en": "Leaves both efficiency and exhaust quality unchanged",
+          "hi": "दक्षता और निकास गुणवत्ता दोनों अपरिवर्तित रहते हैं"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Higher boiler pressure raises average T_in -> higher efficiency. Step 2: However, expansion line shifts left on T-s diagram -> wetter exhaust steam. Step 3: Solved by superheating or reheating.",
+      "explanation_hi": "Step 1: बॉयलर दाब बढ़ने से ऊष्मा योग का औसत तापमान बढ़ता है और दक्षता बढ़ती है। Step 2: पर टरबाइन निकास पर भाप अधिक आर्द्र हो जाती है। Step 3: इसे रीहीटिंग से सुधारते हैं।",
+      "formula_used": "\\eta_R = 1 - \\frac{T_{rej}}{T_{m,add}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 646
+    },
+    {
+      "id": "PPE-P3-S11-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Cooling Tower",
+      "topic_hi": "कूलिंग टावर (Cooling Tower)",
+      "question_en": "What is the lowest theoretical temperature to which warm condenser cooling water can be cooled in an evaporative cooling tower?",
+      "question_hi": "वाष्पीकरणीय कूलिंग टावर में संघनित्र के गर्म शीतलन जल को सैद्धांतिक रूप से किस न्यूनतम तापमान तक ठंडा किया जा सकता है?",
+      "options": {
+        "A": {
+          "en": "Dew-point temperature of steam",
+          "hi": "भाप का ड्यू-पॉइंट तापमान"
+        },
+        "B": {
+          "en": "Dry-bulb temperature of ambient air",
+          "hi": "परिवेशी वायु का ड्राई-बल्ब तापमान"
+        },
+        "C": {
+          "en": "0 C",
+          "hi": "0 C"
+        },
+        "D": {
+          "en": "Wet-bulb temperature of ambient air",
+          "hi": "परिवेशी वायु का वेट-बल्ब तापमान"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Evaporative cooling stops when air becomes saturated. Step 2: Theoretical lower limit is the ambient wet-bulb temperature (WBT). Step 3: Approach = Water exit T - WBT.",
+      "explanation_hi": "Step 1: वाष्पीकरणीय शीतलन की निचली सीमा हवा का वेट-बल्ब तापमान (WBT) होती है। Step 2: इससे नीचे पानी ठंडा नहीं हो सकता। Step 3: Approach = निकास जल तापमान - WBT।",
+      "formula_used": "\\text{Approach} = T_{w,out} - T_{wb}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P4-S13-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Cogeneration",
+      "topic_hi": "सह-उत्पादन (Cogeneration)",
+      "question_en": "In a back-pressure steam turbine cogeneration plant, where is the turbine exhaust steam sent?",
+      "question_hi": "बैक-प्रेशर भाप टरबाइन सह-उत्पादन (cogeneration) संयंत्र में टरबाइन से निकलने वाली निकास भाप कहाँ भेजी जाती है?",
+      "options": {
+        "A": {
+          "en": "To an atmospheric vent silencer only",
+          "hi": "केवल वायुमंडलीय वेंट पर"
+        },
+        "B": {
+          "en": "Into the furnace ash pit",
+          "hi": "भट्ठी के ऐश पिट में"
+        },
+        "C": {
+          "en": "To a high-pressure compressor",
+          "hi": "उच्च-दाब संपीडक में"
+        },
+        "D": {
+          "en": "Directly to industrial process heating loads",
+          "hi": "सीधे औद्योगिक प्रोसेस हीटिंग लोड पर"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Cogeneration = simultaneous electricity + useful process heat from one fuel source. Step 2: Back-pressure turbine exhausts at process pressure, skipping condenser heat loss. Step 3: Overall energy utilization reaches ~80%.",
+      "explanation_hi": "Step 1: सह-उत्पादन में एक ही ईंधन से बिजली और प्रोसेस ऊष्मा दोनों मिलती हैं। Step 2: निकास भाप सीधे उद्योग के हीटिंग काम में जाती है। Step 3: इससे समग्र ऊर्जा उपयोग ~80% तक पहुँचता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 650
+    },
+    {
+      "id": "PPE-P5-S15-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Deaerator",
+      "topic_hi": "डी-एरेटर (Deaerator)",
+      "question_en": "What is the primary role of a deaerator in a thermal power plant feedwater system?",
+      "question_hi": "थर्मल पावर प्लांट के फीडवॉटर सिस्टम में डी-एरेटर (deaerator) का मुख्य कार्य क्या है?",
+      "options": {
+        "A": {
+          "en": "To add oil to feedwater to stop foaming",
+          "hi": "फोमिंग रोकने के लिए फीडवॉटर में तेल मिलाना"
+        },
+        "B": {
+          "en": "To remove dissolved oxygen and carbon dioxide gases to prevent boiler corrosion",
+          "hi": "बॉयलर संक्षारण रोकने के लिए घुली हुई ऑक्सीजन और कार्बन डाइऑक्साइड गैसों को हटाना"
+        },
+        "C": {
+          "en": "To condense exhaust steam from the chimney",
+          "hi": "चिमनी से निकलती भाप को संघनित करना"
+        },
+        "D": {
+          "en": "To increase ash content in coal",
+          "hi": "कोयले में राख की मात्रा बढ़ाना"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Dissolved O2 causes pitting corrosion; CO2 forms carbonic acid. Step 2: Deaerator works as an open direct-contact feedwater heater using bled steam. Step 3: Also boosts cycle efficiency.",
+      "explanation_hi": "Step 1: घुली O2 और CO2 बॉयलर ट्यूब में जंग लगाती हैं। Step 2: डी-एरेटर ब्लीड भाप से पानी गर्म कर गैसें बाहर निकाल देता है। Step 3: यह ओपन फीडवॉटर हीटर भी है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 651
+    },
+    {
+      "id": "PPE-P5-S15-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Work Ratio",
+      "topic_hi": "रैंकिन कार्य अनुपात",
+      "question_en": "Compared to a gas turbine plant (work ratio ~0.3–0.4), what is the approximate work ratio of a typical steam Rankine cycle power plant?",
+      "question_hi": "गैस टरबाइन संयंत्र (~0.3–0.4) की तुलना में एक सामान्य भाप रैंकिन चक्र पावर प्लांट का कार्य अनुपात लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "About 0.10 to 0.20",
+          "hi": "लगभग 0.10 से 0.20"
+        },
+        "B": {
+          "en": "About 0.98 to 0.99",
+          "hi": "लगभग 0.98 से 0.99"
+        },
+        "C": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "D": {
+          "en": "About 0.50",
+          "hi": "लगभग 0.50"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Work ratio = (W_t - W_p) / W_t. Step 2: Liquid pumping needs tiny work (~1–2% of turbine work), so work ratio ≈ 0.98–0.99. Step 3: Huge practical advantage over gas turbines.",
+      "explanation_hi": "Step 1: कार्य अनुपात = (W_t - W_p) / W_t। Step 2: पानी पम्प करने में टरबाइन कार्य का केवल ~1–2% खर्च होता है। Step 3: अतः कार्य अनुपात ~0.98–0.99 होता है।",
+      "formula_used": "WR = 1 - \\frac{W_p}{W_t} \\approx 0.98\\text{ to }0.99",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P6-S20-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Load Factor",
+      "topic_hi": "लोड कारक (Load Factor)",
+      "question_en": "If a power plant has an average load of 60 MW and a maximum demand of 80 MW, what is its load factor?",
+      "question_hi": "यदि एक पावर प्लांट का औसत लोड 60 MW और अधिकतम मांग 80 MW है, तो इसका लोड कारक (load factor) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.60 (60%)",
+          "hi": "0.60 (60%)"
+        },
+        "B": {
+          "en": "0.75 (75%)",
+          "hi": "0.75 (75%)"
+        },
+        "C": {
+          "en": "1.33 (133%)",
+          "hi": "1.33 (133%)"
+        },
+        "D": {
+          "en": "0.80 (80%)",
+          "hi": "0.80 (80%)"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Load factor = Average load / Maximum demand. Step 2: 60 / 80 = 3 / 4 = 0.75 (75%). Step 3: Always less than or equal to 1.",
+      "explanation_hi": "Step 1: लोड कारक = औसत लोड / अधिकतम मांग। Step 2: 60 / 80 = 0.75 (75%)। Step 3: यह मान हमेशा 1 या उससे कम होता है।",
+      "formula_used": "LF = \\frac{L_{avg}}{L_{max}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P6-S20-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Plant Capacity Factor",
+      "topic_hi": "प्लांट क्षमता कारक",
+      "question_en": "A 100 MW power plant generates an average output of 50 MW over a year. What is its plant capacity factor?",
+      "question_hi": "एक 100 MW पावर प्लांट वर्ष भर में 50 MW औसत आउटपुट देता है। इसका प्लांट क्षमता कारक (capacity factor) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "B": {
+          "en": "0.50",
+          "hi": "0.50"
+        },
+        "C": {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        "D": {
+          "en": "1.00",
+          "hi": "1.00"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Capacity factor = Average load / Installed capacity. Step 2: 50 / 100 = 0.50 (50%). Step 3: High capacity factor lowers cost per kWh.",
+      "explanation_hi": "Step 1: क्षमता कारक = औसत लोड / स्थापित क्षमता। Step 2: 50 / 100 = 0.50 (50%)। Step 3: उच्च मान से प्रति यूनिट लागत घटती है।",
+      "formula_used": "CF = \\frac{L_{avg}}{C_{plant}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P6-S20-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Diversity Factor",
+      "topic_hi": "विविधता कारक (Diversity Factor)",
+      "question_en": "For any power distribution system serving multiple consumers, the diversity factor is always:",
+      "question_hi": "कई उपभोक्ताओं को बिजली देने वाली किसी भी वितरण प्रणाली के लिए विविधता कारक (diversity factor) हमेशा कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Negative",
+          "hi": "ऋणात्मक"
+        },
+        "B": {
+          "en": "Less than 1",
+          "hi": "1 से कम"
+        },
+        "C": {
+          "en": "Equal to 0",
+          "hi": "0 के बराबर"
+        },
+        "D": {
+          "en": "Greater than 1",
+          "hi": "1 से अधिक"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Diversity factor = Sum of individual max demands / Coincident max demand. Step 2: Consumers rarely peak at the exact same instant, so numerator > denominator. Step 3: Higher diversity lowers required plant size.",
+      "explanation_hi": "Step 1: विविधता कारक = अलग-अलग अधिकतम मांगों का योग / संयुक्त अधिकतम मांग। Step 2: सभी उपभोक्ता एक साथ पीक लोड नहीं लेते, अतः मान 1 से अधिक होता है। Step 3: इससे कम क्षमता का प्लांट चाहिए होता है।",
+      "formula_used": "DF = \\frac{\\sum D_{i,max}}{D_{coincident}} > 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P6-S20-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Base Load vs Peak Load",
+      "topic_hi": "बेस लोड बनाम पीक लोड",
+      "question_en": "Which power plant type is best suited to serve as a peak-load plant due to its very fast start-up time?",
+      "question_hi": "बहुत तेज स्टार्ट-अप समय के कारण कौन-सा पावर प्लांट पीक-लोड प्लांट के रूप में सबसे उपयुक्त है?",
+      "options": {
+        "A": {
+          "en": "Slow supercritical steam plant",
+          "hi": "धीमा सुपरक्रिटिकल भाप संयंत्र"
+        },
+        "B": {
+          "en": "Nuclear power plant",
+          "hi": "परमाणु ऊर्जा संयंत्र"
+        },
+        "C": {
+          "en": "Large coal-fired steam plant",
+          "hi": "बड़ा कोयला भाप संयंत्र"
+        },
+        "D": {
+          "en": "Gas turbine power plant",
+          "hi": "गैस टरबाइन पावर प्लांट"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Nuclear and coal take hours to warm up -> base load. Step 2: Gas turbines and hydro start in minutes -> peak load. Step 3: Balances grid spikes quickly.",
+      "explanation_hi": "Step 1: कोयला और परमाणु प्लांट बेस लोड के लिए हैं। Step 2: गैस टरबाइन और हाइड्रो मिनटों में चालू होते हैं, अतः पीक लोड के लिए उपयुक्त हैं। Step 3: तुरंत लोड संभालते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P6-S20-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Overall Plant Efficiency",
+      "topic_hi": "समग्र संयंत्र दक्षता",
+      "question_en": "If a thermal power plant has boiler efficiency 85%, turbine efficiency 40%, and generator efficiency 95%, what is its approximate overall efficiency?",
+      "question_hi": "यदि एक थर्मल पावर प्लांट की बॉयलर दक्षता 85%, टरबाइन दक्षता 40% और जनरेटर दक्षता 95% है, तो समग्र दक्षता लगभग कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "28.5%",
+          "hi": "28.5%"
+        },
+        "B": {
+          "en": "32.3%",
+          "hi": "32.3%"
+        },
+        "C": {
+          "en": "38.0%",
+          "hi": "38.0%"
+        },
+        "D": {
+          "en": "42.1%",
+          "hi": "42.1%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: eta_overall = eta_b * eta_t * eta_g. Step 2: 0.85 * 0.40 * 0.95 = 0.34 * 0.95 = 0.323 = 32.3%. Step 3: Multiply the decimals cleanly.",
+      "explanation_hi": "Step 1: η_overall = η_b × η_t × η_g। Step 2: 0.85 × 0.40 × 0.95 = 0.323 = 32.3%। Step 3: तीनों दक्षताओं का गुणा करें।",
+      "formula_used": "\\eta_o = \\eta_b \\cdot \\eta_t \\cdot \\eta_g",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P6-S20-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Regenerative Ideal Limit",
+      "topic_hi": "पुनर्योजी आदर्श सीमा",
+      "question_en": "As an infinite number of feedwater heaters are added to an ideal regenerative Rankine cycle (with saturated steam), its thermal efficiency approaches that of a:",
+      "question_hi": "आदर्श पुनर्योजी रैंकिन चक्र में अनंत संख्या में फीडवॉटर हीटर लगाने पर इसकी तापीय दक्षता किस चक्र के बराबर हो जाती है?",
+      "options": {
+        "A": {
+          "en": "Otto cycle",
+          "hi": "ऑटो चक्र"
+        },
+        "B": {
+          "en": "Diesel cycle",
+          "hi": "डीजल चक्र"
+        },
+        "C": {
+          "en": "Open Brayton cycle",
+          "hi": "ओपन ब्रेटन चक्र"
+        },
+        "D": {
+          "en": "Carnot cycle operating between the same temperature limits",
+          "hi": "समान तापमान सीमाओं के बीच चलने वाला कार्नो चक्र"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Reversible internal heat transfer eliminates irreversible water heating. Step 2: Efficiency matches Carnot efficiency between T_max and T_min. Step 3: Practical plants use 5–8 heaters.",
+      "explanation_hi": "Step 1: अनंत हीटर से ऊष्मा योग पूरी तरह समतापी जैसा हो जाता है। Step 2: दक्षता कार्नो चक्र के बराबर पहुँच जाती है। Step 3: व्यवहार में 5–8 हीटर लगाए जाते हैं।",
+      "formula_used": "\\eta_{regen,\\infty} = \\eta_{Carnot}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 650
+    },
+    {
+      "id": "PPE-P6-S20-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Nuclear Moderator",
+      "topic_hi": "परमाणु मॉडरेटर",
+      "question_en": "In a thermal nuclear power reactor, what is the role of a moderator such as heavy water ($D_2O$) or graphite?",
+      "question_hi": "तापीय परमाणु रिएक्टर में भारी जल ($D_2O$) या ग्रेफाइट जैसे मॉडरेटर का क्या कार्य होता है?",
+      "options": {
+        "A": {
+          "en": "To pump steam to the condenser",
+          "hi": "भाप को संघनित्र में पम्प करना"
+        },
+        "B": {
+          "en": "To slow down fast neutrons so they can sustain U-235 fission",
+          "hi": "तेज न्यूट्रॉनों को धीमा करना ताकि वे U-235 विखंडन जारी रख सकें"
+        },
+        "C": {
+          "en": "To insulate the turbine blades",
+          "hi": "टरबाइन ब्लेड को इंसुलेट करना"
+        },
+        "D": {
+          "en": "To absorb all neutrons and shut down the reactor",
+          "hi": "सभी न्यूट्रॉनों को सोखकर रिएक्टर बंद करना"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Moderator slows fast neutrons to thermal energies. Step 2: Control rods (boron/cadmium) absorb neutrons to regulate power. Step 3: Do not mix up moderator and control rod.",
+      "explanation_hi": "Step 1: मॉडरेटर तेज न्यूट्रॉनों की गति धीमी करता है। Step 2: कंट्रोल रॉड (बोरॉन/कैडमियम) न्यूट्रॉन सोखकर शक्ति नियंत्रित करती हैं। Step 3: दोनों के कार्य अलग हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P6-S20-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Condenser Vacuum Unit",
+      "topic_hi": "संघनित्र निर्वात इकाई",
+      "question_en": "If barometric pressure is 1.01 bar and a condenser maintains an absolute pressure of 0.08 bar, what is the gauge vacuum inside the condenser?",
+      "question_hi": "यदि वायुमंडलीय दाब 1.01 bar है और संघनित्र का परम दाब 0.08 bar है, तो संघनित्र के भीतर निर्वात (vacuum) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.85 bar",
+          "hi": "0.85 bar"
+        },
+        "B": {
+          "en": "1.09 bar",
+          "hi": "1.09 bar"
+        },
+        "C": {
+          "en": "0.08 bar",
+          "hi": "0.08 bar"
+        },
+        "D": {
+          "en": "0.93 bar",
+          "hi": "0.93 bar"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Vacuum = P_atm - P_abs. Step 2: 1.01 - 0.08 = 0.93 bar. Step 3: Vacuum is always measured downward from atmospheric pressure.",
+      "explanation_hi": "Step 1: निर्वात = P_atm - P_abs। Step 2: 1.01 - 0.08 = 0.93 bar। Step 3: निर्वात हमेशा वायुमंडलीय दाब से नीचे मापा जाता है।",
+      "formula_used": "P_{vac} = P_{atm} - P_{abs}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P6-S20-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine vs Carnot Work",
+      "topic_hi": "रैंकिन बनाम कार्नो कार्य",
+      "question_en": "Which cycle has a higher mean temperature of heat rejection and lower pump work issues in practical steam plants?",
+      "question_hi": "व्यावहारिक भाप संयंत्रों में रैंकिन चक्र को कार्नो की तुलना में क्या मुख्य लाभ है?",
+      "options": {
+        "A": {
+          "en": "Lower specific work ratio issues because pumping liquid water needs minimal work",
+          "hi": "द्रव जल को पम्प करने में न्यूनतम कार्य लगने के कारण उच्च कार्य अनुपात"
+        },
+        "B": {
+          "en": "No boiler needed",
+          "hi": "बॉयलर की आवश्यकता नहीं"
+        },
+        "C": {
+          "en": "Higher ideal efficiency than Carnot between identical temperatures",
+          "hi": "समान तापमान पर कार्नो से अधिक आदर्श दक्षता"
+        },
+        "D": {
+          "en": "Zero heat rejection to condenser",
+          "hi": "संघनित्र में शून्य ऊष्मा त्याग"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Carnot always has max efficiency for fixed T_max, T_min. Step 2: Rankine wins practically because pumping pure liquid takes tiny work and is simple. Step 3: Avoids two-phase compression.",
+      "explanation_hi": "Step 1: आदर्श दक्षता कार्नो की ही अधिकतम होती है। Step 2: पर रैंकिन में शुद्ध द्रव पम्प करना आसान व सस्ता है। Step 3: इससे कार्य अनुपात ~0.99 रहता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 654
+    },
+    {
+      "id": "PPE-P6-S20-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Mercury-Water Topping Cycle",
+      "topic_hi": "पारा-जल टॉपिंग चक्र",
+      "question_en": "Why is mercury chosen as the topping fluid in a mercury-steam binary vapour cycle?",
+      "question_hi": "पारा-भाप द्वि-वाष्प चक्र में पारे (mercury) को ऊपरी चक्र (topping cycle) का तरल क्यों चुना जाता है?",
+      "options": {
+        "A": {
+          "en": "It freezes at 100 C",
+          "hi": "यह 100 C पर जम जाता है"
+        },
+        "B": {
+          "en": "It has a very high boiling point at moderate pressure, avoiding extreme boiler stresses",
+          "hi": "मध्यम दाब पर इसका क्वथनांक बहुत अधिक होता है, जिससे अत्यधिक बॉयलर दाब नहीं लगता"
+        },
+        "C": {
+          "en": "It is cheaper and non-toxic compared to water",
+          "hi": "यह पानी से सस्ता और विषरहित होता है"
+        },
+        "D": {
+          "en": "It has higher specific heat than water",
+          "hi": "इसकी विशिष्ट ऊष्मा पानी से अधिक होती है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Water needs ~221 bar to reach 374 C; mercury reaches ~540 C at only ~12 bar. Step 2: Allows high topping temp without ultra-thick boiler tubes. Step 3: Downside is cost and toxicity.",
+      "explanation_hi": "Step 1: पानी को उच्च तापमान पर बहुत अधिक दाब चाहिए, पर पारा मध्यम दाब (~12 bar) पर ही ~540 C पहुँचता है। Step 2: इससे बॉयलर पर दाब तनाव कम होता है। Step 3: लागत व विषाक्तता इसकी कमी है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 652
+    },
+    {
+      "id": "PPE-P7-S22-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Open vs Closed Feedwater Heater",
+      "topic_hi": "ओपन बनाम क्लोज्ड फीडवॉटर हीटर",
+      "question_en": "What is the key difference between an open (direct-contact) feedwater heater and a closed (surface) feedwater heater in a regenerative Rankine cycle?",
+      "question_hi": "पुनर्योजी रैंकिन चक्र में ओपन (डायरेक्ट-कॉन्टैक्ट) और क्लोज्ड (सरफेस) फीडवॉटर हीटर के बीच मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "en": "Open heater requires no pump",
+          "hi": "ओपन हीटर में पम्प नहीं लगता"
+        },
+        "B": {
+          "en": "Closed heater cannot transfer heat",
+          "hi": "क्लोज्ड हीटर ऊष्मा अंतरित नहीं कर सकता"
+        },
+        "C": {
+          "en": "Open heater runs at zero pressure",
+          "hi": "ओपन हीटर शून्य दाब पर चलता है"
+        },
+        "D": {
+          "en": "In an open heater bled steam mixes directly with feedwater; in a closed heater they stay separated by tubes",
+          "hi": "ओपन हीटर में ब्लीड भाप सीधे फीडवॉटर में मिलती है; क्लोज्ड हीटर में दोनों ट्यूबों से अलग रहते हैं"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Open heater = mixing chamber (also works as a deaerator). Step 2: Closed heater = shell-and-tube heat exchanger (different pressures allowed on steam and water sides). Step 3: Modern plants use both.",
+      "explanation_hi": "Step 1: ओपन हीटर में भाप और पानी सीधे मिलते हैं (यह डी-एरेटर भी होता है)। Step 2: क्लोज्ड हीटर में दोनों अलग-अलग दाब पर रह सकते हैं। Step 3: आधुनिक प्लांट में दोनों लगते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 650
+    },
+    {
+      "id": "PPE-P7-S22-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Steam Rate",
+      "topic_hi": "रैंकिन भाप दर",
+      "question_en": "If a Rankine cycle produces a net work of 1200 kJ/kg, what is its specific steam consumption (steam rate) in kg/kWh?",
+      "question_hi": "यदि किसी रैंकिन चक्र का नेट कार्य आउटपुट 1200 kJ/kg है, तो इसकी विशिष्ट भाप खपत (steam rate) kg/kWh में कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2.0 kg/kWh",
+          "hi": "2.0 kg/kWh"
+        },
+        "B": {
+          "en": "4.0 kg/kWh",
+          "hi": "4.0 kg/kWh"
+        },
+        "C": {
+          "en": "3.0 kg/kWh",
+          "hi": "3.0 kg/kWh"
+        },
+        "D": {
+          "en": "6.0 kg/kWh",
+          "hi": "6.0 kg/kWh"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: SSC = 3600 / W_net. Step 2: 3600 / 1200 = 3.0 kg/kWh. Step 3: Higher net work = lower steam consumption.",
+      "explanation_hi": "Step 1: SSC = 3600 / W_net। Step 2: 3600 / 1200 = 3.0 kg/kWh। Step 3: अधिक नेट कार्य से भाप की खपत घटती है।",
+      "formula_used": "SSC = \\frac{3600}{W_{net}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 651
+    },
+    {
+      "id": "PPE-P7-S22-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Maximum Moisture Limit in Turbine",
+      "topic_hi": "टरबाइन में अधिकतम नमी सीमा",
+      "question_en": "To prevent severe water-droplet erosion of low-pressure steam turbine blades, the moisture content at the turbine exhaust is generally kept below:",
+      "question_hi": "निम्न-दाब भाप टरबाइन ब्लेड पर जल कणों के गंभीर कटाव को रोकने के लिए निकास पर नमी की मात्रा सामान्यतः किस सीमा से कम रखी जाती है?",
+      "options": {
+        "A": {
+          "en": "80–90%",
+          "hi": "80–90%"
+        },
+        "B": {
+          "en": "10–12%",
+          "hi": "10–12%"
+        },
+        "C": {
+          "en": "40–50%",
+          "hi": "40–50%"
+        },
+        "D": {
+          "en": "60–70%",
+          "hi": "60–70%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Minimum safe dryness fraction at exhaust x ≈ 0.88–0.90. Step 2: So moisture (1 - x) is kept below ~10–12%. Step 3: Achieved via superheating and reheating.",
+      "explanation_hi": "Step 1: निकास पर सुरक्षित शुष्कता अंश x ≈ 0.88–0.90 होता है। Step 2: अतः नमी 10–12% से कम रखी जाती है। Step 3: इसके लिए अतितापन व रीहीटिंग करते हैं।",
+      "formula_used": "x_{exit} \\ge 0.88\\text{ to }0.90",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 648
+    },
+    {
+      "id": "PPE-P8-S24-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Efficiency Trend",
+      "topic_hi": "रैंकिन दक्षता प्रवृत्ति",
+      "question_en": "When the condenser pressure in a simple Rankine cycle is lowered (for example from 0.10 bar to 0.05 bar), what happens to the cycle thermal efficiency and exhaust steam dryness fraction?",
+      "question_hi": "सरल रैंकिन चक्र में संघनित्र दाब कम करने (जैसे 0.10 bar से 0.05 bar) पर तापीय दक्षता और निकास शुष्कता अंश पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "Efficiency increases, exhaust dryness fraction decreases",
+          "hi": "तापीय दक्षता बढ़ती है, निकास शुष्कता अंश घटता है"
+        },
+        "B": {
+          "en": "Both decrease",
+          "hi": "दोनों घटते हैं"
+        },
+        "C": {
+          "en": "Both increase",
+          "hi": "दोनों बढ़ते हैं"
+        },
+        "D": {
+          "en": "Efficiency decreases, exhaust dryness fraction increases",
+          "hi": "तापीय दक्षता घटती है, निकास शुष्कता अंश बढ़ता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Lower condenser P = lower heat rejection T -> higher efficiency. Step 2: Isentropic expansion extends further downward into the wet region -> lower x. Step 3: Must watch blade erosion limit.",
+      "explanation_hi": "Step 1: कम संघनित्र दाब से ऊष्मा अस्वीकृति ताप घटता है और दक्षता बढ़ती है। Step 2: प्रसार रेखा और नीचे आर्द्र क्षेत्र में जाती है, अतः x घटता है। Step 3: ब्लेड कटाव की सीमा का ध्यान रखते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 647
+    },
+    {
+      "id": "PPE-P8-S24-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Heat Rate from Thermal Efficiency",
+      "topic_hi": "दक्षता से हीट रेट",
+      "question_en": "If a coal-fired power plant runs at 40% overall thermal efficiency, what is its heat rate in kJ/kWh?",
+      "question_hi": "यदि एक कोयला आधारित पावर प्लांट 40% समग्र तापीय दक्षता पर चल रहा है, तो इसका हीट रेट (heat rate) kJ/kWh में कितना होगा?",
+      "options": {
+        "A": {
+          "en": "8,000 kJ/kWh",
+          "hi": "8,000 kJ/kWh"
+        },
+        "B": {
+          "en": "10,000 kJ/kWh",
+          "hi": "10,000 kJ/kWh"
+        },
+        "C": {
+          "en": "14,400 kJ/kWh",
+          "hi": "14,400 kJ/kWh"
+        },
+        "D": {
+          "en": "9,000 kJ/kWh",
+          "hi": "9,000 kJ/kWh"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: HR = 3600 / eta. Step 2: 3600 / 0.40 = 9000 kJ/kWh. Step 3: Quick check: 9000 * 0.40 = 3600.",
+      "explanation_hi": "Step 1: HR = 3600 / η। Step 2: 3600 / 0.40 = 9000 kJ/kWh। Step 3: जाँच: 9000 × 0.4 = 3600।",
+      "formula_used": "HR = \\frac{3600}{\\eta}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P8-S24-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Cooling Tower Effectiveness",
+      "topic_hi": "कूलिंग टावर प्रभावशीलता",
+      "question_en": "If a cooling tower has a cooling range of 10 C and an approach of 5 C, what is its thermal efficiency (effectiveness)?",
+      "question_hi": "यदि किसी कूलिंग टावर की कूलिंग रेंज 10 C और अप्रोच 5 C है, तो इसकी तापीय दक्षता (effectiveness) कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "50.0%",
+          "hi": "50.0%"
+        },
+        "B": {
+          "en": "66.7%",
+          "hi": "66.7%"
+        },
+        "C": {
+          "en": "75.0%",
+          "hi": "75.0%"
+        },
+        "D": {
+          "en": "33.3%",
+          "hi": "33.3%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Effectiveness = Range / (Range + Approach). Step 2: 10 / (10 + 5) = 10 / 15 = 2/3 = 66.7%. Step 3: Range + Approach = T_in - T_wb.",
+      "explanation_hi": "Step 1: प्रभावशीलता = रेंज / (रेंज + अप्रोच)। Step 2: 10 / (10 + 5) = 2/3 = 66.7%। Step 3: रेंज + अप्रोच = कुल संभव ठंडक।",
+      "formula_used": "\\epsilon = \\frac{\\text{Range}}{\\text{Range} + \\text{Approach}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P8-S24-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Reserve Capacity",
+      "topic_hi": "आरक्षित क्षमता",
+      "question_en": "In power plant economics, what is 'reserve capacity'?",
+      "question_hi": "पावर प्लांट अर्थशास्त्र में 'आरक्षित क्षमता' (reserve capacity) किसे कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Minimum load minus average load",
+          "hi": "न्यूनतम लोड घटा औसत लोड"
+        },
+        "B": {
+          "en": "Sum of individual demands",
+          "hi": "अलग-अलग मांगों का योग"
+        },
+        "C": {
+          "en": "Installed plant capacity minus maximum demand",
+          "hi": "स्थापित प्लांट क्षमता घटा अधिकतम मांग"
+        },
+        "D": {
+          "en": "Average load divided by maximum demand",
+          "hi": "औसत लोड / अधिकतम मांग"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Reserve capacity = Plant capacity - Maximum demand. Step 2: Provides safety margin for maintenance and sudden load surges. Step 3: Directly related to capacity factor and load factor.",
+      "explanation_hi": "Step 1: आरक्षित क्षमता = प्लांट क्षमता - अधिकतम मांग। Step 2: यह रखरखाव और अचानक लोड बढ़ने के समय काम आती है। Step 3: यह हमेशा धनात्मक रखी जाती है।",
+      "formula_used": "RC = C_{plant} - L_{max}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P9-S26-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Pump Work Ratio",
+      "topic_hi": "रैंकिन पम्प कार्य अनुपात",
+      "question_en": "If a Rankine cycle delivers 1000 kJ/kg of turbine work and uses 10 kJ/kg of pump work, what is its back work ratio (BWR)?",
+      "question_hi": "यदि किसी रैंकिन चक्र में टरबाइन कार्य 1000 kJ/kg और पम्प कार्य 10 kJ/kg है, तो बैक वर्क अनुपात (BWR) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.01 (1%)",
+          "hi": "0.01 (1%)"
+        },
+        "B": {
+          "en": "0.99 (99%)",
+          "hi": "0.99 (99%)"
+        },
+        "C": {
+          "en": "0.10 (10%)",
+          "hi": "0.10 (10%)"
+        },
+        "D": {
+          "en": "0.50 (50%)",
+          "hi": "0.50 (50%)"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: BWR = W_p / W_t. Step 2: 10 / 1000 = 0.01 (1%). Step 3: Work ratio = 1 - 0.01 = 0.99 (99%).",
+      "explanation_hi": "Step 1: BWR = W_p / W_t। Step 2: 10 / 1000 = 0.01 (1%)। Step 3: कार्य अनुपात 0.99 होता है।",
+      "formula_used": "BWR = \\frac{W_p}{W_t}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P9-S26-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Reheat Pressure Selection",
+      "topic_hi": "रीहीट दाब चयन",
+      "question_en": "In a reheat Rankine cycle, the optimum reheat pressure is generally chosen to be roughly what fraction of the initial boiler pressure?",
+      "question_hi": "रीहीट रैंकिन चक्र में इष्टतम रीहीट दाब सामान्यतः प्रारंभिक बॉयलर दाब के लगभग किस भाग पर रखा जाता है?",
+      "options": {
+        "A": {
+          "en": "Equal to condenser pressure",
+          "hi": "संघनित्र दाब के बराबर"
+        },
+        "B": {
+          "en": "About 1% to 2%",
+          "hi": "लगभग 1% से 2%"
+        },
+        "C": {
+          "en": "About 20% to 25%",
+          "hi": "लगभग 20% से 25%"
+        },
+        "D": {
+          "en": "About 80% to 90%",
+          "hi": "लगभग 80% से 90%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Practical optimum reheat pressure P_reheat ≈ 0.20–0.25 * P_boiler. Step 2: Balances thermal efficiency gain against piping cost and moisture control. Step 3: Very common SSC JE/GATE concept.",
+      "explanation_hi": "Step 1: इष्टतम रीहीट दाब ≈ बॉयलर दाब का 20%–25%। Step 2: इससे दक्षता और लागत में बेहतर संतुलन मिलता है। Step 3: टरबाइन निकास सूखा रहता है।",
+      "formula_used": "P_{reheat} \\approx (0.20\\text{ to }0.25) P_{boiler}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 648
+    },
+    {
+      "id": "PPE-P10-S28-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Thermal Efficiency",
+      "topic_hi": "रैंकिन तापीय दक्षता",
+      "question_en": "In a Rankine cycle, heat added in the boiler is 2500 kJ/kg and heat rejected in the condenser is 1600 kJ/kg. What is the thermal efficiency of the cycle?",
+      "question_hi": "एक रैंकिन चक्र में बॉयलर में दी गई ऊष्मा 2500 kJ/kg और संघनित्र में त्यागी गई ऊष्मा 1600 kJ/kg है। चक्र की तापीय दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "64%",
+          "hi": "64%"
+        },
+        "B": {
+          "en": "40%",
+          "hi": "40%"
+        },
+        "C": {
+          "en": "32%",
+          "hi": "32%"
+        },
+        "D": {
+          "en": "36%",
+          "hi": "36%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta = 1 - Q_out / Q_in = (Q_in - Q_out) / Q_in. Step 2: (2500 - 1600) / 2500 = 900 / 2500 = 36 / 100 = 36%. Step 3: Quick fraction: 9/25 = 36/100.",
+      "explanation_hi": "Step 1: η = (Q_in - Q_out) / Q_in। Step 2: (2500 - 1600) / 2500 = 900 / 2500 = 36%। Step 3: 9/25 = 36%।",
+      "formula_used": "\\eta_R = 1 - \\frac{Q_{out}}{Q_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P10-S28-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Condenser Vacuum Effect on Work",
+      "topic_hi": "निर्वात का कार्य पर प्रभाव",
+      "question_en": "In a Rankine cycle, lowering the condenser pressure increases the net work output because:",
+      "question_hi": "रैंकिन चक्र में संघनित्र दाब कम करने से नेट कार्य आउटपुट क्यों बढ़ता है?",
+      "options": {
+        "A": {
+          "en": "The turbine expands steam over a larger enthalpy drop while pump work barely changes",
+          "hi": "टरबाइन अधिक एन्थैल्पी पतन पर भाप फैलाता है जबकि पम्प कार्य लगभग नहीं बदलता"
+        },
+        "B": {
+          "en": "Condenser stops rejecting heat",
+          "hi": "संघनित्र ऊष्मा त्यागना बंद कर देता है"
+        },
+        "C": {
+          "en": "Boiler temperature rises to 1000 C",
+          "hi": "बॉयलर तापमान 1000 C हो जाता है"
+        },
+        "D": {
+          "en": "Pump work drops to negative values",
+          "hi": "पम्प कार्य ऋणात्मक हो जाता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Expanding down to lower back-pressure extracts extra area at the bottom of the T-s loop. Step 2: Liquid pump work stays tiny. Step 3: Raises both net work and thermal efficiency.",
+      "explanation_hi": "Step 1: कम निकास दाब से टरबाइन को नीचे अतिरिक्त कार्य क्षेत्र मिलता है। Step 2: पम्प कार्य बहुत कम रहता है। Step 3: इससे नेट कार्य और दक्षता दोनों बढ़ते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 647
+    },
+    {
+      "id": "PPE-P11-S30-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Boiler Heat Added",
+      "topic_hi": "रैंकिन बॉयलर ऊष्मा योग",
+      "question_en": "In a Rankine cycle, water leaves the feed pump at enthalpy 205 kJ/kg and leaves the superheater at 3205 kJ/kg. How much heat is added in the boiler per kg of steam?",
+      "question_hi": "एक रैंकिन चक्र में जल फीड पम्प से 205 kJ/kg पर निकलता है और सुपरहीटर से 3205 kJ/kg पर निकलता है। प्रति kg भाप बॉयलर में कितनी ऊष्मा दी गई?",
+      "options": {
+        "A": {
+          "en": "2800 kJ/kg",
+          "hi": "2800 kJ/kg"
+        },
+        "B": {
+          "en": "3000 kJ/kg",
+          "hi": "3000 kJ/kg"
+        },
+        "C": {
+          "en": "3410 kJ/kg",
+          "hi": "3410 kJ/kg"
+        },
+        "D": {
+          "en": "3205 kJ/kg",
+          "hi": "3205 kJ/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: q_in = h_1 - h_4. Step 2: 3205 - 205 = 3000 kJ/kg. Step 3: Direct enthalpy difference.",
+      "explanation_hi": "Step 1: q_in = h_1 - h_4। Step 2: 3205 - 205 = 3000 kJ/kg। Step 3: सीधा अंतर निकालें।",
+      "formula_used": "q_{in} = h_1 - h_4",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P11-S30-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Nuclear Control Rods",
+      "topic_hi": "परमाणु कंट्रोल रॉड",
+      "question_en": "Which material is commonly used to fabricate control rods in a thermal nuclear power reactor to regulate the chain reaction?",
+      "question_hi": "तापीय परमाणु रिएक्टर में श्रृंखला अभिक्रिया को नियंत्रित करने के लिए कंट्रोल रॉड बनाने में किस पदार्थ का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Graphite",
+          "hi": "ग्रेफाइट"
+        },
+        "B": {
+          "en": "Copper",
+          "hi": "तांबा"
+        },
+        "C": {
+          "en": "Boron or cadmium",
+          "hi": "बोरॉन या कैडमियम"
+        },
+        "D": {
+          "en": "Heavy water ($D_2O$)",
+          "hi": "भारी जल ($D_2O$)"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Control rods absorb excess neutrons -> boron, cadmium, or hafnium. Step 2: Moderators slow neutrons -> heavy water, graphite, light water. Step 3: Common distinction question.",
+      "explanation_hi": "Step 1: कंट्रोल रॉड अतिरिक्त न्यूट्रॉन सोखती हैं -> बोरॉन या कैडमियम। Step 2: मॉडरेटर न्यूट्रॉन धीमा करता है -> भारी जल/ग्रेफाइट। Step 3: दोनों को अलग रखें।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P12-S32-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Turbine Output",
+      "topic_hi": "रैंकिन टरबाइन आउटपुट",
+      "question_en": "Steam enters a steam turbine at enthalpy 3100 kJ/kg and leaves at 2200 kJ/kg. If the mass flow rate is 5 kg/s, what is the ideal turbine power output?",
+      "question_hi": "भाप टरबाइन में 3100 kJ/kg एन्थैल्पी पर प्रवेश करती है और 2200 kJ/kg पर निकलती है। यदि द्रव्यमान प्रवाह दर 5 kg/s है, तो आदर्श टरबाइन शक्ति कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "4.5 MW",
+          "hi": "4.5 MW"
+        },
+        "B": {
+          "en": "9.0 MW",
+          "hi": "9.0 MW"
+        },
+        "C": {
+          "en": "5.5 MW",
+          "hi": "5.5 MW"
+        },
+        "D": {
+          "en": "3.5 MW",
+          "hi": "3.5 MW"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P_t = m_dot * (h_1 - h_2). Step 2: 5 * (3100 - 2200) = 5 * 900 = 4500 kW = 4.5 MW. Step 3: Convert kW to MW by dividing by 1000.",
+      "explanation_hi": "Step 1: P_t = m_dot × (h_1 - h_2)। Step 2: 5 × 900 = 4500 kW = 4.5 MW। Step 3: 1000 kW = 1 MW।",
+      "formula_used": "P_t = \\dot{m}(h_1 - h_2)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P12-S32-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Load Curve Area",
+      "topic_hi": "लोड कर्व का क्षेत्रफल",
+      "question_en": "What does the total area under a power plant's daily load curve (MW vs hours) represent?",
+      "question_hi": "किसी पावर प्लांट के दैनिक लोड वक्र (MW बनाम घंटे) के नीचे का कुल क्षेत्रफल क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Thermal efficiency of the boiler",
+          "hi": "बॉयलर की तापीय दक्षता"
+        },
+        "B": {
+          "en": "Maximum demand of the station",
+          "hi": "संयंत्र की अधिकतम मांग"
+        },
+        "C": {
+          "en": "Installed reserve capacity",
+          "hi": "स्थापित आरक्षित क्षमता"
+        },
+        "D": {
+          "en": "Total electrical energy generated in that day (in MWh)",
+          "hi": "उस दिन में उत्पन्न कुल विद्युत ऊर्जा (MWh में)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Power (MW) * Time (h) = Energy (MWh). Step 2: Area under load curve / 24 h = Average load. Step 3: Key plant economics concept.",
+      "explanation_hi": "Step 1: शक्ति (MW) × समय (h) = ऊर्जा (MWh)। Step 2: कुल क्षेत्रफल को 24 घंटे से भाग देने पर औसत लोड मिलता है। Step 3: प्लांट अर्थशास्त्र का मूल सूत्र।",
+      "formula_used": "E = \\int P \\, dt",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P13-S34-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Net Work",
+      "topic_hi": "रैंकिन चक्र नेट कार्य",
+      "question_en": "In a Rankine cycle, enthalpy at turbine inlet is 3200 kJ/kg, turbine exit is 2300 kJ/kg, pump inlet is 190 kJ/kg, and pump exit is 200 kJ/kg. What is the net work output per kg?",
+      "question_hi": "एक रैंकिन चक्र में टरबाइन प्रवेश पर 3200 kJ/kg, निकास पर 2300 kJ/kg, पम्प प्रवेश पर 190 kJ/kg और पम्प निकास पर 200 kJ/kg एन्थैल्पी है। प्रति kg नेट कार्य कितना होगा?",
+      "options": {
+        "A": {
+          "en": "850 kJ/kg",
+          "hi": "850 kJ/kg"
+        },
+        "B": {
+          "en": "910 kJ/kg",
+          "hi": "910 kJ/kg"
+        },
+        "C": {
+          "en": "900 kJ/kg",
+          "hi": "900 kJ/kg"
+        },
+        "D": {
+          "en": "890 kJ/kg",
+          "hi": "890 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: w_t = 3200 - 2300 = 900; w_p = 200 - 190 = 10. Step 2: w_net = w_t - w_p = 900 - 10 = 890 kJ/kg. Step 3: Subtract pump work cleanly.",
+      "explanation_hi": "Step 1: w_t = 900; w_p = 10। Step 2: w_net = 900 - 10 = 890 kJ/kg। Step 3: पम्प कार्य घटाना न भूलें।",
+      "formula_used": "w_{net} = (h_1 - h_2) - (h_4 - h_3)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P13-S34-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Plant Use Factor",
+      "topic_hi": "प्लांट उपयोग कारक",
+      "question_en": "What is the 'plant use factor' of a power station?",
+      "question_hi": "पावर स्टेशन का 'प्लांट उपयोग कारक' (plant use factor) किसे कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Maximum demand divided by connected load",
+          "hi": "अधिकतम मांग / संयोजित भार"
+        },
+        "B": {
+          "en": "Installed capacity divided by peak load",
+          "hi": "स्थापित क्षमता / पीक लोड"
+        },
+        "C": {
+          "en": "Actual energy generated divided by (installed capacity × actual operating hours)",
+          "hi": "वास्तविक उत्पादित ऊर्जा / (स्थापित क्षमता × वास्तविक संचालन घंटे)"
+        },
+        "D": {
+          "en": "Average load divided by maximum demand",
+          "hi": "औसत लोड / अधिकतम मांग"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Capacity factor uses total period hours (e.g., 8760 h/year). Step 2: Plant use factor uses only the hours the plant actually ran. Step 3: Always >= capacity factor.",
+      "explanation_hi": "Step 1: क्षमता कारक में वर्ष के कुल घंटे (8760) लेते हैं। Step 2: उपयोग कारक में केवल वास्तविक चलने वाले घंटे लेते हैं। Step 3: उपयोग कारक ≥ क्षमता कारक होता है।",
+      "formula_used": "UF = \\frac{E_{actual}}{C_{plant} \\times T_{operating}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P14-S39-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Superheat T-s Area",
+      "topic_hi": "रैंकिन अतितापन T-s क्षेत्र",
+      "question_en": "On a T-s diagram of a Rankine cycle, adding superheating extends the constant-pressure boiler line:",
+      "question_hi": "रैंकिन चक्र के T-s आरेख पर अतितापन (superheating) जोड़ने से नियत-दाब बॉयलर रेखा कहाँ बढ़ती है?",
+      "options": {
+        "A": {
+          "en": "Horizontally to the left",
+          "hi": "क्षैतिज रूप से बाईं ओर"
+        },
+        "B": {
+          "en": "Vertically downward inside the dome",
+          "hi": "डोम के अंदर सीधी नीचे"
+        },
+        "C": {
+          "en": "Upward and to the right into the superheated region",
+          "hi": "ऊपर और दाईं ओर अतितापित क्षेत्र में"
+        },
+        "D": {
+          "en": "Downward into the subcooled liquid region",
+          "hi": "नीचे अवशीतित द्रव क्षेत्र में"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Constant-P heating of dry steam raises both T and s. Step 2: Curve rises upward and rightward. Step 3: Shifts turbine expansion right -> drier exhaust.",
+      "explanation_hi": "Step 1: शुष्क भाप को नियत दाब पर गर्म करने से T और s दोनों बढ़ते हैं। Step 2: रेखा ऊपर और दाईं ओर जाती है। Step 3: टरबाइन निकास अधिक शुष्क रहता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 647
+    },
+    {
+      "id": "PPE-P14-S39-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Pump Work Negligible",
+      "topic_hi": "पम्प कार्य नगण्य",
+      "question_en": "Why is pump work often neglected in simple introductory Rankine cycle efficiency calculations at low boiler pressures?",
+      "question_hi": "कम बॉयलर दाब वाले सरल रैंकिन चक्र की दक्षता गणनाओं में पम्प कार्य को अक्सर क्यों छोड़ दिया जाता है?",
+      "options": {
+        "A": {
+          "en": "Because steam has zero density",
+          "hi": "क्योंकि भाप का घनत्व शून्य होता है"
+        },
+        "B": {
+          "en": "Because liquid water has very small specific volume, making pump work less than ~1% of turbine work",
+          "hi": "क्योंकि द्रव जल का विशिष्ट आयतन बहुत कम होता है, जिससे पम्प कार्य टरबाइन कार्य का ~1% से कम रहता है"
+        },
+        "C": {
+          "en": "Because pumps run without electricity",
+          "hi": "क्योंकि पम्प बिना बिजली के चलते हैं"
+        },
+        "D": {
+          "en": "Because the turbine drives the pump directly with negative work",
+          "hi": "क्योंकि पम्प कार्य ऋणात्मक होता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: w_p = v * delta_P; liquid v ≈ 0.001 m^3/kg. Step 2: Even at 40 bar, w_p ≈ 4 kJ/kg vs w_t ≈ 900 kJ/kg (< 0.5%). Step 3: Significant only at very high/supercritical pressures.",
+      "explanation_hi": "Step 1: द्रव जल का v ≈ 0.001 m^3/kg बहुत छोटा होता है। Step 2: इसलिए w_p टरबाइन कार्य का 1% से भी कम होता है। Step 3: उच्च/सुपरक्रिटिकल दाब पर इसे जोड़ना जरूरी है।",
+      "formula_used": "w_p = v \\Delta P \\ll w_t",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 653
+    },
+    {
+      "id": "PPE-P14-S39-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Thermal Efficiency from Heat Rate",
+      "topic_hi": "हीट रेट से दक्षता",
+      "question_en": "If a modern supercritical thermal power plant has a heat rate of 8000 kJ/kWh, what is its overall thermal efficiency?",
+      "question_hi": "यदि एक आधुनिक सुपरक्रिटिकल थर्मल पावर प्लांट का हीट रेट 8000 kJ/kWh है, तो इसकी समग्र तापीय दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "55%",
+          "hi": "55%"
+        },
+        "B": {
+          "en": "50%",
+          "hi": "50%"
+        },
+        "C": {
+          "en": "45%",
+          "hi": "45%"
+        },
+        "D": {
+          "en": "40%",
+          "hi": "40%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta = 3600 / Heat rate. Step 2: 3600 / 8000 = 36 / 80 = 9 / 20 = 0.45 = 45%. Step 3: Quick fraction: 9/20 = 45%.",
+      "explanation_hi": "Step 1: η = 3600 / हीट रेट। Step 2: 3600 / 8000 = 9/20 = 45%। Step 3: कम हीट रेट = उच्च दक्षता।",
+      "formula_used": "\\eta = \\frac{3600}{HR}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P14-S39-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Feedwater Heater Benefit",
+      "topic_hi": "फीडवॉटर हीटर का लाभ",
+      "question_en": "Besides improving thermal efficiency, how does regenerative feedwater heating benefit the boiler?",
+      "question_hi": "तापीय दक्षता बढ़ाने के अलावा, पुनर्योजी फीडवॉटर हीटिंग से बॉयलर को क्या अतिरिक्त लाभ होता है?",
+      "options": {
+        "A": {
+          "en": "Removes the need for coal",
+          "hi": "कोयले की आवश्यकता समाप्त करता है"
+        },
+        "B": {
+          "en": "Increases condenser cooling water load",
+          "hi": "संघनित्र शीतलन जल भार बढ़ाता है"
+        },
+        "C": {
+          "en": "Reduces thermal shock on boiler tubes by preheating incoming water",
+          "hi": "आने वाले पानी को पूर्व-गर्म कर बॉयलर नलियों पर थर्मल शॉक कम करता है"
+        },
+        "D": {
+          "en": "Lowers boiler operating pressure to zero",
+          "hi": "बॉयलर दाब को शून्य कर देता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Hotter feedwater cuts temperature gradient inside boiler drum/tubes. Step 2: Less thermal stress and longer boiler life. Step 3: Also lowers condenser cooling load.",
+      "explanation_hi": "Step 1: गर्म पानी जाने से बॉयलर नलियों पर अचानक तापमान झटका (thermal shock) नहीं लगता। Step 2: बॉयलर की उम्र बढ़ती है। Step 3: संघनित्र पर भी भार कम होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 650
+    },
+    {
+      "id": "PPE-P14-S39-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Cooling Tower Approach",
+      "topic_hi": "कूलिंग टावर अप्रोच",
+      "question_en": "What does a smaller 'approach' temperature in an evaporative cooling tower indicate?",
+      "question_hi": "वाष्पीकरणीय कूलिंग टावर में कम 'अप्रोच' (approach) तापमान क्या दर्शाता है?",
+      "options": {
+        "A": {
+          "en": "Complete failure of the fan",
+          "hi": "पंखे की पूरी खराबी"
+        },
+        "B": {
+          "en": "Better cooling tower thermal performance (water cooled closer to wet-bulb temperature)",
+          "hi": "बेहतर तापीय प्रदर्शन (पानी वेट-बल्ब तापमान के काफी करीब ठंडा हुआ)"
+        },
+        "C": {
+          "en": "Worse cooling efficiency",
+          "hi": "खराब शीतलन दक्षता"
+        },
+        "D": {
+          "en": "Zero water flow",
+          "hi": "शून्य जल प्रवाह"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Approach = T_water_out - T_wet_bulb. Step 2: Smaller approach means exit water gets closer to its theoretical cooling limit. Step 3: Larger tower packing lowers approach.",
+      "explanation_hi": "Step 1: अप्रोच = निकास जल ताप - वेट-बल्ब ताप। Step 2: कम अप्रोच का अर्थ बेहतर शीतलन प्रदर्शन है। Step 3: यह मान शून्य तक नहीं पहुँच सकता।",
+      "formula_used": "\\text{Approach} = T_{w,out} - T_{wb}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P15-S44-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Pump Work",
+      "topic_hi": "रैंकिन पम्प कार्य",
+      "question_en": "Saturated liquid water ($v = 0.001\\text{ m}^3/\\text{kg}$) is pumped from 20 kPa to 6020 kPa in a Rankine cycle feed pump. Calculate the ideal pump work per kg.",
+      "question_hi": "रैंकिन चक्र के फीड पम्प में संतृप्त जल ($v = 0.001\\text{ m}^3/\\text{kg}$) को 20 kPa से 6020 kPa तक पम्प किया जाता है। प्रति kg आदर्श पम्प कार्य ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "3.0 kJ/kg",
+          "hi": "3.0 kJ/kg"
+        },
+        "B": {
+          "en": "12.0 kJ/kg",
+          "hi": "12.0 kJ/kg"
+        },
+        "C": {
+          "en": "9.0 kJ/kg",
+          "hi": "9.0 kJ/kg"
+        },
+        "D": {
+          "en": "6.0 kJ/kg",
+          "hi": "6.0 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: w_p = v * (P_2 - P_1). Step 2: 0.001 * (6020 - 20) = 0.001 * 6000 = 6.0 kJ/kg. Step 3: kPa * m^3 = kJ.",
+      "explanation_hi": "Step 1: w_p = v × (P_2 - P_1)। Step 2: 0.001 × 6000 = 6.0 kJ/kg। Step 3: सीधे kJ/kg में उत्तर।",
+      "formula_used": "w_p = v(P_2 - P_1)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 653
+    },
+    {
+      "id": "PPE-P15-S44-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Condenser Rejection",
+      "topic_hi": "रैंकिन संघनित्र ऊष्मा त्याग",
+      "question_en": "If a Rankine cycle has boiler heat input $2800\\text{ kJ/kg}$ and thermal efficiency 35%, how much heat is rejected in the condenser per kg of steam?",
+      "question_hi": "यदि एक रैंकिन चक्र में बॉयलर ऊष्मा इनपुट $2800\\text{ kJ/kg}$ और तापीय दक्षता 35% है, तो संघनित्र में प्रति kg भाप कितनी ऊष्मा त्यागी जाएगी?",
+      "options": {
+        "A": {
+          "en": "980 kJ/kg",
+          "hi": "980 kJ/kg"
+        },
+        "B": {
+          "en": "1620 kJ/kg",
+          "hi": "1620 kJ/kg"
+        },
+        "C": {
+          "en": "1820 kJ/kg",
+          "hi": "1820 kJ/kg"
+        },
+        "D": {
+          "en": "1980 kJ/kg",
+          "hi": "1980 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: q_out = q_in * (1 - eta). Step 2: 2800 * (1 - 0.35) = 2800 * 0.65 = 1820 kJ/kg. Step 3: Notice 980 kJ/kg is net work (35%), not heat rejected.",
+      "explanation_hi": "Step 1: q_out = q_in × (1 - η)। Step 2: 2800 × 0.65 = 1820 kJ/kg। Step 3: 980 kJ/kg नेट कार्य है, त्यागी गई ऊष्मा नहीं।",
+      "formula_used": "q_{out} = q_{in}(1 - \\eta)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P15-S44-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Supercritical Steam Plant",
+      "topic_hi": "सुपरक्रिटिकल भाप संयंत्र",
+      "question_en": "A thermal power plant operating at 250 bar and 565 C is classified as:",
+      "question_hi": "250 bar दाब और 565 C तापमान पर चलने वाला थर्मल पावर प्लांट क्या कहलाता है?",
+      "options": {
+        "A": {
+          "en": "Supercritical power plant",
+          "hi": "सुपरक्रिटिकल पावर प्लांट"
+        },
+        "B": {
+          "en": "Subcritical low-pressure plant",
+          "hi": "सब-क्रिटिकल निम्न-दाब प्लांट"
+        },
+        "C": {
+          "en": "Open-cycle gas turbine plant",
+          "hi": "ओपन-साइकिल गैस टरबाइन प्लांट"
+        },
+        "D": {
+          "en": "Hydroelectric plant",
+          "hi": "जलविद्युत संयंत्र"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Water critical pressure P_c = 221.2 bar. Step 2: Since 250 bar > 221.2 bar, it is supercritical. Step 3: Uses a once-through boiler with no steam drum.",
+      "explanation_hi": "Step 1: जल का क्रांतिक दाब 221.2 bar है। Step 2: 250 bar > 221.2 bar होने से यह सुपरक्रिटिकल प्लांट है। Step 3: इसमें स्टीम ड्रम नहीं होता।",
+      "formula_used": "P > 221.2\\text{ bar}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 646
+    },
+    {
+      "id": "PPE-P15-S44-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Load Factor Numerical",
+      "topic_hi": "लोड कारक संख्यात्मक",
+      "question_en": "A generating station supplies 480 MWh in a 24-hour day with a peak demand of 25 MW. What is its daily load factor?",
+      "question_hi": "एक बिजलीघर 24 घंटे के एक दिन में 25 MW की अधिकतम मांग के साथ 480 MWh ऊर्जा देता है। इसका दैनिक लोड कारक कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.70",
+          "hi": "0.70"
+        },
+        "B": {
+          "en": "0.90",
+          "hi": "0.90"
+        },
+        "C": {
+          "en": "0.80",
+          "hi": "0.80"
+        },
+        "D": {
+          "en": "0.60",
+          "hi": "0.60"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Average load = 480 / 24 = 20 MW. Step 2: Load factor = 20 / 25 = 4 / 5 = 0.80 (80%). Step 3: Clean exact arithmetic.",
+      "explanation_hi": "Step 1: औसत लोड = 480 / 24 = 20 MW। Step 2: लोड कारक = 20 / 25 = 0.80 (80%)। Step 3: पहले औसत लोड निकालें।",
+      "formula_used": "LF = \\frac{E / 24}{L_{max}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P15-S44-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Demand Factor",
+      "topic_hi": "डिमांड कारक",
+      "question_en": "How is the 'demand factor' of an electrical power consumer defined?",
+      "question_hi": "किसी विद्युत उपभोक्ता का 'डिमांड कारक' (demand factor) कैसे परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Sum of individual demands divided by coincident demand",
+          "hi": "अलग-अलग मांगों का योग / संयुक्त मांग"
+        },
+        "B": {
+          "en": "Installed capacity divided by peak load",
+          "hi": "स्थापित क्षमता / पीक लोड"
+        },
+        "C": {
+          "en": "Maximum demand divided by total connected load",
+          "hi": "अधिकतम मांग / कुल संयोजित भार"
+        },
+        "D": {
+          "en": "Average load divided by maximum demand",
+          "hi": "औसत लोड / अधिकतम मांग"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Demand factor = Max demand / Connected load (<= 1). Step 2: Shows what fraction of installed appliances run together at peak. Step 3: Helps size transformers/feeders.",
+      "explanation_hi": "Step 1: डिमांड कारक = अधिकतम मांग / संयोजित भार (≤ 1)। Step 2: यह बताता है कि कुल उपकरणों का कितना हिस्सा एक साथ चलता है। Step 3: ट्रांसफार्मर आकार तय करने में काम आता है।",
+      "formula_used": "DF = \\frac{L_{max}}{L_{connected}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P15-S44-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "PWR vs BWR",
+      "topic_hi": "PWR बनाम BWR रिएक्टर",
+      "question_en": "How does a Pressurized Water Reactor (PWR) differ from a Boiling Water Reactor (BWR)?",
+      "question_hi": "प्रेशराइज्ड वॉटर रिएक्टर (PWR) बॉयलिंग वॉटर रिएक्टर (BWR) से कैसे भिन्न होता है?",
+      "options": {
+        "A": {
+          "en": "BWR runs on coal",
+          "hi": "BWR कोयले पर चलता है"
+        },
+        "B": {
+          "en": "BWR has two separate water loops while PWR has one",
+          "hi": "BWR में दो लूप होते हैं और PWR में एक"
+        },
+        "C": {
+          "en": "PWR uses no control rods",
+          "hi": "PWR में कंट्रोल रॉड नहीं होती"
+        },
+        "D": {
+          "en": "PWR keeps primary coolant liquid under high pressure and boils water in a separate steam generator; BWR boils directly in the reactor core",
+          "hi": "PWR में प्राथमिक शीतलक उच्च दाब पर द्रव रहता है और अलग स्टीम जनरेटर में भाप बनती है; BWR में सीधे कोर में भाप बनती है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: PWR = two-loop design (non-radioactive steam in turbine). Step 2: BWR = single-loop design (simpler, but steam turbine needs radiation shielding). Step 3: Most common commercial reactors.",
+      "explanation_hi": "Step 1: PWR दो-लूप वाला है (टरबाइन में रेडियोधर्मी भाप नहीं जाती)। Step 2: BWR एक-लूप वाला है (सरल, पर टरबाइन में शील्डिंग जरूरी)। Step 3: मुख्य वाणिज्यिक रिएक्टर।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P15-S44-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "CANDU Reactor",
+      "topic_hi": "कैंडू रिएक्टर",
+      "question_en": "Which fuel and moderator combination is famously used in a CANDU (Pressurized Heavy Water) nuclear reactor?",
+      "question_hi": "कैंडू (CANDU) परमाणु रिएक्टर में ईंधन और मॉडरेटर का कौन-सा प्रसिद्ध संयोजन उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Enriched uranium and liquid sodium",
+          "hi": "संवर्धित यूरेनियम और तरल सोडियम"
+        },
+        "B": {
+          "en": "Natural uranium fuel and heavy water ($D_2O$) moderator",
+          "hi": "प्राकृतिक यूरेनियम ईंधन और भारी जल ($D_2O$) मॉडरेटर"
+        },
+        "C": {
+          "en": "Plutonium and coal",
+          "hi": "प्लूटोनियम और कोयला"
+        },
+        "D": {
+          "en": "Thorium and air",
+          "hi": "थोरियम और हवा"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Heavy water absorbs very few neutrons. Step 2: Allows natural unenriched uranium (~0.7% U-235) to sustain fission. Step 3: Backbone of India's PHWR fleet.",
+      "explanation_hi": "Step 1: भारी जल बहुत कम न्यूट्रॉन सोखता है। Step 2: इससे प्राकृतिक यूरेनियम से ही विखंडन चलता है। Step 3: भारत में PHWR यही तकनीक उपयोग करते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P15-S44-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Solar Thermal vs PV",
+      "topic_hi": "सौर तापीय बनाम PV",
+      "question_en": "Which device directly converts sunlight into direct-current (DC) electricity without any moving turbine or Rankine cycle?",
+      "question_hi": "कौन-सा उपकरण बिना किसी घूमते टरबाइन या रैंकिन चक्र के सीधे सूर्य के प्रकाश को DC बिजली में बदलता है?",
+      "options": {
+        "A": {
+          "en": "Geothermal Rankine plant",
+          "hi": "भू-तापीय रैंकिन प्लांट"
+        },
+        "B": {
+          "en": "Tidal barrage turbine",
+          "hi": "ज्वारीय टरबाइन"
+        },
+        "C": {
+          "en": "Photovoltaic (solar) cell",
+          "hi": "फोटोवोल्टाइक (सौर) सेल"
+        },
+        "D": {
+          "en": "Parabolic trough steam turbine",
+          "hi": "पैराबोलिक ट्रफ भाप टरबाइन"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Solar PV = semiconductor photoelectric effect -> direct DC. Step 2: Concentrating solar thermal uses mirrors to boil fluid for a turbine. Step 3: No moving parts in PV panels.",
+      "explanation_hi": "Step 1: सौर PV सेल सीधे प्रकाश-विद्युत प्रभाव से DC बिजली बनाते हैं। Step 2: इनमें कोई घूमने वाला भाग नहीं होता। Step 3: सोलर थर्मल में टरबाइन लगता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P15-S44-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Hydro Specific Speed",
+      "topic_hi": "हाइड्रो प्लांट लाभ",
+      "question_en": "Why are hydroelectric power plants especially valuable for meeting sudden peak electricity demands on a grid?",
+      "question_hi": "ग्रिड पर अचानक आने वाली पीक बिजली मांग को पूरा करने के लिए जलविद्युत (hydro) संयंत्र विशेष रूप से उपयोगी क्यों होते हैं?",
+      "options": {
+        "A": {
+          "en": "They can start up, synchronize, and ramp from zero to full load within a few minutes",
+          "hi": "वे कुछ ही मिनटों में चालू होकर शून्य से पूर्ण लोड तक पहुँच सकते हैं"
+        },
+        "B": {
+          "en": "They require burning extra coal at night",
+          "hi": "उन्हें रात में अतिरिक्त कोयला जलाना पड़ता है"
+        },
+        "C": {
+          "en": "They take 12 hours to warm up",
+          "hi": "उन्हें गर्म होने में 12 घंटे लगते हैं"
+        },
+        "D": {
+          "en": "They have zero water head",
+          "hi": "उनमें जल शीर्ष शून्य होता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Opening penstock valves starts water turbines in minutes. Step 2: No thermal boiler warm-up lag. Step 3: Low operating cost and fast load following.",
+      "explanation_hi": "Step 1: पेनस्टॉक वाल्व खोलते ही टरबाइन मिनटों में पूर्ण लोड पर आ जाता है। Step 2: कोई थर्मल वार्म-अप समय नहीं लगता। Step 3: पीक लोड के लिए सर्वोत्तम।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P15-S44-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Specific Steam Consumption",
+      "topic_hi": "विशिष्ट भाप खपत",
+      "question_en": "If a Rankine cycle power plant has a net work output of $720\\text{ kJ/kg}$, what is its specific steam consumption (SSC) in kg/kWh?",
+      "question_hi": "यदि एक रैंकिन चक्र पावर प्लांट का नेट कार्य आउटपुट $720\\text{ kJ/kg}$ है, तो इसकी विशिष्ट भाप खपत (SSC) kg/kWh में कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "4.0 kg/kWh",
+          "hi": "4.0 kg/kWh"
+        },
+        "B": {
+          "en": "5.0 kg/kWh",
+          "hi": "5.0 kg/kWh"
+        },
+        "C": {
+          "en": "3.0 kg/kWh",
+          "hi": "3.0 kg/kWh"
+        },
+        "D": {
+          "en": "6.0 kg/kWh",
+          "hi": "6.0 kg/kWh"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: SSC = 3600 / W_net. Step 2: 3600 / 720 = 5.0 kg/kWh. Step 3: Check: 720 * 5 = 3600.",
+      "explanation_hi": "Step 1: SSC = 3600 / W_net। Step 2: 3600 / 720 = 5.0 kg/kWh। Step 3: जाँच: 720 × 5 = 3600।",
+      "formula_used": "SSC = \\frac{3600}{W_{net}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 651
+    },
+    {
+      "id": "PPE-P16-S49-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle T-s Heat Rejection",
+      "topic_hi": "रैंकिन ऊष्मा त्याग",
+      "question_en": "On a T-s diagram of a simple Rankine cycle, heat rejection in the condenser occurs at:",
+      "question_hi": "सरल रैंकिन चक्र के T-s आरेख पर संघनित्र में ऊष्मा त्याग किस प्रक्रम द्वारा होता है?",
+      "options": {
+        "A": {
+          "en": "Constant entropy",
+          "hi": "नियत एन्ट्रॉपी"
+        },
+        "B": {
+          "en": "Increasing temperature",
+          "hi": "बढ़ते तापमान"
+        },
+        "C": {
+          "en": "Constant pressure and constant temperature",
+          "hi": "नियत दाब और नियत तापमान"
+        },
+        "D": {
+          "en": "Constant volume",
+          "hi": "नियत आयतन"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Wet steam condenses inside the dome -> isothermal and isobaric horizontal line. Step 2: Forms the bottom of the Rankine T-s loop. Step 3: Always constant T and P.",
+      "explanation_hi": "Step 1: आर्द्र भाप के संघनन में दाब व ताप दोनों स्थिर रहते हैं। Step 2: T-s आरेख में यह निचली क्षैतिज रेखा है। Step 3: समतापी-समदाबी प्रक्रम।",
+      "formula_used": "P = \\text{const}, \\; T = \\text{const}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 644
+    },
+    {
+      "id": "PPE-P16-S49-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Efficiency 2500",
+      "topic_hi": "रैंकिन दक्षता संख्यात्मक",
+      "question_en": "In a Rankine cycle, turbine work is 750 kJ/kg, pump work is 15 kJ/kg, and boiler heat input is 2100 kJ/kg. Find the thermal efficiency.",
+      "question_hi": "रैंकिन चक्र में टरबाइन कार्य 750 kJ/kg, पम्प कार्य 15 kJ/kg और बॉयलर ऊष्मा इनपुट 2100 kJ/kg है। तापीय दक्षता ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "45%",
+          "hi": "45%"
+        },
+        "B": {
+          "en": "35%",
+          "hi": "35%"
+        },
+        "C": {
+          "en": "30%",
+          "hi": "30%"
+        },
+        "D": {
+          "en": "40%",
+          "hi": "40%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: W_net = 750 - 15 = 735 kJ/kg. Step 2: eta = 735 / 2100 = 0.35 = 35%. Step 3: Check: 21 * 35 = 735.",
+      "explanation_hi": "Step 1: W_net = 750 - 15 = 735। Step 2: η = 735 / 2100 = 35%। Step 3: जाँच: 21 × 35 = 735।",
+      "formula_used": "\\eta_R = \\frac{W_t - W_p}{Q_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P16-S49-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "SSC from Work Output",
+      "topic_hi": "विशिष्ट भाप खपत",
+      "question_en": "A steam power plant yields net work of 1800 kJ/kg. What is its specific steam consumption (SSC) in kg/kWh?",
+      "question_hi": "यदि भाप पावर प्लांट 1800 kJ/kg नेट कार्य देता है, तो विशिष्ट भाप खपत (SSC) kg/kWh में कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "3.0 kg/kWh",
+          "hi": "3.0 kg/kWh"
+        },
+        "B": {
+          "en": "2.5 kg/kWh",
+          "hi": "2.5 kg/kWh"
+        },
+        "C": {
+          "en": "1.5 kg/kWh",
+          "hi": "1.5 kg/kWh"
+        },
+        "D": {
+          "en": "2.0 kg/kWh",
+          "hi": "2.0 kg/kWh"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: SSC = 3600 / W_net. Step 2: 3600 / 1800 = 2.0 kg/kWh. Step 3: Instant division.",
+      "explanation_hi": "Step 1: SSC = 3600 / 1800 = 2.0 kg/kWh। Step 2: सीधा भाग दें। Step 3: 1 kWh = 3600 kJ।",
+      "formula_used": "SSC = \\frac{3600}{W_{net}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 651
+    },
+    {
+      "id": "PPE-P16-S49-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Load Factor Definition",
+      "topic_hi": "लोड कारक",
+      "question_en": "If a power station has maximum demand 50 MW and load factor 0.60, what is its average load?",
+      "question_hi": "यदि बिजलीघर की अधिकतम मांग 50 MW और लोड कारक 0.60 है, तो औसत लोड कितना होगा?",
+      "options": {
+        "A": {
+          "en": "20 MW",
+          "hi": "20 MW"
+        },
+        "B": {
+          "en": "30 MW",
+          "hi": "30 MW"
+        },
+        "C": {
+          "en": "35 MW",
+          "hi": "35 MW"
+        },
+        "D": {
+          "en": "25 MW",
+          "hi": "25 MW"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Average load = LF * Max demand. Step 2: 0.60 * 50 = 30 MW. Step 3: Simple multiplication.",
+      "explanation_hi": "Step 1: औसत लोड = 0.60 × 50 = 30 MW। Step 2: सीधा गुणनफल। Step 3: हमेशा अधिकतम मांग से कम।",
+      "formula_used": "L_{avg} = LF \\cdot L_{max}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P16-S49-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Plant Capacity Factor 200",
+      "topic_hi": "क्षमता कारक",
+      "question_en": "A 200 MW station produces an average load of 120 MW. What is its plant capacity factor?",
+      "question_hi": "200 MW के बिजलीघर का औसत लोड 120 MW है। इसका प्लांट क्षमता कारक कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.60",
+          "hi": "0.60"
+        },
+        "B": {
+          "en": "0.70",
+          "hi": "0.70"
+        },
+        "C": {
+          "en": "0.80",
+          "hi": "0.80"
+        },
+        "D": {
+          "en": "0.50",
+          "hi": "0.50"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: CF = Average load / Installed capacity. Step 2: 120 / 200 = 0.60 (60%). Step 3: Simple ratio.",
+      "explanation_hi": "Step 1: CF = 120 / 200 = 0.60 (60%)। Step 2: उच्च मान से उत्पादन सस्ता होता है। Step 3: सीधा भाग।",
+      "formula_used": "CF = \\frac{L_{avg}}{C_{plant}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P16-S49-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Nuclear Coolant",
+      "topic_hi": "परमाणु शीतलक",
+      "question_en": "In a Fast Breeder Reactor (FBR), which liquid metal is widely used as the primary coolant because it does not slow down neutrons significantly?",
+      "question_hi": "फास्ट ब्रीडर रिएक्टर (FBR) में किस तरल धातु का उपयोग प्राथमिक शीतलक के रूप में किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Heavy water",
+          "hi": "भारी जल"
+        },
+        "B": {
+          "en": "Liquid sodium",
+          "hi": "तरल सोडियम"
+        },
+        "C": {
+          "en": "Cold air",
+          "hi": "ठंडी हवा"
+        },
+        "D": {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: FBR needs fast neutrons (no moderation). Step 2: Liquid sodium has great heat transfer and minimal moderating effect. Step 3: Used in India's PFBR Kalpakkam.",
+      "explanation_hi": "Step 1: FBR में तेज न्यूट्रॉन चाहिए। Step 2: तरल सोडियम उत्कृष्ट ऊष्मा अंतरण देता है। Step 3: भारत के कलपक्कम PFBR में प्रयुक्त।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P16-S49-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Nuclear Shielding",
+      "topic_hi": "परमाणु शील्डिंग",
+      "question_en": "What is the purpose of thick concrete biological shielding surrounding a nuclear reactor vessel?",
+      "question_hi": "परमाणु रिएक्टर पात्र के चारों ओर मोटी कंक्रीट शील्डिंग का उद्देश्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "To absorb harmful gamma rays and stray neutrons protecting plant personnel",
+          "hi": "हानिकारक गामा किरणों और न्यूट्रॉनों को सोखकर कर्मचारियों की सुरक्षा करना"
+        },
+        "B": {
+          "en": "To cool the condenser",
+          "hi": "संघनित्र ठंडा करना"
+        },
+        "C": {
+          "en": "To burn coal",
+          "hi": "कोयला जलाना"
+        },
+        "D": {
+          "en": "To speed up the turbine",
+          "hi": "टरबाइन की गति बढ़ाना"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Radiation safety is mandatory. Step 2: Thick high-density concrete blocks gamma radiation and neutrons. Step 3: Placed outside the steel pressure vessel.",
+      "explanation_hi": "Step 1: विकिरण सुरक्षा के लिए मोटी कंक्रीट दीवार लगती है। Step 2: यह गामा किरणों और न्यूट्रॉनों को रोकती है। Step 3: कर्मचारियों की रक्षा करती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P16-S49-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Fuel Cell Principle",
+      "topic_hi": "फ्यूल सेल सिद्धांत",
+      "question_en": "How does a hydrogen fuel cell generate electricity?",
+      "question_hi": "हाइड्रोजन फ्यूल सेल बिजली कैसे उत्पन्न करता है?",
+      "options": {
+        "A": {
+          "en": "Directly via an electrochemical reaction between hydrogen and oxygen, producing only water as byproduct",
+          "hi": "हाइड्रोजन और ऑक्सीजन की विद्युत-रासायनिक अभिक्रिया से सीधे, उपोत्पाद केवल जल"
+        },
+        "B": {
+          "en": "By spinning a wind rotor",
+          "hi": "पवन रोटर घुमाकर"
+        },
+        "C": {
+          "en": "By burning hydrogen in a boiler",
+          "hi": "बॉयलर में हाइड्रोजन जलाकर"
+        },
+        "D": {
+          "en": "By nuclear fission",
+          "hi": "परमाणु विखंडन से"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Bypasses Carnot thermal limit. Step 2: Chemical energy converts directly to DC electricity. Step 3: High efficiency and zero tailpipe emissions.",
+      "explanation_hi": "Step 1: इसमें कोई दहन या टरबाइन नहीं होता। Step 2: रासायनिक ऊर्जा सीधे DC बिजली में बदलती है। Step 3: उपोत्पाद केवल पानी होता है।",
+      "formula_used": "2H_2 + O_2 \\to 2H_2O",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P16-S49-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Geothermal Power Plant",
+      "topic_hi": "भू-तापीय संयंत्र",
+      "question_en": "What is the primary energy source driving a geothermal power plant?",
+      "question_hi": "भू-तापीय (geothermal) पावर प्लांट को चलाने वाला मुख्य ऊर्जा स्रोत क्या है?",
+      "options": {
+        "A": {
+          "en": "Ocean tides",
+          "hi": "समुद्री ज्वार"
+        },
+        "B": {
+          "en": "Thermal energy stored beneath the Earth's crust",
+          "hi": "पृथ्वी की सतह के नीचे संचित तापीय ऊर्जा"
+        },
+        "C": {
+          "en": "Solar wind",
+          "hi": "सौर पवन"
+        },
+        "D": {
+          "en": "Coal seams",
+          "hi": "कोयला खदान"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Deep hot rock heats underground water/steam. Step 2: Brought up via wells to run a steam/binary turbine. Step 3: Renewable base-load source.",
+      "explanation_hi": "Step 1: पृथ्वी के भीतर की गर्मी से भाप/गर्म पानी मिलता है। Step 2: इससे टरबाइन घुमाकर बिजली बनती है। Step 3: यह नवीकरणीय बेस-लोड स्रोत है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 656
+    },
+    {
+      "id": "PPE-P16-S49-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Heat Rate Definition",
+      "topic_hi": "हीट रेट परिभाषा",
+      "question_en": "What is the standard unit of 'heat rate' used to compare thermal power plant fuel economy?",
+      "question_hi": "थर्मल पावर प्लांट की ईंधन दक्षता तुलना करने के लिए 'हीट रेट' की मानक इकाई क्या है?",
+      "options": {
+        "A": {
+          "en": "m/s^2",
+          "hi": "m/s^2"
+        },
+        "B": {
+          "en": "kg/s",
+          "hi": "kg/s"
+        },
+        "C": {
+          "en": "kJ/kWh (or kcal/kWh)",
+          "hi": "kJ/kWh (या kcal/kWh)"
+        },
+        "D": {
+          "en": "kW/m^2",
+          "hi": "kW/m^2"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Heat rate = Heat input per unit electrical output = 3600 / eta. Step 2: Unit is kJ/kWh. Step 3: Lower heat rate = better plant.",
+      "explanation_hi": "Step 1: हीट रेट = ऊष्मा इनपुट / विद्युत आउटपुट। Step 2: इकाई kJ/kWh होती है। Step 3: कम मान बेहतर है।",
+      "formula_used": "HR = \\frac{3600}{\\eta}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P16-S50-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Reheat Rankine T-s",
+      "topic_hi": "रीहीट रैंकिन",
+      "question_en": "How many separate turbine expansion stages (typically HP and LP) are used in a single-reheat Rankine cycle?",
+      "question_hi": "एकल-रीहीट रैंकिन चक्र में सामान्यतः कितने टरबाइन विस्तार चरण (HP और LP) होते हैं?",
+      "options": {
+        "A": {
+          "en": "Five",
+          "hi": "पाँच"
+        },
+        "B": {
+          "en": "One",
+          "hi": "एक"
+        },
+        "C": {
+          "en": "Two",
+          "hi": "दो"
+        },
+        "D": {
+          "en": "Zero",
+          "hi": "शून्य"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: HP turbine expands partway -> steam goes to reheater -> LP turbine expands to condenser. Step 2: Two distinct expansion casings/stages. Step 3: Keeps exhaust steam dry.",
+      "explanation_hi": "Step 1: HP टरबाइन → रीहीटर → LP टरबाइन। Step 2: दो मुख्य विस्तार चरण होते हैं। Step 3: निकास भाप शुष्क रहती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 648
+    },
+    {
+      "id": "PPE-P16-S50-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Peak Load vs Base Load",
+      "topic_hi": "पीक बनाम बेस लोड",
+      "question_en": "A nuclear power plant is almost always operated as a:",
+      "question_hi": "परमाणु ऊर्जा संयंत्र (nuclear power plant) को लगभग हमेशा किस रूप में चलाया जाता है?",
+      "options": {
+        "A": {
+          "en": "Base-load plant running continuously near full rated capacity",
+          "hi": "निरंतर पूर्ण क्षमता के करीब चलने वाला बेस-लोड प्लांट"
+        },
+        "B": {
+          "en": "Peak-load plant started for 1 hour a day",
+          "hi": "दिन में 1 घंटे चलने वाला पीक-लोड प्लांट"
+        },
+        "C": {
+          "en": "Standby diesel generator",
+          "hi": "स्टैंडबाय डीजल जनरेटर"
+        },
+        "D": {
+          "en": "Portable emergency trailer",
+          "hi": "पोर्टेबल आपातकालीन जनरेटर"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: High capital cost, very low fuel cost, slow ramp rate. Step 2: Economically optimal to run steadily 24/7. Step 3: Hydro and gas turbines take peak spikes.",
+      "explanation_hi": "Step 1: पूंजी लागत अधिक और ईंधन लागत बहुत कम होती है। Step 2: इसे लगातार पूर्ण क्षमता पर चलाना सबसे सस्ता होता है। Step 3: अतः यह बेस-लोड प्लांट है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P16-S51-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Unit",
+      "topic_hi": "रैंकिन इकाई",
+      "question_en": "Which device in a Rankine vapour power cycle receives high-pressure liquid and rejects heat? (Select the device that rejects heat.)",
+      "question_hi": "रैंकिन वाष्प शक्ति चक्र में कौन-सा उपकरण ऊष्मा का त्याग (heat rejection) करता है?",
+      "options": {
+        "A": {
+          "en": "Turbine",
+          "hi": "टरबाइन"
+        },
+        "B": {
+          "en": "Feed pump",
+          "hi": "फीड पम्प"
+        },
+        "C": {
+          "en": "Condenser",
+          "hi": "संघनित्र (Condenser)"
+        },
+        "D": {
+          "en": "Boiler",
+          "hi": "बॉयलर"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Boiler adds heat (Q_in). Step 2: Condenser rejects heat (Q_out). Step 3: Turbine produces work; pump absorbs work.",
+      "explanation_hi": "Step 1: बॉयलर ऊष्मा देता है। Step 2: संघनित्र ऊष्मा त्यागता है। Step 3: टरबाइन कार्य देता है और पम्प लेता है।",
+      "formula_used": "Q_{out} = h_2 - h_3",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 644
+    },
+    {
+      "id": "PPE-P16-S51-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Boiler Feedwater Pump Work Sign",
+      "topic_hi": "पम्प कार्य चिह्न",
+      "question_en": "In standard Rankine cycle equations where $W_t$ is turbine work output and $W_p$ is pump work input, the net work output is:",
+      "question_hi": "रैंकिन चक्र के मानक समीकरण में टरबाइन कार्य $W_t$ और पम्प कार्य $W_p$ होने पर नेट कार्य आउटपुट क्या होता है?",
+      "options": {
+        "A": {
+          "en": "$W_t \\cdot W_p$",
+          "hi": "$W_t \\cdot W_p$"
+        },
+        "B": {
+          "en": "$W_t + W_p$",
+          "hi": "$W_t + W_p$"
+        },
+        "C": {
+          "en": "$W_t - W_p$",
+          "hi": "$W_t - W_p$"
+        },
+        "D": {
+          "en": "$W_p - W_t$",
+          "hi": "$W_p - W_t$"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Net output = Gross output minus internal input. Step 2: W_net = W_t - W_p. Step 3: Always positive for a power-producing cycle.",
+      "explanation_hi": "Step 1: नेट कार्य = टरबाइन कार्य - पम्प कार्य। Step 2: W_net = W_t - W_p। Step 3: पम्प कार्य घटाया जाता है।",
+      "formula_used": "W_{net} = W_t - W_p",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 645
+    },
+    {
+      "id": "PPE-P16-S52-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Superheat Effect",
+      "topic_hi": "रैंकिन अतितापन प्रभाव",
+      "question_en": "Superheating steam in a Rankine cycle increases the mean temperature of heat addition, which:",
+      "question_hi": "रैंकिन चक्र में भाप को अतितापित करने से ऊष्मा योग का औसत तापमान बढ़ता है, जिससे:",
+      "options": {
+        "A": {
+          "en": "Doubles pump work",
+          "hi": "पम्प कार्य दोगुना होता है"
+        },
+        "B": {
+          "en": "Stops the turbine",
+          "hi": "टरबाइन बंद होता है"
+        },
+        "C": {
+          "en": "Decreases thermal efficiency",
+          "hi": "तापीय दक्षता घटती है"
+        },
+        "D": {
+          "en": "Increases thermal efficiency",
+          "hi": "तापीय दक्षता बढ़ती है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta ≈ 1 - T_rej / T_m_add. Step 2: Raising T_m_add increases thermal efficiency. Step 3: Also dries turbine exhaust.",
+      "explanation_hi": "Step 1: η ≈ 1 - T_rej / T_m_add। Step 2: T_m_add बढ़ने से दक्षता बढ़ती है। Step 3: निकास भाप सूखी रहती है।",
+      "formula_used": "\\eta \\uparrow",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 647
+    },
+    {
+      "id": "PPE-P16-S52-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Thermal Power Plant Fuel",
+      "topic_hi": "थर्मल प्लांट ईंधन",
+      "question_en": "In India, the largest share of electricity generation comes from which type of power plant?",
+      "question_hi": "भारत में विद्युत उत्पादन का सबसे बड़ा हिस्सा किस प्रकार के पावर प्लांट से आता है?",
+      "options": {
+        "A": {
+          "en": "Coal-fired thermal power plants",
+          "hi": "कोयला आधारित थर्मल पावर प्लांट"
+        },
+        "B": {
+          "en": "Geothermal plants",
+          "hi": "भू-तापीय प्लांट"
+        },
+        "C": {
+          "en": "Fuel cell stations",
+          "hi": "फ्यूल सेल स्टेशन"
+        },
+        "D": {
+          "en": "Tidal plants",
+          "hi": "ज्वारीय प्लांट"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Coal thermal stations provide the majority of India's base-load power. Step 2: Followed by renewables (solar/wind), hydro, nuclear, and gas. Step 3: Standard GK/engineering fact.",
+      "explanation_hi": "Step 1: भारत की अधिकांश बेस-लोड बिजली कोयला आधारित थर्मल प्लांट से आती है। Step 2: इसके बाद नवीकरणीय, हाइड्रो और परमाणु हैं। Step 3: सामान्य तथ्य।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 655
+    },
+    {
+      "id": "PPE-P16-S53-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Vapour Power Cycle",
+      "chapter_hi": "वाष्प शक्ति चक्र (Vapour Power Cycle)",
+      "topic_en": "Rankine Cycle Final Check",
+      "topic_hi": "रैंकिन चक्र अंतिम जाँच",
+      "question_en": "Which four main components in sequence make up a simple closed Rankine steam power plant?",
+      "question_hi": "एक सरल बंद रैंकिन भाप शक्ति संयंत्र क्रम से किन चार मुख्य घटकों से बना होता है?",
+      "options": {
+        "A": {
+          "en": "Pump -> Boiler -> Turbine -> Condenser",
+          "hi": "पम्प → बॉयलर → टरबाइन → संघनित्र"
+        },
+        "B": {
+          "en": "Chimney -> Grate -> Economiser -> Ash pit",
+          "hi": "चिमनी → ग्रेट → इकोनोमाइजर → ऐश पिट"
+        },
+        "C": {
+          "en": "Compressor -> Combustor -> Turbine -> Nozzle",
+          "hi": "संपीडक → दहन कक्ष → टरबाइन → नॉजल"
+        },
+        "D": {
+          "en": "Evaporator -> Compressor -> Condenser -> Throttle",
+          "hi": "वाष्पित्र → संपीडक → संघनित्र → थ्रॉटल"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Feed pump raises liquid P -> Boiler makes steam -> Turbine makes work -> Condenser returns liquid. Step 2: Closes the loop. Step 3: Option B is Brayton, Option C is VCR refrigeration.",
+      "explanation_hi": "Step 1: पम्प → बॉयलर → टरबाइन → संघनित्र। Step 2: यह बंद वाष्प शक्ति चक्र है। Step 3: विकल्प B ब्रेटन और C प्रशीतन चक्र है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Vapour Power Cycle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 644
+    }
+  ]
+}

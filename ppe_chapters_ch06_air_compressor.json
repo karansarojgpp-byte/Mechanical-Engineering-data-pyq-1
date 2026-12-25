@@ -1,0 +1,3028 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "chapter_en": "Air Compressor",
+    "chapter_hi": "वायु संपीडक (Air Compressor)",
+    "subject_en": "Power Plant Engineering",
+    "subject_hi": "पावर प्लांट इंजीनियरिंग (Power Plant Engineering)",
+    "total_questions": 60,
+    "difficulty_breakdown": {
+      "Basic": 42,
+      "Medium": 11,
+      "Advanced": 7
+    },
+    "types_breakdown": {
+      "Conceptual": 42,
+      "Numerical": 18
+    },
+    "answer_distribution": {
+      "A": 13,
+      "B": 13,
+      "C": 15,
+      "D": 19
+    },
+    "options_balanced": true
+  },
+  "questions": [
+    {
+      "id": "PPE-P2-S08-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Minimum Compressor Work",
+      "topic_hi": "न्यूनतम संपीडक कार्य",
+      "question_en": "Which compression process requires the minimum work input for compressing a given mass of air between two fixed pressures?",
+      "question_hi": "दो निश्चित दाबों के बीच हवा के दिए गए द्रव्यमान को संपीडित करने के लिए किस प्रक्रिया में न्यूनतम कार्य लगता है?",
+      "options": {
+        "A": {
+          "en": "Polytropic compression (PV^1.2 = C)",
+          "hi": "पॉलिट्रॉपिक संपीडन (PV^1.2 = C)"
+        },
+        "B": {
+          "en": "Adiabatic compression (PV^1.4 = C)",
+          "hi": "रुद्धोष्म संपीडन (PV^1.4 = C)"
+        },
+        "C": {
+          "en": "Isothermal compression (PV = C)",
+          "hi": "समतापी संपीडन (PV = C)"
+        },
+        "D": {
+          "en": "Isochoric heating",
+          "hi": "समआयतनिक तापन"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Smaller index n = smaller area to the left of P-V curve = less work. Step 2: Isothermal (n = 1) < Polytropic (n = 1.2–1.3) < Adiabatic (n = 1.4). Step 3: Ideal goal is isothermal compression.",
+      "explanation_hi": "Step 1: सूचकांक n जितना छोटा होगा, कार्य उतना कम होगा। Step 2: समतापी (n=1) < पॉलिट्रॉपिक < रुद्धोष्म (n=1.4)। Step 3: सबसे कम कार्य समतापी संपीडन में लगता है।",
+      "formula_used": "W_{iso} < W_{poly} < W_{adi}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P2-S08-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Volumetric Efficiency",
+      "topic_hi": "आयतनिक दक्षता (Volumetric Efficiency)",
+      "question_en": "How does increasing the clearance volume ratio ($c = V_c / V_s$) affect the volumetric efficiency of a reciprocating air compressor?",
+      "question_hi": "प्रत्यागामी वायु संपीडक में क्लीयरेंस आयतन अनुपात ($c = V_c / V_s$) बढ़ाने से आयतनिक दक्षता पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "It becomes greater than 100%",
+          "hi": "यह 100% से अधिक हो जाती है"
+        },
+        "B": {
+          "en": "Volumetric efficiency increases",
+          "hi": "आयतनिक दक्षता बढ़ती है"
+        },
+        "C": {
+          "en": "No effect on volumetric efficiency",
+          "hi": "कोई प्रभाव नहीं पड़ता"
+        },
+        "D": {
+          "en": "Volumetric efficiency decreases",
+          "hi": "आयतनिक दक्षता घटती है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta_vol = 1 + c - c*(P_2/P_1)^(1/n). Step 2: Higher c means more high-pressure air trapped in clearance expands back, reducing fresh intake. Step 3: Larger pressure ratio also reduces eta_vol.",
+      "explanation_hi": "Step 1: η_vol = 1 + c - c*(P_2/P_1)^(1/n)। Step 2: c बढ़ने पर अंदर फंसी हवा ज्यादा फैलती है और कम ताजी हवा खिंचती है। Step 3: इसलिए दक्षता घटती है।",
+      "formula_used": "\\eta_{vol} = 1 + c - c \\left(\\frac{P_2}{P_1}\\right)^{1/n}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P2-S08-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Multistage Compression",
+      "topic_hi": "बहु-चरण संपीडन",
+      "question_en": "For a two-stage reciprocating air compressor with perfect intercooling operating between suction pressure $P_1$ and delivery pressure $P_3$, what is the optimum intermediate pressure $P_2$?",
+      "question_hi": "चूषण दाब $P_1$ और निकास दाब $P_3$ के बीच पूर्ण इंटरकूलिंग वाले दो-चरणीय प्रत्यागामी वायु संपीडक के लिए इष्टतम मध्यवर्ती दाब $P_2$ क्या होता है?",
+      "options": {
+        "A": {
+          "en": "$P_2 = \\sqrt{P_1 \\cdot P_3}$",
+          "hi": "$P_2 = \\sqrt{P_1 \\cdot P_3}$"
+        },
+        "B": {
+          "en": "$P_2 = (P_1 + P_3) / 2$",
+          "hi": "$P_2 = (P_1 + P_3) / 2$"
+        },
+        "C": {
+          "en": "$P_2 = P_1^2 / P_3$",
+          "hi": "$P_2 = P_1^2 / P_3$"
+        },
+        "D": {
+          "en": "$P_2 = P_3 - P_1$",
+          "hi": "$P_2 = P_3 - P_1$"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Equal pressure ratio per stage minimizes work. Step 2: P_2/P_1 = P_3/P_2 => P_2 = sqrt(P_1 * P_3) (geometric mean). Step 3: Not arithmetic mean!",
+      "explanation_hi": "Step 1: न्यूनतम कार्य के लिए प्रत्येक चरण का दाब अनुपात बराबर होना चाहिए। Step 2: P_2 = sqrt(P_1 × P_3) (गुणोत्तर माध्य)। Step 3: समांतर माध्य न लें।",
+      "formula_used": "P_2 = \\sqrt{P_1 P_3}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P2-S08-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Intermediate Pressure Numerical",
+      "topic_hi": "मध्यवर्ती दाब संख्यात्मक",
+      "question_en": "A two-stage air compressor draws air at 1 bar and delivers it at 16 bar with perfect intercooling. What is the optimum intercooler pressure?",
+      "question_hi": "एक दो-चरणीय वायु संपीडक पूर्ण इंटरकूलिंग के साथ 1 bar पर हवा खींचता है और 16 bar पर देता है। इष्टतम इंटरकूलर दाब कितना होगा?",
+      "options": {
+        "A": {
+          "en": "4 bar",
+          "hi": "4 bar"
+        },
+        "B": {
+          "en": "3.2 bar",
+          "hi": "3.2 bar"
+        },
+        "C": {
+          "en": "8.5 bar",
+          "hi": "8.5 bar"
+        },
+        "D": {
+          "en": "6 bar",
+          "hi": "6 bar"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P_2 = sqrt(P_1 * P_3). Step 2: sqrt(1 * 16) = 4 bar. Step 3: Each stage has a pressure ratio of 4.",
+      "explanation_hi": "Step 1: P_2 = sqrt(P_1 × P_3)। Step 2: sqrt(1 × 16) = 4 bar। Step 3: दोनों चरणों का दाब अनुपात 4 होगा।",
+      "formula_used": "P_2 = \\sqrt{P_1 P_3}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P2-S08-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Rotary Compressors",
+      "topic_hi": "घूर्णी संपीडक (Rotary Compressors)",
+      "question_en": "Which of the following is a positive-displacement rotary compressor?",
+      "question_hi": "निम्नलिखित में से कौन-सा एक धनात्मक-विस्थापन (positive-displacement) घूर्णी संपीडक है?",
+      "options": {
+        "A": {
+          "en": "Centrifugal compressor",
+          "hi": "अपकेंद्री संपीडक"
+        },
+        "B": {
+          "en": "Roots blower (lobe compressor)",
+          "hi": "रूट्स ब्लोअर (लोब संपीडक)"
+        },
+        "C": {
+          "en": "Impulse steam turbine",
+          "hi": "आवेग भाप टरबाइन"
+        },
+        "D": {
+          "en": "Axial-flow compressor",
+          "hi": "अक्षीय-प्रवाह संपीडक"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Positive-displacement traps a fixed volume of gas (Roots blower, vane, screw). Step 2: Dynamic/rotodynamic adds velocity (centrifugal, axial). Step 3: Roots blower handles high volume at low pressure ratio.",
+      "explanation_hi": "Step 1: रूट्स ब्लोअर, वेन और स्क्रू धनात्मक-विस्थापन घूर्णी संपीडक हैं। Step 2: अपकेंद्री और अक्षीय प्रवाह डायनामिक संपीडक हैं। Step 3: रूट्स ब्लोअर कम दाब पर अधिक हवा देता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 635
+    },
+    {
+      "id": "PPE-P2-S08-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Surging and Choking",
+      "topic_hi": "सर्जिंग और चोकिंग",
+      "question_en": "What is 'surging' in a centrifugal or axial-flow air compressor?",
+      "question_hi": "अपकेंद्री या अक्षीय-प्रवाह वायु संपीडक में 'सर्जिंग' (surging) क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Flow reaching sonic velocity at the inlet causing max mass flow",
+          "hi": "प्रवेश पर ध्वनि वेग पहुँचने से अधिकतम प्रवाह दर"
+        },
+        "B": {
+          "en": "Overheating of the lubricating oil pump",
+          "hi": "स्नेहक तेल पम्प का अधिक गर्म होना"
+        },
+        "C": {
+          "en": "Sudden increase in volumetric efficiency above 100%",
+          "hi": "आयतनिक दक्षता का 100% से अधिक बढ़ना"
+        },
+        "D": {
+          "en": "Unsteady, periodic reversal of airflow through the compressor at low flow rates",
+          "hi": "कम प्रवाह दर पर संपीडक में वायु प्रवाह का अस्थिर और आवर्ती उलटाव"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Surging = flow breakdown and backflow pulsation causing heavy vibration. Step 2: Choking = flow hits Mach 1 (maximum mass flow limit). Step 3: Avoided by keeping flow above the surge line.",
+      "explanation_hi": "Step 1: कम प्रवाह दर पर हवा पीछे की ओर लौटती है और झटके/कंपन आते हैं—इसे सर्जिंग कहते हैं। Step 2: अधिकतम प्रवाह सीमा को चोकिंग कहते हैं। Step 3: संपीडक को सर्ज लाइन के दाईं ओर चलाते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 638
+    },
+    {
+      "id": "PPE-P2-S08-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Isothermal Efficiency",
+      "topic_hi": "समतापी दक्षता",
+      "question_en": "How is the isothermal efficiency of an air compressor defined?",
+      "question_hi": "वायु संपीडक की समतापी दक्षता (isothermal efficiency) कैसे परिभाषित की जाती है?",
+      "options": {
+        "A": {
+          "en": "Adiabatic work divided by isothermal work",
+          "hi": "रुद्धोष्म कार्य / समतापी कार्य"
+        },
+        "B": {
+          "en": "Actual work divided by isothermal work",
+          "hi": "वास्तविक कार्य / समतापी कार्य"
+        },
+        "C": {
+          "en": "Isothermal work divided by actual indicated work",
+          "hi": "समतापी कार्य / वास्तविक सूचित कार्य"
+        },
+        "D": {
+          "en": "Swept volume divided by clearance volume",
+          "hi": "स्वैप्ट आयतन / क्लीयरेंस आयतन"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Ideal minimum work is isothermal, so W_iso is always less than W_act. Step 2: eta_iso = W_iso / W_act (< 1). Step 3: Closer cooling jacks raise isothermal efficiency.",
+      "explanation_hi": "Step 1: आदर्श न्यूनतम कार्य समतापी होता है, इसलिए वह अंश में रहता है। Step 2: η_iso = W_iso / W_act। Step 3: बेहतर शीतलन से यह दक्षता बढ़ती है।",
+      "formula_used": "\\eta_{iso} = \\frac{W_{iso}}{W_{act}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P2-S08-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Clearance Volume Effect",
+      "topic_hi": "क्लीयरेंस आयतन का प्रभाव",
+      "question_en": "For a single-stage reciprocating compressor with clearance ratio c = 0.05, pressure ratio 4, and polytropic index n = 1, calculate the volumetric efficiency.",
+      "question_hi": "क्लीयरेंस अनुपात c = 0.05, दाब अनुपात 4 और n = 1 वाले एकल-चरण प्रत्यागामी संपीडक की आयतनिक दक्षता ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "95%",
+          "hi": "95%"
+        },
+        "B": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "90%",
+          "hi": "90%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_vol = 1 + c - c*(P_2/P_1)^(1/n). Step 2: 1 + 0.05 - 0.05 * 4^1 = 1.05 - 0.20 = 0.85 = 85%. Step 3: Clean mental math with n = 1.",
+      "explanation_hi": "Step 1: η_vol = 1 + c - c*(P_2/P_1)^(1/n)। Step 2: 1.05 - 0.05 × 4 = 1.05 - 0.20 = 0.85 = 85%। Step 3: सीधे 0.05 × (4 - 1) = 0.15 को 1 में से घटाएँ।",
+      "formula_used": "\\eta_{vol} = 1 - c \\left(r_p^{1/n} - 1\\right)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "07.08.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 634
+    },
+    {
+      "id": "PPE-P2-S08-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Axial vs Centrifugal",
+      "topic_hi": "अक्षीय बनाम अपकेंद्री संपीडक",
+      "question_en": "Compared to a centrifugal compressor of the same frontal area, an axial-flow compressor offers:",
+      "question_hi": "समान फ्रंटल क्षेत्रफल वाले अपकेंद्री संपीडक की तुलना में अक्षीय-प्रवाह संपीडक क्या प्रदान करता है?",
+      "options": {
+        "A": {
+          "en": "Lower manufacturing precision requirement",
+          "hi": "कम निर्माण परिशुद्धता आवश्यकता"
+        },
+        "B": {
+          "en": "Higher mass flow rate and higher isentropic efficiency",
+          "hi": "अधिक द्रव्यमान प्रवाह दर और अधिक समएन्ट्रॉपी दक्षता"
+        },
+        "C": {
+          "en": "Much higher pressure rise per single stage",
+          "hi": "प्रति एकल चरण बहुत अधिक दाब वृद्धि"
+        },
+        "D": {
+          "en": "Zero sensitivity to blade fouling",
+          "hi": "ब्लेड गंदगी के प्रति शून्य संवेदनशीलता"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Axial = high mass flow, smaller frontal area, ~85–90% efficiency, small pressure rise per stage (~1.2). Step 2: Centrifugal = higher single-stage pressure rise (~4:1). Step 3: Jet engines prefer axial.",
+      "explanation_hi": "Step 1: अक्षीय संपीडक में प्रवाह दर और दक्षता अधिक होती है, पर प्रति चरण दाब वृद्धि कम (~1.2) होती है। Step 2: अपकेंद्री में प्रति चरण दाब वृद्धि अधिक (~4:1) होती है। Step 3: जेट इंजनों में अक्षीय प्रयुक्त होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 640
+    },
+    {
+      "id": "PPE-P2-S08-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Slip Factor",
+      "topic_hi": "स्लिप कारक (Slip Factor)",
+      "question_en": "In a centrifugal compressor, the slip factor is defined as the ratio of:",
+      "question_hi": "अपकेंद्री संपीडक में स्लिप कारक (slip factor) किसके अनुपात के रूप में परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Actual temperature rise to pressure ratio",
+          "hi": "वास्तविक तापमान वृद्धि / दाब अनुपात"
+        },
+        "B": {
+          "en": "Actual whirl velocity at impeller exit to ideal blade tip velocity",
+          "hi": "इम्पेलर निकास पर वास्तविक व्हर्ल वेग / आदर्श ब्लेड टिप वेग"
+        },
+        "C": {
+          "en": "Inlet air velocity to outlet air velocity",
+          "hi": "प्रवेश वायु वेग / निकास वायु वेग"
+        },
+        "D": {
+          "en": "Rotor diameter to casing diameter",
+          "hi": "रोटर व्यास / केसिंग व्यास"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Slip factor = V_w2 / U_2 (< 1). Step 2: Caused by finite number of blades failing to guide fluid purely radially. Step 3: Standard value is roughly 0.85–0.90.",
+      "explanation_hi": "Step 1: स्लिप कारक = V_w2 / U_2 (हमेशा 1 से कम)। Step 2: सीमित ब्लेड संख्या के कारण हवा थोड़ा पीछे छूट जाती है। Step 3: सामान्य मान 0.85–0.90 होता है।",
+      "formula_used": "\\sigma = \\frac{V_{w2}}{U_2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "11.12.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 642
+    },
+    {
+      "id": "PPE-P3-S11-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Free Air Delivery",
+      "topic_hi": "मुक्त वायु प्रदाय (FAD)",
+      "question_en": "What is meant by Free Air Delivery (FAD) of an air compressor?",
+      "question_hi": "वायु संपीडक की मुक्त वायु प्रदाय (Free Air Delivery - FAD) का क्या अर्थ होता है?",
+      "options": {
+        "A": {
+          "en": "Actual volume of air inside the high-pressure receiver tank",
+          "hi": "उच्च-दाब रिसीवर टैंक के अंदर हवा का वास्तविक आयतन"
+        },
+        "B": {
+          "en": "Total swept volume of the cylinder per hour",
+          "hi": "प्रति घंटे सिलेंडर का कुल स्वैप्ट आयतन"
+        },
+        "C": {
+          "en": "Volume of clearance space inside the cylinder",
+          "hi": "सिलेंडर के अंदर क्लीयरेंस स्थान का आयतन"
+        },
+        "D": {
+          "en": "Volume of compressed air discharged, reduced to standard atmospheric inlet conditions",
+          "hi": "संपीडित हवा का आयतन जिसे मानक वायुमंडलीय प्रवेश अवस्थाओं पर परिवर्तित किया गया हो"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: FAD expresses output flow at standard atmospheric NTP/STP conditions. Step 2: Allows fair comparison across compressors at different discharge pressures. Step 3: Measured in m^3/min or CFM.",
+      "explanation_hi": "Step 1: FAD निकास हवा को मानक वायुमंडलीय अवस्था (NTP) के आयतन में बताता है। Step 2: इससे अलग-अलग संपीडकों की तुलना आसान होती है। Step 3: इकाई m^3/min या CFM होती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P3-S11-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Roots Blower Efficiency",
+      "topic_hi": "रूट्स ब्लोअर दक्षता",
+      "question_en": "Why is the efficiency of a Roots blower lower than that of a vane-type rotary compressor at the same pressure ratio?",
+      "question_hi": "समान दाब अनुपात पर रूट्स ब्लोअर की दक्षता वेन-प्रकार के घूर्णी संपीडक से कम क्यों होती है?",
+      "options": {
+        "A": {
+          "en": "Vane compressor has zero clearance",
+          "hi": "वेन संपीडक में शून्य क्लीयरेंस होता है"
+        },
+        "B": {
+          "en": "Roots blower operates only with water",
+          "hi": "रूट्स ब्लोअर केवल पानी के साथ काम करता है"
+        },
+        "C": {
+          "en": "All pressure rise occurs irreversibly at constant volume due to backflow from the receiver",
+          "hi": "संपूर्ण दाब वृद्धि रिसीवर से बैकफ्लो के कारण नियत आयतन पर अनुत्क्रमणीय ढंग से होती है"
+        },
+        "D": {
+          "en": "Roots blower has a smaller swept volume",
+          "hi": "रूट्स ब्लोअर का स्वैप्ट आयतन छोटा होता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Roots blower provides zero internal compression before discharge port opens. Step 2: High-pressure air rushes back (irreversible constant-volume process). Step 3: Vane compressor compresses internally first.",
+      "explanation_hi": "Step 1: रूट्स ब्लोअर में अंदर कोई संपीडन नहीं होता, पूरा दाब बैकफ्लो से नियत आयतन पर बढ़ता है। Step 2: यह प्रक्रिया अनुत्क्रमणीय है, अतः कार्य अधिक लगता है। Step 3: वेन संपीडक में आंतरिक संपीडन होता है।",
+      "formula_used": "\\eta_{Roots} = \\frac{W_{iso}}{V_s (P_2 - P_1)}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 637
+    },
+    {
+      "id": "PPE-P4-S13-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Multistage Work Saving",
+      "topic_hi": "बहु-चरण कार्य बचत",
+      "question_en": "In a three-stage reciprocating air compressor with perfect intercooling operating from 1 bar to 27 bar, what should the stage pressure ratio be for minimum work?",
+      "question_hi": "1 bar से 27 bar तक पूर्ण इंटरकूलिंग के साथ काम करने वाले तीन-चरणीय प्रत्यागामी वायु संपीडक में न्यूनतम कार्य के लिए प्रति चरण दाब अनुपात क्या होना चाहिए?",
+      "options": {
+        "A": {
+          "en": "9",
+          "hi": "9"
+        },
+        "B": {
+          "en": "2.5",
+          "hi": "2.5"
+        },
+        "C": {
+          "en": "3",
+          "hi": "3"
+        },
+        "D": {
+          "en": "4.5",
+          "hi": "4.5"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Equal stage pressure ratio = (P_final / P_initial)^(1/N). Step 2: N = 3, (27 / 1)^(1/3) = 3. Step 3: Intercooler pressures are 3 bar and 9 bar.",
+      "explanation_hi": "Step 1: प्रति चरण दाब अनुपात = (P_final / P_initial)^(1/N)। Step 2: (27/1)^(1/3) = 3। Step 3: मध्यवर्ती दाब 3 bar और 9 bar होंगे।",
+      "formula_used": "r_{stage} = \\left(\\frac{P_{out}}{P_{in}}\\right)^{1/N}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P4-S13-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Vane Compressor",
+      "topic_hi": "वेन संपीडक",
+      "question_en": "In a sliding-vane rotary compressor, how is the air compressed inside the casing?",
+      "question_hi": "स्लाइडिंग-वेन घूर्णी संपीडक में केसिंग के भीतर हवा कैसे संपीडित होती है?",
+      "options": {
+        "A": {
+          "en": "Without any volume reduction inside the casing",
+          "hi": "केसिंग के भीतर बिना किसी आयतन कमी के"
+        },
+        "B": {
+          "en": "Through high-speed stationary diffuser vanes only",
+          "hi": "केवल स्थिर डिफ्यूज़र वेन के माध्यम से"
+        },
+        "C": {
+          "en": "An eccentrically mounted rotor traps air between sliding vanes in progressively shrinking pockets",
+          "hi": "उत्केंद्रित (eccentric) रोटर स्लाइडिंग वेन के बीच घटते आयतन के पॉकेट में हवा को दबाता है"
+        },
+        "D": {
+          "en": "By direct steam condensation",
+          "hi": "सीधे भाप संघनन द्वारा"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Rotor is offset (eccentric) inside a cylindrical casing. Step 2: As it turns, pocket volume shrinks from inlet to discharge -> internal compression. Step 3: More efficient than a Roots blower.",
+      "explanation_hi": "Step 1: बेलनाकार केसिंग में रोटर उत्केंद्रित लगा होता है। Step 2: घूमने पर वेन के बीच का आयतन घटता है और हवा संपीडित होती है। Step 3: रूट्स ब्लोअर से अधिक दक्ष।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 636
+    },
+    {
+      "id": "PPE-P5-S15-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Intercooling Condition",
+      "topic_hi": "इंटरकूलिंग अवस्था",
+      "question_en": "What is meant by 'perfect intercooling' in a two-stage reciprocating air compressor?",
+      "question_hi": "दो-चरणीय प्रत्यागामी वायु संपीडक में 'पूर्ण इंटरकूलिंग' (perfect intercooling) का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "en": "Air is cooled down to 0 K",
+          "hi": "हवा को 0 K तक ठंडा करना"
+        },
+        "B": {
+          "en": "Air leaving the intercooler is cooled back to the original suction temperature $T_1$",
+          "hi": "इंटरकूलर से निकलने वाली हवा को वापस प्रारंभिक चूषण तापमान $T_1$ तक ठंडा करना"
+        },
+        "C": {
+          "en": "Pressure drops to zero in the intercooler",
+          "hi": "इंटरकूलर में दाब शून्य हो जाना"
+        },
+        "D": {
+          "en": "Air is heated to twice the suction temperature",
+          "hi": "हवा को चूषण तापमान के दोगुने तक गर्म करना"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Perfect intercooling means T_3 = T_1. Step 2: Brings the air back to the isothermal curve on P-V diagram. Step 3: Maximizes work saving between stages.",
+      "explanation_hi": "Step 1: पूर्ण इंटरकूलिंग में T_3 = T_1 होता है। Step 2: इससे दूसरे चरण का प्रवेश तापमान पहले चरण जितना ही रहता है। Step 3: कार्य की अधिकतम बचत होती है।",
+      "formula_used": "T_{intercooler,out} = T_1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P5-S15-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Centrifugal Compressor Diffuser",
+      "topic_hi": "अपकेंद्री संपीडक डिफ्यूज़र",
+      "question_en": "In a centrifugal air compressor, what happens to the air inside the diffuser casing surrounding the impeller?",
+      "question_hi": "अपकेंद्री वायु संपीडक में इम्पेलर के चारों ओर लगे डिफ्यूज़र में हवा के साथ क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Velocity increases and static pressure decreases",
+          "hi": "वेग बढ़ता है और स्थैतिक दाब घटता है"
+        },
+        "B": {
+          "en": "Velocity decreases and static pressure increases",
+          "hi": "वेग घटता है और स्थैतिक दाब बढ़ता है"
+        },
+        "C": {
+          "en": "Air undergoes combustion",
+          "hi": "हवा का दहन होता है"
+        },
+        "D": {
+          "en": "Both velocity and pressure drop to zero",
+          "hi": "वेग और दाब दोनों शून्य हो जाते हैं"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Impeller adds kinetic energy (velocity) + some pressure. Step 2: Diffuser converts remaining kinetic energy into static pressure by slowing the flow. Step 3: About half the pressure rise occurs in impeller and half in diffuser.",
+      "explanation_hi": "Step 1: इम्पेलर हवा को वेग और कुछ दाब देता है। Step 2: डिफ्यूज़र वेग को घटाकर उसे स्थैतिक दाब में बदलता है। Step 3: लगभग आधा दाब इम्पेलर और आधा डिफ्यूज़र में बढ़ता है।",
+      "formula_used": "h + \\frac{V^2}{2} = \\text{const}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 639
+    },
+    {
+      "id": "PPE-P6-S19-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Reciprocating Valve Operation",
+      "topic_hi": "प्रत्यागामी वाल्व संचालन",
+      "question_en": "In a standard reciprocating air compressor, how are the suction and delivery valves normally actuated?",
+      "question_hi": "सामान्य प्रत्यागामी वायु संपीडक में चूषण और निकास वाल्व सामान्यतः कैसे संचालित होते हैं?",
+      "options": {
+        "A": {
+          "en": "Automatically by pressure difference across the valve plates",
+          "hi": "वाल्व प्लेटों के आर-पार दाब अंतर से स्वतः"
+        },
+        "B": {
+          "en": "Manually by the operator",
+          "hi": "ऑपरेटर द्वारा हाथ से"
+        },
+        "C": {
+          "en": "By an overhead camshaft and timing belt",
+          "hi": "ओवरहेड कैमशाफ्ट और टाइमिंग बेल्ट से"
+        },
+        "D": {
+          "en": "By electric solenoids tied to GPS",
+          "hi": "विद्युत सोलनॉइड से"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Suction valve opens when cylinder pressure drops below ambient. Step 2: Delivery valve opens when cylinder pressure exceeds receiver pressure. Step 3: Spring-loaded plate/reed valves.",
+      "explanation_hi": "Step 1: अंदर दाब कम होने पर चूषण वाल्व और दाब अधिक होने पर निकास वाल्व अपने आप खुलते हैं। Step 2: इनमें कैमशाफ्ट नहीं होता। Step 3: स्प्रिंग-भारित प्लेट वाल्व लगते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P6-S19-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Isothermal Work Formula",
+      "topic_hi": "समतापी कार्य सूत्र",
+      "question_en": "What is the work required per kg of air for reversible isothermal compression from pressure $P_1$ to $P_2$ at temperature $T_1$?",
+      "question_hi": "तापमान $T_1$ पर दाब $P_1$ से $P_2$ तक उत्क्रमणीय समतापी संपीडन के लिए प्रति kg हवा में कितना कार्य लगता है?",
+      "options": {
+        "A": {
+          "en": "$\\frac{R T_1}{\\gamma - 1}$",
+          "hi": "$\\frac{R T_1}{\\gamma - 1}$"
+        },
+        "B": {
+          "en": "$R T_1 (P_2 / P_1)$",
+          "hi": "$R T_1 (P_2 / P_1)$"
+        },
+        "C": {
+          "en": "$C_p (T_2 - T_1)$",
+          "hi": "$C_p (T_2 - T_1)$"
+        },
+        "D": {
+          "en": "$R T_1 \\ln(P_2 / P_1)$",
+          "hi": "$R T_1 \\ln(P_2 / P_1)$"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: W_iso = P_1 V_1 ln(P_2/P_1) = m R T_1 ln(P_2/P_1). Step 2: For unit mass m = 1, W_iso = R T_1 ln(P_2/P_1). Step 3: Minimum possible work between P_1 and P_2.",
+      "explanation_hi": "Step 1: W_iso = m R T_1 ln(P_2/P_1)। Step 2: प्रति kg (m=1) के लिए R T_1 ln(P_2/P_1)। Step 3: यही न्यूनतम संभव संपीडन कार्य है।",
+      "formula_used": "w_{iso} = R T_1 \\ln\\left(\\frac{P_2}{P_1}\\right)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P6-S19-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Screw Compressor",
+      "topic_hi": "स्क्रू संपीडक",
+      "question_en": "A twin-screw rotary air compressor belongs to which broad category?",
+      "question_hi": "ट्विन-स्क्रू घूर्णी वायु संपीडक किस व्यापक श्रेणी में आता है?",
+      "options": {
+        "A": {
+          "en": "Reciprocating piston compressor",
+          "hi": "प्रत्यागामी पिस्टन संपीडक"
+        },
+        "B": {
+          "en": "Jet ejector compressor",
+          "hi": "जेट इजेक्टर संपीडक"
+        },
+        "C": {
+          "en": "Positive-displacement rotary compressor",
+          "hi": "धनात्मक-विस्थापन घूर्णी संपीडक"
+        },
+        "D": {
+          "en": "Dynamic radial-flow compressor",
+          "hi": "डायनामिक त्रिज्यीय-प्रवाह संपीडक"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Helical meshing screws trap and shrink air pockets continuously. Step 2: Internal compression, oil-injected or oil-free, smooth flow. Step 3: Widely used in industrial air plants.",
+      "explanation_hi": "Step 1: दो पेंचदार रोटर हवा को फंसाकर आयतन घटाते हैं। Step 2: यह धनात्मक-विस्थापन घूर्णी संपीडक है। Step 3: उद्योगों में निरंतर हवा के लिए लोकप्रिय।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 636
+    },
+    {
+      "id": "PPE-P6-S19-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Choking in Compressor",
+      "topic_hi": "संपीडक में चोकिंग",
+      "question_en": "What is 'choking' (stonewalling) in a centrifugal or axial-flow air compressor?",
+      "question_hi": "अपकेंद्री या अक्षीय-प्रवाह वायु संपीडक में 'चोकिंग' (stonewalling) क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Rotor shaft snapping under load",
+          "hi": "भार से रोटर शाफ्ट टूटना"
+        },
+        "B": {
+          "en": "Complete blockage of oil filter",
+          "hi": "तेल फिल्टर का पूरी तरह जाम होना"
+        },
+        "C": {
+          "en": "Backflow pulsation at very low flow",
+          "hi": "बहुत कम प्रवाह पर उलटा प्रवाह"
+        },
+        "D": {
+          "en": "Operating condition where flow reaches sonic velocity and mass flow cannot increase further",
+          "hi": "वह स्थिति जहाँ प्रवाह ध्वनि वेग तक पहुँच जाता है और द्रव्यमान प्रवाह दर आगे नहीं बढ़ सकती"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Choking = max mass flow limit (Mach 1 in a passage). Step 2: Opposite end of the operating curve from surging. Step 3: Pressure ratio drops steeply.",
+      "explanation_hi": "Step 1: चोकिंग = अधिकतम प्रवाह दर सीमा (मैक 1)। Step 2: यह सर्जिंग के विपरीत छोर पर होता है। Step 3: इसमें दाब अनुपात तेजी से गिरता है।",
+      "formula_used": "M = 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 639
+    },
+    {
+      "id": "PPE-P6-S19-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Mechanical Efficiency",
+      "topic_hi": "यांत्रिक दक्षता",
+      "question_en": "If a reciprocating air compressor has an indicated power of 18 kW and shaft brake power input of 20 kW, what is its mechanical efficiency?",
+      "question_hi": "यदि एक प्रत्यागामी वायु संपीडक की सूचित शक्ति (indicated power) 18 kW और शाफ्ट इनपुट शक्ति 20 kW है, तो यांत्रिक दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "95%",
+          "hi": "95%"
+        },
+        "B": {
+          "en": "111%",
+          "hi": "111%"
+        },
+        "C": {
+          "en": "90%",
+          "hi": "90%"
+        },
+        "D": {
+          "en": "85%",
+          "hi": "85%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: For a compressor, eta_mech = IP / BP (opposite of engine BP/IP!). Step 2: 18 / 20 = 0.90 = 90%. Step 3: Shaft input is always larger than indicated power in compressors.",
+      "explanation_hi": "Step 1: संपीडक के लिए η_mech = IP / BP (इंजन का उल्टा)। Step 2: 18 / 20 = 90%। Step 3: शाफ्ट इनपुट हमेशा अधिक होता है।",
+      "formula_used": "\\eta_{mech} = \\frac{IP}{BP}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P6-S19-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Work Factor in Centrifugal",
+      "topic_hi": "अपकेंद्री संपीडक में वर्क फैक्टर",
+      "question_en": "Why is a 'work-done factor' (less than 1) applied in axial-flow compressor calculations?",
+      "question_hi": "अक्षीय-प्रवाह संपीडक गणनाओं में 'वर्क-डन कारक' (1 से कम) क्यों लागू किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Impeller rotates backwards",
+          "hi": "इम्पेलर उल्टा घूमता है"
+        },
+        "B": {
+          "en": "Only liquid flows through the rotor",
+          "hi": "रोटर से केवल द्रव बहता है"
+        },
+        "C": {
+          "en": "Boundary layer growth along blade rows distorts the axial velocity profile",
+          "hi": "ब्लेड पंक्तियों पर बाउंड्री लेयर बढ़ने से अक्षीय वेग प्रोफ़ाइल विकृत हो जाती है"
+        },
+        "D": {
+          "en": "Air density drops to zero",
+          "hi": "वायु घनत्व शून्य हो जाता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Boundary layers thicken in later stages, reducing actual energy transfer. Step 2: Typical work-done factor = 0.85–0.90. Step 3: Analogous to slip factor in centrifugal compressors.",
+      "explanation_hi": "Step 1: बाद के चरणों में बाउंड्री लेयर मोटी होने से वास्तविक कार्य अंतरण थोड़ा घटता है। Step 2: सामान्य मान 0.85–0.90 होता है। Step 3: यह स्लिप कारक जैसा सुधार गुणांक है।",
+      "formula_used": "\\Omega \\approx 0.85\\text{ to }0.90",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 643
+    },
+    {
+      "id": "PPE-P7-S22-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Reciprocating Compressor Indicator",
+      "topic_hi": "संपीडक सूचक आरेख",
+      "question_en": "On a P-V diagram of a reciprocating air compressor, what happens to the shape when intercooling is introduced between two stages?",
+      "question_hi": "प्रत्यागामी वायु संपीडक के P-V आरेख पर दो चरणों के बीच इंटरकूलिंग जोड़ने से आरेख पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "The suction pressure drops to zero",
+          "hi": "चूषण दाब शून्य हो जाता है"
+        },
+        "B": {
+          "en": "The second-stage compression line shifts left toward the isothermal curve, reducing enclosed area (work)",
+          "hi": "दूसरे चरण की संपीडन रेखा समतापी वक्र की ओर बाईं तरफ खिसक जाती है, जिससे कार्य क्षेत्र घटता है"
+        },
+        "C": {
+          "en": "No change occurs in the diagram",
+          "hi": "आरेख में कोई बदलाव नहीं होता"
+        },
+        "D": {
+          "en": "The enclosed area doubles",
+          "hi": "घेरा गया क्षेत्रफल दोगुना हो जाता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Less enclosed area on P-V = less compressor work required. Step 2: Cooling between stages cuts volume before stage 2. Step 3: Saves power significantly at high pressure ratios.",
+      "explanation_hi": "Step 1: P-V आरेख में क्षेत्रफल घटना = कम कार्य खपत। Step 2: इंटरकूलिंग हवा को ठंडा कर बाईं ओर लाती है। Step 3: उच्च दाब अनुपात पर यह बड़ी बिजली बचाता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P7-S22-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Cooling Jacket",
+      "topic_hi": "संपीडक कूलिंग जैकेट",
+      "question_en": "Why are cooling fins or water jackets provided around the cylinder of a reciprocating air compressor?",
+      "question_hi": "प्रत्यागामी वायु संपीडक के सिलेंडर के चारों ओर कूलिंग फिन या वॉटर जैकेट क्यों दिए जाते हैं?",
+      "options": {
+        "A": {
+          "en": "To superheat the compressed air",
+          "hi": "संपीडित हवा को अतितापित करने के लिए"
+        },
+        "B": {
+          "en": "To increase clearance volume",
+          "hi": "क्लीयरेंस आयतन बढ़ाने के लिए"
+        },
+        "C": {
+          "en": "To raise discharge valve pressure drop",
+          "hi": "निकास वाल्व दाब पतन बढ़ाने के लिए"
+        },
+        "D": {
+          "en": "To push the compression process closer to isothermal and reduce work input",
+          "hi": "संपीडन प्रक्रिया को समतापी के करीब लाने और कार्य खपत घटाने के लिए"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Removing heat lowers polytropic index n toward 1 (isothermal). Step 2: Reduces work input and keeps lubricating oil from degrading. Step 3: Lower discharge temp prevents valve coking.",
+      "explanation_hi": "Step 1: ऊष्मा बाहर निकालने से सूचकांक n घटकर 1 के करीब आता है। Step 2: इससे कम कार्य लगता है और स्नेहक तेल सुरक्षित रहता है। Step 3: निकास तापमान सुरक्षित रहता है।",
+      "formula_used": "n \\to 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P7-S22-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Volumetric Efficiency vs Pressure Ratio",
+      "topic_hi": "आयतनिक दक्षता बनाम दाब अनुपात",
+      "question_en": "Keeping clearance ratio constant in a single-stage reciprocating air compressor, if the delivery pressure is increased, the volumetric efficiency will:",
+      "question_hi": "एकल-चरण प्रत्यागामी वायु संपीडक में क्लीयरेंस अनुपात स्थिर रखकर यदि निकास दाब बढ़ाया जाए, तो आयतनिक दक्षता पर क्या प्रभाव पड़ेगा?",
+      "options": {
+        "A": {
+          "en": "Decrease",
+          "hi": "घटेगी"
+        },
+        "B": {
+          "en": "Stay constant",
+          "hi": "स्थिर रहेगी"
+        },
+        "C": {
+          "en": "Increase",
+          "hi": "बढ़ेगी"
+        },
+        "D": {
+          "en": "Become infinite",
+          "hi": "अनंत हो जाएगी"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_vol = 1 + c - c*(P_2/P_1)^(1/n). Step 2: Higher P_2 increases (P_2/P_1)^(1/n), subtracting a larger term from 1 + c. Step 3: Reason why multistaging is needed at high pressures.",
+      "explanation_hi": "Step 1: η_vol = 1 + c - c*(P_2/P_1)^(1/n)। Step 2: P_2 बढ़ने से घटने वाला पद बड़ा हो जाता है। Step 3: इसलिए उच्च दाब पर बहु-चरण संपीडन लगाते हैं।",
+      "formula_used": "\\eta_{vol} \\downarrow \\text{ as } r_p \\uparrow",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P8-S24-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Two-Stage Intercooler Pressure",
+      "topic_hi": "दो-चरण इंटरकूलर दाब",
+      "question_en": "Air is compressed from 1 bar to 25 bar in a two-stage reciprocating compressor with perfect intercooling. What is the ideal intermediate pressure?",
+      "question_hi": "पूर्ण इंटरकूलिंग वाले दो-चरणीय प्रत्यागामी संपीडक में हवा 1 bar से 25 bar तक संपीडित की जाती है। आदर्श मध्यवर्ती दाब कितना होगा?",
+      "options": {
+        "A": {
+          "en": "6.25 bar",
+          "hi": "6.25 bar"
+        },
+        "B": {
+          "en": "13 bar",
+          "hi": "13 bar"
+        },
+        "C": {
+          "en": "10 bar",
+          "hi": "10 bar"
+        },
+        "D": {
+          "en": "5 bar",
+          "hi": "5 bar"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: P_2 = sqrt(P_1 * P_3). Step 2: sqrt(1 * 25) = 5 bar. Step 3: Both stages have a pressure ratio of 5.",
+      "explanation_hi": "Step 1: P_2 = sqrt(P_1 × P_3)। Step 2: sqrt(1 × 25) = 5 bar। Step 3: दोनों चरणों का दाब अनुपात 5 होगा।",
+      "formula_used": "P_2 = \\sqrt{P_1 P_3}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P8-S24-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Intercooling Advantage",
+      "topic_hi": "इंटरकूलिंग का लाभ",
+      "question_en": "Besides reducing compression work, what is another practical benefit of multistage compression with intercooling?",
+      "question_hi": "संपीडन कार्य घटाने के अलावा, इंटरकूलिंग के साथ बहु-चरण संपीडन का एक अन्य व्यावहारिक लाभ क्या है?",
+      "options": {
+        "A": {
+          "en": "Higher leakage past piston rings",
+          "hi": "पिस्टन रिंग से अधिक रिसाव"
+        },
+        "B": {
+          "en": "Heavier flywheel required",
+          "hi": "अधिक भारी फ्लाईव्हील की आवश्यकता"
+        },
+        "C": {
+          "en": "Elimination of all valves",
+          "hi": "सभी वाल्वों की समाप्ति"
+        },
+        "D": {
+          "en": "Improved volumetric efficiency and lower cylinder discharge temperature",
+          "hi": "बेहतर आयतनिक दक्षता और कम सिलेंडर निकास तापमान"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Smaller pressure ratio per stage raises eta_vol. Step 2: Intercooling lowers peak temperature, improving lubrication and reducing valve deposits. Step 3: More uniform torque.",
+      "explanation_hi": "Step 1: प्रति चरण कम दाब अनुपात से आयतनिक दक्षता बढ़ती है। Step 2: कम तापमान से स्नेहक तेल सुरक्षित रहता है। Step 3: टॉर्क अधिक एकसमान होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P8-S24-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Centrifugal Impeller Vanes",
+      "topic_hi": "अपकेंद्री इम्पेलर वेन",
+      "question_en": "For maximum static pressure rise inside the impeller itself, centrifugal compressor blades are generally shaped as:",
+      "question_hi": "इम्पेलर के भीतर अधिकतम स्थैतिक दाब वृद्धि के लिए अपकेंद्री संपीडक के ब्लेड सामान्यतः कैसे बनाए जाते हैं?",
+      "options": {
+        "A": {
+          "en": "Completely straight axial blades",
+          "hi": "सीधे अक्षीय ब्लेड"
+        },
+        "B": {
+          "en": "Forward-curved blades",
+          "hi": "आगे की ओर मुड़े ब्लेड (Forward-curved)"
+        },
+        "C": {
+          "en": "Flat radial blades",
+          "hi": "सपाट त्रिज्यीय ब्लेड"
+        },
+        "D": {
+          "en": "Backward-curved blades",
+          "hi": "पीछे की ओर मुड़े ब्लेड (Backward-curved)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Backward-curved blades give stable head-flow curve and highest efficiency (~80–85%). Step 2: Radial blades handle highest tip speeds in turbochargers. Step 3: Forward-curved can overload motor.",
+      "explanation_hi": "Step 1: पीछे मुड़े ब्लेड स्थिर प्रदर्शन और उच्च दक्षता देते हैं। Step 2: त्रिज्यीय ब्लेड उच्च गति टर्बोचार्जर में लगते हैं। Step 3: आगे मुड़े ब्लेड में ओवरलोड का खतरा रहता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 640
+    },
+    {
+      "id": "PPE-P9-S26-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Clearance Ratio",
+      "topic_hi": "संपीडक क्लीयरेंस अनुपात",
+      "question_en": "A reciprocating air compressor has a swept volume of 1200 cm^3 and a clearance volume of 60 cm^3. What is its percentage clearance ratio?",
+      "question_hi": "एक प्रत्यागामी वायु संपीडक का स्वैप्ट आयतन 1200 cm^3 और क्लीयरेंस आयतन 60 cm^3 है। इसका प्रतिशत क्लीयरेंस अनुपात कितना होगा?",
+      "options": {
+        "A": {
+          "en": "10%",
+          "hi": "10%"
+        },
+        "B": {
+          "en": "3%",
+          "hi": "3%"
+        },
+        "C": {
+          "en": "5%",
+          "hi": "5%"
+        },
+        "D": {
+          "en": "8%",
+          "hi": "8%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: c = V_c / V_s. Step 2: 60 / 1200 = 1 / 20 = 0.05 = 5%. Step 3: Practical values usually lie between 3% and 6%.",
+      "explanation_hi": "Step 1: c = V_c / V_s। Step 2: 60 / 1200 = 0.05 = 5%। Step 3: सामान्यतः यह मान 3%–6% रहता है।",
+      "formula_used": "c = \\frac{V_c}{V_s} \\times 100\\%",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P9-S26-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Multistage Three-Stage Pressure",
+      "topic_hi": "तीन-चरण मध्यवर्ती दाब",
+      "question_en": "In a three-stage air compressor with perfect intercooling operating from 1 bar to 64 bar, what are the two optimum intercooler pressures?",
+      "question_hi": "1 bar से 64 bar तक पूर्ण इंटरकूलिंग के साथ चलने वाले तीन-चरणीय वायु संपीडक के दो इष्टतम इंटरकूलर दाब क्या होंगे?",
+      "options": {
+        "A": {
+          "en": "2 bar and 8 bar",
+          "hi": "2 bar और 8 bar"
+        },
+        "B": {
+          "en": "8 bar and 32 bar",
+          "hi": "8 bar और 32 bar"
+        },
+        "C": {
+          "en": "10 bar and 40 bar",
+          "hi": "10 bar और 40 bar"
+        },
+        "D": {
+          "en": "4 bar and 16 bar",
+          "hi": "4 bar और 16 bar"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Stage ratio r = (64 / 1)^(1/3) = 4. Step 2: P_2 = 1 * 4 = 4 bar; P_3 = 4 * 4 = 16 bar. Step 3: Check: 16 * 4 = 64 bar.",
+      "explanation_hi": "Step 1: प्रति चरण अनुपात r = (64/1)^(1/3) = 4। Step 2: P_2 = 4 bar और P_3 = 16 bar। Step 3: जाँच: 16 × 4 = 64 bar।",
+      "formula_used": "r = (P_4 / P_1)^{1/3}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P9-S26-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Single vs Double-Acting Compressor",
+      "topic_hi": "सिंगल बनाम डबल-एक्टिंग संपीडक",
+      "question_en": "For the same cylinder bore, stroke, and RPM, how does the theoretical air delivery of a double-acting reciprocating compressor compare to a single-acting one (ignoring piston rod area)?",
+      "question_hi": "समान बोर, स्ट्रोक और RPM के लिए एक डबल-एक्टिंग प्रत्यागामी संपीडक की सैद्धांतिक वायु आपूर्ति सिंगल-एक्टिंग की तुलना में कैसी होती है (पिस्टन रॉड क्षेत्र छोड़कर)?",
+      "options": {
+        "A": {
+          "en": "Approximately twice as much",
+          "hi": "लगभग दोगुनी"
+        },
+        "B": {
+          "en": "Exactly the same",
+          "hi": "बिल्कुल समान"
+        },
+        "C": {
+          "en": "Half as much",
+          "hi": "आधी"
+        },
+        "D": {
+          "en": "Four times as much",
+          "hi": "चार गुनी"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Single-acting delivers once per revolution; double-acting compresses on both sides of the piston (twice per rev). Step 2: So theoretical output doubles. Step 3: Actual ratio is slightly below 2 due to piston rod volume.",
+      "explanation_hi": "Step 1: सिंगल-एक्टिंग में प्रति चक्कर एक बार और डबल-एक्टिंग में दो बार संपीडन होता है। Step 2: अतः सैद्धांतिक आपूर्ति दोगुनी होती है। Step 3: रॉड के आयतन के कारण वास्तविक मान थोड़ा कम होता है।",
+      "formula_used": "\\dot{V}_{DA} \\approx 2 \\dot{V}_{SA}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P10-S28-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Polytropic Work Index",
+      "topic_hi": "पॉलिट्रॉपिक संपीडन सूचकांक",
+      "question_en": "For an air compressor with water-jacket cooling, the polytropic compression index $n$ typically lies in the range:",
+      "question_hi": "वॉटर-जैकेट कूलिंग वाले वायु संपीडक के लिए पॉलिट्रॉपिक संपीडन सूचकांक $n$ सामान्यतः किस सीमा में रहता है?",
+      "options": {
+        "A": {
+          "en": "1.0 < n < 1.4 (about 1.2 to 1.3)",
+          "hi": "1.0 < n < 1.4 (लगभग 1.2 से 1.3)"
+        },
+        "B": {
+          "en": "n < 0.5",
+          "hi": "n < 0.5"
+        },
+        "C": {
+          "en": "n = 0",
+          "hi": "n = 0"
+        },
+        "D": {
+          "en": "n = 1.6 to 2.0",
+          "hi": "n = 1.6 से 2.0"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Isothermal n = 1.0; Adiabatic n = gamma = 1.4. Step 2: Real cooled compression sits between both (n ≈ 1.2–1.3). Step 3: Better cooling pulls n closer to 1.0.",
+      "explanation_hi": "Step 1: समतापी n = 1.0; रुद्धोष्म n = 1.4। Step 2: वास्तविक कूलिंग संपीडन दोनों के बीच (1.2–1.3) होता है। Step 3: अच्छी कूलिंग से n कम होता है।",
+      "formula_used": "1 < n < \\gamma",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P10-S28-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Centrifugal Compressor Tip Speed",
+      "topic_hi": "अपकेंद्री संपीडक टिप वेग",
+      "question_en": "In a centrifugal compressor with radial blades and zero slip, if the impeller tip speed is $U_2 = 300\\text{ m/s}$, the ideal work done per kg of air is:",
+      "question_hi": "त्रिज्यीय ब्लेड और शून्य स्लिप वाले अपकेंद्री संपीडक में यदि इम्पेलर टिप वेग $U_2 = 300\\text{ m/s}$ है, तो प्रति kg हवा में किया गया आदर्श कार्य कितना होगा?",
+      "options": {
+        "A": {
+          "en": "30 kJ/kg",
+          "hi": "30 kJ/kg"
+        },
+        "B": {
+          "en": "180 kJ/kg",
+          "hi": "180 kJ/kg"
+        },
+        "C": {
+          "en": "90 kJ/kg",
+          "hi": "90 kJ/kg"
+        },
+        "D": {
+          "en": "45 kJ/kg",
+          "hi": "45 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: For radial blades without slip, V_w2 = U_2 => w = U_2^2. Step 2: (300)^2 = 90,000 J/kg = 90 kJ/kg. Step 3: Divide J/kg by 1000 to get kJ/kg.",
+      "explanation_hi": "Step 1: त्रिज्यीय ब्लेड और शून्य स्लिप पर w = U_2^2। Step 2: 300^2 = 90,000 J/kg = 90 kJ/kg। Step 3: 1000 से भाग देकर kJ/kg में लिखें।",
+      "formula_used": "w = U_2^2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 642
+    },
+    {
+      "id": "PPE-P11-S30-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Rotary Vane vs Roots",
+      "topic_hi": "वेन बनाम रूट्स",
+      "question_en": "For a pressure ratio of 2:1, which compressor gives higher isentropic efficiency due to internal compression before port opening?",
+      "question_hi": "2:1 के दाब अनुपात पर पोर्ट खुलने से पहले आंतरिक संपीडन होने के कारण कौन-सा संपीडक अधिक समएन्ट्रॉपी दक्षता देता है?",
+      "options": {
+        "A": {
+          "en": "Open fan",
+          "hi": "खुला पंखा"
+        },
+        "B": {
+          "en": "Steam trap",
+          "hi": "स्टीम ट्रैप"
+        },
+        "C": {
+          "en": "Roots blower",
+          "hi": "रूट्स ब्लोअर"
+        },
+        "D": {
+          "en": "Sliding-vane compressor",
+          "hi": "स्लाइडिंग-वेन संपीडक"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Sliding-vane shrinks pocket volume internally before discharge. Step 2: Roots blower has zero internal compression (constant-volume backflow loss). Step 3: Vane wins on efficiency.",
+      "explanation_hi": "Step 1: स्लाइडिंग-वेन में निकास से पहले आंतरिक संपीडन होता है। Step 2: रूट्स ब्लोअर में बैकफ्लो हानि होती है। Step 3: इसलिए वेन अधिक दक्ष है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 637
+    },
+    {
+      "id": "PPE-P11-S30-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Volumetric Efficiency Numerical",
+      "topic_hi": "संपीडक आयतनिक दक्षता संख्यात्मक",
+      "question_en": "A single-stage air compressor with clearance ratio c = 0.04 operates at pressure ratio 5 and index n = 1. What is its volumetric efficiency?",
+      "question_hi": "क्लीयरेंस अनुपात c = 0.04, दाब अनुपात 5 और n = 1 वाले एकल-चरण वायु संपीडक की आयतनिक दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "84%",
+          "hi": "84%"
+        },
+        "B": {
+          "en": "92%",
+          "hi": "92%"
+        },
+        "C": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "D": {
+          "en": "88%",
+          "hi": "88%"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_vol = 1 - c*(r_p^(1/n) - 1). Step 2: 1 - 0.04*(5 - 1) = 1 - 0.16 = 0.84 = 84%. Step 3: Subtract 0.16 from 1 cleanly.",
+      "explanation_hi": "Step 1: η_vol = 1 - c × (r_p - 1)। Step 2: 1 - 0.04 × 4 = 1 - 0.16 = 84%। Step 3: सीधे 1 में से 0.16 घटाएँ।",
+      "formula_used": "\\eta_{vol} = 1 - c(r_p^{1/n} - 1)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 634
+    },
+    {
+      "id": "PPE-P12-S32-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Air Compressor Receiver",
+      "topic_hi": "वायु संपीडक रिसीवर टैंक",
+      "question_en": "What is the primary purpose of placing an air receiver tank immediately after a reciprocating air compressor?",
+      "question_hi": "प्रत्यागामी वायु संपीडक के ठीक बाद एयर रिसीवर टैंक लगाने का मुख्य उद्देश्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "To burn fuel inside the tank",
+          "hi": "टैंक के अंदर ईंधन जलाना"
+        },
+        "B": {
+          "en": "To lower air pressure to vacuum",
+          "hi": "हवा के दाब को निर्वात तक घटाना"
+        },
+        "C": {
+          "en": "To remove all nitrogen from air",
+          "hi": "हवा से पूरी नाइट्रोजन निकालना"
+        },
+        "D": {
+          "en": "To dampen delivery pressure pulsations and store compressed air for steady supply",
+          "hi": "निकास दाब के झटकों को कम करना और स्थिर आपूर्ति के लिए हवा जमा करना"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Reciprocating compressors deliver intermittent pulses. Step 2: Receiver smooths pressure, cools air slightly, and traps condensed moisture/oil. Step 3: Lets compressor cycle on/off smoothly.",
+      "explanation_hi": "Step 1: प्रत्यागामी संपीडक रुक-रुक कर हवा देता है। Step 2: रिसीवर दाब के झटके खत्म करता है और नमी/तेल नीचे बैठाता है। Step 3: इससे स्थिर वायु आपूर्ति मिलती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P12-S32-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Multistage Compressor Ratio",
+      "topic_hi": "बहु-चरण दाब अनुपात",
+      "question_en": "For a two-stage reciprocating compressor compressing air from 1 bar to 36 bar with perfect intercooling, what is the optimum pressure ratio per stage?",
+      "question_hi": "1 bar से 36 bar तक पूर्ण इंटरकूलिंग वाले दो-चरणीय प्रत्यागामी संपीडक में प्रति चरण इष्टतम दाब अनुपात कितना होगा?",
+      "options": {
+        "A": {
+          "en": "18",
+          "hi": "18"
+        },
+        "B": {
+          "en": "6",
+          "hi": "6"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "12",
+          "hi": "12"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: r_stage = sqrt(P_final / P_initial). Step 2: sqrt(36 / 1) = 6. Step 3: Intermediate pressure is 6 bar.",
+      "explanation_hi": "Step 1: r_stage = sqrt(36 / 1) = 6। Step 2: मध्यवर्ती दाब 6 bar होगा। Step 3: दोनों चरण समान कार्य करेंगे।",
+      "formula_used": "r_{stage} = \\sqrt{P_3 / P_1}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P13-S34-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Roots Blower Work",
+      "topic_hi": "रूट्स ब्लोअर कार्य",
+      "question_en": "For a Roots blower with displaced volume $V_s = 0.05\\text{ m}^3$ per revolution operating from 1 bar to 1.6 bar, what is the theoretical work required per revolution?",
+      "question_hi": "प्रति चक्कर $0.05\\text{ m}^3$ विस्थापित आयतन वाला रूट्स ब्लोअर 1 bar से 1.6 bar के बीच चल रहा है। प्रति चक्कर सैद्धांतिक कार्य कितना होगा?",
+      "options": {
+        "A": {
+          "en": "2.0 kJ",
+          "hi": "2.0 kJ"
+        },
+        "B": {
+          "en": "3.0 kJ",
+          "hi": "3.0 kJ"
+        },
+        "C": {
+          "en": "5.0 kJ",
+          "hi": "5.0 kJ"
+        },
+        "D": {
+          "en": "4.0 kJ",
+          "hi": "4.0 kJ"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: W_Roots = V_s * (P_2 - P_1). Step 2: delta_P = 0.6 bar = 60 kPa; W = 0.05 * 60 = 3.0 kJ. Step 3: Always convert bar to kPa (×100) so m^3 * kPa = kJ.",
+      "explanation_hi": "Step 1: W = V_s × (P_2 - P_1)। Step 2: 0.6 bar = 60 kPa; W = 0.05 × 60 = 3.0 kJ। Step 3: bar को kPa (×100) में बदलना न भूलें।",
+      "formula_used": "W = V_s (P_2 - P_1)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 637
+    },
+    {
+      "id": "PPE-P13-S34-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Axial Compressor Pressure Rise per Stage",
+      "topic_hi": "अक्षीय संपीडक प्रति चरण दाब अनुपात",
+      "question_en": "The typical pressure ratio achieved per single stage in an axial-flow air compressor is approximately:",
+      "question_hi": "अक्षीय-प्रवाह वायु संपीडक के एकल चरण में सामान्यतः लगभग कितना दाब अनुपात प्राप्त होता है?",
+      "options": {
+        "A": {
+          "en": "15.0 to 20.0",
+          "hi": "15.0 से 20.0"
+        },
+        "B": {
+          "en": "8.0 to 10.0",
+          "hi": "8.0 से 10.0"
+        },
+        "C": {
+          "en": "1.1 to 1.25",
+          "hi": "1.1 से 1.25"
+        },
+        "D": {
+          "en": "4.0 to 5.0",
+          "hi": "4.0 से 5.0"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Axial stage pressure ratio ≈ 1.1–1.25 (small diffusion limit to avoid stall). Step 2: Centrifugal stage pressure ratio ≈ 4:1. Step 3: That is why jet engines stack 10–15 axial stages.",
+      "explanation_hi": "Step 1: अक्षीय संपीडक का प्रति चरण दाब अनुपात ~1.1–1.25 होता है। Step 2: अपकेंद्री का ~4:1 होता है। Step 3: इसीलिए जेट इंजन में कई अक्षीय चरण श्रेणी में लगते हैं।",
+      "formula_used": "r_{stage} \\approx 1.1\\text{ to }1.25",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 640
+    },
+    {
+      "id": "PPE-P13-S34-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Stall",
+      "topic_hi": "संपीडक स्टॉल (Stall)",
+      "question_en": "What causes 'rotating stall' in an axial-flow compressor?",
+      "question_hi": "अक्षीय-प्रवाह संपीडक में 'रोटेटिंग स्टॉल' (rotating stall) किस कारण होता है?",
+      "options": {
+        "A": {
+          "en": "Excessive angle of incidence at low flow rates causing flow separation on blades",
+          "hi": "कम प्रवाह दर पर अधिक आपतन कोण से ब्लेडों पर प्रवाह पृथक्करण (flow separation)"
+        },
+        "B": {
+          "en": "Supersonic tip speed at max flow",
+          "hi": "अधिकतम प्रवाह पर सुपरसोनिक टिप वेग"
+        },
+        "C": {
+          "en": "Zero clearance volume",
+          "hi": "शून्य क्लीयरेंस आयतन"
+        },
+        "D": {
+          "en": "Using water instead of air",
+          "hi": "हवा के बजाय पानी के उपयोग से"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Low flow drops axial velocity while blade speed stays fixed -> incidence angle rises. Step 2: Boundary layer separates on suction side of blades. Step 3: Can trigger severe surging if unchecked.",
+      "explanation_hi": "Step 1: कम प्रवाह दर पर आपतन कोण बढ़ जाता है। Step 2: ब्लेड सतह से प्रवाह अलग होने (separation) से स्टॉल होता है। Step 3: आगे बढ़ने पर यह सर्जिंग बन सकता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 641
+    },
+    {
+      "id": "PPE-P14-S39-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Swept Volume",
+      "topic_hi": "संपीडक स्वैप्ट आयतन",
+      "question_en": "A single-acting reciprocating air compressor has a piston cross-sectional area of $0.02\\text{ m}^2$, stroke length of $0.25\\text{ m}$, and runs at $300\\text{ RPM}$. What is its theoretical swept volume per minute?",
+      "question_hi": "एक सिंगल-एक्टिंग प्रत्यागामी वायु संपीडक का पिस्टन क्षेत्रफल $0.02\\text{ m}^2$, स्ट्रोक लंबाई $0.25\\text{ m}$ और गति $300\\text{ RPM}$ है। प्रति मिनट सैद्धांतिक स्वैप्ट आयतन कितना होगा?",
+      "options": {
+        "A": {
+          "en": "1.0 m^3/min",
+          "hi": "1.0 m^3/min"
+        },
+        "B": {
+          "en": "1.5 m^3/min",
+          "hi": "1.5 m^3/min"
+        },
+        "C": {
+          "en": "2.0 m^3/min",
+          "hi": "2.0 m^3/min"
+        },
+        "D": {
+          "en": "3.0 m^3/min",
+          "hi": "3.0 m^3/min"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: V_dot = A * L * N. Step 2: 0.02 * 0.25 * 300 = 0.005 * 300 = 1.5 m^3/min. Step 3: For double-acting, multiply by 2.",
+      "explanation_hi": "Step 1: V_dot = A × L × N। Step 2: 0.02 × 0.25 × 300 = 1.5 m^3/min। Step 3: डबल-एक्टिंग के लिए 2 से गुणा करते हैं।",
+      "formula_used": "\\dot{V}_s = A \\cdot L \\cdot N",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P14-S39-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Volumetric Efficiency vs Index",
+      "topic_hi": "आयतनिक दक्षता व सूचकांक",
+      "question_en": "For a fixed clearance ratio and pressure ratio in a reciprocating air compressor, if the expansion index $n$ increases from 1.2 to 1.4, the volumetric efficiency:",
+      "question_hi": "प्रत्यागामी वायु संपीडक में स्थिर क्लीयरेंस और दाब अनुपात के लिए यदि प्रसार सूचकांक $n$ को 1.2 से बढ़ाकर 1.4 कर दिया जाए, तो आयतनिक दक्षता:",
+      "options": {
+        "A": {
+          "en": "Increases",
+          "hi": "बढ़ेगी"
+        },
+        "B": {
+          "en": "Decreases",
+          "hi": "घटेगी"
+        },
+        "C": {
+          "en": "Stays unchanged",
+          "hi": "अपरिवर्तित रहेगी"
+        },
+        "D": {
+          "en": "Drops to zero",
+          "hi": "शून्य हो जाएगी"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_vol = 1 + c - c*(r_p)^(1/n). Step 2: Larger n makes exponent (1/n) smaller, so r_p^(1/n) shrinks -> less subtracted -> eta_vol rises. Step 3: Quick test: 4^(1/1) = 4, 4^(1/2) = 2.",
+      "explanation_hi": "Step 1: η_vol = 1 + c - c*(r_p)^(1/n)। Step 2: n बढ़ने से घात 1/n घटती है, जिससे घटने वाला पद छोटा होता है। Step 3: अतः आयतनिक दक्षता बढ़ती है।",
+      "formula_used": "\\eta_{vol} = 1 + c - c r_p^{1/n}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 634
+    },
+    {
+      "id": "PPE-P14-S39-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Multistage Work Balance",
+      "topic_hi": "बहु-चरण कार्य संतुलन",
+      "question_en": "When a two-stage reciprocating air compressor operates with perfect intercooling and optimum intermediate pressure ($P_2 = \\sqrt{P_1 P_3}$), the work done in the low-pressure stage compared to the high-pressure stage is:",
+      "question_hi": "जब दो-चरणीय प्रत्यागामी वायु संपीडक पूर्ण इंटरकूलिंग और इष्टतम मध्यवर्ती दाब ($P_2 = \\sqrt{P_1 P_3}$) पर चलता है, तो LP और HP चरणों के कार्य की तुलना कैसी होती है?",
+      "options": {
+        "A": {
+          "en": "Zero in the HP stage",
+          "hi": "HP चरण में शून्य"
+        },
+        "B": {
+          "en": "Twice as high in the HP stage",
+          "hi": "HP चरण में दोगुना"
+        },
+        "C": {
+          "en": "Twice as high in the LP stage",
+          "hi": "LP चरण में दोगुना"
+        },
+        "D": {
+          "en": "Equal in both stages",
+          "hi": "दोनों चरणों में बराबर"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Equal pressure ratios (P_2/P_1 = P_3/P_2) and equal inlet temperatures (T_3 = T_1). Step 2: Gives identical work in both stages. Step 3: Total work = 2 * W_LP.",
+      "explanation_hi": "Step 1: बराबर दाब अनुपात और बराबर प्रवेश तापमान से दोनों चरण समान कार्य करते हैं। Step 2: कुल कार्य = 2 × W_LP। Step 3: यही न्यूनतम कार्य की शर्त है।",
+      "formula_used": "W_{LP} = W_{HP}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P14-S39-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Centrifugal vs Axial Frontal Area",
+      "topic_hi": "अपकेंद्री बनाम अक्षीय फ्रंटल क्षेत्र",
+      "question_en": "Why do aircraft jet engines use axial-flow compressors instead of centrifugal compressors?",
+      "question_hi": "आधुनिक विमान जेट इंजन अपकेंद्री संपीडक के बजाय अक्षीय-प्रवाह संपीडक का उपयोग क्यों करते हैं?",
+      "options": {
+        "A": {
+          "en": "Needs no lubrication",
+          "hi": "स्नेहन की आवश्यकता नहीं"
+        },
+        "B": {
+          "en": "Cheaper to machine",
+          "hi": "बनाने में सस्ता होता है"
+        },
+        "C": {
+          "en": "Higher single-stage pressure ratio",
+          "hi": "प्रति एकल चरण अधिक दाब अनुपात"
+        },
+        "D": {
+          "en": "Smaller frontal area (lower drag), higher mass flow, and higher efficiency",
+          "hi": "छोटा फ्रंटल क्षेत्रफल (कम ड्रैग), अधिक वायु प्रवाह और उच्च दक्षता"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Air enters and exits parallel to axis -> slim cylindrical engine profile. Step 2: Cuts aerodynamic drag drastically in flight. Step 3: Stacks many stages to hit 20:1–40:1 pressure ratios.",
+      "explanation_hi": "Step 1: अक्षीय संपीडक में हवा अक्ष के समानांतर चलती है जिससे इंजन पतला रहता है। Step 2: हवा का प्रतिरोध (drag) कम होता है। Step 3: दक्षता और प्रवाह दर अधिक होती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 640
+    },
+    {
+      "id": "PPE-P14-S39-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Isothermal Efficiency Numerical",
+      "topic_hi": "समतापी दक्षता संख्यात्मक",
+      "question_en": "If the isothermal work for compressing air is 120 kJ/kg and the actual indicated work is 150 kJ/kg, what is the isothermal efficiency?",
+      "question_hi": "यदि हवा संपीडित करने का समतापी कार्य 120 kJ/kg और वास्तविक सूचित कार्य 150 kJ/kg है, तो समतापी दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "125%",
+          "hi": "125%"
+        },
+        "B": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "75%",
+          "hi": "75%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: eta_iso = W_iso / W_act. Step 2: 120 / 150 = 4 / 5 = 0.80 = 80%. Step 3: Always less than 100%.",
+      "explanation_hi": "Step 1: η_iso = W_iso / W_act। Step 2: 120 / 150 = 4/5 = 80%। Step 3: दक्षता हमेशा 100% से कम होती है।",
+      "formula_used": "\\eta_{iso} = \\frac{W_{iso}}{W_{act}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P15-S43-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Air Compressor Intercooler Heat",
+      "topic_hi": "इंटरकूलर ऊष्मा निष्कासन",
+      "question_en": "In a two-stage air compressor, air enters the intercooler at 450 K and leaves at 300 K ($C_p = 1.0\\text{ kJ/kg-K}$). How much heat is rejected in the intercooler per kg of air?",
+      "question_hi": "एक दो-चरणीय वायु संपीडक में हवा इंटरकूलर में 450 K पर प्रवेश करती है और 300 K पर निकलती है ($C_p = 1.0\\text{ kJ/kg-K}$)। प्रति kg हवा कितनी ऊष्मा त्यागी गई?",
+      "options": {
+        "A": {
+          "en": "200 kJ/kg",
+          "hi": "200 kJ/kg"
+        },
+        "B": {
+          "en": "100 kJ/kg",
+          "hi": "100 kJ/kg"
+        },
+        "C": {
+          "en": "300 kJ/kg",
+          "hi": "300 kJ/kg"
+        },
+        "D": {
+          "en": "150 kJ/kg",
+          "hi": "150 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: q_rej = C_p * (T_in - T_out). Step 2: 1.0 * (450 - 300) = 150 kJ/kg. Step 3: Isobaric cooling process.",
+      "explanation_hi": "Step 1: q_rej = C_p × (T_in - T_out)। Step 2: 1.0 × (450 - 300) = 150 kJ/kg। Step 3: सीधा अंतर।",
+      "formula_used": "q_{ic} = C_p(T_2 - T_3)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P15-S43-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Adiabatic Efficiency",
+      "topic_hi": "संपीडक रुद्धोष्म दक्षता",
+      "question_en": "If the isentropic work required to compress air is 180 kJ/kg and the actual work required is 225 kJ/kg, what is the adiabatic (isentropic) efficiency?",
+      "question_hi": "यदि हवा संपीडित करने का आदर्श समएन्ट्रॉपी कार्य 180 kJ/kg और वास्तविक कार्य 225 kJ/kg है, तो रुद्धोष्म दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "75%",
+          "hi": "75%"
+        },
+        "B": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "C": {
+          "en": "90%",
+          "hi": "90%"
+        },
+        "D": {
+          "en": "85%",
+          "hi": "85%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: eta_adi = W_isen / W_act. Step 2: 180 / 225 = 4 / 5 = 0.80 = 80%. Step 3: Divide both by 45.",
+      "explanation_hi": "Step 1: η_adi = W_isen / W_act। Step 2: 180 / 225 = 4/5 = 80%। Step 3: 45 से काटकर सीधे 4/5 निकालें।",
+      "formula_used": "\\eta_{adi} = \\frac{W_{isen}}{W_{act}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P15-S43-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Lobe Number in Roots Blower",
+      "topic_hi": "रूट्स ब्लोअर में लोब संख्या",
+      "question_en": "A conventional Roots blower consists of two meshing rotors that commonly have how many lobes each?",
+      "question_hi": "एक पारंपरिक रूट्स ब्लोअर में आपस में जुड़े दो रोटरों में प्रत्येक पर सामान्यतः कितने लोब होते हैं?",
+      "options": {
+        "A": {
+          "en": "1 lobe each",
+          "hi": "प्रत्येक पर 1 लोब"
+        },
+        "B": {
+          "en": "20 lobes each",
+          "hi": "प्रत्येक पर 20 लोब"
+        },
+        "C": {
+          "en": "10 to 12 lobes each",
+          "hi": "प्रत्येक पर 10 से 12 लोब"
+        },
+        "D": {
+          "en": "2 or 3 lobes each",
+          "hi": "प्रत्येक पर 2 या 3 लोब"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Standard Roots blower uses 2-lobe (figure-eight) or 3-lobe rotors. Step 2: Driven externally by timing gears so lobes do not touch. Step 3: Delivers oil-free air.",
+      "explanation_hi": "Step 1: मानक रूट्स ब्लोअर में 2 या 3 लोब होते हैं। Step 2: टाइमिंग गियर के कारण लोब आपस में नहीं टकराते। Step 3: यह तेल-रहित हवा देता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 635
+    },
+    {
+      "id": "PPE-P15-S43-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Centrifugal Compressor Pre-whirl",
+      "topic_hi": "अपकेंद्री संपीडक प्री-व्हर्ल",
+      "question_en": "In a centrifugal compressor, using inlet guide vanes (IGVs) to impart positive pre-whirl in the direction of rotation:",
+      "question_hi": "अपकेंद्री संपीडक में घूर्णन की दिशा में पॉजिटिव प्री-व्हर्ल देने के लिए इनलेट गाइड वेन (IGV) लगाने से:",
+      "options": {
+        "A": {
+          "en": "Reduces relative Mach number at impeller eye but lowers work input per stage",
+          "hi": "इम्पेलर आई पर सापेक्ष मैक नंबर घटता है पर प्रति चरण कार्य इनपुट कम होता है"
+        },
+        "B": {
+          "en": "Doubles the pressure rise",
+          "hi": "दाब वृद्धि दोगुनी हो जाती है"
+        },
+        "C": {
+          "en": "Causes immediate surging",
+          "hi": "तुरंत सर्जिंग हो जाती है"
+        },
+        "D": {
+          "en": "Stops airflow completely",
+          "hi": "वायु प्रवाह पूरी तरह रुक जाता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Euler equation: w = U_2*V_w2 - U_1*V_w1. Step 2: Positive V_w1 lowers relative velocity (preventing shock/choking) at the cost of slightly lower work capacity. Step 3: Common in high-speed compressors.",
+      "explanation_hi": "Step 1: यूलर समीकरण: w = U_2 V_w2 - U_1 V_w1। Step 2: पॉजिटिव V_w1 से सापेक्ष मैक नंबर घटता है और शॉक रुकता है। Step 3: पर प्रति चरण कार्य थोड़ा घटता है।",
+      "formula_used": "w = U_2 V_{w2} - U_1 V_{w1}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 641
+    },
+    {
+      "id": "PPE-P15-S43-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Intercooling Temperature",
+      "topic_hi": "इंटरकूलिंग तापमान",
+      "question_en": "In a two-stage reciprocating air compressor running between $T_1 = 300\\text{ K}$ and $P_2/P_1 = 4$ ($\\gamma = 1.4$), if compression is isentropic ($4^{0.286} \\approx 1.486$), what is the air temperature entering the intercooler?",
+      "question_hi": "एक दो-चरणीय संपीडक में हवा $T_1 = 300\\text{ K}$ से दाब अनुपात 4 पर समएन्ट्रॉपी रूप से संपीडित होती है ($4^{0.286} \\approx 1.486$)। इंटरकूलर में प्रवेश करने वाली हवा का तापमान लगभग कितना होगा?",
+      "options": {
+        "A": {
+          "en": "400 K",
+          "hi": "400 K"
+        },
+        "B": {
+          "en": "600 K",
+          "hi": "600 K"
+        },
+        "C": {
+          "en": "500 K",
+          "hi": "500 K"
+        },
+        "D": {
+          "en": "446 K",
+          "hi": "446 K"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: T_2 = T_1 * (P_2/P_1)^0.286. Step 2: 300 * 1.486 = 445.8 K (~446 K). Step 3: Intercooler then cools it back to ~300 K.",
+      "explanation_hi": "Step 1: T_2 = 300 × 4^0.286। Step 2: 300 × 1.486 ≈ 446 K। Step 3: इंटरकूलर इसे वापस ~300 K तक ठंडा करता है।",
+      "formula_used": "T_2 = T_1 r_p^{(\\gamma-1)/\\gamma}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P15-S43-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Unloader in Air Compressor",
+      "topic_hi": "संपीडक में अनलोडर",
+      "question_en": "What is the function of an unloader valve on an industrial reciprocating air compressor?",
+      "question_hi": "औद्योगिक प्रत्यागामी वायु संपीडक पर अनलोडर वाल्व (unloader valve) का क्या कार्य है?",
+      "options": {
+        "A": {
+          "en": "Increases discharge pressure to 500 bar",
+          "hi": "निकास दाब 500 bar करना"
+        },
+        "B": {
+          "en": "Sprays water into the receiver",
+          "hi": "रिसीवर में पानी छिड़कना"
+        },
+        "C": {
+          "en": "Holds suction valve open when receiver reaches max pressure so compressor idles with minimal power",
+          "hi": "रिसीवर में अधिकतम दाब होने पर चूषण वाल्व खुला रखकर संपीडक को कम शक्ति पर आइडल चलाना"
+        },
+        "D": {
+          "en": "Stops the motor permanently",
+          "hi": "मोटर को स्थायी रूप से बंद करना"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Prevents constant start-stop cycling of large motors. Step 2: Suction air just moves in and out without compression when unloaded. Step 3: Saves energy and wear.",
+      "explanation_hi": "Step 1: रिसीवर भर जाने पर मोटर को बार-बार बंद-चालू करने से बचाता है। Step 2: हवा बिना संपीडित हुए अंदर-बाहर होती है। Step 3: ऊर्जा व टूट-फूट घटती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P16-S48-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Air Compressor Work Minimization",
+      "topic_hi": "न्यूनतम कार्य शर्त",
+      "question_en": "What is the ideal polytropic index $n$ that gives the minimum possible compression work for a reciprocating air compressor?",
+      "question_hi": "प्रत्यागामी वायु संपीडक में न्यूनतम संभव संपीडन कार्य देने वाला आदर्श सूचकांक $n$ क्या है?",
+      "options": {
+        "A": {
+          "en": "n = 2.0",
+          "hi": "n = 2.0"
+        },
+        "B": {
+          "en": "n = 1 (isothermal)",
+          "hi": "n = 1 (समतापी)"
+        },
+        "C": {
+          "en": "n = 1.67",
+          "hi": "n = 1.67"
+        },
+        "D": {
+          "en": "n = 1.4 (adiabatic)",
+          "hi": "n = 1.4 (रुद्धोष्म)"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Lower n shrinks enclosed P-V work area. Step 2: n = 1 (isothermal) is the practical target using cooling jackets/intercooling. Step 3: Adiabatic n = 1.4 needs more work.",
+      "explanation_hi": "Step 1: n जितना छोटा, कार्य उतना कम। Step 2: समतापी (n = 1) आदर्श न्यूनतम कार्य देता है। Step 3: कूलिंग से n को 1 के करीब लाते हैं।",
+      "formula_used": "n = 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 629
+    },
+    {
+      "id": "PPE-P16-S48-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Two-Stage Pressure 9 bar",
+      "topic_hi": "दो-चरण मध्यवर्ती दाब",
+      "question_en": "Air is compressed from 1 bar to 9 bar in a two-stage reciprocating compressor with perfect intercooling. What is the ideal intermediate pressure?",
+      "question_hi": "1 bar से 9 bar तक पूर्ण इंटरकूलिंग वाले दो-चरणीय संपीडक का आदर्श मध्यवर्ती दाब कितना होगा?",
+      "options": {
+        "A": {
+          "en": "4.5 bar",
+          "hi": "4.5 bar"
+        },
+        "B": {
+          "en": "5 bar",
+          "hi": "5 bar"
+        },
+        "C": {
+          "en": "3 bar",
+          "hi": "3 bar"
+        },
+        "D": {
+          "en": "6 bar",
+          "hi": "6 bar"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: P_2 = sqrt(P_1 * P_3). Step 2: sqrt(1 * 9) = 3 bar. Step 3: Each stage compresses by ratio 3.",
+      "explanation_hi": "Step 1: P_2 = sqrt(1 × 9) = 3 bar। Step 2: दोनों चरणों का अनुपात 3 होगा। Step 3: गुणोत्तर माध्य।",
+      "formula_used": "P_2 = \\sqrt{P_1 P_3}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 632
+    },
+    {
+      "id": "PPE-P16-S48-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Roots Blower Efficiency Formula",
+      "topic_hi": "रूट्स ब्लोअर दक्षता",
+      "question_en": "Compared to a sliding-vane compressor, a Roots blower is best described as having:",
+      "question_hi": "स्लाइडिंग-वेन संपीडक की तुलना में रूट्स ब्लोअर की सबसे सही पहचान क्या है?",
+      "options": {
+        "A": {
+          "en": "Zero internal compression before delivery port opening",
+          "hi": "निकास पोर्ट खुलने से पहले शून्य आंतरिक संपीडन"
+        },
+        "B": {
+          "en": "100% isothermal efficiency",
+          "hi": "100% समतापी दक्षता"
+        },
+        "C": {
+          "en": "Supersonic axial blades",
+          "hi": "सुपरसोनिक अक्षीय ब्लेड"
+        },
+        "D": {
+          "en": "High pressure ratio above 20:1",
+          "hi": "20:1 से अधिक उच्च दाब अनुपात"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Roots simply moves trapped air to the high-P port with no volume shrinkage. Step 2: Receiver air rushes back -> irreversible constant-volume compression. Step 3: Best for low-pressure blowers.",
+      "explanation_hi": "Step 1: रूट्स में निकास से पहले आयतन नहीं घटता। Step 2: बैकफ्लो से दाब बढ़ता है। Step 3: कम दाब और अधिक प्रवाह में उपयोगी।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 637
+    },
+    {
+      "id": "PPE-P16-S48-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Volumetric Efficiency c=0.05",
+      "topic_hi": "आयतनिक दक्षता गणना",
+      "question_en": "A reciprocating compressor with clearance ratio c = 0.05 operates at pressure ratio 3 and index n = 1. What is its volumetric efficiency?",
+      "question_hi": "क्लीयरेंस अनुपात c = 0.05, दाब अनुपात 3 और n = 1 वाले प्रत्यागामी संपीडक की आयतनिक दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "95%",
+          "hi": "95%"
+        },
+        "B": {
+          "en": "80%",
+          "hi": "80%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "90%",
+          "hi": "90%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta_vol = 1 - c*(r_p - 1). Step 2: 1 - 0.05 * (3 - 1) = 1 - 0.10 = 0.90 = 90%. Step 3: Clean subtraction.",
+      "explanation_hi": "Step 1: η_vol = 1 - 0.05 × (3 - 1)। Step 2: 1 - 0.10 = 90%। Step 3: सीधा घटाव।",
+      "formula_used": "\\eta_{vol} = 1 - c(r_p - 1)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 634
+    },
+    {
+      "id": "PPE-P16-S48-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Centrifugal Compressor Diffuser",
+      "topic_hi": "अपकेंद्री डिफ्यूज़र कार्य",
+      "question_en": "In a centrifugal compressor, roughly what percentage of the total static pressure rise occurs inside the diffuser (vs the impeller)?",
+      "question_hi": "अपकेंद्री संपीडक में कुल स्थैतिक दाब वृद्धि का लगभग कितना प्रतिशत डिफ्यूज़र में होता है?",
+      "options": {
+        "A": {
+          "en": "10%",
+          "hi": "10%"
+        },
+        "B": {
+          "en": "About 50% (roughly half in impeller, half in diffuser)",
+          "hi": "लगभग 50% (आधा इम्पेलर, आधा डिफ्यूज़र)"
+        },
+        "C": {
+          "en": "0%",
+          "hi": "0%"
+        },
+        "D": {
+          "en": "100%",
+          "hi": "100%"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Impeller imparts KE and static pressure (~50%). Step 2: Diffuser slows high-velocity air to recover remaining ~50% pressure. Step 3: Standard 50-50 split.",
+      "explanation_hi": "Step 1: लगभग आधा दाब इम्पेलर में और आधा डिफ्यूज़र में बढ़ता है। Step 2: डिफ्यूज़र वेग को दाब में बदलता है। Step 3: 50-50 अनुपात।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 639
+    },
+    {
+      "id": "PPE-P16-S50-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Intercooler Pressure Drop",
+      "topic_hi": "इंटरकूलर दाब",
+      "question_en": "In an ideal intercooler of a two-stage air compressor, cooling takes place at:",
+      "question_hi": "दो-चरणीय वायु संपीडक के आदर्श इंटरकूलर में हवा का शीतलन किस प्रक्रम द्वारा होता है?",
+      "options": {
+        "A": {
+          "en": "Constant pressure",
+          "hi": "नियत दाब (Constant pressure)"
+        },
+        "B": {
+          "en": "Constant temperature",
+          "hi": "नियत तापमान"
+        },
+        "C": {
+          "en": "Constant volume",
+          "hi": "नियत आयतन"
+        },
+        "D": {
+          "en": "Constant entropy",
+          "hi": "नियत एन्ट्रॉपी"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Intercooler is an isobaric heat exchanger. Step 2: Cools air back toward T_1 while keeping P_2 constant. Step 3: Small friction drop in real units.",
+      "explanation_hi": "Step 1: इंटरकूलर नियत दाब पर हवा ठंडी करता है। Step 2: दाब P_2 स्थिर रहता है। Step 3: तापमान वापस T_1 के करीब आता है।",
+      "formula_used": "P = P_2 = \\text{const}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 631
+    },
+    {
+      "id": "PPE-P16-S50-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Compressor Free Air",
+      "topic_hi": "मुक्त वायु प्रदाय",
+      "question_en": "In which unit is the capacity (Free Air Delivery) of an industrial air compressor typically rated?",
+      "question_hi": "औद्योगिक वायु संपीडक की क्षमता (मुक्त वायु प्रदाय) सामान्यतः किस इकाई में बताई जाती है?",
+      "options": {
+        "A": {
+          "en": "RPM",
+          "hi": "RPM"
+        },
+        "B": {
+          "en": "kN/m^2",
+          "hi": "kN/m^2"
+        },
+        "C": {
+          "en": "kJ/kg",
+          "hi": "kJ/kg"
+        },
+        "D": {
+          "en": "m^3/min (or CFM)",
+          "hi": "m^3/min (या CFM)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Capacity = volume flow rate at standard atmospheric conditions. Step 2: Rated in m^3/min (SI) or CFM (cubic feet per minute). Step 3: Distinct from discharge pressure (bar/psi).",
+      "explanation_hi": "Step 1: क्षमता = मानक अवस्था पर आयतन प्रवाह दर। Step 2: इकाई m^3/min या CFM होती है। Step 3: दाब bar या psi में होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 633
+    },
+    {
+      "id": "PPE-P16-S51-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Reciprocating Compressor Clearance",
+      "topic_hi": "क्लीयरेंस आयतन",
+      "question_en": "Why can the clearance volume in a reciprocating air compressor never be made literally zero?",
+      "question_hi": "प्रत्यागामी वायु संपीडक में क्लीयरेंस आयतन को व्यवहार में बिल्कुल शून्य क्यों नहीं बनाया जा सकता?",
+      "options": {
+        "A": {
+          "en": "To store lubricating oil",
+          "hi": "स्नेहक तेल रखने के लिए"
+        },
+        "B": {
+          "en": "To increase air temperature",
+          "hi": "हवा का तापमान बढ़ाने के लिए"
+        },
+        "C": {
+          "en": "To provide mechanical running clearance so the piston does not strike the cylinder head and valves",
+          "hi": "पिस्टन को सिलेंडर हेड और वाल्व से टकराने से बचाने हेतु यांत्रिक जगह रखने के लिए"
+        },
+        "D": {
+          "en": "To reduce volumetric efficiency intentionally",
+          "hi": "जानबूझकर दक्षता घटाने के लिए"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Thermal expansion and bearing wear need a tiny safety gap. Step 2: Also accommodates valve lift. Step 3: Kept as small as practical (~3–5%).",
+      "explanation_hi": "Step 1: तापीय विस्तार व घिसाव के कारण पिस्टन व हेड के बीच थोड़ी जगह जरूरी है। Step 2: इसे न्यूनतम (~3–5%) रखते हैं। Step 3: शून्य करने पर टक्कर होगी।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 630
+    },
+    {
+      "id": "PPE-P16-S52-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Air Compressor",
+      "chapter_hi": "वायु संपीडक (Air Compressor)",
+      "topic_en": "Rotary Compressor Advantage",
+      "topic_hi": "घूर्णी संपीडक लाभ",
+      "question_en": "Why do rotary air compressors deliver smoother, pulsation-free airflow compared to reciprocating compressors?",
+      "question_hi": "प्रत्यागामी संपीडकों की तुलना में घूर्णी वायु संपीडक अधिक चिकना और बिना झटकों वाला प्रवाह क्यों देते हैं?",
+      "options": {
+        "A": {
+          "en": "Continuous rotational action replaces intermittent piston suction/delivery strokes",
+          "hi": "रुक-रुक कर चलने वाले पिस्टन स्ट्रोक के बजाय निरंतर घूर्णन क्रिया होती है"
+        },
+        "B": {
+          "en": "They run at 10 RPM",
+          "hi": "वे 10 RPM पर चलते हैं"
+        },
+        "C": {
+          "en": "They have larger clearance volume",
+          "hi": "उनका क्लीयरेंस आयतन बड़ा होता है"
+        },
+        "D": {
+          "en": "They use no inlet air",
+          "hi": "वे हवा नहीं लेते"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Continuous rotary motion = steady flow. Step 2: Lower vibration, smaller foundation, and smaller/no receiver needed. Step 3: Ideal for high-volume flow.",
+      "explanation_hi": "Step 1: निरंतर घूमने से प्रवाह स्थिर रहता है। Step 2: कंपन कम और बड़ा रिसीवर जरूरी नहीं होता। Step 3: उच्च प्रवाह हेतु सर्वोत्तम।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Air Compressor"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 635
+    }
+  ]
+}

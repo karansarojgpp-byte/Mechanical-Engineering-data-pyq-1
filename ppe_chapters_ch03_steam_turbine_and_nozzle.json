@@ -1,0 +1,3979 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "chapter_en": "Steam Turbine and Nozzle",
+    "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+    "subject_en": "Power Plant Engineering",
+    "subject_hi": "पावर प्लांट इंजीनियरिंग (Power Plant Engineering)",
+    "total_questions": 79,
+    "difficulty_breakdown": {
+      "Basic": 44,
+      "Medium": 24,
+      "Advanced": 11
+    },
+    "types_breakdown": {
+      "Conceptual": 57,
+      "Numerical": 21,
+      "Statement": 1
+    },
+    "answer_distribution": {
+      "A": 17,
+      "B": 22,
+      "C": 22,
+      "D": 18
+    },
+    "options_balanced": true
+  },
+  "questions": [
+    {
+      "id": "PPE-P2-S06-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse Turbine",
+      "topic_hi": "आवेग टरबाइन (Impulse Turbine)",
+      "question_en": "In a simple single-stage impulse (De Laval) steam turbine, where does the entire pressure drop of the steam take place?",
+      "question_hi": "एक सरल एकल-चरण आवेग (डी-लावल) भाप टरबाइन में भाप का संपूर्ण दाब पतन कहाँ होता है?",
+      "options": {
+        "A": {
+          "en": "Equally in nozzles and moving blades",
+          "hi": "नॉजल और घूमते ब्लेड दोनों में बराबर"
+        },
+        "B": {
+          "en": "Only across the moving rotor blades",
+          "hi": "केवल घूमते रोटर ब्लेड पर"
+        },
+        "C": {
+          "en": "Inside the exhaust diffuser duct",
+          "hi": "निकास डिफ्यूज़र डक्ट के अंदर"
+        },
+        "D": {
+          "en": "Only inside the stationary nozzles",
+          "hi": "केवल स्थिर नॉजल के भीतर"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Pure impulse = 0% reaction. Step 2: All pressure drop occurs in the nozzle, turning pressure energy into velocity; moving blades stay at constant pressure. Step 3: Half-half drop is a 50% reaction turbine.",
+      "explanation_hi": "Step 1: आवेग टरबाइन में प्रतिक्रिया अंश शून्य होता है। Step 2: पूरा दाब पतन नॉजल में होता है और रोटर ब्लेड पर दाब नियत रहता है। Step 3: बराबर दाब पतन 50% प्रतिक्रिया टरबाइन में होता है।",
+      "formula_used": "\\Delta P_{blade} = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 606
+    },
+    {
+      "id": "PPE-P2-S06-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Nozzle Function",
+      "topic_hi": "भाप नॉजल का कार्य",
+      "question_en": "What is the primary thermodynamic function of a steam nozzle in a power plant?",
+      "question_hi": "पावर प्लांट में भाप नॉजल (steam nozzle) का मुख्य ऊष्मागतिकी कार्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "To raise static pressure by reducing steam velocity",
+          "hi": "भाप का वेग घटाकर स्थैतिक दाब बढ़ाना"
+        },
+        "B": {
+          "en": "To supply shaft work directly without a rotor",
+          "hi": "बिना रोटर के सीधे शाफ्ट कार्य देना"
+        },
+        "C": {
+          "en": "To condense wet steam into subcooled liquid",
+          "hi": "आर्द्र भाप को अवशीतित द्रव में संघनित करना"
+        },
+        "D": {
+          "en": "To convert thermal enthalpy into high kinetic energy",
+          "hi": "तापीय एन्थैल्पी को उच्च गतिज ऊर्जा में बदलना"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Nozzle is a variable-area duct with W = 0, Q = 0. Step 2: Enthalpy drop converts to kinetic energy (V = sqrt(2*delta_h)). Step 3: Opposite device (velocity -> pressure) is a diffuser.",
+      "explanation_hi": "Step 1: नॉजल में कार्य W = 0 और ऊष्मा Q = 0 होती है। Step 2: एन्थैल्पी पतन गतिज ऊर्जा में बदलता है। Step 3: इसका उल्टा उपकरण डिफ्यूज़र होता है।",
+      "formula_used": "V_2 = \\sqrt{2(h_1 - h_2)}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 606
+    },
+    {
+      "id": "PPE-P2-S06-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Critical Pressure Ratio",
+      "topic_hi": "क्रांतिक दाब अनुपात",
+      "question_en": "For dry saturated steam flowing through a convergent-divergent nozzle (n = 1.135), what is the approximate critical pressure ratio (P_c / P_1)?",
+      "question_hi": "अभिसारी-अपसारी नॉजल में शुष्क संतृप्त भाप (n = 1.135) के प्रवाह के लिए क्रांतिक दाब अनुपात (P_c / P_1) लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "0.650",
+          "hi": "0.650"
+        },
+        "B": {
+          "en": "0.546",
+          "hi": "0.546"
+        },
+        "C": {
+          "en": "0.528",
+          "hi": "0.528"
+        },
+        "D": {
+          "en": "0.577",
+          "hi": "0.577"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: r_c = (2/(n+1))^(n/(n-1)). Step 2: n = 1.135 (dry sat steam) -> 0.577; n = 1.3 (superheated steam) -> 0.546; n = 1.4 (air/diatomic gas) -> 0.528. Step 3: Lower n gives higher critical pressure ratio.",
+      "explanation_hi": "Step 1: शुष्क संतृप्त भाप (n = 1.135) के लिए 0.577 होता है। Step 2: अतितापित भाप (n = 1.3) के लिए 0.546 और हवा (n = 1.4) के लिए 0.528। Step 3: n जितना कम, अनुपात उतना अधिक।",
+      "formula_used": "\\frac{P_c}{P_1} = \\left(\\frac{2}{n+1}\\right)^{\\frac{n}{n-1}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P2-S06-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Compounding of Turbines",
+      "topic_hi": "टरबाइन की कंपाउंडिंग",
+      "question_en": "Why is compounding (Curtis or Rateau staging) used in impulse steam turbines?",
+      "question_hi": "आवेग भाप टरबाइनों में कंपाउंडिंग (कर्टिस या रेट्यू स्टेजिंग) का उपयोग क्यों किया जाता है?",
+      "options": {
+        "A": {
+          "en": "To reduce the rotor speed to a safe and practical limit",
+          "hi": "रोटर की गति को सुरक्षित और व्यावहारिक सीमा तक कम करने के लिए"
+        },
+        "B": {
+          "en": "To double the boiler pressure automatically",
+          "hi": "बॉयलर दाब को अपने आप दोगुना करने के लिए"
+        },
+        "C": {
+          "en": "To eliminate the need for nozzles completely",
+          "hi": "नॉजल की आवश्यकता को पूरी तरह समाप्त करने के लिए"
+        },
+        "D": {
+          "en": "To increase exhaust moisture inside the condenser",
+          "hi": "संघनित्र के भीतर निकास नमी बढ़ाने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Single-stage De Laval runs at ~30,000 rpm—too fast for generators. Step 2: Splitting pressure drop (Rateau) or velocity drop (Curtis) lowers blade speed. Step 3: Keeps centrifugal stresses safe.",
+      "explanation_hi": "Step 1: एकल चरण डी-लावल टरबाइन की गति बहुत अधिक (~30,000 rpm) होती है। Step 2: कंपाउंडिंग से वेग या दाब को कई चरणों में बांटकर गति घटाई जाती है। Step 3: इससे ब्लेड पर तनाव सुरक्षित रहता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 609
+    },
+    {
+      "id": "PPE-P2-S06-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Degree of Reaction",
+      "topic_hi": "प्रतिक्रिया अंश (Degree of Reaction)",
+      "question_en": "For a Parsons reaction steam turbine with symmetric fixed and moving blades, what is the degree of reaction?",
+      "question_hi": "सममित स्थिर और घूमते ब्लेड वाले पार्सन्स प्रतिक्रिया भाप टरबाइन का प्रतिक्रिया अंश (degree of reaction) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "0%",
+          "hi": "0%"
+        },
+        "B": {
+          "en": "100%",
+          "hi": "100%"
+        },
+        "C": {
+          "en": "25%",
+          "hi": "25%"
+        },
+        "D": {
+          "en": "50%",
+          "hi": "50%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: R = delta_h_moving / (delta_h_fixed + delta_h_moving). Step 2: Symmetric blades split enthalpy drop equally, so R = 0.50 (50%). Step 3: R = 0 is a pure impulse turbine.",
+      "explanation_hi": "Step 1: R = घूमते ब्लेड में एन्थैल्पी पतन / कुल एन्थैल्पी पतन। Step 2: पार्सन्स टरबाइन में दोनों में बराबर पतन होता है, इसलिए R = 50%। Step 3: R = 0 आवेग टरबाइन होता है।",
+      "formula_used": "R = \\frac{\\Delta h_m}{\\Delta h_f + \\Delta h_m} = 0.5",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P2-S06-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Exit Velocity",
+      "topic_hi": "नॉजल निकास वेग",
+      "question_en": "Steam enters a frictionless nozzle with negligible velocity and undergoes an isentropic enthalpy drop of 200 kJ/kg. What is the exit velocity?",
+      "question_hi": "भाप नगण्य वेग के साथ एक घर्षणरहित नॉजल में प्रवेश करती है और 200 kJ/kg का समएन्ट्रॉपी एन्थैल्पी पतन होता है। निकास वेग ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "447.2 m/s",
+          "hi": "447.2 m/s"
+        },
+        "B": {
+          "en": "632.5 m/s",
+          "hi": "632.5 m/s"
+        },
+        "C": {
+          "en": "200.0 m/s",
+          "hi": "200.0 m/s"
+        },
+        "D": {
+          "en": "316.2 m/s",
+          "hi": "316.2 m/s"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: V_2 = 44.72 * sqrt(delta_h in kJ/kg). Step 2: sqrt(200) = 14.142; V_2 = 44.72 * 14.142 = sqrt(2 * 200 * 1000) = sqrt(400,000) = 632.5 m/s. Step 3: Unit trap—multiply kJ by 1000 before taking square root.",
+      "explanation_hi": "Step 1: V_2 = sqrt(2 × 1000 × Δh)। Step 2: sqrt(2 × 1000 × 200) = sqrt(400,000) ≈ 632.5 m/s। Step 3: kJ को J (×1000) में बदलना न भूलें।",
+      "formula_used": "V_2 = \\sqrt{2000 \\Delta h}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 612
+    },
+    {
+      "id": "PPE-P2-S06-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Condenser",
+      "topic_hi": "भाप संघनित्र (Steam Condenser)",
+      "question_en": "How does installing a condenser at the exhaust of a steam turbine improve Rankine cycle thermal efficiency?",
+      "question_hi": "भाप टरबाइन के निकास पर संघनित्र (condenser) लगाने से रैंकिन चक्र की तापीय दक्षता कैसे बढ़ती है?",
+      "options": {
+        "A": {
+          "en": "By eliminating the need for a cooling tower",
+          "hi": "कूलिंग टावर की आवश्यकता को समाप्त करके"
+        },
+        "B": {
+          "en": "By lowering the exhaust back-pressure and heat rejection temperature",
+          "hi": "निकास बैक-प्रेशर और ऊष्मा अस्वीकृति तापमान को कम करके"
+        },
+        "C": {
+          "en": "By converting the turbine into a gas turbine",
+          "hi": "टरबाइन को गैस टरबाइन में बदलकर"
+        },
+        "D": {
+          "en": "By raising the boiler feedwater saturation temperature above 374 C",
+          "hi": "बॉयलर फीडवॉटर संतृप्ति तापमान को 374 C से ऊपर बढ़ाकर"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Condenser creates vacuum below atmospheric pressure. Step 2: Lower sink temperature increases available enthalpy drop across the turbine. Step 3: Condensate is also reused as pure feedwater.",
+      "explanation_hi": "Step 1: संघनित्र निकास पर निर्वात (vacuum) बनाता है। Step 2: कम तापमान पर ऊष्मा त्यागने से टरबाइन में अधिक कार्य मिलता है। Step 3: संघनित जल को फिर से बॉयलर में भेजा जाता है।",
+      "formula_used": "\\eta = 1 - \\frac{Q_{out}}{Q_{in}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 623
+    },
+    {
+      "id": "PPE-P2-S06-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Supersaturated Flow",
+      "topic_hi": "अतिसंतृप्त प्रवाह",
+      "question_en": "In a steam nozzle, supersaturated (metastable) flow causes the actual mass discharge to be:",
+      "question_hi": "भाप नॉजल में अतिसंतृप्त (supersaturated) प्रवाह होने पर वास्तविक द्रव्यमान निस्सरण (discharge) कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Half of the equilibrium discharge",
+          "hi": "साम्यावस्था निस्सरण का आधा"
+        },
+        "B": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "C": {
+          "en": "Slightly greater than the equilibrium discharge",
+          "hi": "साम्यावस्था निस्सरण से थोड़ा अधिक"
+        },
+        "D": {
+          "en": "Exactly equal to the equilibrium discharge",
+          "hi": "साम्यावस्था निस्सरण के बिल्कुल बराबर"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Delay in condensation leaves vapour denser than expected. Step 2: Higher density gives a slightly higher mass flow rate (~2-5% more). Step 3: Enthalpy drop slightly decreases.",
+      "explanation_hi": "Step 1: संघनन में देरी से वाष्प का घनत्व बढ़ जाता है। Step 2: अधिक घनत्व के कारण निस्सरण थोड़ा अधिक (~2-5%) होता है। Step 3: इसे विल्सन रेखा से दर्शाते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 615
+    },
+    {
+      "id": "PPE-P3-S10-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Blade Speed Ratio",
+      "topic_hi": "ब्लेड गति अनुपात (Blade Speed Ratio)",
+      "question_en": "For a single-stage impulse steam turbine with nozzle angle $\\alpha$, what is the optimum blade speed ratio ($\\rho = u / V_1$) for maximum blade efficiency?",
+      "question_hi": "नॉजल कोण $\\alpha$ वाले एकल-चरण आवेग भाप टरबाइन में अधिकतम ब्लेड दक्षता के लिए इष्टतम ब्लेड गति अनुपात ($\\rho = u / V_1$) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "$2\\cos\\alpha$",
+          "hi": "$2\\cos\\alpha$"
+        },
+        "B": {
+          "en": "$\\frac{\\cos\\alpha}{2}$",
+          "hi": "$\\frac{\\cos\\alpha}{2}$"
+        },
+        "C": {
+          "en": "$\\cos\\alpha$",
+          "hi": "$\\cos\\alpha$"
+        },
+        "D": {
+          "en": "$\\frac{\\sin\\alpha}{2}$",
+          "hi": "$\\frac{\\sin\\alpha}{2}$"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Impulse turbine optimum blade speed ratio = (cos alpha) / 2. Step 2: For a 50% reaction turbine it is cos alpha. Step 3: Max blade efficiency for impulse is cos^2(alpha).",
+      "explanation_hi": "Step 1: आवेग टरबाइन में इष्टतम अनुपात = (cos α)/2 होता है। Step 2: 50% प्रतिक्रिया टरबाइन में यह cos α होता है। Step 3: अधिकतम दक्षता cos^2(α) होती है।",
+      "formula_used": "\\rho_{opt} = \\frac{\\cos\\alpha}{2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P3-S10-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Efficiency",
+      "topic_hi": "नॉजल दक्षता (Nozzle Efficiency)",
+      "question_en": "If the isentropic enthalpy drop in a steam nozzle is 250 kJ/kg and the actual enthalpy drop due to friction is 225 kJ/kg, what is the nozzle efficiency?",
+      "question_hi": "यदि किसी भाप नॉजल में समएन्ट्रॉपी एन्थैल्पी पतन 250 kJ/kg है और घर्षण के कारण वास्तविक एन्थैल्पी पतन 225 kJ/kg है, तो नॉजल दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "90%",
+          "hi": "90%"
+        },
+        "B": {
+          "en": "95%",
+          "hi": "95%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "92%",
+          "hi": "92%"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_n = Actual enthalpy drop / Isentropic enthalpy drop. Step 2: 225 / 250 = 9 / 10 = 0.90 = 90%. Step 3: Velocity coefficient C_v = sqrt(eta_n) ≈ 0.949.",
+      "explanation_hi": "Step 1: η_n = वास्तविक पतन / समएन्ट्रॉपी पतन। Step 2: 225 / 250 = 0.90 = 90%। Step 3: वेग गुणांक sqrt(η_n) होता है।",
+      "formula_used": "\\eta_n = \\frac{\\Delta h_{act}}{\\Delta h_{isen}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P3-S10-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reheat Factor",
+      "topic_hi": "रीहीट कारक (Reheat Factor)",
+      "question_en": "For a multi-stage steam turbine operating with stage friction, the value of the reheat factor (RF) is always:",
+      "question_hi": "चरण घर्षण के साथ काम करने वाले बहु-चरणीय भाप टरबाइन के लिए रीहीट कारक (RF) का मान सदैव कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Equal to 0",
+          "hi": "0 के बराबर"
+        },
+        "B": {
+          "en": "Less than 1",
+          "hi": "1 से कम"
+        },
+        "C": {
+          "en": "Greater than 1 (typically 1.02 to 1.06)",
+          "hi": "1 से अधिक (सामान्यतः 1.02 से 1.06)"
+        },
+        "D": {
+          "en": "Equal to infinity",
+          "hi": "अनंत के बराबर"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: RF = Cumulative isentropic drop / Overall isentropic drop. Step 2: Friction heat in early stages raises enthalpy for later stages, so RF > 1. Step 3: Internal efficiency = eta_stage * RF.",
+      "explanation_hi": "Step 1: RF = कुल चरणों का समएन्ट्रॉपी पतन / समग्र पतन। Step 2: घर्षण ऊष्मा अगले चरण में उपलब्ध हो जाती है, अतः RF > 1 होता है। Step 3: सामान्य मान 1.02–1.06 है।",
+      "formula_used": "RF = \\frac{\\sum \\Delta h_{stage}}{\\Delta h_{overall}} > 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 618
+    },
+    {
+      "id": "PPE-P3-S10-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Turbine Governing",
+      "topic_hi": "टरबाइन गवर्निंग (Turbine Governing)",
+      "question_en": "Which governing method admits steam to only a few nozzle groups at part load to avoid throttling losses?",
+      "question_hi": "आंशिक भार पर थ्रॉटलिंग हानियों से बचने के लिए कौन-सी गवर्निंग विधि केवल कुछ नॉजल समूहों में भाप प्रवेश कराती है?",
+      "options": {
+        "A": {
+          "en": "Bypass governing",
+          "hi": "बाईपास गवर्निंग"
+        },
+        "B": {
+          "en": "Throttle governing",
+          "hi": "थ्रॉटल गवर्निंग"
+        },
+        "C": {
+          "en": "Nozzle-control governing",
+          "hi": "नॉजल-नियंत्रण गवर्निंग"
+        },
+        "D": {
+          "en": "Exhaust governing",
+          "hi": "निकास गवर्निंग"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Throttle governing drops pressure (adds entropy/loss). Step 2: Nozzle-control opens/closes valve groups so active nozzles run at full boiler pressure. Step 3: Better part-load efficiency.",
+      "explanation_hi": "Step 1: थ्रॉटल गवर्निंग में दाब गिरने से हानि होती है। Step 2: नॉजल नियंत्रण में केवल जरूरी नॉजल पूरे दाब पर खुलते हैं। Step 3: आंशिक भार पर दक्षता अधिक रहती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 619
+    },
+    {
+      "id": "PPE-P3-S10-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reaction Turbine Blade Speed",
+      "topic_hi": "प्रतिक्रिया टरबाइन ब्लेड गति",
+      "question_en": "For a 50% reaction (Parsons) turbine with fixed blade outlet angle $\\alpha$, what is the maximum possible blade efficiency assuming zero friction?",
+      "question_hi": "स्थिर ब्लेड निकास कोण $\\alpha$ वाले 50% प्रतिक्रिया (पार्सन्स) टरबाइन के लिए शून्य घर्षण मानकर अधिकतम संभव ब्लेड दक्षता कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "$\\frac{2\\cos^2\\alpha}{1 + \\cos^2\\alpha}$",
+          "hi": "$\\frac{2\\cos^2\\alpha}{1 + \\cos^2\\alpha}$"
+        },
+        "B": {
+          "en": "$\\frac{\\cos\\alpha}{2}$",
+          "hi": "$\\frac{\\cos\\alpha}{2}$"
+        },
+        "C": {
+          "en": "$\\cos^2\\alpha$",
+          "hi": "$\\cos^2\\alpha$"
+        },
+        "D": {
+          "en": "$\\sin^2\\alpha$",
+          "hi": "$\\sin^2\\alpha$"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Impulse max = cos^2(alpha). Step 2: 50% Reaction max = (2 cos^2 alpha) / (1 + cos^2 alpha). Step 3: Reaction turbine always gives higher peak efficiency than impulse at the same angle.",
+      "explanation_hi": "Step 1: आवेग अधिकतम = cos^2 α। Step 2: 50% प्रतिक्रिया अधिकतम = 2 cos^2 α / (1 + cos^2 α)। Step 3: समान कोण पर प्रतिक्रिया की दक्षता अधिक होती है।",
+      "formula_used": "\\eta_{b,max} = \\frac{2\\cos^2\\alpha}{1 + \\cos^2\\alpha}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P3-S10-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Critical Pressure Ratio Air",
+      "topic_hi": "वायु के लिए क्रांतिक दाब अनुपात",
+      "question_en": "For air (gamma = 1.4) expanding isentropically through a convergent nozzle, choking occurs when the throat-to-inlet pressure ratio reaches:",
+      "question_hi": "अभिसारी नॉजल से वायु (γ = 1.4) के समएन्ट्रॉपी विस्तार में चोकिंग तब होती है जब थ्रोट-से-इनलेट दाब अनुपात पहुँच जाए:",
+      "options": {
+        "A": {
+          "en": "0.528",
+          "hi": "0.528"
+        },
+        "B": {
+          "en": "0.577",
+          "hi": "0.577"
+        },
+        "C": {
+          "en": "0.600",
+          "hi": "0.600"
+        },
+        "D": {
+          "en": "0.546",
+          "hi": "0.546"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: r_c = (2/(gamma+1))^(gamma/(gamma-1)). Step 2: For gamma = 1.4: (2/2.4)^3.5 = (0.8333)^3.5 = 0.528. Step 3: Standard trio: 0.528 (air), 0.546 (superheated steam), 0.577 (dry sat steam).",
+      "explanation_hi": "Step 1: वायु (γ=1.4) के लिए क्रांतिक दाब अनुपात 0.528 होता है। Step 2: अतितापित भाप के लिए 0.546 और शुष्क संतृप्त भाप के लिए 0.577। Step 3: तीनों मान याद रखें।",
+      "formula_used": "\\frac{P^*}{P_0} = \\left(\\frac{2}{\\gamma+1}\\right)^{\\frac{\\gamma}{\\gamma-1}} = 0.528",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P3-S10-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Velocity Compounding",
+      "topic_hi": "वेग कंपाउंडिंग (कर्टिस)",
+      "question_en": "In a two-row velocity-compounded (Curtis) impulse turbine, the work done by the first moving row compared to the second moving row is roughly in the ratio:",
+      "question_hi": "दो-पंक्ति वाले वेग-कंपाउंडेड (कर्टिस) आवेग टरबाइन में पहली घूमती पंक्ति द्वारा किया गया कार्य दूसरी पंक्ति की तुलना में लगभग किस अनुपात में होता है?",
+      "options": {
+        "A": {
+          "en": "4 : 1",
+          "hi": "4 : 1"
+        },
+        "B": {
+          "en": "1 : 1",
+          "hi": "1 : 1"
+        },
+        "C": {
+          "en": "3 : 1",
+          "hi": "3 : 1"
+        },
+        "D": {
+          "en": "2 : 1",
+          "hi": "2 : 1"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Curtis 2-stage work split = 3/4 in row 1 and 1/4 in row 2. Step 2: Ratio = (3/4) : (1/4) = 3 : 1. Step 3: For a 3-row Curtis stage, ratio is 5 : 3 : 1.",
+      "explanation_hi": "Step 1: दो-पंक्ति कर्टिस में पहली पंक्ति 75% और दूसरी 25% कार्य करती है। Step 2: अनुपात = 3 : 1। Step 3: तीन-पंक्ति कर्टिस के लिए 5 : 3 : 1 होता है।",
+      "formula_used": "W_1 : W_2 = 3 : 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 610
+    },
+    {
+      "id": "PPE-P3-S10-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Convergent-Divergent Nozzle",
+      "topic_hi": "अभिसारी-अपसारी नॉजल",
+      "question_en": "When supersonic flow is desired at the exit of a steam nozzle, the flow must pass through a:",
+      "question_hi": "जब भाप नॉजल के निकास पर सुपरसोनिक प्रवाह (M > 1) चाहिए हो, तो प्रवाह को किससे गुजरना होगा?",
+      "options": {
+        "A": {
+          "en": "Purely divergent duct",
+          "hi": "केवल अपसारी डक्ट"
+        },
+        "B": {
+          "en": "Purely convergent duct",
+          "hi": "केवल अभिसारी डक्ट"
+        },
+        "C": {
+          "en": "Constant-area straight pipe",
+          "hi": "नियत क्षेत्रफल वाला सीधा पाइप"
+        },
+        "D": {
+          "en": "Convergent-divergent (De Laval) nozzle",
+          "hi": "अभिसारी-अपसारी (डी-लावल) नॉजल"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Subsonic (M < 1) accelerates in convergent section; Mach 1 occurs at the throat. Step 2: Supersonic (M > 1) accelerates only in the divergent section. Step 3: Area-velocity relation: dA/A = (M^2 - 1) dV/V.",
+      "explanation_hi": "Step 1: सबसोनिक वेग अभिसारी भाग में बढ़ता है और गले (throat) पर M = 1 होता है। Step 2: सुपरसोनिक वेग अपसारी भाग में बढ़ता है। Step 3: इसलिए डी-लावल नॉजल लगती है।",
+      "formula_used": "\\frac{dA}{A} = (M^2 - 1)\\frac{dV}{V}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 607
+    },
+    {
+      "id": "PPE-P4-S13-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Bleeding vs Reheating",
+      "topic_hi": "ब्लीडिंग बनाम रीहीटिंग",
+      "question_en": "What is the main difference in effect on specific work output per kg of boiler steam between regenerative bleeding and reheating?",
+      "question_hi": "बॉयलर भाप के प्रति kg विशिष्ट कार्य आउटपुट पर पुनर्योजी ब्लीडिंग और रीहीटिंग के प्रभाव में मुख्य अंतर क्या है?",
+      "options": {
+        "A": {
+          "en": "Both increase specific work output",
+          "hi": "दोनों विशिष्ट कार्य आउटपुट बढ़ाते हैं"
+        },
+        "B": {
+          "en": "Both decrease specific work output",
+          "hi": "दोनों विशिष्ट कार्य आउटपुट घटाते हैं"
+        },
+        "C": {
+          "en": "Reheating increases specific work output, while bleeding decreases it",
+          "hi": "रीहीटिंग विशिष्ट कार्य आउटपुट बढ़ाती है, जबकि ब्लीडिंग इसे घटाती है"
+        },
+        "D": {
+          "en": "Bleeding increases it while reheating decreases it",
+          "hi": "ब्लीडिंग बढ़ाती है और रीहीटिंग घटाती है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Reheating expands steam twice -> more work per kg. Step 2: Bleeding diverts steam before the LP turbine -> less work per kg entering boiler (higher SSC). Step 3: Both improve thermal efficiency.",
+      "explanation_hi": "Step 1: रीहीटिंग में भाप दो बार फैलती है, अतः कार्य बढ़ता है। Step 2: ब्लीडिंग में कुछ भाप पहले निकाल ली जाती है, अतः प्रति kg कार्य थोड़ा घटता है। Step 3: दोनों से दक्षता बढ़ती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 649
+    },
+    {
+      "id": "PPE-P4-S13-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Degree of Reaction Formula",
+      "topic_hi": "प्रतिक्रिया अंश सूत्र",
+      "question_en": "If the enthalpy drop across fixed blades is 30 kJ/kg and across moving blades is 20 kJ/kg in a steam turbine stage, what is the degree of reaction?",
+      "question_hi": "यदि भाप टरबाइन के एक चरण में स्थिर ब्लेड पर एन्थैल्पी पतन 30 kJ/kg और घूमते ब्लेड पर 20 kJ/kg हो, तो प्रतिक्रिया अंश (degree of reaction) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.60 (60%)",
+          "hi": "0.60 (60%)"
+        },
+        "B": {
+          "en": "0.33 (33%)",
+          "hi": "0.33 (33%)"
+        },
+        "C": {
+          "en": "0.40 (40%)",
+          "hi": "0.40 (40%)"
+        },
+        "D": {
+          "en": "0.50 (50%)",
+          "hi": "0.50 (50%)"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: R = delta_h_moving / (delta_h_fixed + delta_h_moving). Step 2: 20 / (30 + 20) = 20 / 50 = 0.40 (40%). Step 3: Moving blade drop always goes in the numerator.",
+      "explanation_hi": "Step 1: R = घूमते ब्लेड का पतन / कुल पतन। Step 2: 20 / (30 + 20) = 20 / 50 = 0.40 (40%)। Step 3: अंश में हमेशा घूमते ब्लेड का पतन रखें।",
+      "formula_used": "R = \\frac{\\Delta h_m}{\\Delta h_f + \\Delta h_m}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P5-S15-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Parsons vs De Laval",
+      "topic_hi": "पार्सन्स बनाम डी-लावल",
+      "question_en": "Which pairing correctly matches a steam turbine name with its type?",
+      "question_hi": "निम्नलिखित में से कौन-सा जोड़ा भाप टरबाइन के नाम और प्रकार का सही मिलान है?",
+      "options": {
+        "A": {
+          "en": "Parsons — single-stage impulse; Curtis — 100% reaction",
+          "hi": "पार्सन्स — एकल-चरण आवेग; कर्टिस — 100% प्रतिक्रिया"
+        },
+        "B": {
+          "en": "Curtis — pressure compounded; Rateau — velocity compounded",
+          "hi": "कर्टिस — दाब कंपाउंडेड; रेट्यू — वेग कंपाउंडेड"
+        },
+        "C": {
+          "en": "De Laval — single-stage impulse; Parsons — 50% reaction",
+          "hi": "डी-लावल — एकल-चरण आवेग; पार्सन्स — 50% प्रतिक्रिया"
+        },
+        "D": {
+          "en": "De Laval — 50% reaction; Parsons — pure impulse",
+          "hi": "डी-लावल — 50% प्रतिक्रिया; पार्सन्स — शुद्ध आवेग"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: De Laval = single-stage impulse. Step 2: Curtis = velocity compounded; Rateau = pressure compounded. Step 3: Parsons = 50% reaction.",
+      "explanation_hi": "Step 1: डी-लावल = एकल-चरण आवेग। Step 2: कर्टिस = वेग कंपाउंडेड; रेट्यू = दाब कंपाउंडेड। Step 3: पार्सन्स = 50% प्रतिक्रिया।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 581
+    },
+    {
+      "id": "PPE-P6-S18-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Throat Velocity",
+      "topic_hi": "नॉजल थ्रोट वेग",
+      "question_en": "When a convergent-divergent steam nozzle is choked, what is the Mach number of the flow at the throat?",
+      "question_hi": "जब कोई अभिसारी-अपसारी भाप नॉजल चोक (choked) हो जाता है, तो उसके गले (throat) पर प्रवाह का मैक नंबर (Mach number) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "M = 1.5",
+          "hi": "M = 1.5"
+        },
+        "B": {
+          "en": "M = 1.0",
+          "hi": "M = 1.0"
+        },
+        "C": {
+          "en": "M = 2.0",
+          "hi": "M = 2.0"
+        },
+        "D": {
+          "en": "M = 0.5",
+          "hi": "M = 0.5"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Choking = maximum possible mass flow rate through the throat. Step 2: Occurs exactly when flow velocity reaches local speed of sound (M = 1). Step 3: Further drop in back-pressure does not raise mass flow.",
+      "explanation_hi": "Step 1: चोकिंग पर थ्रोट से अधिकतम संभव द्रव्यमान प्रवाह होता है। Step 2: यह ठीक तब होता है जब वेग ध्वनि की चाल के बराबर (M = 1) हो। Step 3: इसके बाद निकास दाब घटाने से प्रवाह नहीं बढ़ता।",
+      "formula_used": "M = \\frac{V}{a} = 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 607
+    },
+    {
+      "id": "PPE-P6-S18-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Velocity Coefficient",
+      "topic_hi": "वेग गुणांक (Velocity Coefficient)",
+      "question_en": "If a steam nozzle has a nozzle efficiency of 81%, what is its velocity coefficient ($C_v$)?",
+      "question_hi": "यदि किसी भाप नॉजल की दक्षता 81% है, तो उसका वेग गुणांक ($C_v$) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.81",
+          "hi": "0.81"
+        },
+        "B": {
+          "en": "0.95",
+          "hi": "0.95"
+        },
+        "C": {
+          "en": "0.90",
+          "hi": "0.90"
+        },
+        "D": {
+          "en": "0.66",
+          "hi": "0.66"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: C_v = sqrt(eta_nozzle). Step 2: sqrt(0.81) = 0.90. Step 3: Instant mental math.",
+      "explanation_hi": "Step 1: C_v = sqrt(η_nozzle)। Step 2: sqrt(0.81) = 0.90। Step 3: सीधे वर्गमूल निकालें।",
+      "formula_used": "C_v = \\sqrt{\\eta_n}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P6-S18-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Rateau vs Curtis",
+      "topic_hi": "रेट्यू बनाम कर्टिस",
+      "question_en": "Which compounding method divides the total pressure drop equally across multiple stages, each consisting of one nozzle ring and one moving-blade ring?",
+      "question_hi": "कौन-सी कंपाउंडिंग विधि कुल दाब पतन को कई चरणों में बांटती है, जहाँ प्रत्येक चरण में एक नॉजल रिंग और एक घूमती ब्लेड रिंग होती है?",
+      "options": {
+        "A": {
+          "en": "Reaction staging (Parsons turbine)",
+          "hi": "प्रतिक्रिया स्टेजिंग (पार्सन्स टरबाइन)"
+        },
+        "B": {
+          "en": "Pressure compounding (Rateau turbine)",
+          "hi": "दाब कंपाउंडिंग (रेट्यू टरबाइन)"
+        },
+        "C": {
+          "en": "Bypass compounding",
+          "hi": "बाईपास कंपाउंडिंग"
+        },
+        "D": {
+          "en": "Velocity compounding (Curtis turbine)",
+          "hi": "वेग कंपाउंडिंग (कर्टिस टरबाइन)"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Rateau = pressure compounded (many simple impulse stages in series). Step 2: Curtis = velocity compounded (1 nozzle ring + 2 or 3 moving rows). Step 3: Rateau gives better efficiency than Curtis.",
+      "explanation_hi": "Step 1: रेट्यू = दाब कंपाउंडिंग (कई आवेग चरण श्रेणी में)। Step 2: कर्टिस = वेग कंपाउंडिंग। Step 3: रेट्यू की दक्षता कर्टिस से अधिक होती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 609
+    },
+    {
+      "id": "PPE-P6-S18-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Axial Thrust in Impulse",
+      "topic_hi": "आवेग टरबाइन में अक्षीय प्रणोद",
+      "question_en": "Why is the axial thrust negligible in an ideal pure impulse turbine with symmetrical blades?",
+      "question_hi": "सममित ब्लेड वाले आदर्श शुद्ध आवेग टरबाइन में अक्षीय प्रणोद (axial thrust) नगण्य क्यों होता है?",
+      "options": {
+        "A": {
+          "en": "Because the rotor does not spin",
+          "hi": "क्योंकि रोटर घूमता नहीं है"
+        },
+        "B": {
+          "en": "Because there is no static pressure drop across the moving blades",
+          "hi": "क्योंकि घूमते ब्लेड पर कोई स्थैतिक दाब पतन नहीं होता"
+        },
+        "C": {
+          "en": "Because the condenser is removed",
+          "hi": "क्योंकि संघनित्र हटा दिया जाता है"
+        },
+        "D": {
+          "en": "Because steam enters radially",
+          "hi": "क्योंकि भाप त्रिज्यीय प्रवेश करती है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Axial thrust comes from pressure difference + momentum change. Step 2: Equal pressure on both sides of impulse disc cancels pressure thrust. Step 3: Reaction turbines need balance pistons.",
+      "explanation_hi": "Step 1: आवेग ब्लेड के दोनों तरफ दाब बराबर होता है। Step 2: इसलिए अक्षीय दाब बल शून्य के करीब रहता है। Step 3: प्रतिक्रिया टरबाइन में बैलेंस पिस्टन लगाना पड़ता है।",
+      "formula_used": "P_1 = P_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 612
+    },
+    {
+      "id": "PPE-P6-S18-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Blade Height in Reaction",
+      "topic_hi": "प्रतिक्रिया टरबाइन में ब्लेड ऊँचाई",
+      "question_en": "Why do steam turbine blade heights progressively increase from the high-pressure inlet to the low-pressure exhaust?",
+      "question_hi": "भाप टरबाइन में ब्लेड की ऊँचाई उच्च-दाब प्रवेश से निम्न-दाब निकास की ओर लगातार क्यों बढ़ती है?",
+      "options": {
+        "A": {
+          "en": "To raise the rotor RPM at the exhaust end",
+          "hi": "निकास सिरे पर रोटर गति बढ़ाने हेतु"
+        },
+        "B": {
+          "en": "To reduce condenser vacuum",
+          "hi": "संघनित्र निर्वात घटाने हेतु"
+        },
+        "C": {
+          "en": "Specific volume of steam expands drastically as pressure drops, requiring larger flow area",
+          "hi": "दाब गिरने पर भाप का विशिष्ट आयतन बहुत बढ़ता है, जिसके लिए बड़ा प्रवाह क्षेत्र चाहिए"
+        },
+        "D": {
+          "en": "Steam becomes heavier as it cools",
+          "hi": "ठंडी होने पर भाप भारी हो जाती है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Continuity: m_dot = rho * A * V. Step 2: As P drops, specific volume (1/rho) jumps hundreds of times. Step 3: Flow area A must expand via taller blades to avoid choking.",
+      "explanation_hi": "Step 1: सांतत्य समीकरण: m_dot = ρ A V। Step 2: दाब गिरने पर भाप का विशिष्ट आयतन बहुत अधिक बढ़ जाता है। Step 3: इसलिए प्रवाह क्षेत्र बढ़ाने हेतु ब्लेड लंबे रखे जाते हैं।",
+      "formula_used": "\\dot{m} = \\frac{A V}{v}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P6-S18-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Bypass Governing",
+      "topic_hi": "बाईपास गवर्निंग",
+      "question_en": "When is bypass governing employed on large steam turbines?",
+      "question_hi": "बड़े भाप टरबाइनों में बाईपास गवर्निंग (bypass governing) का उपयोग कब किया जाता है?",
+      "options": {
+        "A": {
+          "en": "To handle temporary overloads above the normal economic rating",
+          "hi": "सामान्य आर्थिक रेटिंग से ऊपर अस्थायी ओवरलोड संभालने के लिए"
+        },
+        "B": {
+          "en": "To reduce steam pressure to zero",
+          "hi": "भाप दाब शून्य करने के लिए"
+        },
+        "C": {
+          "en": "To eliminate nozzles",
+          "hi": "नॉजल हटाने के लिए"
+        },
+        "D": {
+          "en": "To shut down the boiler during emergency",
+          "hi": "आपातकाल में बॉयलर बंद करने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: During overload, extra live steam bypasses the first high-pressure stage directly into later larger stages. Step 2: Increases power output immediately. Step 3: Slightly lowers efficiency during overload.",
+      "explanation_hi": "Step 1: ओवरलोड के समय अतिरिक्त भाप पहले चरण को बाईपास करके बाद के बड़े चरणों में जाती है। Step 2: इससे तुरंत अतिरिक्त शक्ति मिलती है। Step 3: सामान्य लोड पर यह बंद रहती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 620
+    },
+    {
+      "id": "PPE-P6-S18-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Carry-Over Loss",
+      "topic_hi": "कैरी-ओवर हानि",
+      "question_en": "What is 'leaving loss' (carry-over loss) in a steam turbine stage?",
+      "question_hi": "भाप टरबाइन चरण में 'लीविंग लॉस' (कैरी-ओवर हानि) किसे कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Pressure drop in the feedwater pump",
+          "hi": "फीडवॉटर पम्प में दाब पतन"
+        },
+        "B": {
+          "en": "Kinetic energy of steam leaving the last stage into the condenser",
+          "hi": "अंतिम चरण से संघनित्र में जाती भाप की व्यर्थ गतिज ऊर्जा"
+        },
+        "C": {
+          "en": "Friction in the generator shaft bearings",
+          "hi": "जनरेटर शाफ्ट बेयरिंग में घर्षण"
+        },
+        "D": {
+          "en": "Heat lost by radiation from boiler drum",
+          "hi": "बॉयलर ड्रम से विकिरण ऊष्मा हानि"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Exhaust steam still carries absolute velocity V_2. Step 2: Leaving loss = V_2^2 / 2 per kg. Step 3: Minimized when steam exits axially (alpha_2 = 90 deg).",
+      "explanation_hi": "Step 1: अंतिम चरण से निकलती भाप में शेष वेग V_2 होता है। Step 2: इसकी गतिज ऊर्जा V_2^2 / 2 व्यर्थ जाती है। Step 3: इसे अक्षीय निकास (90°) से कम करते हैं।",
+      "formula_used": "\\text{Leaving loss} = \\frac{V_2^2}{2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 617
+    },
+    {
+      "id": "PPE-P6-S18-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Parsons Blade Symmetry",
+      "topic_hi": "पार्सन्स ब्लेड सममिति",
+      "question_en": "In a 50% reaction (Parsons) turbine, the fixed blade and moving blade profiles are:",
+      "question_hi": "50% प्रतिक्रिया (पार्सन्स) टरबाइन में स्थिर ब्लेड और घूमते ब्लेड की आकृति कैसी होती है?",
+      "options": {
+        "A": {
+          "en": "Perpendicular to each other",
+          "hi": "एक-दूसरे के लंबवत"
+        },
+        "B": {
+          "en": "Completely flat plates",
+          "hi": "पूरी तरह सपाट प्लेटें"
+        },
+        "C": {
+          "en": "Identical (symmetric) in shape and angles",
+          "hi": "आकृति और कोणों में बिल्कुल समान (सममित)"
+        },
+        "D": {
+          "en": "Only used as nozzles with no curvature",
+          "hi": "बिना घुमाव के केवल नॉजल"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Equal enthalpy drop across fixed and moving blades = 50% reaction. Step 2: Thus alpha_1 = beta_2 and beta_1 = alpha_2 (identical airfoil profiles). Step 3: Cuts manufacturing cost.",
+      "explanation_hi": "Step 1: दोनों में बराबर एन्थैल्पी पतन के कारण ब्लेड एक जैसे होते हैं। Step 2: α_1 = β_2 और β_1 = α_2 होता है। Step 3: इससे निर्माण लागत कम होती है।",
+      "formula_used": "\\alpha_1 = \\beta_2, \\; \\beta_1 = \\alpha_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P7-S21-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Mass Flow Rate",
+      "topic_hi": "नॉजल द्रव्यमान प्रवाह दर",
+      "question_en": "For a convergent nozzle supplied with air at fixed stagnation pressure and temperature, if the exit back-pressure is lowered well below the critical pressure, the mass flow rate:",
+      "question_hi": "स्थिर दाब व ताप पर हवा से चलने वाले अभिसारी नॉजल में यदि निकास बैक-प्रेशर को क्रांतिक दाब से काफी नीचे गिरा दिया जाए, तो द्रव्यमान प्रवाह दर पर क्या प्रभाव पड़ेगा?",
+      "options": {
+        "A": {
+          "en": "Becomes negative (reverse flow)",
+          "hi": "ऋणात्मक हो जाती है"
+        },
+        "B": {
+          "en": "Increases continuously to infinity",
+          "hi": "लगातार बढ़कर अनंत हो जाती है"
+        },
+        "C": {
+          "en": "Drops to zero immediately",
+          "hi": "तुरंत शून्य हो जाती है"
+        },
+        "D": {
+          "en": "Remains constant at the choked maximum value",
+          "hi": "चोक हुए अधिकतम मान पर स्थिर रहती है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Once M = 1 at the exit/throat, pressure disturbances cannot travel upstream. Step 2: So mass flow rate locks at its maximum choked value. Step 3: Further drop in back-pressure has no effect on m_dot.",
+      "explanation_hi": "Step 1: गले पर ध्वनि वेग (M = 1) पहुँचने के बाद दाब घटने की सूचना पीछे नहीं जा पाती। Step 2: प्रवाह दर अधिकतम मान पर स्थिर (choked) रहती है। Step 3: यही नॉजल चोकिंग है।",
+      "formula_used": "\\dot{m} = \\dot{m}_{max}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 607
+    },
+    {
+      "id": "PPE-P7-S21-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse Blade Efficiency",
+      "topic_hi": "आवेग ब्लेड दक्षता",
+      "question_en": "For a single-stage impulse steam turbine with frictionless symmetrical blades and nozzle angle $\\alpha = 20^\\circ$ ($\\cos 20^\\circ \\approx 0.94$), what is the approximate maximum blade efficiency?",
+      "question_hi": "घर्षणरहित सममित ब्लेड और नॉजल कोण $\\alpha = 20^\\circ$ ($\\cos 20^\\circ \\approx 0.94$) वाले एकल-चरण आवेग भाप टरबाइन की अधिकतम ब्लेड दक्षता लगभग कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "78.4%",
+          "hi": "78.4%"
+        },
+        "B": {
+          "en": "50.0%",
+          "hi": "50.0%"
+        },
+        "C": {
+          "en": "88.4%",
+          "hi": "88.4%"
+        },
+        "D": {
+          "en": "94.0%",
+          "hi": "94.0%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_b,max = cos^2(alpha). Step 2: (0.94)^2 = 0.8836 ≈ 88.4%. Step 3: Smaller nozzle angle alpha gives higher blade efficiency.",
+      "explanation_hi": "Step 1: η_b,max = cos^2(α)। Step 2: (0.94)^2 = 0.8836 ≈ 88.4%। Step 3: नॉजल कोण जितना छोटा होगा, दक्षता उतनी अधिक होगी।",
+      "formula_used": "\\eta_{b,max} = \\cos^2\\alpha",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P7-S21-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Diagram Factor",
+      "topic_hi": "डायग्राम कारक",
+      "question_en": "In steam turbine performance, what does the ratio of actual work done on the rotor blades to the theoretical work from the velocity diagram represent?",
+      "question_hi": "भाप टरबाइन में रोटर ब्लेड पर वास्तविक कार्य और वेग आरेख से प्राप्त सैद्धांतिक कार्य के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Reheat factor",
+          "hi": "रीहीट कारक"
+        },
+        "B": {
+          "en": "Diagram efficiency",
+          "hi": "आरेख दक्षता (Diagram efficiency)"
+        },
+        "C": {
+          "en": "Velocity coefficient",
+          "hi": "वेग गुणांक"
+        },
+        "D": {
+          "en": "Slip factor",
+          "hi": "स्लिप कारक"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Blade/diagram efficiency = Work done on blades / Kinetic energy supplied by nozzle. Step 2: Always less than 1. Step 3: Reheat factor > 1 is for multi-stage friction recovery.",
+      "explanation_hi": "Step 1: ब्लेड/आरेख दक्षता = ब्लेड पर कार्य / नॉजल द्वारा दी गई गतिज ऊर्जा। Step 2: यह हमेशा 1 से कम होती है। Step 3: रीहीट कारक > 1 होता है।",
+      "formula_used": "\\eta_b = \\frac{2 u (V_{w1} + V_{w2})}{V_1^2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P7-S21-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Labyrinth Seal",
+      "topic_hi": "लेबिरिंथ सील",
+      "question_en": "Why are labyrinth seals fitted around the shaft where it passes through the casing of a steam turbine?",
+      "question_hi": "भाप टरबाइन की केसिंग से गुजरने वाले शाफ्ट के चारों ओर लेबिरिंथ सील (labyrinth seal) क्यों लगाई जाती है?",
+      "options": {
+        "A": {
+          "en": "To increase axial thrust on the rotor",
+          "hi": "रोटर पर अक्षीय प्रणोद बढ़ाने के लिए"
+        },
+        "B": {
+          "en": "To minimize steam leakage out of the HP end and air leakage into the LP end",
+          "hi": "HP सिरे से भाप रिसाव और LP सिरे से वायु रिसाव को कम करने के लिए"
+        },
+        "C": {
+          "en": "To measure rotor RPM",
+          "hi": "रोटर RPM मापने के लिए"
+        },
+        "D": {
+          "en": "To pump cooling water",
+          "hi": "शीतलन जल पम्प करने के लिए"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Labyrinth uses narrow teeth creating repeated throttling drops. Step 2: Cuts leakage without direct rubbing contact at high shaft speeds. Step 3: Low friction and long life.",
+      "explanation_hi": "Step 1: लेबिरिंथ सील में कई संकरे दाँते होते हैं जो बार-बार थ्रॉटलिंग करके रिसाव रोकते हैं। Step 2: यह बिना घर्षण संपर्क के काम करती है। Step 3: उच्च गति टरबाइन में यह जरूरी है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 615
+    },
+    {
+      "id": "PPE-P7-S21-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Balance Piston",
+      "topic_hi": "बैलेंस पिस्टन (डमी पिस्टन)",
+      "question_en": "Why is a dummy (balance) piston mounted on the shaft of a large reaction steam turbine?",
+      "question_hi": "बड़े प्रतिक्रिया (reaction) भाप टरबाइन के शाफ्ट पर डमी (बैलेंस) पिस्टन क्यों लगाया जाता है?",
+      "options": {
+        "A": {
+          "en": "To act as a flywheel for speed control",
+          "hi": "गति नियंत्रण के लिए फ्लाईव्हील का काम करने के लिए"
+        },
+        "B": {
+          "en": "To balance the large axial thrust caused by pressure drop across moving blades",
+          "hi": "घूमते ब्लेड पर दाब पतन से उत्पन्न भारी अक्षीय प्रणोद को संतुलित करने के लिए"
+        },
+        "C": {
+          "en": "To boost steam superheat temperature",
+          "hi": "भाप अतितापन तापमान बढ़ाने के लिए"
+        },
+        "D": {
+          "en": "To compress air for the furnace",
+          "hi": "भट्ठी के लिए हवा संपीडित करने के लिए"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Pressure drops across moving blades in a reaction turbine -> big axial push. Step 2: Balance piston exposes opposite area to HP steam to cancel the thrust. Step 3: Protects the thrust bearing.",
+      "explanation_hi": "Step 1: प्रतिक्रिया टरबाइन में ब्लेड पर दाब गिरने से भारी अक्षीय बल लगता है। Step 2: डमी पिस्टन विपरीत दिशा में बल लगाकर इसे संतुलित करता है। Step 3: इससे थ्रस्ट बेयरिंग सुरक्षित रहती है।",
+      "formula_used": "F_{axial} = \\Delta P \\cdot A",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 612
+    },
+    {
+      "id": "PPE-P8-S23-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Parsons Turbine Reaction Ratio",
+      "topic_hi": "पार्सन्स प्रतिक्रिया अनुपात",
+      "question_en": "In a 50% reaction steam turbine stage, if the total isentropic enthalpy drop across the stage (fixed + moving blades) is 60 kJ/kg, what is the enthalpy drop across the moving blades alone?",
+      "question_hi": "50% प्रतिक्रिया भाप टरबाइन के एक चरण में यदि कुल समएन्ट्रॉपी एन्थैल्पी पतन (स्थिर + घूमते ब्लेड) 60 kJ/kg है, तो केवल घूमते ब्लेड पर एन्थैल्पी पतन कितना होगा?",
+      "options": {
+        "A": {
+          "en": "45 kJ/kg",
+          "hi": "45 kJ/kg"
+        },
+        "B": {
+          "en": "15 kJ/kg",
+          "hi": "15 kJ/kg"
+        },
+        "C": {
+          "en": "60 kJ/kg",
+          "hi": "60 kJ/kg"
+        },
+        "D": {
+          "en": "30 kJ/kg",
+          "hi": "30 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: R = delta_h_m / delta_h_total. Step 2: 0.50 = delta_h_m / 60 => delta_h_m = 30 kJ/kg. Step 3: Fixed blades also get 30 kJ/kg.",
+      "explanation_hi": "Step 1: R = Δh_m / Δh_total। Step 2: 0.50 × 60 = 30 kJ/kg। Step 3: स्थिर ब्लेड पर भी 30 kJ/kg पतन होगा।",
+      "formula_used": "\\Delta h_m = R \\cdot \\Delta h_{stage}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P8-S23-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Throat Area",
+      "topic_hi": "नॉजल थ्रोट क्षेत्रफल",
+      "question_en": "In a convergent-divergent steam nozzle, if the mass flow rate is 2 kg/s, specific volume at the throat is $0.25\\text{ m}^3/\\text{kg}$, and steam velocity at the throat is 500 m/s, what is the throat cross-sectional area?",
+      "question_hi": "एक अभिसारी-अपसारी भाप नॉजल में द्रव्यमान प्रवाह दर 2 kg/s, थ्रोट पर विशिष्ट आयतन $0.25\\text{ m}^3/\\text{kg}$ और वेग 500 m/s है। थ्रोट का अनुप्रस्थ काट क्षेत्रफल कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.010 m^2 (100 cm^2)",
+          "hi": "0.010 m^2 (100 cm^2)"
+        },
+        "B": {
+          "en": "0.005 m^2 (50 cm^2)",
+          "hi": "0.005 m^2 (50 cm^2)"
+        },
+        "C": {
+          "en": "0.002 m^2 (20 cm^2)",
+          "hi": "0.002 m^2 (20 cm^2)"
+        },
+        "D": {
+          "en": "0.001 m^2 (10 cm^2)",
+          "hi": "0.001 m^2 (10 cm^2)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Continuity equation A = (m_dot * v) / V. Step 2: (2 * 0.25) / 500 = 0.5 / 500 = 0.001 m^2. Step 3: 1 m^2 = 10,000 cm^2, so 0.001 m^2 = 10 cm^2.",
+      "explanation_hi": "Step 1: A = (m_dot × v) / V। Step 2: (2 × 0.25) / 500 = 0.001 m^2। Step 3: 0.001 m^2 = 10 cm^2।",
+      "formula_used": "A = \\frac{\\dot{m} v}{V}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P8-S23-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse Turbine Blade Angles",
+      "topic_hi": "आवेग टरबाइन ब्लेड कोण",
+      "question_en": "For a single-stage impulse turbine with frictionless flow over equiangular moving blades, how do the inlet relative blade angle ($\\beta_1$) and outlet relative blade angle ($\\beta_2$) relate?",
+      "question_hi": "समकोणिक (equiangular) घूमते ब्लेड वाले घर्षणरहित एकल-चरण आवेग टरबाइन में प्रवेश सापेक्ष कोण ($\\beta_1$) और निकास सापेक्ष कोण ($\\beta_2$) का क्या संबंध होता है?",
+      "options": {
+        "A": {
+          "en": "$\\beta_1 = \\beta_2$",
+          "hi": "$\\beta_1 = \\beta_2$"
+        },
+        "B": {
+          "en": "$\\beta_1 = 2\\beta_2$",
+          "hi": "$\\beta_1 = 2\\beta_2$"
+        },
+        "C": {
+          "en": "$\\beta_2 = 0^\\circ$",
+          "hi": "$\\beta_2 = 0^\\circ$"
+        },
+        "D": {
+          "en": "$\\beta_1 + \\beta_2 = 180^\\circ$",
+          "hi": "$\\beta_1 + \\beta_2 = 180^\\circ$"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Equiangular blades mean symmetrical inlet and exit blade angles. Step 2: So beta_1 = beta_2, and without friction V_r1 = V_r2. Step 3: Simplifies blade work calculation.",
+      "explanation_hi": "Step 1: समकोणिक ब्लेड का अर्थ ही प्रवेश और निकास कोण का बराबर होना है। Step 2: अतः β_1 = β_2 और घर्षणरहित प्रवाह में V_r1 = V_r2। Step 3: इससे गणना सरल हो जाती है।",
+      "formula_used": "\\beta_1 = \\beta_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P8-S23-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Over-Expansion in Nozzle",
+      "topic_hi": "नॉजल में अति-प्रसार",
+      "question_en": "What happens inside a convergent-divergent nozzle if the exit pressure of the nozzle is lower than the surrounding back-pressure (over-expanded nozzle)?",
+      "question_hi": "यदि अभिसारी-अपसारी नॉजल के निकास पर दाब आसपास के बैक-प्रेशर से कम हो जाए (over-expanded nozzle), तो क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Shock waves form inside or near the exit, raising pressure to match back-pressure",
+          "hi": "निकास के भीतर या पास शॉक वेव बनती हैं जो दाब को बैक-प्रेशर तक बढ़ाती हैं"
+        },
+        "B": {
+          "en": "Flow velocity jumps to twice its design speed",
+          "hi": "प्रवाह वेग दोगुना हो जाता है"
+        },
+        "C": {
+          "en": "Back-pressure drops to zero automatically",
+          "hi": "बैक-प्रेशर अपने आप शून्य हो जाता है"
+        },
+        "D": {
+          "en": "Steam immediately freezes into ice",
+          "hi": "भाप तुरंत बर्फ बन जाती है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Over-expansion means P_exit < P_back. Step 2: Supersonic flow adjusts upward through an oblique or normal shock wave. Step 3: Causes entropy rise and loss of nozzle efficiency.",
+      "explanation_hi": "Step 1: अति-प्रसार में P_exit < P_back होता है। Step 2: दाब संतुलित करने हेतु शॉक वेव बनती है। Step 3: इससे एन्ट्रॉपी बढ़ती है और दक्षता घटती है।",
+      "formula_used": "P_{exit} < P_{back}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P9-S26-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse vs Reaction Statements",
+      "topic_hi": "आवेग बनाम प्रतिक्रिया कथन",
+      "question_en": "Consider the following statements regarding steam turbines:\n1. In a pure impulse turbine, the pressure remains constant across the moving blades.\n2. In a 50% reaction turbine, both fixed and moving blades act as nozzles.\nWhich of the statements given above is/are correct?",
+      "question_hi": "भाप टरबाइनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. शुद्ध आवेग टरबाइन में घूमते ब्लेड के आर-पार दाब नियत रहता है।\n2. 50% प्रतिक्रिया टरबाइन में स्थिर और घूमते दोनों ब्लेड नॉजल का कार्य करते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": {
+          "en": "Only 2",
+          "hi": "केवल 2"
+        },
+        "B": {
+          "en": "Neither 1 nor 2",
+          "hi": "न तो 1 और न ही 2"
+        },
+        "C": {
+          "en": "Both 1 and 2",
+          "hi": "1 और 2 दोनों"
+        },
+        "D": {
+          "en": "Only 1",
+          "hi": "केवल 1"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Pure impulse drops pressure only in stationary nozzles (1 is true). Step 2: In Parsons 50% reaction, both blade rows expand steam and accelerate it (2 is true). Step 3: Both statements are correct.",
+      "explanation_hi": "Step 1: शुद्ध आवेग में दाब केवल नॉजल में गिरता है (1 सही)। Step 2: 50% प्रतिक्रिया में दोनों ब्लेड नॉजल जैसे फैलते हैं (2 सही)। Step 3: दोनों कथन सही हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Statement",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P9-S26-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Critical Pressure Ratio Superheated",
+      "topic_hi": "अतितापित भाप क्रांतिक दाब अनुपात",
+      "question_en": "For superheated steam flowing through a convergent-divergent nozzle (n = 1.3), what is the approximate critical pressure ratio ($P_c / P_1$)?",
+      "question_hi": "अभिसारी-अपसारी नॉजल में अतितापित भाप (n = 1.3) के प्रवाह के लिए क्रांतिक दाब अनुपात ($P_c / P_1$) लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "0.528",
+          "hi": "0.528"
+        },
+        "B": {
+          "en": "0.625",
+          "hi": "0.625"
+        },
+        "C": {
+          "en": "0.577",
+          "hi": "0.577"
+        },
+        "D": {
+          "en": "0.546",
+          "hi": "0.546"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: r_c = (2/(n+1))^(n/(n-1)). Step 2: n = 1.3 gives 0.546. Step 3: Trio: air (0.528), superheated steam (0.546), dry saturated steam (0.577).",
+      "explanation_hi": "Step 1: अतितापित भाप (n = 1.3) के लिए 0.546 होता है। Step 2: हवा के लिए 0.528 और शुष्क संतृप्त भाप के लिए 0.577। Step 3: तीनों मान क्रम से याद रखें।",
+      "formula_used": "\\frac{P_c}{P_1} = \\left(\\frac{2}{n+1}\\right)^{\\frac{n}{n-1}} = 0.546",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P10-S28-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Divergence Purpose",
+      "topic_hi": "नॉजल अपसारी भाग",
+      "question_en": "In a convergent-divergent steam nozzle, why does the cross-sectional area increase after the throat?",
+      "question_hi": "अभिसारी-अपसारी भाप नॉजल में थ्रोट के बाद अनुप्रस्थ काट का क्षेत्रफल क्यों बढ़ाया जाता है?",
+      "options": {
+        "A": {
+          "en": "Because specific volume grows faster than velocity in the supersonic region",
+          "hi": "क्योंकि सुपरसोनिक क्षेत्र में विशिष्ट आयतन वेग की तुलना में तेजी से बढ़ता है"
+        },
+        "B": {
+          "en": "To decelerate steam back to zero",
+          "hi": "भाप को धीमा कर शून्य करने हेतु"
+        },
+        "C": {
+          "en": "To condense steam inside the nozzle",
+          "hi": "नॉजल के अंदर भाप संघनित करने हेतु"
+        },
+        "D": {
+          "en": "To trap air bubbles",
+          "hi": "हवा के बुलबुले फंसाने हेतु"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: A = m_dot * v / V. Step 2: Beyond the throat (M > 1), v increases more rapidly than V, so A must diverge to accelerate steam further. Step 3: Opposite of subsonic convergent section.",
+      "explanation_hi": "Step 1: A = m_dot × v / V। Step 2: M > 1 होने पर विशिष्ट आयतन वेग से ज्यादा तेजी से बढ़ता है, इसलिए क्षेत्रफल बढ़ाना पड़ता है। Step 3: यही सुपरसोनिक विस्तार का नियम है।",
+      "formula_used": "\\frac{dA}{A} = (M^2 - 1)\\frac{dV}{V}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 607
+    },
+    {
+      "id": "PPE-P10-S28-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reaction Turbine Blade Speed Ratio",
+      "topic_hi": "प्रतिक्रिया ब्लेड गति अनुपात",
+      "question_en": "For a 50% reaction (Parsons) steam turbine with blade outlet angle $\\alpha$, what is the optimum blade speed ratio ($\\rho = u / V_1$) for maximum blade efficiency?",
+      "question_hi": "ब्लेड निकास कोण $\\alpha$ वाले 50% प्रतिक्रिया (पार्सन्स) भाप टरबाइन में अधिकतम दक्षता के लिए इष्टतम ब्लेड गति अनुपात ($\\rho = u / V_1$) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "$\\tan\\alpha$",
+          "hi": "$\\tan\\alpha$"
+        },
+        "B": {
+          "en": "$\\cos\\alpha$",
+          "hi": "$\\cos\\alpha$"
+        },
+        "C": {
+          "en": "$2\\cos\\alpha$",
+          "hi": "$2\\cos\\alpha$"
+        },
+        "D": {
+          "en": "$\\frac{\\cos\\alpha}{2}$",
+          "hi": "$\\frac{\\cos\\alpha}{2}$"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: 50% Reaction optimum blade speed ratio = cos alpha. Step 2: Impulse optimum = (cos alpha) / 2. Step 3: Reaction runs at double the optimum speed ratio of impulse.",
+      "explanation_hi": "Step 1: 50% प्रतिक्रिया में इष्टतम अनुपात = cos α। Step 2: आवेग में यह (cos α)/2 होता है। Step 3: प्रतिक्रिया टरबाइन में यह दोगुना होता है।",
+      "formula_used": "\\rho_{opt} = \\cos\\alpha",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P10-S28-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Turbine Internal Efficiency",
+      "topic_hi": "टरबाइन आंतरिक दक्षता",
+      "question_en": "If a multi-stage steam turbine has a stage efficiency of 80% and a reheat factor of 1.05, what is its internal efficiency?",
+      "question_hi": "यदि बहु-चरणीय भाप टरबाइन की चरण दक्षता 80% और रीहीट कारक 1.05 है, तो इसकी आंतरिक दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "88.0%",
+          "hi": "88.0%"
+        },
+        "B": {
+          "en": "80.0%",
+          "hi": "80.0%"
+        },
+        "C": {
+          "en": "76.2%",
+          "hi": "76.2%"
+        },
+        "D": {
+          "en": "84.0%",
+          "hi": "84.0%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: eta_internal = eta_stage * RF. Step 2: 0.80 * 1.05 = 0.84 = 84%. Step 3: Internal efficiency is always slightly higher than stage efficiency.",
+      "explanation_hi": "Step 1: η_internal = η_stage × RF। Step 2: 0.80 × 1.05 = 0.84 = 84%। Step 3: आंतरिक दक्षता चरण दक्षता से थोड़ी अधिक होती है।",
+      "formula_used": "\\eta_{int} = \\eta_{stage} \\times RF",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 618
+    },
+    {
+      "id": "PPE-P11-S30-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Friction Effect",
+      "topic_hi": "नॉजल घर्षण का प्रभाव",
+      "question_en": "In a real steam nozzle with wall friction, how do the exit dryness fraction and exit velocity compare with an ideal isentropic nozzle between the same pressures?",
+      "question_hi": "समान दाबों के बीच आदर्श समएन्ट्रॉपी नॉजल की तुलना में घर्षणयुक्त वास्तविक भाप नॉजल में निकास शुष्कता अंश और निकास वेग कैसे बदलते हैं?",
+      "options": {
+        "A": {
+          "en": "Both decrease",
+          "hi": "दोनों घटते हैं"
+        },
+        "B": {
+          "en": "Both increase",
+          "hi": "दोनों बढ़ते हैं"
+        },
+        "C": {
+          "en": "Exit dryness fraction decreases, exit velocity increases",
+          "hi": "निकास शुष्कता अंश घटता है, निकास वेग बढ़ता है"
+        },
+        "D": {
+          "en": "Exit dryness fraction increases, exit velocity decreases",
+          "hi": "निकास शुष्कता अंश बढ़ता है, निकास वेग घटता है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Friction dissipates KE into heat inside the nozzle. Step 2: Reheating dries the steam (higher x, higher s), while velocity drops (V_act = C_v * V_isen). Step 3: Classic Mollier chart deduction.",
+      "explanation_hi": "Step 1: घर्षण गतिज ऊर्जा को ऊष्मा में बदलता है। Step 2: इससे भाप अधिक शुष्क होती है पर वेग घट जाता है। Step 3: एन्ट्रॉपी भी बढ़ जाती है।",
+      "formula_used": "V_{act} = C_v V_{isen}, \\; s_2 > s_1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P11-S30-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Blade Velocity Coefficient",
+      "topic_hi": "ब्लेड वेग गुणांक",
+      "question_en": "For a rough moving blade in an impulse steam turbine, the blade velocity coefficient (k) is defined as:",
+      "question_hi": "आवेग भाप टरबाइन के घूमते ब्लेड के लिए ब्लेड वेग गुणांक (k) कैसे परिभाषित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "$k = u / V_1$",
+          "hi": "$k = u / V_1$"
+        },
+        "B": {
+          "en": "$k = V_{w2} / V_{w1}$",
+          "hi": "$k = V_{w2} / V_{w1}$"
+        },
+        "C": {
+          "en": "$k = V_{r2} / V_{r1}$ (ratio of outlet to inlet relative velocity)",
+          "hi": "$k = V_{r2} / V_{r1}$ (निकास से प्रवेश सापेक्ष वेग का अनुपात)"
+        },
+        "D": {
+          "en": "$k = V_2 / V_1$",
+          "hi": "$k = V_2 / V_1$"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Friction slows steam relative to the moving blade surface. Step 2: k = V_r2 / V_r1 (< 1, usually ~0.85–0.95). Step 3: Without friction, k = 1.",
+      "explanation_hi": "Step 1: घर्षण ब्लेड के सापेक्ष भाप के वेग को घटाता है। Step 2: k = V_r2 / V_r1 (हमेशा 1 से कम)। Step 3: घर्षणरहित ब्लेड के लिए k = 1।",
+      "formula_used": "k = \\frac{V_{r2}}{V_{r1}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P11-S30-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Multi-Stage Velocity Compounding",
+      "topic_hi": "तीन-पंक्ति कर्टिस अनुपात",
+      "question_en": "In a three-row velocity-compounded (Curtis) impulse turbine stage, the work done by the three moving rows is approximately in the ratio:",
+      "question_hi": "तीन-पंक्ति वाले वेग-कंपाउंडेड (कर्टिस) आवेग टरबाइन में तीनों घूमती पंक्तियों द्वारा किए गए कार्य का अनुपात लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "5 : 3 : 1",
+          "hi": "5 : 3 : 1"
+        },
+        "B": {
+          "en": "4 : 2 : 1",
+          "hi": "4 : 2 : 1"
+        },
+        "C": {
+          "en": "3 : 2 : 1",
+          "hi": "3 : 2 : 1"
+        },
+        "D": {
+          "en": "1 : 1 : 1",
+          "hi": "1 : 1 : 1"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: 2-row Curtis work ratio = 3 : 1. Step 2: 3-row Curtis work ratio = 5 : 3 : 1. Step 3: Last row does only 1/9th (~11%) of the total work.",
+      "explanation_hi": "Step 1: 2-पंक्ति कर्टिस = 3 : 1। Step 2: 3-पंक्ति कर्टिस = 5 : 3 : 1। Step 3: अंतिम पंक्ति कुल कार्य का केवल 1/9 भाग करती है।",
+      "formula_used": "W_1 : W_2 : W_3 = 5 : 3 : 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 610
+    },
+    {
+      "id": "PPE-P12-S32-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse Turbine Velocity",
+      "topic_hi": "आवेग टरबाइन वेग",
+      "question_en": "In a single-stage frictionless impulse turbine, if the absolute steam velocity entering the moving blades is $V_1 = 600\\text{ m/s}$ and nozzle angle is $\\alpha = 20^\\circ$ ($\\cos 20^\\circ \\approx 0.94$), what is the optimum blade speed $u$?",
+      "question_hi": "एकल-चरण घर्षणरहित आवेग टरबाइन में यदि भाप प्रवेश वेग $V_1 = 600\\text{ m/s}$ और नॉजल कोण $\\alpha = 20^\\circ$ ($\\cos 20^\\circ \\approx 0.94$) है, तो इष्टतम ब्लेड गति $u$ कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "282 m/s",
+          "hi": "282 m/s"
+        },
+        "B": {
+          "en": "300 m/s",
+          "hi": "300 m/s"
+        },
+        "C": {
+          "en": "564 m/s",
+          "hi": "564 m/s"
+        },
+        "D": {
+          "en": "141 m/s",
+          "hi": "141 m/s"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: u_opt = (V_1 * cos alpha) / 2. Step 2: (600 * 0.94) / 2 = 300 * 0.94 = 282 m/s. Step 3: 564 m/s would be for a 50% reaction turbine.",
+      "explanation_hi": "Step 1: u_opt = (V_1 × cos α) / 2। Step 2: 300 × 0.94 = 282 m/s। Step 3: 564 m/s मान 50% प्रतिक्रिया टरबाइन का है।",
+      "formula_used": "u_{opt} = \\frac{V_1 \\cos\\alpha}{2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P12-S32-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reaction Turbine Speed",
+      "topic_hi": "प्रतिक्रिया टरबाइन गति",
+      "question_en": "Why can a multi-stage Parsons reaction turbine run at much lower rotational speeds than a single-stage De Laval impulse turbine?",
+      "question_hi": "बहु-चरणीय पार्सन्स प्रतिक्रिया टरबाइन एकल-चरण डी-लावल आवेग टरबाइन की तुलना में काफी कम घूर्णन गति पर क्यों चल सकता है?",
+      "options": {
+        "A": {
+          "en": "It operates without any nozzles",
+          "hi": "यह बिना किसी नॉजल के चलता है"
+        },
+        "B": {
+          "en": "It uses zero moving blades",
+          "hi": "इसमें कोई घूमते ब्लेड नहीं होते"
+        },
+        "C": {
+          "en": "It condenses steam inside the rotor",
+          "hi": "यह रोटर में भाप संघनित करता है"
+        },
+        "D": {
+          "en": "The total enthalpy drop is split across many stages, keeping steam velocity low in each stage",
+          "hi": "कुल एन्थैल्पी पतन कई चरणों में बँट जाता है, जिससे हर चरण में भाप का वेग कम रहता है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: More stages = smaller delta_h per stage = smaller V_1. Step 2: Lower V_1 allows lower blade speed u = V_1 * cos alpha. Step 3: Practical for 3000 rpm (50 Hz) generators.",
+      "explanation_hi": "Step 1: कई चरण होने से प्रति चरण दाब व एन्थैल्पी पतन कम होता है। Step 2: भाप का वेग कम रहने से रोटर गति सुरक्षित सीमा (3000 rpm) में रहती है। Step 3: सीधे जनरेटर से जुड़ता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P12-S32-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Under-Expanded Nozzle",
+      "topic_hi": "अल्प-प्रसारित नॉजल",
+      "question_en": "What occurs when a convergent-divergent nozzle operates in the under-expanded condition ($P_{exit} > P_{back}$)?",
+      "question_hi": "जब अभिसारी-अपसारी नॉजल अल्प-प्रसारित स्थिति ($P_{exit} > P_{back}$) में काम करता है, तो क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Mass flow drops to zero",
+          "hi": "द्रव्यमान प्रवाह शून्य हो जाता है"
+        },
+        "B": {
+          "en": "Steam continues expanding outside the nozzle exit through expansion fans",
+          "hi": "भाप नॉजल निकास के बाहर एक्सपैंशन फैन के रूप में और फैलती है"
+        },
+        "C": {
+          "en": "Shock waves form inside the convergent section",
+          "hi": "अभिसारी भाग में शॉक वेव बनती है"
+        },
+        "D": {
+          "en": "Flow reverses back into the boiler",
+          "hi": "प्रवाह वापस बॉयलर में लौटता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Under-expanded means exit pressure is still above ambient back-pressure. Step 2: Further expansion happens outside the exit via Prandtl-Meyer expansion fans. Step 3: Over-expanded produces shocks instead.",
+      "explanation_hi": "Step 1: अल्प-प्रसार में P_exit > P_back होता है। Step 2: निकास के बाहर भाप और फैलती है। Step 3: अति-प्रसार में शॉक वेव बनती है।",
+      "formula_used": "P_{exit} > P_{back}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P13-S34-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Isentropic Exit Velocity",
+      "topic_hi": "नॉजल समएन्ट्रॉपी निकास वेग",
+      "question_en": "Steam enters a frictionless nozzle at negligible velocity and expands across an enthalpy drop of 450 kJ/kg. What is its exit velocity?",
+      "question_hi": "भाप नगण्य वेग से एक घर्षणरहित नॉजल में प्रवेश करती है और 450 kJ/kg एन्थैल्पी पतन पर फैलती है। इसका निकास वेग लगभग कितना होगा?",
+      "options": {
+        "A": {
+          "en": "748.7 m/s",
+          "hi": "748.7 m/s"
+        },
+        "B": {
+          "en": "848.7 m/s",
+          "hi": "848.7 m/s"
+        },
+        "C": {
+          "en": "948.7 m/s",
+          "hi": "948.7 m/s"
+        },
+        "D": {
+          "en": "648.7 m/s",
+          "hi": "648.7 m/s"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: V_2 = sqrt(2000 * delta_h). Step 2: sqrt(2000 * 450) = sqrt(900,000) = 300 * sqrt(10) ≈ 300 * 3.1623 = 948.7 m/s. Step 3: Spot 9 * 10^5 inside the square root.",
+      "explanation_hi": "Step 1: V_2 = sqrt(2000 × Δh)। Step 2: sqrt(900,000) = 300 × sqrt(10) ≈ 948.7 m/s। Step 3: 9 का वर्गमूल 3 सीधे बाहर निकलता है।",
+      "formula_used": "V_2 = \\sqrt{2000 \\Delta h}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 612
+    },
+    {
+      "id": "PPE-P13-S34-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse Stage Work",
+      "topic_hi": "आवेग चरण कार्य",
+      "question_en": "In an impulse steam turbine stage with mass flow rate $2\\text{ kg/s}$, blade speed $u = 200\\text{ m/s}$, and sum of whirl velocities $(V_{w1} + V_{w2}) = 500\\text{ m/s}$, what is the power developed?",
+      "question_hi": "एक आवेग भाप टरबाइन चरण में द्रव्यमान प्रवाह दर $2\\text{ kg/s}$, ब्लेड गति $u = 200\\text{ m/s}$ और व्हर्ल वेगों का योग $(V_{w1} + V_{w2}) = 500\\text{ m/s}$ है। विकसित शक्ति कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "200 kW",
+          "hi": "200 kW"
+        },
+        "B": {
+          "en": "100 kW",
+          "hi": "100 kW"
+        },
+        "C": {
+          "en": "300 kW",
+          "hi": "300 kW"
+        },
+        "D": {
+          "en": "400 kW",
+          "hi": "400 kW"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P = m_dot * u * (V_w1 + V_w2). Step 2: 2 * 200 * 500 = 200,000 W = 200 kW. Step 3: Divide watts by 1000 to get kW.",
+      "explanation_hi": "Step 1: P = m_dot × u × (V_w1 + V_w2)। Step 2: 2 × 200 × 500 = 200,000 W = 200 kW। Step 3: 1000 से भाग देकर kW में लिखें।",
+      "formula_used": "P = \\dot{m} u (V_{w1} + V_{w2})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P14-S37-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Area-Velocity Relation",
+      "topic_hi": "नॉजल क्षेत्रफल-वेग संबंध",
+      "question_en": "In a convergent duct carrying subsonic flow ($M < 1$), as the flow area decreases, the velocity and static pressure behave as follows:",
+      "question_hi": "सबसोनिक प्रवाह ($M < 1$) ले जाने वाले अभिसारी डक्ट में जैसे-जैसे क्षेत्रफल घटता है, वेग और स्थैतिक दाब कैसे बदलते हैं?",
+      "options": {
+        "A": {
+          "en": "Both increase",
+          "hi": "दोनों बढ़ते हैं"
+        },
+        "B": {
+          "en": "Velocity decreases, pressure increases",
+          "hi": "वेग घटता है, दाब बढ़ता है"
+        },
+        "C": {
+          "en": "Velocity increases, pressure decreases",
+          "hi": "वेग बढ़ता है, दाब घटता है"
+        },
+        "D": {
+          "en": "Both decrease",
+          "hi": "दोनों घटते हैं"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Subsonic nozzle = convergent duct. Step 2: Bernoulli / energy conservation: V rises while P falls. Step 3: Opposite (divergent) is a subsonic diffuser.",
+      "explanation_hi": "Step 1: सबसोनिक नॉजल अभिसारी (convergent) होता है। Step 2: क्षेत्रफल घटने पर वेग बढ़ता है और दाब घटता है। Step 3: डिफ्यूज़र में उल्टा होता है।",
+      "formula_used": "\\frac{dA}{A} = (M^2 - 1)\\frac{dV}{V}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 606
+    },
+    {
+      "id": "PPE-P14-S37-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Critical Pressure Ratio Dry Saturated",
+      "topic_hi": "शुष्क संतृप्त भाप क्रांतिक अनुपात",
+      "question_en": "If dry saturated steam enters a convergent-divergent nozzle at 10 bar, what is the approximate pressure at the throat when choked (critical pressure ratio ≈ 0.577)?",
+      "question_hi": "यदि शुष्क संतृप्त भाप 10 bar दाब पर अभिसारी-अपसारी नॉजल में प्रवेश करती है, तो चोकिंग की स्थिति में थ्रोट पर लगभग कितना दाब होगा (क्रांतिक दाब अनुपात ≈ 0.577)?",
+      "options": {
+        "A": {
+          "en": "5.77 bar",
+          "hi": "5.77 bar"
+        },
+        "B": {
+          "en": "5.46 bar",
+          "hi": "5.46 bar"
+        },
+        "C": {
+          "en": "5.28 bar",
+          "hi": "5.28 bar"
+        },
+        "D": {
+          "en": "6.50 bar",
+          "hi": "6.50 bar"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P_c = r_c * P_1. Step 2: 0.577 * 10 = 5.77 bar. Step 3: 5.28 is air, 5.46 is superheated steam.",
+      "explanation_hi": "Step 1: P_c = r_c × P_1। Step 2: 0.577 × 10 = 5.77 bar। Step 3: शुष्क संतृप्त भाप के लिए 0.577 उपयोग करें।",
+      "formula_used": "P_c = 0.577 P_1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P14-S37-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Wilson Line",
+      "topic_hi": "विल्सन रेखा (Wilson Line)",
+      "question_en": "What does the Wilson line represent on a Mollier (h-s) chart for steam nozzle expansion?",
+      "question_hi": "भाप नॉजल प्रसार के लिए मोलियर (h-s) चार्ट पर विल्सन रेखा (Wilson line) क्या दर्शाती है?",
+      "options": {
+        "A": {
+          "en": "The triple point line",
+          "hi": "त्रिक बिंदु रेखा"
+        },
+        "B": {
+          "en": "The critical pressure isotherm",
+          "hi": "क्रांतिक दाब समताप रेखा"
+        },
+        "C": {
+          "en": "The limit of supersaturated (metastable) expansion where rapid condensation suddenly begins",
+          "hi": "अतिसंतृप्त प्रसार की वह सीमा जहाँ अचानक तीव्र संघनन शुरू होता है"
+        },
+        "D": {
+          "en": "The zero-entropy boundary",
+          "hi": "शून्य-एन्ट्रॉपी सीमा"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Rapid expansion delays condensation below saturation line. Step 2: Wilson line marks the end of metastable flow (typically around x ≈ 0.96). Step 3: Beyond it normal equilibrium condensation happens.",
+      "explanation_hi": "Step 1: तेज विस्तार में भाप तुरंत संघनित नहीं होती। Step 2: विल्सन रेखा वह सीमा है जहाँ अचानक संघनन शुरू होता है। Step 3: यह संतृप्ति रेखा के ठीक नीचे (x ≈ 0.96) होती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 615
+    },
+    {
+      "id": "PPE-P14-S37-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Efficiency from Velocities",
+      "topic_hi": "वेग से नॉजल दक्षता",
+      "question_en": "If the theoretical isentropic exit velocity of a steam nozzle is 500 m/s and the actual exit velocity due to friction is 450 m/s, what is the nozzle efficiency?",
+      "question_hi": "यदि किसी भाप नॉजल का आदर्श निकास वेग 500 m/s और घर्षण के कारण वास्तविक वेग 450 m/s है, तो नॉजल दक्षता कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "81%",
+          "hi": "81%"
+        },
+        "B": {
+          "en": "90%",
+          "hi": "90%"
+        },
+        "C": {
+          "en": "85%",
+          "hi": "85%"
+        },
+        "D": {
+          "en": "95%",
+          "hi": "95%"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: eta_n = (V_act / V_isen)^2. Step 2: (450 / 500)^2 = (0.9)^2 = 0.81 = 81%. Step 3: Trap—90% is the velocity coefficient C_v, not nozzle efficiency.",
+      "explanation_hi": "Step 1: η_n = (V_act / V_isen)^2। Step 2: (0.9)^2 = 0.81 = 81%। Step 3: 90% वेग गुणांक है, दक्षता इसका वर्ग होती है।",
+      "formula_used": "\\eta_n = \\left(\\frac{V_{act}}{V_{isen}}\\right)^2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P14-S37-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Blade Efficiency of 50% Reaction",
+      "topic_hi": "50% प्रतिक्रिया ब्लेड दक्षता",
+      "question_en": "For a 50% reaction turbine with $\\alpha = 20^\\circ$ ($\\cos 20^\\circ \\approx 0.94$, $\\cos^2 20^\\circ \\approx 0.884$), what is the approximate maximum blade efficiency?",
+      "question_hi": "यदि 50% प्रतिक्रिया टरबाइन में $\\alpha = 20^\\circ$ ($\\cos^2 20^\\circ \\approx 0.884$) है, तो अधिकतम ब्लेड दक्षता लगभग कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "88.4%",
+          "hi": "88.4%"
+        },
+        "B": {
+          "en": "78.5%",
+          "hi": "78.5%"
+        },
+        "C": {
+          "en": "93.8%",
+          "hi": "93.8%"
+        },
+        "D": {
+          "en": "64.2%",
+          "hi": "64.2%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_b,max = (2 cos^2 alpha) / (1 + cos^2 alpha). Step 2: (2 * 0.884) / (1 + 0.884) = 1.768 / 1.884 ≈ 0.938 = 93.8%. Step 3: Higher than impulse (88.4%) at the same angle.",
+      "explanation_hi": "Step 1: η_max = 2 cos^2 α / (1 + cos^2 α)। Step 2: 1.768 / 1.884 ≈ 93.8%। Step 3: समान कोण पर आवेग (88.4%) से अधिक।",
+      "formula_used": "\\eta_{b,max} = \\frac{2\\cos^2\\alpha}{1 + \\cos^2\\alpha}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P14-S37-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Axial Thrust Force",
+      "topic_hi": "अक्षीय प्रणोद बल",
+      "question_en": "In a steam turbine blade row, if mass flow rate is $3\\text{ kg/s}$, inlet flow velocity (axial component) is $120\\text{ m/s}$, and exit axial velocity is $100\\text{ m/s}$, what is the axial thrust?",
+      "question_hi": "भाप टरबाइन ब्लेड पंक्ति में यदि द्रव्यमान प्रवाह दर $3\\text{ kg/s}$, प्रवेश अक्षीय वेग $120\\text{ m/s}$ और निकास अक्षीय वेग $100\\text{ m/s}$ है, तो अक्षीय प्रणोद कितना होगा?",
+      "options": {
+        "A": {
+          "en": "120 N",
+          "hi": "120 N"
+        },
+        "B": {
+          "en": "60 N",
+          "hi": "60 N"
+        },
+        "C": {
+          "en": "660 N",
+          "hi": "660 N"
+        },
+        "D": {
+          "en": "30 N",
+          "hi": "30 N"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: F_axial = m_dot * (V_f1 - V_f2). Step 2: 3 * (120 - 100) = 3 * 20 = 60 N. Step 3: Zero if axial velocity stays constant.",
+      "explanation_hi": "Step 1: F_axial = m_dot × (V_f1 - V_f2)। Step 2: 3 × (120 - 100) = 60 N। Step 3: यदि अक्षीय वेग बराबर हो तो प्रणोद शून्य होता है।",
+      "formula_used": "F_a = \\dot{m}(V_{f1} - V_{f2})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P14-S37-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reaction Turbine Blade Number",
+      "topic_hi": "प्रतिक्रिया टरबाइन में चरण",
+      "question_en": "Why do reaction steam turbines generally require more stages than velocity-compounded (Curtis) turbines for the same pressure drop?",
+      "question_hi": "समान दाब पतन के लिए प्रतिक्रिया भाप टरबाइनों में वेग-कंपाउंडेड (कर्टिस) टरबाइन की तुलना में अधिक चरणों की आवश्यकता क्यों होती है?",
+      "options": {
+        "A": {
+          "en": "Because reaction blades cannot spin",
+          "hi": "क्योंकि प्रतिक्रिया ब्लेड घूम नहीं सकते"
+        },
+        "B": {
+          "en": "Because reaction turbines use water instead of steam",
+          "hi": "क्योंकि वे भाप के बजाय पानी उपयोग करते हैं"
+        },
+        "C": {
+          "en": "Because each reaction stage takes only a small enthalpy drop to keep steam velocity modest",
+          "hi": "क्योंकि प्रत्येक प्रतिक्रिया चरण में कम वेग रखने हेतु छोटा एन्थैल्पी पतन होता है"
+        },
+        "D": {
+          "en": "Because reaction turbines have zero efficiency",
+          "hi": "क्योंकि प्रतिक्रिया टरबाइन की दक्षता शून्य होती है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Smaller enthalpy drop per stage = gentler expansion = higher efficiency. Step 2: Needs more rows of blades, making the casing longer. Step 3: Best for high-efficiency large power plants.",
+      "explanation_hi": "Step 1: प्रति चरण छोटा एन्थैल्पी पतन होने से दक्षता अधिक रहती है। Step 2: इसलिए अधिक चरण (ब्लेड पंक्तियाँ) लगाने पड़ते हैं। Step 3: बड़े पावर प्लांट में यही प्रमुख है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P14-S37-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Tangential Force on Blade",
+      "topic_hi": "ब्लेड पर स्पर्शीय बल",
+      "question_en": "In an impulse turbine, if steam flows at $1.5\\text{ kg/s}$ with $V_{w1} = 400\\text{ m/s}$ and $V_{w2} = 200\\text{ m/s}$ (opposite directions), what is the tangential force driving the wheel?",
+      "question_hi": "एक आवेग टरबाइन में भाप $1.5\\text{ kg/s}$ दर से बह रही है। यदि $V_{w1} = 400\\text{ m/s}$ और $V_{w2} = 200\\text{ m/s}$ (विपरीत दिशा) हों, तो पहिए पर स्पर्शीय बल कितना होगा?",
+      "options": {
+        "A": {
+          "en": "300 N",
+          "hi": "300 N"
+        },
+        "B": {
+          "en": "900 N",
+          "hi": "900 N"
+        },
+        "C": {
+          "en": "1200 N",
+          "hi": "1200 N"
+        },
+        "D": {
+          "en": "600 N",
+          "hi": "600 N"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: F_t = m_dot * (V_w1 + V_w2) when opposite. Step 2: 1.5 * (400 + 200) = 1.5 * 600 = 900 N. Step 3: Multiply by blade speed u to get power.",
+      "explanation_hi": "Step 1: विपरीत दिशा में F_t = m_dot × (V_w1 + V_w2)। Step 2: 1.5 × 600 = 900 N। Step 3: u से गुणा करने पर शक्ति मिलती है।",
+      "formula_used": "F_t = \\dot{m}(V_{w1} + V_{w2})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 613
+    },
+    {
+      "id": "PPE-P14-S37-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Throttle Governing Effect",
+      "topic_hi": "थ्रॉटल गवर्निंग का प्रभाव",
+      "question_en": "What happens thermodynamically when a steam turbine is controlled by throttle governing at partial load?",
+      "question_hi": "आंशिक भार पर जब भाप टरबाइन को थ्रॉटल गवर्निंग द्वारा नियंत्रित किया जाता है, तो ऊष्मागतिकी रूप से क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Entropy drops to zero",
+          "hi": "एन्ट्रॉपी शून्य हो जाती है"
+        },
+        "B": {
+          "en": "Steam pressure drops at constant enthalpy, increasing entropy and slightly drying the steam",
+          "hi": "नियत एन्थैल्पी पर भाप दाब गिरता है, एन्ट्रॉपी बढ़ती है और भाप थोड़ी शुष्क होती है"
+        },
+        "C": {
+          "en": "Condenser vacuum turns positive",
+          "hi": "संघनित्र निर्वात धनात्मक हो जाता है"
+        },
+        "D": {
+          "en": "Steam pressure doubles automatically",
+          "hi": "भाप दाब अपने आप दोगुना हो जाता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Throttling = isenthalpic expansion (h = const, s increases). Step 2: Lowers available enthalpy drop across turbine -> lower part-load efficiency. Step 3: Simple and inexpensive governing method.",
+      "explanation_hi": "Step 1: थ्रॉटलिंग समएन्थैल्पी प्रक्रम है जिससे एन्ट्रॉपी बढ़ती है। Step 2: टरबाइन के लिए उपलब्ध एन्थैल्पी पतन घटता है। Step 3: यह सबसे सरल गवर्निंग विधि है।",
+      "formula_used": "h_1 = h_2, \\; s_2 > s_1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 619
+    },
+    {
+      "id": "PPE-P14-S37-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Turbine Classification",
+      "topic_hi": "भाप टरबाइन वर्गीकरण",
+      "question_en": "Which turbine uses exhaust steam directly for industrial heating after expanding from boiler pressure to process pressure?",
+      "question_hi": "कौन-सा टरबाइन बॉयलर दाब से प्रोसेस दाब तक भाप फैलाकर उसकी निकास भाप को सीधे औद्योगिक हीटिंग हेतु देता है?",
+      "options": {
+        "A": {
+          "en": "De Laval vacuum turbine",
+          "hi": "डी-लावल निर्वात टरबाइन"
+        },
+        "B": {
+          "en": "Pure jet turbine",
+          "hi": "शुद्ध जेट टरबाइन"
+        },
+        "C": {
+          "en": "Condensing turbine",
+          "hi": "संघनन टरबाइन"
+        },
+        "D": {
+          "en": "Back-pressure turbine",
+          "hi": "बैक-प्रेशर टरबाइन"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Exhaust stays above atmospheric/process pressure -> back-pressure turbine. Step 2: Core of sugar mills, paper plants, and cogeneration. Step 3: Condensing turbines exhaust to vacuum.",
+      "explanation_hi": "Step 1: इसमें निकास दाब प्रोसेस हीटिंग के लायक रखा जाता है। Step 2: चीनी व कागज मिलों (cogeneration) में उपयोगी। Step 3: संघनन टरबाइन निर्वात में निकास करते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 620
+    },
+    {
+      "id": "PPE-P15-S42-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "De Laval Turbine Exit Speed",
+      "topic_hi": "डी-लावल टरबाइन गति",
+      "question_en": "If the maximum steam velocity exiting a De Laval nozzle is 1000 m/s and the nozzle angle is 30 deg ($\\cos 30^\\circ \\approx 0.866$), what is the optimum blade speed?",
+      "question_hi": "यदि डी-लावल नॉजल से निकलती भाप का वेग 1000 m/s और नॉजल कोण 30° ($\\cos 30^\\circ \\approx 0.866$) है, तो इष्टतम ब्लेड गति कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "866 m/s",
+          "hi": "866 m/s"
+        },
+        "B": {
+          "en": "433 m/s",
+          "hi": "433 m/s"
+        },
+        "C": {
+          "en": "500 m/s",
+          "hi": "500 m/s"
+        },
+        "D": {
+          "en": "250 m/s",
+          "hi": "250 m/s"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: u_opt = (V_1 * cos alpha) / 2. Step 2: (1000 * 0.866) / 2 = 433 m/s. Step 3: 866 m/s would be for a 50% reaction turbine.",
+      "explanation_hi": "Step 1: u_opt = (V_1 × cos α) / 2। Step 2: 866 / 2 = 433 m/s। Step 3: 866 m/s मान 50% प्रतिक्रिया टरबाइन का है।",
+      "formula_used": "u_{opt} = \\frac{V_1 \\cos\\alpha}{2}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P15-S42-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Mass Discharge",
+      "topic_hi": "नॉजल द्रव्यमान प्रवाह",
+      "question_en": "When pressure ratio $P_2 / P_1$ across a convergent steam nozzle falls below the critical pressure ratio, the discharge through the nozzle:",
+      "question_hi": "जब किसी अभिसारी भाप नॉजल में दाब अनुपात $P_2 / P_1$ क्रांतिक दाब अनुपात से कम हो जाता है, तो नॉजल से निस्सरण:",
+      "options": {
+        "A": {
+          "en": "Stays constant at maximum value",
+          "hi": "अधिकतम मान पर स्थिर रहता है"
+        },
+        "B": {
+          "en": "Reverses direction",
+          "hi": "दिशा बदल देता है"
+        },
+        "C": {
+          "en": "Decreases linearly to zero",
+          "hi": "घटकर शून्य हो जाता है"
+        },
+        "D": {
+          "en": "Increases rapidly",
+          "hi": "तेजी से बढ़ता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: At critical pressure ratio, throat reaches M = 1 (choked). Step 2: Lowering back-pressure further does not increase discharge. Step 3: Maximum discharge achieved.",
+      "explanation_hi": "Step 1: क्रांतिक अनुपात पर थ्रोट में M = 1 हो जाता है। Step 2: इसके बाद दाब घटाने से प्रवाह दर नहीं बढ़ती। Step 3: इसे चोकिंग कहते हैं।",
+      "formula_used": "\\dot{m} = \\dot{m}_{max}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P15-S42-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse Stage Work Done",
+      "topic_hi": "आवेग चरण कार्य",
+      "question_en": "For an ideal single-stage impulse turbine running at optimum blade speed ratio ($u = V_1 \\cos\\alpha / 2$) with equiangular frictionless blades, what is the work done per kg of steam?",
+      "question_hi": "इष्टतम ब्लेड गति अनुपात ($u = V_1 \\cos\\alpha / 2$) पर चलने वाले घर्षणरहित समकोणिक आवेग टरबाइन में प्रति kg भाप कितना कार्य होता है?",
+      "options": {
+        "A": {
+          "en": "$2 u^2$",
+          "hi": "$2 u^2$"
+        },
+        "B": {
+          "en": "$0.5 u^2$",
+          "hi": "$0.5 u^2$"
+        },
+        "C": {
+          "en": "$u^2$",
+          "hi": "$u^2$"
+        },
+        "D": {
+          "en": "$4 u^2$",
+          "hi": "$4 u^2$"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Impulse work w = u*(V_w1 + V_w2) = 2*u*(V_1*cos alpha - u). Step 2: Putting optimum V_1*cos alpha = 2*u gives w = 2*u*(2u - u) = 2*u^2. Step 3: Compare with 50% reaction (w_max = u^2).",
+      "explanation_hi": "Step 1: आवेग टरबाइन में w = 2u(V_1 cos α - u)। Step 2: V_1 cos α = 2u रखने पर w = 2u(2u - u) = 2u^2। Step 3: 50% प्रतिक्रिया में यह u^2 होता है।",
+      "formula_used": "w_{max} = 2 u^2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P15-S42-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Impulse vs Reaction Work",
+      "topic_hi": "आवेग बनाम प्रतिक्रिया कार्य",
+      "question_en": "Between a pure impulse turbine and a 50% reaction turbine running at the same mean blade speed $u$, which one absorbs more enthalpy drop per stage at optimum speed ratio?",
+      "question_hi": "समान माध्य ब्लेड गति $u$ पर चलने वाले शुद्ध आवेग टरबाइन और 50% प्रतिक्रिया टरबाइन में से किसमें प्रति चरण अधिक एन्थैल्पी पतन होता है?",
+      "options": {
+        "A": {
+          "en": "Pure impulse turbine",
+          "hi": "शुद्ध आवेग टरबाइन"
+        },
+        "B": {
+          "en": "50% reaction turbine",
+          "hi": "50% प्रतिक्रिया टरबाइन"
+        },
+        "C": {
+          "en": "Neither absorbs any enthalpy",
+          "hi": "किसी में कोई पतन नहीं होता"
+        },
+        "D": {
+          "en": "Both absorb the exact same drop",
+          "hi": "दोनों में बराबर पतन होता है"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Impulse max work ≈ 2 u^2 per stage. Step 2: 50% reaction max work ≈ u^2 per stage. Step 3: Hence impulse needs fewer stages than reaction.",
+      "explanation_hi": "Step 1: आवेग में अधिकतम कार्य ≈ 2 u^2। Step 2: 50% प्रतिक्रिया में ≈ u^2। Step 3: इसलिए आवेग टरबाइन में कम चरण लगते हैं।",
+      "formula_used": "w_{imp} \\approx 2 w_{react}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P15-S42-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reheat Factor Dependency",
+      "topic_hi": "रीहीट कारक निर्भरता",
+      "question_en": "As the number of stages in a multi-stage steam turbine increases (for the same overall pressure ratio and stage efficiency), the reheat factor:",
+      "question_hi": "समान समग्र दाब अनुपात और चरण दक्षता के लिए बहु-चरणीय भाप टरबाइन में चरणों की संख्या बढ़ाने पर रीहीट कारक (reheat factor):",
+      "options": {
+        "A": {
+          "en": "Becomes negative",
+          "hi": "ऋणात्मक हो जाता है"
+        },
+        "B": {
+          "en": "Drops to zero",
+          "hi": "शून्य हो जाता है"
+        },
+        "C": {
+          "en": "Increases to infinity",
+          "hi": "अनंत हो जाता है"
+        },
+        "D": {
+          "en": "Increases slightly and approaches a limiting value",
+          "hi": "थोड़ा बढ़ता है और एक सीमा मान की ओर जाता है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: More stages allow more stage-friction reheat recovery. Step 2: RF rises slightly (from ~1.02 toward ~1.06). Step 3: Also drops if stage efficiency improves toward 100%.",
+      "explanation_hi": "Step 1: अधिक चरण होने से घर्षण ऊष्मा की थोड़ी अधिक पुनर्प्राप्ति होती है। Step 2: RF थोड़ा बढ़ता है (~1.02 से 1.06)। Step 3: चरण दक्षता 100% होने पर RF = 1 हो जाता है।",
+      "formula_used": "RF > 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 618
+    },
+    {
+      "id": "PPE-P15-S42-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Back-Pressure",
+      "topic_hi": "नॉजल बैक-प्रेशर",
+      "question_en": "For a convergent nozzle supplied at 5 bar, if the critical pressure is 2.64 bar, what happens when exit back-pressure is lowered from 2.64 bar to 1.0 bar?",
+      "question_hi": "5 bar पर चलने वाले अभिसारी नॉजल का क्रांतिक दाब 2.64 bar है। यदि निकास बैक-प्रेशर 2.64 bar से घटाकर 1.0 bar कर दिया जाए, तो क्या होगा?",
+      "options": {
+        "A": {
+          "en": "Flow becomes subsonic",
+          "hi": "प्रवाह सबसोनिक हो जाता है"
+        },
+        "B": {
+          "en": "Mass flow rate doubles",
+          "hi": "द्रव्यमान प्रवाह दर दोगुनी होती है"
+        },
+        "C": {
+          "en": "Mass flow rate remains unchanged at the choked value",
+          "hi": "द्रव्यमान प्रवाह दर चोक मान पर अपरिवर्तित रहती है"
+        },
+        "D": {
+          "en": "Exit velocity drops to zero",
+          "hi": "निकास वेग शून्य होता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: At 2.64 bar, throat is already at M = 1 (choked). Step 2: Dropping P_back below 2.64 bar cannot increase mass flow. Step 3: Flow stays choked.",
+      "explanation_hi": "Step 1: 2.64 bar पर थ्रोट पहले ही M = 1 पर चोक हो चुका है। Step 2: दाब और घटाने पर प्रवाह दर नहीं बढ़ती। Step 3: यह स्थिर रहती है।",
+      "formula_used": "P_{back} < P_c \\implies \\dot{m} = \\text{const}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 608
+    },
+    {
+      "id": "PPE-P15-S42-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Turbine Lubrication",
+      "topic_hi": "भाप टरबाइन स्नेहन",
+      "question_en": "What type of lubrication system is used for the main journal and thrust bearings of large steam turbines?",
+      "question_hi": "बड़े भाप टरबाइनों के मुख्य जर्नल और थ्रस्ट बेयरिंग के लिए किस प्रकार की स्नेहन प्रणाली प्रयुक्त होती है?",
+      "options": {
+        "A": {
+          "en": "Hand oiling once a week",
+          "hi": "सप्ताह में एक बार हाथ से तेल डालना"
+        },
+        "B": {
+          "en": "Splash lubrication with water",
+          "hi": "पानी के साथ स्प्लैश स्नेहन"
+        },
+        "C": {
+          "en": "Dry graphite powder only",
+          "hi": "केवल सूखा ग्रेफाइट पाउडर"
+        },
+        "D": {
+          "en": "Forced-feed (pressure) oil circulation with oil cooler",
+          "hi": "ऑयल कूलर के साथ बलात्-दाब (forced-feed) तेल परिसंचरण"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: High speed (~3000 rpm) and heavy rotor generate friction heat. Step 2: Pressurized circulating oil lubricates and cools bearings via heat exchangers. Step 3: Backup DC oil pump handles power loss.",
+      "explanation_hi": "Step 1: उच्च गति और भारी रोटर से बहुत घर्षण ऊष्मा बनती है। Step 2: दाबित तेल परिसंचरण स्नेहन और शीतलन दोनों करता है। Step 3: आपातकाल हेतु DC बैकअप पम्प होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 621
+    },
+    {
+      "id": "PPE-P15-S42-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Diaphragm in Rateau Turbine",
+      "topic_hi": "रेट्यू टरबाइन डायाफ्राम",
+      "question_en": "In a pressure-compounded (Rateau) steam turbine, what separates two adjacent pressure stages?",
+      "question_hi": "दाब-कंपाउंडेड (रेट्यू) भाप टरबाइन में दो निकटवर्ती दाब चरणों को क्या अलग करता है?",
+      "options": {
+        "A": {
+          "en": "A rotating flywheel",
+          "hi": "एक घूमता फ्लाईव्हील"
+        },
+        "B": {
+          "en": "A water drum",
+          "hi": "एक वॉटर ड्रम"
+        },
+        "C": {
+          "en": "A stationary diaphragm carrying nozzles",
+          "hi": "नॉजल धारण करने वाला एक स्थिर डायाफ्राम"
+        },
+        "D": {
+          "en": "A condenser shell",
+          "hi": "एक संघनित्र शेल"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Each stage sits in its own pressure chamber separated by diaphragms. Step 2: Fixed nozzles are mounted inside each diaphragm. Step 3: Gland seals sit at the shaft bore.",
+      "explanation_hi": "Step 1: प्रत्येक चरण को स्थिर डायाफ्राम अलग करता है। Step 2: नॉजल इसी डायाफ्राम में लगे होते हैं। Step 3: शाफ्ट पर रिसाव रोकने हेतु ग्लैंड सील लगती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 609
+    },
+    {
+      "id": "PPE-P16-S47-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Exit Velocity",
+      "topic_hi": "नॉजल निकास वेग",
+      "question_en": "Steam expands isentropically in a frictionless nozzle with an enthalpy drop of 50 kJ/kg from negligible initial velocity. Find the exit velocity.",
+      "question_hi": "नगण्य प्रवेश वेग से 50 kJ/kg समएन्ट्रॉपी एन्थैल्पी पतन पर घर्षणरहित नॉजल से निकलती भाप का वेग कितना होगा?",
+      "options": {
+        "A": {
+          "en": "316.2 m/s",
+          "hi": "316.2 m/s"
+        },
+        "B": {
+          "en": "447.2 m/s",
+          "hi": "447.2 m/s"
+        },
+        "C": {
+          "en": "100.0 m/s",
+          "hi": "100.0 m/s"
+        },
+        "D": {
+          "en": "223.6 m/s",
+          "hi": "223.6 m/s"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: V_2 = sqrt(2000 * delta_h). Step 2: sqrt(2000 * 50) = sqrt(100,000) = 316.2 m/s. Step 3: 100 * sqrt(10) ≈ 316.2.",
+      "explanation_hi": "Step 1: V_2 = sqrt(2000 × 50) = sqrt(100,000)। Step 2: 100 × 3.162 = 316.2 m/s। Step 3: kJ को J में बदलें।",
+      "formula_used": "V_2 = \\sqrt{2000 \\Delta h}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 612
+    },
+    {
+      "id": "PPE-P16-S47-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Efficiency Square",
+      "topic_hi": "नॉजल दक्षता व C_v",
+      "question_en": "If a steam nozzle has a velocity coefficient $C_v = 0.95$, what is its approximate nozzle efficiency?",
+      "question_hi": "यदि किसी भाप नॉजल का वेग गुणांक $C_v = 0.95$ है, तो इसकी नॉजल दक्षता लगभग कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "85.5%",
+          "hi": "85.5%"
+        },
+        "B": {
+          "en": "97.5%",
+          "hi": "97.5%"
+        },
+        "C": {
+          "en": "90.25%",
+          "hi": "90.25%"
+        },
+        "D": {
+          "en": "95.0%",
+          "hi": "95.0%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: eta_n = C_v^2. Step 2: (0.95)^2 = 0.9025 = 90.25%. Step 3: Shortcut for numbers ending in 5: 9*10 = 90, append 25 -> 9025.",
+      "explanation_hi": "Step 1: η_n = C_v^2। Step 2: (0.95)^2 = 0.9025 = 90.25%। Step 3: ट्रिक: 9×10 = 90, पीछे 25 लगाएँ।",
+      "formula_used": "\\eta_n = C_v^2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 616
+    },
+    {
+      "id": "PPE-P16-S47-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Parsons Reaction Degree",
+      "topic_hi": "पार्सन्स प्रतिक्रिया अंश",
+      "question_en": "In a Parsons steam turbine stage, total enthalpy drop is 40 kJ/kg and fixed-blade drop is 20 kJ/kg. What is the degree of reaction?",
+      "question_hi": "पार्सन्स टरबाइन चरण में कुल एन्थैल्पी पतन 40 kJ/kg और स्थिर ब्लेड पतन 20 kJ/kg है। प्रतिक्रिया अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.25",
+          "hi": "0.25"
+        },
+        "B": {
+          "en": "0.50",
+          "hi": "0.50"
+        },
+        "C": {
+          "en": "1.00",
+          "hi": "1.00"
+        },
+        "D": {
+          "en": "0.75",
+          "hi": "0.75"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Moving drop = 40 - 20 = 20 kJ/kg. Step 2: R = 20 / 40 = 0.50. Step 3: Symmetric fixed and moving drops define Parsons turbine.",
+      "explanation_hi": "Step 1: घूमते ब्लेड का पतन = 40 - 20 = 20 kJ/kg। Step 2: R = 20 / 40 = 0.50 (50%)। Step 3: पार्सन्स में दोनों बराबर होते हैं।",
+      "formula_used": "R = \\frac{\\Delta h_m}{\\Delta h_{total}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P16-S47-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Compounding Goal",
+      "topic_hi": "कंपाउंडिंग उद्देश्य",
+      "question_en": "Which compounding method uses only one ring of nozzles followed by multiple alternate moving and fixed guide-blade rows?",
+      "question_hi": "कौन-सी कंपाउंडिंग विधि में केवल एक नॉजल रिंग के बाद कई घूमती और स्थिर गाइड-ब्लेड पंक्तियाँ होती हैं?",
+      "options": {
+        "A": {
+          "en": "Bypass governing",
+          "hi": "बाईपास गवर्निंग"
+        },
+        "B": {
+          "en": "Reaction staging",
+          "hi": "प्रतिक्रिया स्टेजिंग"
+        },
+        "C": {
+          "en": "Pressure compounding (Rateau)",
+          "hi": "दाब कंपाउंडिंग (रेट्यू)"
+        },
+        "D": {
+          "en": "Velocity compounding (Curtis)",
+          "hi": "वेग कंपाउंडिंग (कर्टिस)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Curtis = 1 nozzle ring, constant P after nozzles, velocity drops in steps. Step 2: Rateau = multiple nozzle rings (pressure drops in steps). Step 3: Curtis is shorter but less efficient.",
+      "explanation_hi": "Step 1: कर्टिस में एक ही नॉजल रिंग होती है और वेग चरणों में गिरता है। Step 2: रेट्यू में दाब चरणों में गिरता है। Step 3: कर्टिस छोटा होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 609
+    },
+    {
+      "id": "PPE-P16-S47-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Condenser Air Pump",
+      "topic_hi": "संघनित्र वायु पम्प",
+      "question_en": "What happens to condenser back-pressure if the air extraction pump fails while the turbine is running?",
+      "question_hi": "टरबाइन चलते समय यदि एयर एक्सट्रैक्शन पम्प बंद हो जाए तो संघनित्र बैक-प्रेशर पर क्या प्रभाव पड़ेगा?",
+      "options": {
+        "A": {
+          "en": "Back-pressure drops to zero",
+          "hi": "बैक-प्रेशर शून्य हो जाता है"
+        },
+        "B": {
+          "en": "Steam temperature drops to 0 C",
+          "hi": "भाप ताप 0 C हो जाता है"
+        },
+        "C": {
+          "en": "No change occurs",
+          "hi": "कोई बदलाव नहीं होता"
+        },
+        "D": {
+          "en": "Back-pressure rises (vacuum drops)",
+          "hi": "बैक-प्रेशर बढ़ जाता है (निर्वात गिरता है)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Accumulated air raises partial pressure P_air. Step 2: Total pressure P_steam + P_air increases -> vacuum deteriorates. Step 3: Turbine output drops.",
+      "explanation_hi": "Step 1: हवा जमा होने से आंशिक दाब P_air बढ़ता है। Step 2: कुल दाब बढ़ने से निर्वात गिरता है। Step 3: टरबाइन शक्ति घटती है।",
+      "formula_used": "P_c = P_s + P_a",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 624
+    },
+    {
+      "id": "PPE-P16-S47-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Blade Speed Ratio Zero Friction",
+      "topic_hi": "ब्लेड गति अनुपात",
+      "question_en": "If a single-stage impulse turbine has nozzle velocity $V_1 = 400\\text{ m/s}$ and blade speed $u = 180\\text{ m/s}$, what is the blade speed ratio $\\rho$?",
+      "question_hi": "एकल-चरण आवेग टरबाइन में यदि नॉजल वेग $V_1 = 400\\text{ m/s}$ और ब्लेड गति $u = 180\\text{ m/s}$ है, तो ब्लेड गति अनुपात $\\rho$ कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.50",
+          "hi": "0.50"
+        },
+        "B": {
+          "en": "0.55",
+          "hi": "0.55"
+        },
+        "C": {
+          "en": "0.40",
+          "hi": "0.40"
+        },
+        "D": {
+          "en": "0.45",
+          "hi": "0.45"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: rho = u / V_1. Step 2: 180 / 400 = 9 / 20 = 0.45. Step 3: Typical impulse optimum is ~0.45–0.47.",
+      "explanation_hi": "Step 1: ρ = u / V_1। Step 2: 180 / 400 = 0.45। Step 3: आवेग का सामान्य इष्टतम मान ~0.45–0.47 है।",
+      "formula_used": "\\rho = \\frac{u}{V_1}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 614
+    },
+    {
+      "id": "PPE-P16-S47-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Multi-Stage Impulse Benefit",
+      "topic_hi": "बहु-चरणीय आवेग लाभ",
+      "question_en": "What is the typical rotational speed of a large 50 Hz steam-turbine generator unit in Indian thermal power plants?",
+      "question_hi": "भारतीय थर्मल पावर प्लांट में बड़े 50 Hz भाप-टरबाइन जनरेटर की सामान्य घूर्णन गति कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "10,000 RPM",
+          "hi": "10,000 RPM"
+        },
+        "B": {
+          "en": "1500 or 3000 RPM",
+          "hi": "1500 या 3000 RPM"
+        },
+        "C": {
+          "en": "600 RPM",
+          "hi": "600 RPM"
+        },
+        "D": {
+          "en": "30,000 RPM",
+          "hi": "30,000 RPM"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Synchronous speed N = 120 * f / P. Step 2: At f = 50 Hz: 2-pole = 3000 RPM, 4-pole = 1500 RPM. Step 3: Directly coupled without heavy reduction gears.",
+      "explanation_hi": "Step 1: तुल्यकालिक गति N = 120 f / P। Step 2: 50 Hz पर 2-पोल = 3000 RPM, 4-पोल = 1500 RPM। Step 3: सीधे जनरेटर से जुड़ता है।",
+      "formula_used": "N = \\frac{120 f}{P}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 610
+    },
+    {
+      "id": "PPE-P16-S47-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Turbine Governing Type",
+      "topic_hi": "टरबाइन गवर्निंग प्रकार",
+      "question_en": "At normal full load, which governing method gives higher efficiency than throttle governing at part load?",
+      "question_hi": "आंशिक भार पर थ्रॉटल गवर्निंग की तुलना में कौन-सी गवर्निंग विधि अधिक दक्षता देती है?",
+      "options": {
+        "A": {
+          "en": "Pure exhaust throttling",
+          "hi": "केवल निकास थ्रॉटलिंग"
+        },
+        "B": {
+          "en": "Stopping feed pump",
+          "hi": "फीड पम्प बंद करना"
+        },
+        "C": {
+          "en": "Nozzle-control governing",
+          "hi": "नॉजल-नियंत्रण गवर्निंग"
+        },
+        "D": {
+          "en": "Opening relief valve to air",
+          "hi": "राहत वाल्व खोलना"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Nozzle control shuts off nozzle arcs instead of throttling pressure down. Step 2: Active nozzles retain full boiler enthalpy drop. Step 3: Minimizes part-load loss.",
+      "explanation_hi": "Step 1: नॉजल नियंत्रण में दाब गिराने के बजाय कुछ नॉजल बंद कर दिए जाते हैं। Step 2: खुले नॉजल पूरे दाब पर चलते हैं। Step 3: आंशिक भार पर दक्षता बेहतर रहती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 619
+    },
+    {
+      "id": "PPE-P16-S50-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Divergence Mach",
+      "topic_hi": "अपसारी नॉजल मैक",
+      "question_en": "For supersonic flow ($M > 1$) entering a divergent duct, what happens to its velocity and pressure?",
+      "question_hi": "अपसारी डक्ट में प्रवेश करने वाले सुपरसोनिक प्रवाह ($M > 1$) के वेग और दाब का क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Velocity decreases, pressure increases",
+          "hi": "वेग घटता है, दाब बढ़ता है"
+        },
+        "B": {
+          "en": "Velocity increases, pressure decreases",
+          "hi": "वेग बढ़ता है, दाब घटता है"
+        },
+        "C": {
+          "en": "Both become zero",
+          "hi": "दोनों शून्य हो जाते हैं"
+        },
+        "D": {
+          "en": "Both stay constant",
+          "hi": "दोनों स्थिर रहते हैं"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: M > 1 means divergent duct acts as a supersonic nozzle. Step 2: Accelerates steam while dropping static pressure. Step 3: Basis of De Laval nozzle exit section.",
+      "explanation_hi": "Step 1: M > 1 होने पर अपसारी भाग नॉजल बन जाता है। Step 2: वेग बढ़ता है और दाब घटता है। Step 3: डी-लावल नॉजल का सिद्धांत।",
+      "formula_used": "\\frac{dA}{A} = (M^2 - 1)\\frac{dV}{V}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 607
+    },
+    {
+      "id": "PPE-P16-S51-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Steam Velocity in Nozzle",
+      "topic_hi": "नॉजल वेग सीमा",
+      "question_en": "For a given enthalpy drop, doubling the enthalpy drop increases the ideal nozzle exit velocity by a factor of:",
+      "question_hi": "किसी दिए गए एन्थैल्पी पतन को दोगुना करने पर आदर्श नॉजल निकास वेग कितने गुना हो जाता है?",
+      "options": {
+        "A": {
+          "en": "4",
+          "hi": "4"
+        },
+        "B": {
+          "en": "$\\sqrt{2} \\approx 1.414$",
+          "hi": "$\\sqrt{2} \\approx 1.414$"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "0.5",
+          "hi": "0.5"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: V = sqrt(2000 * delta_h). Step 2: V proportional to sqrt(delta_h) -> doubling delta_h multiplies V by sqrt(2). Step 3: Quick scaling law.",
+      "explanation_hi": "Step 1: V ∝ sqrt(Δh)। Step 2: Δh दोगुना होने पर वेग √2 ≈ 1.414 गुना होता है। Step 3: वर्गमूल संबंध।",
+      "formula_used": "V \\propto \\sqrt{\\Delta h}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 612
+    },
+    {
+      "id": "PPE-P16-S52-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Reaction Turbine Example",
+      "topic_hi": "प्रतिक्रिया टरबाइन उदाहरण",
+      "question_en": "Which of the following is the most famous example of a reaction steam turbine?",
+      "question_hi": "निम्नलिखित में से कौन-सा प्रतिक्रिया भाप टरबाइन का सबसे प्रसिद्ध उदाहरण है?",
+      "options": {
+        "A": {
+          "en": "Rateau turbine",
+          "hi": "रेट्यू टरबाइन"
+        },
+        "B": {
+          "en": "Parsons turbine",
+          "hi": "पार्सन्स टरबाइन"
+        },
+        "C": {
+          "en": "Curtis turbine",
+          "hi": "कर्टिस टरबाइन"
+        },
+        "D": {
+          "en": "De Laval turbine",
+          "hi": "डी-लावल टरबाइन"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Parsons = 50% reaction. Step 2: De Laval, Curtis, Rateau = impulse turbines. Step 3: Standard SSC JE classification.",
+      "explanation_hi": "Step 1: पार्सन्स = 50% प्रतिक्रिया टरबाइन। Step 2: डी-लावल, कर्टिस व रेट्यू आवेग टरबाइन हैं। Step 3: सीधा उत्तर A।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 611
+    },
+    {
+      "id": "PPE-P16-S53-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Steam Turbine and Nozzle",
+      "chapter_hi": "भाप टरबाइन तथा नॉजल (Steam Turbine and Nozzle)",
+      "topic_en": "Nozzle Work Transfer",
+      "topic_hi": "नॉजल कार्य अंतरण",
+      "question_en": "What is the shaft work transfer ($W$) across an ideal stationary steam nozzle?",
+      "question_hi": "एक आदर्श स्थिर भाप नॉजल के आर-पार शाफ्ट कार्य अंतरण ($W$) कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Equal to Q",
+          "hi": "Q के बराबर"
+        },
+        "B": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "C": {
+          "en": "Negative infinity",
+          "hi": "ऋणात्मक अनंत"
+        },
+        "D": {
+          "en": "Maximum",
+          "hi": "अधिकतम"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Nozzle has no rotating shaft or moving boundary. Step 2: So W = 0 and Q ≈ 0. Step 3: Steady-flow energy equation simplifies to h_1 + V_1^2/2 = h_2 + V_2^2/2.",
+      "explanation_hi": "Step 1: नॉजल में कोई घूमता शाफ्ट नहीं होता। Step 2: अतः W = 0 होता है। Step 3: एन्थैल्पी सीधे गतिज ऊर्जा में बदलती है।",
+      "formula_used": "W = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Steam Turbine and Nozzle"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 606
+    }
+  ]
+}

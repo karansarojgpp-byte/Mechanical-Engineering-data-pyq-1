@@ -1,0 +1,4679 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_en": "Properties of Steam",
+    "chapter_hi": "भाप के गुण (Properties of Steam)",
+    "subject_en": "Power Plant Engineering",
+    "subject_hi": "पावर प्लांट इंजीनियरिंग (Power Plant Engineering)",
+    "total_questions": 93,
+    "difficulty_breakdown": {
+      "Basic": 71,
+      "Medium": 20,
+      "Advanced": 2
+    },
+    "types_breakdown": {
+      "Conceptual": 52,
+      "Numerical": 39,
+      "Statement": 2
+    },
+    "answer_distribution": {
+      "A": 27,
+      "B": 24,
+      "C": 23,
+      "D": 19
+    },
+    "options_balanced": true
+  },
+  "questions": [
+    {
+      "id": "PPE-P1-S01-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Steam Traps",
+      "topic_hi": "भाप विपाश (Steam Trap)",
+      "question_en": "Why is a mechanical float-type steam trap installed at the lowest point of a steam header?",
+      "question_hi": "स्टीम हेडर के सबसे निचले बिंदु पर यांत्रिक फ्लोट-प्रकार का स्टीम ट्रैप क्यों लगाया जाता है?",
+      "options": {
+        "A": {
+          "en": "To inject cold feedwater directly into the steam main to stop superheating",
+          "hi": "अतितापन रोकने के लिए सीधे स्टीम मेन में ठंडा फीडवॉटर डालने के लिए"
+        },
+        "B": {
+          "en": "To vent superheated steam continuously to maintain constant velocity",
+          "hi": "निरंतर वेग बनाए रखने के लिए अतितापित भाप को लगातार बाहर निकालने के लिए"
+        },
+        "C": {
+          "en": "To discharge condensate automatically without allowing live steam to escape",
+          "hi": "जीवित भाप को बाहर निकले बिना संघनित जल (condensate) को अपने आप बाहर निकालने के लिए"
+        },
+        "D": {
+          "en": "To raise the saturation pressure inside the header above boiler pressure",
+          "hi": "हेडर के अंदर संतृप्ति दाब को बॉयलर दाब से अधिक बढ़ाने के लिए"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Steam trap = one-way valve for condensate only. Step 2: Density difference lifts the float when water accumulates, opening the drain while live steam keeps it sealed. Step 3: Elimination—traps never raise pressure or waste live steam.",
+      "explanation_hi": "Step 1: स्टीम ट्रैप केवल पानी (condensate) बाहर निकालता है, भाप नहीं। Step 2: घनत्व अंतर से पानी भरने पर फ्लोट उठता है और पानी निकल जाता है। Step 3: Trap कभी दाब नहीं बढ़ाता न ही भाप बहाता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 545
+    },
+    {
+      "id": "PPE-P1-S01-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Dryness Fraction",
+      "topic_hi": "शुष्कता अंश (Dryness Fraction)",
+      "question_en": "A sample of wet steam holds 48 kg of dry vapour and 2 kg of suspended water droplets. What is its dryness fraction?",
+      "question_hi": "आर्द्र भाप के एक नमूने में 48 kg शुष्क वाष्प और 2 kg निलंबित जल कण हैं। इसका शुष्कता अंश (dryness fraction) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.92",
+          "hi": "0.92"
+        },
+        "B": {
+          "en": "0.94",
+          "hi": "0.94"
+        },
+        "C": {
+          "en": "0.96",
+          "hi": "0.96"
+        },
+        "D": {
+          "en": "0.98",
+          "hi": "0.98"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: x = m_s / (m_s + m_w). Step 2: x = 48 / (48 + 2) = 48 / 50 = 0.96. Step 3: Unit trap—do not divide 48 by 2 or subtract 2 from 48.",
+      "explanation_hi": "Step 1: सूत्र x = m_s / (m_s + m_w) लगाएँ। Step 2: x = 48 / (48 + 2) = 48 / 50 = 0.96। Step 3: हर में कुल द्रव्यमान (50 kg) रखना न भूलें।",
+      "formula_used": "x = m_s / (m_s + m_w)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P1-S01-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point",
+      "topic_hi": "त्रिक बिंदु (Triple Point)",
+      "question_en": "On a P-T phase diagram for water, what is the unique state where ice, liquid water, and vapour coexist in thermodynamic equilibrium?",
+      "question_hi": "जल के P-T प्रावस्था आरेख पर वह अद्वितीय अवस्था कौन-सी है जहाँ बर्फ, द्रव जल और वाष्प ऊष्मागतिकी साम्यावस्था में एक साथ रहते हैं?",
+      "options": {
+        "A": {
+          "en": "Triple point at 0.01 C and 0.611 kPa",
+          "hi": "0.01 C और 0.611 kPa पर त्रिक बिंदु"
+        },
+        "B": {
+          "en": "Inversion point at 0 C and 101.3 kPa",
+          "hi": "0 C और 101.3 kPa पर व्युत्क्रमण बिंदु"
+        },
+        "C": {
+          "en": "Normal boiling point at 100 C",
+          "hi": "100 C पर सामान्य क्वथनांक"
+        },
+        "D": {
+          "en": "Critical point at 374.15 C",
+          "hi": "374.15 C पर क्रांतिक बिंदु"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Three phases in equilibrium = triple point. Step 2: For water, T_t = 273.16 K (0.01 C) and P_t = 0.611 kPa (~4.58 mm Hg). Step 3: Critical point only has liquid-vapour identity, not ice.",
+      "explanation_hi": "Step 1: तीनों अवस्थाएँ एक साथ = त्रिक बिंदु (triple point)। Step 2: जल के लिए ताप 0.01 C (273.16 K) और दाब 0.611 kPa होता है। Step 3: क्रांतिक बिंदु पर बर्फ मौजूद नहीं होती।",
+      "formula_used": "F = C - P + 2 = 1 - 3 + 2 = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 545
+    },
+    {
+      "id": "PPE-P1-S01-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Equivalent Evaporation",
+      "topic_hi": "तुल्य वाष्पीकरण (Equivalent Evaporation)",
+      "question_en": "Standard equivalent evaporation 'from and at 100 C' converts feedwater at 100 C into dry saturated steam at 100 C at standard atmospheric pressure using which latent heat value?",
+      "question_hi": "मानक '100 C से और 100 C पर' तुल्य वाष्पीकरण में वायुमंडलीय दाब पर 100 C के जल को शुष्क संतृप्त भाप में बदलने के लिए किस गुप्त ऊष्मा मान का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "2050 kJ/kg",
+          "hi": "2050 kJ/kg"
+        },
+        "B": {
+          "en": "2676 kJ/kg",
+          "hi": "2676 kJ/kg"
+        },
+        "C": {
+          "en": "4187 kJ/kg",
+          "hi": "4187 kJ/kg"
+        },
+        "D": {
+          "en": "2257 kJ/kg",
+          "hi": "2257 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: E = m_e * (h - h_f1) / 2257. Step 2: Latent heat of steam at 100 C and 1.01325 bar is 2257 kJ/kg. Step 3: 2676 kJ/kg is total enthalpy h_g, not latent heat h_fg.",
+      "explanation_hi": "Step 1: E = m_e * (h - h_f1) / 2257। Step 2: 100 C और 1.013 bar पर वाष्पन की गुप्त ऊष्मा 2257 kJ/kg होती है। Step 3: 2676 kJ/kg कुल एन्थैल्पी है, गुप्त ऊष्मा नहीं।",
+      "formula_used": "E = \\frac{m_e (h - h_{f1})}{2257}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P1-S01-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Mollier Chart",
+      "topic_hi": "मोलियर चार्ट (Mollier Chart)",
+      "question_en": "How is an ideal reversible adiabatic expansion through a steam turbine plotted on an enthalpy-entropy (h-s) Mollier diagram?",
+      "question_hi": "एन्थैल्पी-एन्ट्रॉपी (h-s) मोलियर आरेख पर भाप टरबाइन के माध्यम से आदर्श उत्क्रमणीय रुद्धोष्म प्रसार को कैसे दर्शाया जाता है?",
+      "options": {
+        "A": {
+          "en": "A vertical straight line downward",
+          "hi": "नीचे की ओर एक ऊर्ध्वाधर सीधी रेखा"
+        },
+        "B": {
+          "en": "A curve parallel to the constant volume line",
+          "hi": "नियत आयतन रेखा के समानांतर एक वक्र"
+        },
+        "C": {
+          "en": "A horizontal straight line to the right",
+          "hi": "दाईं ओर एक क्षैतिज सीधी रेखा"
+        },
+        "D": {
+          "en": "An inclined line with positive slope",
+          "hi": "धनात्मक ढलान वाली एक झुकी हुई रेखा"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Reversible adiabatic = isentropic (s = constant). Step 2: On h-s chart, s is on the x-axis, so s = const is a vertical line going downward as enthalpy drops. Step 3: Horizontal line is throttling (h = const).",
+      "explanation_hi": "Step 1: उत्क्रमणीय रुद्धोष्म प्रक्रिया = समएन्ट्रॉपी (s = constant)। Step 2: h-s चार्ट में s क्षैतिज अक्ष पर है, इसलिए दाब घटने पर रेखा सीधी नीचे (vertical) जाती है। Step 3: क्षैतिज रेखा थ्रॉटलिंग दर्शाती है।",
+      "formula_used": "s_1 = s_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P1-S01-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Calorimeters",
+      "topic_hi": "कैलोरीमीटर (Calorimeter)",
+      "question_en": "A separating calorimeter alone is preferred for measuring steam dryness fraction when the steam is very wet, meaning its dryness fraction is typically below:",
+      "question_hi": "बहुत अधिक आर्द्र भाप का शुष्कता अंश मापने के लिए अकेला पृथक्कारी कैलोरीमीटर (separating calorimeter) तब उपयुक्त होता है जब शुष्कता अंश इससे कम हो:",
+      "options": {
+        "A": {
+          "en": "0.99",
+          "hi": "0.99"
+        },
+        "B": {
+          "en": "1.05",
+          "hi": "1.05"
+        },
+        "C": {
+          "en": "1.20",
+          "hi": "1.20"
+        },
+        "D": {
+          "en": "0.95",
+          "hi": "0.95"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Throttling calorimeter needs superheated exit steam (x > 0.95). Step 2: Separating calorimeter handles heavier moisture (x < 0.95). Step 3: Dryness fraction x cannot exceed 1.0.",
+      "explanation_hi": "Step 1: थ्रॉटलिंग कैलोरीमीटर उच्च शुष्कता (x > 0.95) के लिए है। Step 2: पृथक्कारी कैलोरीमीटर अधिक नमी (x < 0.95) के लिए उपयुक्त है। Step 3: x का मान 1 से अधिक नहीं हो सकता।",
+      "formula_used": "x = m_s / (m_s + m_w)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P1-S01-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Boiler Feedwater Issues",
+      "topic_hi": "बॉयलर भरण जल समस्याएँ",
+      "question_en": "Which contaminant in boiler feedwater is the primary cause of foaming and priming inside the steam drum?",
+      "question_hi": "स्टीम ड्रम के भीतर फोमिंग (झाग बनना) का मुख्य कारण बॉयलर भरण जल में किस अशुद्धि की उपस्थिति होती है?",
+      "options": {
+        "A": {
+          "en": "Dissolved oxygen",
+          "hi": "घुली हुई ऑक्सीजन"
+        },
+        "B": {
+          "en": "Pure silica sand",
+          "hi": "शुद्ध सिलिका रेत"
+        },
+        "C": {
+          "en": "Carbon dioxide gas",
+          "hi": "कार्बन डाइऑक्साइड गैस"
+        },
+        "D": {
+          "en": "Lubricating oil and alkalis",
+          "hi": "स्नेहक तेल और क्षार"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Oil lowers surface tension and creates stable bubbles. Step 2: Lubricating oil leaking from pumps causes foaming. Step 3: Dissolved oxygen causes corrosion/pitting, not foaming.",
+      "explanation_hi": "Step 1: तेल जल के पृष्ठ तनाव को घटाकर झाग बनाता है। Step 2: फीड पम्प से रिसा हुआ स्नेहक तेल फोमिंग पैदा करता है। Step 3: ऑक्सीजन से संक्षारण (corrosion) होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P1-S01-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Critical Point",
+      "topic_hi": "क्रांतिक बिंदु (Critical Point)",
+      "question_en": "At the critical point of water (221.2 bar, 374.15 C), what is the value of the enthalpy of vaporization ($h_{fg}$)?",
+      "question_hi": "जल के क्रांतिक बिंदु (221.2 bar, 374.15 C) पर वाष्पन की एन्थैल्पी ($h_{fg}$) का मान कितना होता है?",
+      "options": {
+        "A": {
+          "en": "2257 kJ/kg",
+          "hi": "2257 kJ/kg"
+        },
+        "B": {
+          "en": "418 kJ/kg",
+          "hi": "418 kJ/kg"
+        },
+        "C": {
+          "en": "0 kJ/kg",
+          "hi": "0 kJ/kg"
+        },
+        "D": {
+          "en": "374 kJ/kg",
+          "hi": "374 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: At critical point, saturated liquid and vapour lines merge. Step 2: Since v_f = v_g and h_f = h_g, latent heat h_fg = 0. Step 3: No distinct phase change occurs above critical point.",
+      "explanation_hi": "Step 1: क्रांतिक बिंदु पर द्रव और वाष्प रेखाएँ मिल जाती हैं। Step 2: h_f = h_g होने के कारण गुप्त ऊष्मा h_fg = 0 होती है। Step 3: इससे ऊपर कोई अलग अवस्था परिवर्तन नहीं होता।",
+      "formula_used": "h_{fg} = h_g - h_f = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "11.12.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P1-S01-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam",
+      "topic_hi": "आर्द्र भाप की एन्थैल्पी",
+      "question_en": "At 1.5 MPa, saturated liquid enthalpy is 845 kJ/kg and saturated vapour enthalpy is 2790 kJ/kg. Find the specific enthalpy of steam with 0.80 dryness fraction.",
+      "question_hi": "1.5 MPa दाब पर संतृप्त द्रव एन्थैल्पी 845 kJ/kg और संतृप्त वाष्प एन्थैल्पी 2790 kJ/kg है। 0.80 शुष्कता अंश वाली भाप की विशिष्ट एन्थैल्पी ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "2301 kJ/kg",
+          "hi": "2301 kJ/kg"
+        },
+        "B": {
+          "en": "2601 kJ/kg",
+          "hi": "2601 kJ/kg"
+        },
+        "C": {
+          "en": "2401 kJ/kg",
+          "hi": "2401 kJ/kg"
+        },
+        "D": {
+          "en": "2501 kJ/kg",
+          "hi": "2501 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: h = h_f + x(h_g - h_f). Step 2: h_fg = 2790 - 845 = 1945 kJ/kg; h = 845 + 0.8 * 1945 = 845 + 1556 = 2401 kJ/kg. Step 3: Quick check—0.8*2000 + 800 = 2400.",
+      "explanation_hi": "Step 1: सूत्र h = h_f + x(h_g - h_f) लगाएँ। Step 2: h_fg = 2790 - 845 = 1945; h = 845 + 0.8 × 1945 = 2401 kJ/kg। Step 3: अनुमान: 845 + 1556 = 2401।",
+      "formula_used": "h = h_f + x (h_g - h_f)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P1-S01-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Phase Change Processes",
+      "topic_hi": "प्रावस्था परिवर्तन प्रक्रियाएँ",
+      "question_en": "When a substance is cooled below its triple point pressure so that vapour converts directly into solid without becoming liquid, the process is called:",
+      "question_hi": "जब किसी पदार्थ को उसके त्रिक बिंदु दाब से नीचे ठंडा करने पर वाष्प बिना द्रव बने सीधे ठोस में बदल जाती है, तो इस प्रक्रिया को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Ablimation (Deposition)",
+          "hi": "निक्षेपण / एब्लिमेशन (Ablimation)"
+        },
+        "B": {
+          "en": "Sublimation",
+          "hi": "ऊर्ध्वपातन (Sublimation)"
+        },
+        "C": {
+          "en": "Condensation",
+          "hi": "संघनन (Condensation)"
+        },
+        "D": {
+          "en": "Fusion",
+          "hi": "गलन (Fusion)"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Solid to vapour = sublimation. Step 2: Vapour to solid directly = ablimation or deposition. Step 3: Do not confuse the reverse direction with sublimation.",
+      "explanation_hi": "Step 1: ठोस से सीधे वाष्प = ऊर्ध्वपातन (sublimation)। Step 2: वाष्प से सीधे ठोस = एब्लिमेशन या निक्षेपण (deposition)। Step 3: दिशा का ध्यान रखें।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P1-S02-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Specific Volume of Wet Steam",
+      "topic_hi": "आर्द्र भाप का विशिष्ट आयतन",
+      "question_en": "A tank contains wet steam with quality 0.75 where $v_f = 0.0012\\text{ m}^3/\\text{kg}$ and $v_g = 0.4012\\text{ m}^3/\\text{kg}$. Calculate its specific volume.",
+      "question_hi": "एक टैंक में 0.75 गुणवत्ता वाली आर्द्र भाप है जहाँ $v_f = 0.0012\\text{ m}^3/\\text{kg}$ और $v_g = 0.4012\\text{ m}^3/\\text{kg}$ है। इसका विशिष्ट आयतन ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "0.2812 m^3/kg",
+          "hi": "0.2812 m^3/kg"
+        },
+        "B": {
+          "en": "0.3512 m^3/kg",
+          "hi": "0.3512 m^3/kg"
+        },
+        "C": {
+          "en": "0.3212 m^3/kg",
+          "hi": "0.3212 m^3/kg"
+        },
+        "D": {
+          "en": "0.3012 m^3/kg",
+          "hi": "0.3012 m^3/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: v = v_f + x(v_g - v_f). Step 2: v = 0.0012 + 0.75 * (0.4000) = 0.0012 + 0.3000 = 0.3012 m^3/kg. Step 3: Neglecting v_f gives ~0.3009, closest to 0.3012.",
+      "explanation_hi": "Step 1: v = v_f + x(v_g - v_f)। Step 2: v = 0.0012 + 0.75 × 0.4000 = 0.3012 m^3/kg। Step 3: v_f को घटाना न भूलें।",
+      "formula_used": "v = v_f + x (v_g - v_f)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P1-S02-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Degrees of Freedom",
+      "topic_hi": "स्वातंत्र्य कोटि (Degrees of Freedom)",
+      "question_en": "Using Gibbs phase rule for a pure single-component substance, what is the number of degrees of freedom at the triple point?",
+      "question_hi": "एक शुद्ध एक-घटक पदार्थ के लिए गिब्स प्रावस्था नियम के अनुसार त्रिक बिंदु पर स्वातंत्र्य कोटि (degrees of freedom) कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "3",
+          "hi": "3"
+        },
+        "B": {
+          "en": "0",
+          "hi": "0"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "1",
+          "hi": "1"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Gibbs phase rule F = C - P + 2. Step 2: For pure substance C = 1, triple point P = 3, so F = 1 - 3 + 2 = 0. Step 3: Triple point is invariant (fixed T and P).",
+      "explanation_hi": "Step 1: गिब्स नियम F = C - P + 2। Step 2: शुद्ध पदार्थ C = 1, त्रिक बिंदु P = 3, इसलिए F = 1 - 3 + 2 = 0। Step 3: त्रिक बिंदु पर T और P दोनों निश्चित रहते हैं।",
+      "formula_used": "F = C - P + 2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P1-S02-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Mixture Mass in Vessel",
+      "topic_hi": "पात्र में वाष्प द्रव्यमान",
+      "question_en": "A rigid vessel of $0.05\\text{ m}^3$ holds saturated liquid and steam at 200 C ($v_f = 0.001\\text{ m}^3/\\text{kg}$, $v_g = 0.125\\text{ m}^3/\\text{kg}$). If liquid mass is 5 kg, what is the vapour mass?",
+      "question_hi": "200 C पर $0.05\\text{ m}^3$ आयतन के एक दृढ़ पात्र में संतृप्त जल और भाप का मिश्रण है ($v_f = 0.001\\text{ m}^3/\\text{kg}$, $v_g = 0.125\\text{ m}^3/\\text{kg}$)। यदि द्रव का द्रव्यमान 5 kg है, तो वाष्प का द्रव्यमान कितना है?",
+      "options": {
+        "A": {
+          "en": "0.36 kg",
+          "hi": "0.36 kg"
+        },
+        "B": {
+          "en": "0.45 kg",
+          "hi": "0.45 kg"
+        },
+        "C": {
+          "en": "0.28 kg",
+          "hi": "0.28 kg"
+        },
+        "D": {
+          "en": "0.52 kg",
+          "hi": "0.52 kg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: V_total = m_f*v_f + m_g*v_g. Step 2: V_f = 5 * 0.001 = 0.005 m^3; V_g = 0.05 - 0.005 = 0.045 m^3; m_g = 0.045 / 0.125 = 0.36 kg. Step 3: Check 0.36 * 0.125 = 0.045.",
+      "explanation_hi": "Step 1: V_total = m_f*v_f + m_g*v_g। Step 2: V_f = 0.005, शेष V_g = 0.045, अतः m_g = 0.045 / 0.125 = 0.36 kg। Step 3: 0.125 = 1/8 होता है, तो 0.045 × 8 = 0.36।",
+      "formula_used": "V = m_f v_f + m_g v_g",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "25.09.2019",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 549
+    },
+    {
+      "id": "PPE-P1-S02-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "P-V Diagram",
+      "topic_hi": "P-V आरेख (P-V Diagram)",
+      "question_en": "How does the triple point appear on a P-V diagram of a pure substance such as water?",
+      "question_hi": "जल जैसे शुद्ध पदार्थ के P-V आरेख पर त्रिक बिंदु (triple point) किस रूप में दिखाई देता है?",
+      "options": {
+        "A": {
+          "en": "A triangular region",
+          "hi": "एक त्रिभुजाकार क्षेत्र"
+        },
+        "B": {
+          "en": "A horizontal straight line",
+          "hi": "एक क्षैतिज सीधी रेखा"
+        },
+        "C": {
+          "en": "A single point",
+          "hi": "एक एकल बिंदु"
+        },
+        "D": {
+          "en": "A vertical asymptote",
+          "hi": "एक ऊर्ध्वाधर अनंतस्पर्शी रेखा"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: On P-T chart triple point is a point; on P-V and T-s charts it is a horizontal line. Step 2: Volume changes across solid-liquid-vapour at constant T and P. Step 3: U-V chart shows a triangle.",
+      "explanation_hi": "Step 1: P-T पर बिंदु होता है, पर P-V और T-s पर यह क्षैतिज रेखा होती है। Step 2: स्थिर ताप व दाब पर आयतन बदलता है। Step 3: U-V आरेख पर यह त्रिभुज दिखता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 553
+    },
+    {
+      "id": "PPE-P1-S02-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Mollier Relation",
+      "topic_hi": "मोलियर संबंध (Mollier Relation)",
+      "question_en": "Which thermodynamic differential relation defines the slope of a constant-pressure line on a Mollier (h-s) chart?",
+      "question_hi": "मोलियर (h-s) चार्ट पर नियत-दाब रेखा की ढलान (slope) को कौन-सा ऊष्मागतिकी संबंध परिभाषित करता है?",
+      "options": {
+        "A": {
+          "en": "$(\\partial h / \\partial s)_p = T$",
+          "hi": "$(\\partial h / \\partial s)_p = T$"
+        },
+        "B": {
+          "en": "$(\\partial h / \\partial s)_p = P$",
+          "hi": "$(\\partial h / \\partial s)_p = P$"
+        },
+        "C": {
+          "en": "$(\\partial h / \\partial s)_p = v$",
+          "hi": "$(\\partial h / \\partial s)_p = v$"
+        },
+        "D": {
+          "en": "$(\\partial h / \\partial s)_p = C_p$",
+          "hi": "$(\\partial h / \\partial s)_p = C_p$"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: T ds = dh - v dp. Step 2: At constant pressure dp = 0, so (dh/ds)_p = T. Step 3: Since T increases during superheating, slope increases positively.",
+      "explanation_hi": "Step 1: T ds = dh - v dp। Step 2: नियत दाब पर dp = 0, इसलिए (dh/ds)_p = T। Step 3: तापमान बढ़ने से ढलान बढ़ती जाती है।",
+      "formula_used": "\\left(\\frac{\\partial h}{\\partial s}\\right)_p = T",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 559
+    },
+    {
+      "id": "PPE-P1-S02-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "P-T Fusion Curve",
+      "topic_hi": "P-T गलन वक्र (Fusion Curve)",
+      "question_en": "Why does the fusion (melting) curve of water have a negative slope on a P-T phase diagram?",
+      "question_hi": "जल के P-T प्रावस्था आरेख पर गलन वक्र (fusion curve) की ढलान ऋणात्मक (negative) क्यों होती है?",
+      "options": {
+        "A": {
+          "en": "Liquid water has lower density than ice",
+          "hi": "द्रव जल का घनत्व बर्फ से कम होता है"
+        },
+        "B": {
+          "en": "Water expands upon freezing",
+          "hi": "जल जमने पर फैलता है"
+        },
+        "C": {
+          "en": "Water contracts upon freezing",
+          "hi": "जल जमने पर सिकुड़ता है"
+        },
+        "D": {
+          "en": "Ice has zero latent heat of fusion",
+          "hi": "बर्फ की गलन गुप्त ऊष्मा शून्य होती है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Clausius-Clapeyron dP/dT = h_if / (T * (v_f - v_i)). Step 2: Water expands on freezing, so v_i > v_f, making (v_f - v_i) negative. Step 3: Most other substances contract on freezing (+ve slope).",
+      "explanation_hi": "Step 1: क्लॉसियस-क्लैपेरॉन समीकरण से dP/dT आयतन परिवर्तन पर निर्भर करता है। Step 2: जल जमने पर फैलता है (v_ice > v_water), इसलिए ढलान ऋणात्मक होती है। Step 3: अन्य पदार्थों में ढलान धनात्मक होती है।",
+      "formula_used": "\\frac{dP}{dT} = \\frac{\\Delta h}{T \\Delta v}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2017,
+      "exam_date": "04.03.2017",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 552
+    },
+    {
+      "id": "PPE-P1-S02-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Throttling Process",
+      "topic_hi": "थ्रॉटलिंग प्रक्रिया (Throttling Process)",
+      "question_en": "When slightly wet steam at high pressure undergoes adiabatic throttling to a lower pressure, what happens to its temperature and dryness fraction?",
+      "question_hi": "जब उच्च दाब वाली हल्की आर्द्र भाप कम दाब तक रुद्धोष्म थ्रॉटलिंग से गुजरती है, तो इसके तापमान और शुष्कता अंश पर क्या प्रभाव पड़ता है?",
+      "options": {
+        "A": {
+          "en": "Temperature increases, dryness decreases",
+          "hi": "तापमान बढ़ता है, शुष्कता घटती है"
+        },
+        "B": {
+          "en": "Temperature decreases, dryness increases",
+          "hi": "तापमान घटता है, शुष्कता बढ़ती है"
+        },
+        "C": {
+          "en": "Both temperature and dryness decrease",
+          "hi": "तापमान और शुष्कता दोनों घटते हैं"
+        },
+        "D": {
+          "en": "Both temperature and dryness increase",
+          "hi": "तापमान और शुष्कता दोनों बढ़ते हैं"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Throttling is isenthalpic (h_1 = h_2). Step 2: As pressure drops, saturation temperature falls while constant-h line moves toward the dry vapour line, raising x. Step 3: Basis of throttling calorimeter.",
+      "explanation_hi": "Step 1: थ्रॉटलिंग समएन्थैल्पी (h = constant) प्रक्रिया है। Step 2: दाब गिरने पर संतृप्ति तापमान घटता है पर भाप अधिक शुष्क (या अतितापित) हो जाती है। Step 3: यही थ्रॉटलिंग कैलोरीमीटर का सिद्धांत है।",
+      "formula_used": "h_1 = h_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2013,
+      "exam_date": "Not mentioned",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 564
+    },
+    {
+      "id": "PPE-P1-S02-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Degree of Superheat",
+      "topic_hi": "अतितापन की कोटि (Degree of Superheat)",
+      "question_en": "Steam at 10 bar has a saturation temperature of 179.9 C and an actual temperature of 250 C. What is its degree of superheat?",
+      "question_hi": "10 bar दाब पर भाप का संतृप्ति तापमान 179.9 C और वास्तविक तापमान 250 C है। इसकी अतितापन की कोटि (degree of superheat) क्या है?",
+      "options": {
+        "A": {
+          "en": "100.0 C",
+          "hi": "100.0 C"
+        },
+        "B": {
+          "en": "70.1 C",
+          "hi": "70.1 C"
+        },
+        "C": {
+          "en": "250.0 C",
+          "hi": "250.0 C"
+        },
+        "D": {
+          "en": "179.9 C",
+          "hi": "179.9 C"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: DOSH = T_sup - T_sat. Step 2: 250 - 179.9 = 70.1 C. Step 3: Same numerical difference in Kelvin (70.1 K).",
+      "explanation_hi": "Step 1: DOSH = T_sup - T_sat। Step 2: 250 - 179.9 = 70.1 C। Step 3: तापमान अंतर °C और K दोनों में बराबर रहता है।",
+      "formula_used": "\\text{DOSH} = T_{sup} - T_{sat}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2015,
+      "exam_date": "Not mentioned",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P1-S02-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Entropy of Vaporization",
+      "topic_hi": "वाष्पन की एन्ट्रॉपी",
+      "question_en": "A closed container holds 4 kg of saturated liquid refrigerant at 27 C. If 1200 kJ of heat converts it entirely into saturated vapour at constant pressure, what is the entropy change per kg?",
+      "question_hi": "एक बंद पात्र में 27 C पर 4 kg संतृप्त द्रव रेफ्रिजरेंट है। यदि नियत दाब पर 1200 kJ ऊष्मा इसे पूरी तरह वाष्प में बदल दे, तो प्रति kg एन्ट्रॉपी परिवर्तन कितना होगा?",
+      "options": {
+        "A": {
+          "en": "4.0 kJ/kg-K",
+          "hi": "4.0 kJ/kg-K"
+        },
+        "B": {
+          "en": "2.5 kJ/kg-K",
+          "hi": "2.5 kJ/kg-K"
+        },
+        "C": {
+          "en": "1.0 kJ/kg-K",
+          "hi": "1.0 kJ/kg-K"
+        },
+        "D": {
+          "en": "0.5 kJ/kg-K",
+          "hi": "0.5 kJ/kg-K"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: s_fg = Q / (m * T). Step 2: T = 27 + 273 = 300 K; s_fg = 1200 / (4 * 300) = 1200 / 1200 = 1.0 kJ/kg-K. Step 3: Unit trap—always convert Celsius to Kelvin.",
+      "explanation_hi": "Step 1: s_fg = Q / (m × T)। Step 2: T = 27 + 273 = 300 K; s_fg = 1200 / (4 × 300) = 1.0 kJ/kg-K। Step 3: तापमान को Kelvin में बदलना अनिवार्य है।",
+      "formula_used": "s_{fg} = \\frac{Q}{m T}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "24.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 557
+    },
+    {
+      "id": "PPE-P1-S02-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Pure Substance",
+      "topic_hi": "शुद्ध पदार्थ (Pure Substance)",
+      "question_en": "Which of the following is NOT classified as a pure substance in thermodynamics?",
+      "question_hi": "ऊष्मागतिकी में निम्नलिखित में से किसे शुद्ध पदार्थ (pure substance) के रूप में वर्गीकृत नहीं किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Distilled water",
+          "hi": "आसुत जल (Distilled water)"
+        },
+        "B": {
+          "en": "Humid air containing condensing water vapour",
+          "hi": "संघनित होती जलवाष्प युक्त आर्द्र हवा"
+        },
+        "C": {
+          "en": "Pure ammonia",
+          "hi": "शुद्ध अमोनिया"
+        },
+        "D": {
+          "en": "Dry atmospheric air in gaseous phase",
+          "hi": "गैसीय अवस्था में शुष्क वायु"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Pure substance has uniform chemical composition in all phases. Step 2: When humid air condenses, liquid phase is pure water while gas phase is air-vapour mix—different compositions. Step 3: Homogeneous gaseous dry air acts as a pure substance.",
+      "explanation_hi": "Step 1: शुद्ध पदार्थ की रासायनिक संरचना सभी अवस्थाओं में एक समान होती है। Step 2: आर्द्र हवा में संघनन होने पर द्रव केवल जल और गैस हवा+वाष्प होती है। Step 3: शुष्क हवा गैस अवस्था में शुद्ध पदार्थ मानी जाती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 560
+    },
+    {
+      "id": "PPE-P3-S11-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Orsat Apparatus",
+      "topic_hi": "ओर्सैट उपकरण (Orsat Apparatus)",
+      "question_en": "What is the primary purpose of an Orsat apparatus in power plant boiler testing?",
+      "question_hi": "पावर प्लांट बॉयलर परीक्षण में ओर्सैट उपकरण (Orsat apparatus) का मुख्य उद्देश्य क्या होता है?",
+      "options": {
+        "A": {
+          "en": "To measure volumetric percentages of dry flue gases ($CO_2$, $O_2$, CO)",
+          "hi": "शुष्क फ्लू गैसों ($CO_2$, $O_2$, CO) के आयतन प्रतिशत को मापने के लिए"
+        },
+        "B": {
+          "en": "To measure feedwater pH value",
+          "hi": "फीडवॉटर का pH मान मापने के लिए"
+        },
+        "C": {
+          "en": "To test coal crushing strength",
+          "hi": "कोयले की क्रशिंग ताकत जांचने के लिए"
+        },
+        "D": {
+          "en": "To determine steam dryness fraction",
+          "hi": "भाप का शुष्कता अंश ज्ञात करने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Orsat gives dry flue gas analysis by volume. Step 2: Absorbents: KOH for CO_2, alkaline pyrogallol for O_2, cuprous chloride for CO. Step 3: Checks combustion efficiency and excess air.",
+      "explanation_hi": "Step 1: ओर्सैट शुष्क फ्लू गैस का आयतन विश्लेषण करता है। Step 2: KOH (CO_2), पाइरोगैलोल (O_2), क्यूप्रस क्लोराइड (CO)। Step 3: इससे दहन दक्षता और अतिरिक्त वायु जांची जाती है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 601
+    },
+    {
+      "id": "PPE-P4-S12-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Combined Calorimeter",
+      "topic_hi": "संयुक्त कैलोरीमीटर",
+      "question_en": "A separating calorimeter gives dryness fraction $x_1 = 0.90$ and a throttling calorimeter in series gives $x_2 = 0.95$. What is the actual dryness fraction of the steam?",
+      "question_hi": "श्रेणीक्रम में लगे पृथक्कारी कैलोरीमीटर से शुष्कता अंश $x_1 = 0.90$ और थ्रॉटलिंग कैलोरीमीटर से $x_2 = 0.95$ प्राप्त होता है। भाप का वास्तविक शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.950",
+          "hi": "0.950"
+        },
+        "B": {
+          "en": "0.925",
+          "hi": "0.925"
+        },
+        "C": {
+          "en": "0.855",
+          "hi": "0.855"
+        },
+        "D": {
+          "en": "0.895",
+          "hi": "0.895"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Combined dryness fraction x = x_1 * x_2. Step 2: 0.90 * 0.95 = 0.855. Step 3: Never average x_1 and x_2; multiply them.",
+      "explanation_hi": "Step 1: संयुक्त शुष्कता अंश x = x_1 × x_2 होता है। Step 2: 0.90 × 0.95 = 0.855। Step 3: दोनों का औसत न लें, गुणा करें।",
+      "formula_used": "x = x_1 \\times x_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P4-S12-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Subcooled Liquid",
+      "topic_hi": "अवशीतित द्रव",
+      "question_en": "At 10 bar, the saturation temperature of water is 179.9 C. If water at 10 bar exists at 140 C, its degree of subcooling is:",
+      "question_hi": "10 bar दाब पर जल का संतृप्ति तापमान 179.9 C है। यदि 10 bar पर जल 140 C पर है, तो इसकी अवशीतलन की कोटि (degree of subcooling) कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "140.0 C",
+          "hi": "140.0 C"
+        },
+        "B": {
+          "en": "39.9 C",
+          "hi": "39.9 C"
+        },
+        "C": {
+          "en": "179.9 C",
+          "hi": "179.9 C"
+        },
+        "D": {
+          "en": "40.1 C",
+          "hi": "40.1 C"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Degree of subcooling = T_sat - T_actual. Step 2: 179.9 - 140 = 39.9 C. Step 3: Opposite of degree of superheat (T_sup - T_sat).",
+      "explanation_hi": "Step 1: अवशीतलन की कोटि = T_sat - T_actual। Step 2: 179.9 - 140 = 39.9 C। Step 3: यह अतितापन की कोटि का उल्टा होता है।",
+      "formula_used": "\\Delta T_{sub} = T_{sat} - T_{act}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 551
+    },
+    {
+      "id": "PPE-P4-S12-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Water Anomaly",
+      "topic_hi": "जल का असामान्य विस्तार",
+      "question_en": "When liquid water is heated steadily from 0 C to 10 C at atmospheric pressure, how does its specific volume change?",
+      "question_hi": "वायुमंडलीय दाब पर द्रव जल को 0 C से 10 C तक लगातार गर्म करने पर उसके विशिष्ट आयतन (specific volume) में क्या परिवर्तन होता है?",
+      "options": {
+        "A": {
+          "en": "First increases up to 4 C, then decreases",
+          "hi": "पहले 4 C तक बढ़ता है, फिर घटता है"
+        },
+        "B": {
+          "en": "First decreases up to 4 C, then increases",
+          "hi": "पहले 4 C तक घटता है, फिर बढ़ता है"
+        },
+        "C": {
+          "en": "Increases steadily",
+          "hi": "लगातार बढ़ता है"
+        },
+        "D": {
+          "en": "Decreases steadily",
+          "hi": "लगातार घटता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Water has maximum density at 4 C. Step 2: Specific volume v = 1/density, so v reaches a minimum at 4 C. Step 3: Decreases from 0 to 4 C, increases from 4 to 10 C.",
+      "explanation_hi": "Step 1: जल का घनत्व 4 C पर अधिकतम होता है। Step 2: विशिष्ट आयतन घनत्व का व्युत्क्रम है, अतः 4 C पर न्यूनतम होता है। Step 3: इसलिए पहले घटता है, फिर बढ़ता है।",
+      "formula_used": "v = \\frac{1}{\\rho}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "24.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 556
+    },
+    {
+      "id": "PPE-P4-S13-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Steam Quality on Mollier",
+      "topic_hi": "मोलियर पर भाप गुणवत्ता",
+      "question_en": "On a Mollier (h-s) chart, where do the constant-pressure lines and constant-temperature lines coincide?",
+      "question_hi": "मोलियर (h-s) चार्ट पर नियत-दाब रेखाएँ और नियत-तापमान रेखाएँ कहाँ एक ही रेखा पर होती हैं?",
+      "options": {
+        "A": {
+          "en": "In the superheated steam region far to the right",
+          "hi": "बाईं ओर से दूर अतितापित भाप क्षेत्र में"
+        },
+        "B": {
+          "en": "They never coincide anywhere",
+          "hi": "वे कहीं भी एक नहीं होतीं"
+        },
+        "C": {
+          "en": "Inside the wet steam region (under the saturation dome)",
+          "hi": "आर्द्र भाप क्षेत्र के अंदर (संतृप्ति डोम के नीचे)"
+        },
+        "D": {
+          "en": "Only at the triple point",
+          "hi": "केवल त्रिक बिंदु पर"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: During phase change (wet region), boiling occurs at constant T and constant P simultaneously. Step 2: Thus isobars and isotherms coincide as straight inclined lines under the dome. Step 3: Outside the dome they diverge.",
+      "explanation_hi": "Step 1: प्रावस्था परिवर्तन (आर्द्र क्षेत्र) में दाब और तापमान दोनों स्थिर रहते हैं। Step 2: इसलिए डोम के भीतर दोनों रेखाएँ एक साथ सीधी झुकी रेखा बनती हैं। Step 3: बाहर जाने पर वे अलग हो जाती हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P5-S15-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Mollier Chart Isotherms",
+      "topic_hi": "मोलियर चार्ट समतापी रेखाएँ",
+      "question_en": "At very low pressures in the superheated region of a Mollier (h-s) chart, constant-temperature lines become nearly:",
+      "question_hi": "मोलियर (h-s) चार्ट के अतितापित क्षेत्र में बहुत कम दाब पर समतापी रेखाएँ लगभग कैसी हो जाती हैं?",
+      "options": {
+        "A": {
+          "en": "Vertical (parallel to enthalpy axis)",
+          "hi": "ऊर्ध्वाधर (एन्थैल्पी अक्ष के समानांतर)"
+        },
+        "B": {
+          "en": "Parabolic",
+          "hi": "परवलयाकार"
+        },
+        "C": {
+          "en": "Circular",
+          "hi": "वृत्ताकार"
+        },
+        "D": {
+          "en": "Horizontal (parallel to entropy axis)",
+          "hi": "क्षैतिज (एन्ट्रॉपी अक्ष के समानांतर)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: At low pressure, superheated steam behaves like an ideal gas. Step 2: For ideal gas, enthalpy h depends only on T, so T = const means h = const (horizontal). Step 3: Classic Mollier chart property.",
+      "explanation_hi": "Step 1: कम दाब पर अतितापित भाप आदर्श गैस जैसा व्यवहार करती है। Step 2: आदर्श गैस के लिए h केवल T पर निर्भर करता है, अतः T = स्थिर यानी क्षैतिज रेखा। Step 3: महत्वपूर्ण परीक्षा तथ्य।",
+      "formula_used": "h = f(T) \\implies \\text{horizontal line}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 559
+    },
+    {
+      "id": "PPE-P5-S15-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Normal Boiling Point",
+      "topic_hi": "सामान्य क्वथनांक",
+      "question_en": "The temperature at which the vapour pressure of a liquid equals 760 mm of Hg (101.325 kPa) is defined as its:",
+      "question_hi": "वह तापमान जिस पर किसी द्रव का वाष्प दाब 760 mm Hg (101.325 kPa) के बराबर हो जाता है, उसे क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Dew point",
+          "hi": "ओसांक बिंदु"
+        },
+        "B": {
+          "en": "Normal boiling point",
+          "hi": "सामान्य क्वथनांक"
+        },
+        "C": {
+          "en": "Triple point",
+          "hi": "त्रिक बिंदु"
+        },
+        "D": {
+          "en": "Critical point",
+          "hi": "क्रांतिक बिंदु"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: 760 mm Hg = 1 standard atmosphere (101.325 kPa). Step 2: Boiling at 1 atm = normal boiling point (100 C for water). Step 3: Pressure up -> boiling point up.",
+      "explanation_hi": "Step 1: 760 mm Hg = 1 मानक वायुमंडलीय दाब। Step 2: इस दाब पर उबलने का ताप सामान्य क्वथनांक कहलाता है (जल के लिए 100 C)। Step 3: दाब बढ़ने से क्वथनांक बढ़ता है।",
+      "formula_used": "P_v = 760\\text{ mm Hg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "25.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 555
+    },
+    {
+      "id": "PPE-P6-S16-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Superheated Steam",
+      "topic_hi": "अतितापित भाप की एन्थैल्पी",
+      "question_en": "Dry saturated steam at 12 bar has $h_g = 2784\\text{ kJ/kg}$ and saturation temperature $188^\\circ\\text{C}$. If it is superheated to $288^\\circ\\text{C}$ with mean $C_p = 2.1\\text{ kJ/kg-K}$, find its specific enthalpy.",
+      "question_hi": "12 bar पर शुष्क संतृप्त भाप की $h_g = 2784\\text{ kJ/kg}$ और संतृप्ति तापमान $188^\\circ\\text{C}$ है। यदि इसे $C_p = 2.1\\text{ kJ/kg-K}$ के साथ $288^\\circ\\text{C}$ तक अतितापित किया जाए, तो विशिष्ट एन्थैल्पी ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "2994 kJ/kg",
+          "hi": "2994 kJ/kg"
+        },
+        "B": {
+          "en": "2674 kJ/kg",
+          "hi": "2674 kJ/kg"
+        },
+        "C": {
+          "en": "2884 kJ/kg",
+          "hi": "2884 kJ/kg"
+        },
+        "D": {
+          "en": "3104 kJ/kg",
+          "hi": "3104 kJ/kg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: h_sup = h_g + C_p*(T_sup - T_sat). Step 2: 2784 + 2.1*(288 - 188) = 2784 + 210 = 2994 kJ/kg. Step 3: Delta T is 100 K directly.",
+      "explanation_hi": "Step 1: h_sup = h_g + C_p*(T_sup - T_sat)। Step 2: 2784 + 2.1 × 100 = 2994 kJ/kg। Step 3: तापान्तर 100 C सीधे गुणा करें।",
+      "formula_used": "h_{sup} = h_g + C_p(T_{sup} - T_{sat})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P6-S16-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Sensible Heat of Water",
+      "topic_hi": "जल की संवेदी ऊष्मा",
+      "question_en": "How much sensible heat is required to raise the temperature of 5 kg of liquid water from 25 C to 75 C at atmospheric pressure ($C_w = 4.2\\text{ kJ/kg-K}$)?",
+      "question_hi": "वायुमंडलीय दाब पर 5 kg द्रव जल का तापमान 25 C से 75 C तक बढ़ाने के लिए कितनी संवेदी ऊष्मा (sensible heat) आवश्यक होगी ($C_w = 4.2\\text{ kJ/kg-K}$)?",
+      "options": {
+        "A": {
+          "en": "1050 kJ",
+          "hi": "1050 kJ"
+        },
+        "B": {
+          "en": "1250 kJ",
+          "hi": "1250 kJ"
+        },
+        "C": {
+          "en": "210 kJ",
+          "hi": "210 kJ"
+        },
+        "D": {
+          "en": "850 kJ",
+          "hi": "850 kJ"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Q = m * c * delta_T. Step 2: 5 * 4.2 * (75 - 25) = 21 * 50 = 1050 kJ. Step 3: Watch units—result is in kJ, not kJ/kg.",
+      "explanation_hi": "Step 1: Q = m × c × ΔT। Step 2: 5 × 4.2 × 50 = 1050 kJ। Step 3: कुल ऊष्मा kJ में पूछी है, प्रति kg नहीं।",
+      "formula_used": "Q = m c \\Delta T",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 564
+    },
+    {
+      "id": "PPE-P6-S16-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Internal Energy of Wet Steam",
+      "topic_hi": "आर्द्र भाप की आंतरिक ऊर्जा",
+      "question_en": "At a given pressure, wet steam has specific enthalpy $h = 2400\\text{ kJ/kg}$, pressure $P = 1000\\text{ kPa}$, and specific volume $v = 0.20\\text{ m}^3/\\text{kg}$. What is its specific internal energy $u$?",
+      "question_hi": "एक दिए गए दाब $P = 1000\\text{ kPa}$ पर आर्द्र भाप की विशिष्ट एन्थैल्पी $h = 2400\\text{ kJ/kg}$ और विशिष्ट आयतन $v = 0.20\\text{ m}^3/\\text{kg}$ है। इसकी विशिष्ट आंतरिक ऊर्जा $u$ कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2380 kJ/kg",
+          "hi": "2380 kJ/kg"
+        },
+        "B": {
+          "en": "2600 kJ/kg",
+          "hi": "2600 kJ/kg"
+        },
+        "C": {
+          "en": "2200 kJ/kg",
+          "hi": "2200 kJ/kg"
+        },
+        "D": {
+          "en": "2000 kJ/kg",
+          "hi": "2000 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: h = u + Pv => u = h - Pv. Step 2: Pv = 1000 * 0.20 = 200 kJ/kg; u = 2400 - 200 = 2200 kJ/kg. Step 3: kPa * m^3/kg gives kJ/kg directly.",
+      "explanation_hi": "Step 1: u = h - Pv। Step 2: Pv = 1000 × 0.20 = 200 kJ/kg; u = 2400 - 200 = 2200 kJ/kg। Step 3: kPa × m^3/kg सीधे kJ/kg देता है।",
+      "formula_used": "u = h - Pv",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P6-S16-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point on T-s Diagram",
+      "topic_hi": "T-s आरेख पर त्रिक बिंदु",
+      "question_en": "How is the triple point of a pure substance represented on a Temperature-Entropy (T-s) diagram?",
+      "question_hi": "शुद्ध पदार्थ के तापमान-एन्ट्रॉपी (T-s) आरेख पर त्रिक बिंदु (triple point) को किस रूप में दर्शाया जाता है?",
+      "options": {
+        "A": {
+          "en": "A single isolated point",
+          "hi": "एक अकेला बिंदु"
+        },
+        "B": {
+          "en": "A vertical straight line",
+          "hi": "एक ऊर्ध्वाधर सीधी रेखा"
+        },
+        "C": {
+          "en": "A curved hyperbola",
+          "hi": "एक अतिपरवलय वक्र"
+        },
+        "D": {
+          "en": "A horizontal straight line",
+          "hi": "एक क्षैतिज सीधी रेखा"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Triple point occurs at constant T and constant P. Step 2: As entropy changes during phase transitions, T remains constant, forming a horizontal line on T-s. Step 3: Same horizontal line on P-v chart.",
+      "explanation_hi": "Step 1: त्रिक बिंदु पर T और P स्थिर रहते हैं। Step 2: एन्ट्रॉपी बदलने पर T-s आरेख में यह क्षैतिज रेखा बनती है। Step 3: P-T आरेख पर ही यह बिंदु होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "29.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 562
+    },
+    {
+      "id": "PPE-P6-S16-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "P-V Isotherms in Wet Region",
+      "topic_hi": "आर्द्र क्षेत्र में P-V समताप रेखाएँ",
+      "question_en": "In a P-V diagram for water, what shape do constant-temperature lines take inside the saturated liquid-vapour dome?",
+      "question_hi": "जल के P-V आरेख में संतृप्त द्रव-वाष्प डोम के भीतर स्थिर तापमान रेखाएँ (isotherms) कैसी होती हैं?",
+      "options": {
+        "A": {
+          "en": "Horizontal parallel straight lines",
+          "hi": "क्षैतिज समानांतर सीधी रेखाएँ"
+        },
+        "B": {
+          "en": "Hyperbolic curves",
+          "hi": "अतिपरवलय वक्र"
+        },
+        "C": {
+          "en": "Diverging parabolic lines",
+          "hi": "अपसारी परवलय रेखाएँ"
+        },
+        "D": {
+          "en": "Vertical converging lines",
+          "hi": "ऊर्ध्वाधर अभिसारी रेखाएँ"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Phase change occurs at constant P and T simultaneously. Step 2: So constant-T lines inside the dome are horizontal constant-P lines. Step 3: Outside in superheated region they curve downward like hyperbolas.",
+      "explanation_hi": "Step 1: प्रावस्था परिवर्तन में दाब और ताप दोनों स्थिर रहते हैं। Step 2: डोम के भीतर समताप रेखाएँ क्षैतिज और समानांतर होती हैं। Step 3: अतितापित क्षेत्र में वे वक्रीय होती हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "25.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 553
+    },
+    {
+      "id": "PPE-P6-S16-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Throttling Calorimeter Limit",
+      "topic_hi": "थ्रॉटलिंग कैलोरीमीटर सीमा",
+      "question_en": "For a throttling calorimeter to successfully determine the dryness fraction of wet steam, the steam after throttling must be:",
+      "question_hi": "थ्रॉटलिंग कैलोरीमीटर से भाप का शुष्कता अंश सफलतापूर्वक मापने के लिए थ्रॉटलिंग के बाद भाप की अवस्था कैसी होनी चाहिए?",
+      "options": {
+        "A": {
+          "en": "Subcooled liquid",
+          "hi": "अवशीतित द्रव (Subcooled liquid)"
+        },
+        "B": {
+          "en": "Saturated liquid",
+          "hi": "संतृप्त द्रव"
+        },
+        "C": {
+          "en": "Two-phase wet mixture",
+          "hi": "दो-प्रावस्था आर्द्र मिश्रण"
+        },
+        "D": {
+          "en": "Superheated",
+          "hi": "अतितापित (Superheated)"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: In wet region, P and T are dependent so measuring both cannot fix state. Step 2: Throttling must push steam into superheated region where P and T uniquely give h_2. Step 3: Typically needs initial x > 0.95.",
+      "explanation_hi": "Step 1: आर्द्र क्षेत्र में P और T स्वतंत्र नहीं होते। Step 2: थ्रॉटलिंग के बाद भाप अतितापित होनी चाहिए ताकि P व T से एन्थैल्पी मिल सके। Step 3: सामान्यतः x > 0.95 जरूरी है।",
+      "formula_used": "h_1 = h_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P6-S16-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Critical Volume of Water",
+      "topic_hi": "जल का क्रांतिक आयतन",
+      "question_en": "Approximately what is the specific critical volume ($v_c$) of water at its critical point?",
+      "question_hi": "क्रांतिक बिंदु पर जल का विशिष्ट क्रांतिक आयतन ($v_c$) लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "0.00100 m^3/kg",
+          "hi": "0.00100 m^3/kg"
+        },
+        "B": {
+          "en": "0.12500 m^3/kg",
+          "hi": "0.12500 m^3/kg"
+        },
+        "C": {
+          "en": "0.00317 m^3/kg",
+          "hi": "0.00317 m^3/kg"
+        },
+        "D": {
+          "en": "1.67300 m^3/kg",
+          "hi": "1.67300 m^3/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Water critical constants: P_c = 221.2 bar, T_c = 374.15 C. Step 2: Critical specific volume v_c ≈ 0.00317 m^3/kg (about 3x liquid volume). Step 3: Saturated liquid v_f at 100 C is ~0.001 m^3/kg.",
+      "explanation_hi": "Step 1: क्रांतिक मान: P_c = 221.2 bar, T_c = 374.15 C। Step 2: v_c ≈ 0.00317 m^3/kg होता है। Step 3: सामान्य द्रव जल का आयतन ~0.001 m^3/kg होता है।",
+      "formula_used": "v_c \\approx 0.00317\\text{ m}^3/\\text{kg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2017,
+      "exam_date": "02.03.2017",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 552
+    },
+    {
+      "id": "PPE-P6-S16-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "State Fixing for Wet Steam",
+      "topic_hi": "आर्द्र भाप की अवस्था निर्धारण",
+      "question_en": "Which pair of thermodynamic properties is NOT sufficient by itself to fix the state of a wet steam mixture?",
+      "question_hi": "निम्नलिखित में से कौन-सा ऊष्मागतिकी गुणों का जोड़ा अकेले आर्द्र भाप मिश्रण की अवस्था निर्धारित करने के लिए पर्याप्त नहीं है?",
+      "options": {
+        "A": {
+          "en": "Temperature and specific volume",
+          "hi": "तापमान और विशिष्ट आयतन"
+        },
+        "B": {
+          "en": "Pressure and temperature",
+          "hi": "दाब और तापमान"
+        },
+        "C": {
+          "en": "Pressure and specific enthalpy",
+          "hi": "दाब और विशिष्ट एन्थैल्पी"
+        },
+        "D": {
+          "en": "Pressure and dryness fraction",
+          "hi": "दाब और शुष्कता अंश"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Under the dome, P and T are dependent (not independent). Step 2: Knowing P fixes T automatically; you still need x, v, h, or s. Step 3: Gibbs rule F = 1 - 2 + 2 = 1.",
+      "explanation_hi": "Step 1: आर्द्र क्षेत्र में दाब और तापमान एक-दूसरे पर निर्भर करते हैं। Step 2: दोनों से अवस्था तय नहीं होती; x, v, h या s चाहिए। Step 3: गिब्स नियम से F = 1।",
+      "formula_used": "F = 1 - 2 + 2 = 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "27.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 562
+    },
+    {
+      "id": "PPE-P6-S16-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Saturation Temperature Trend",
+      "topic_hi": "संतृप्ति तापमान प्रवृत्ति",
+      "question_en": "As boiler pressure is increased steadily, how does the saturation temperature of steam change?",
+      "question_hi": "जैसे-जैसे बॉयलर दाब लगातार बढ़ाया जाता है, भाप का संतृप्ति तापमान (saturation temperature) कैसे बदलता है?",
+      "options": {
+        "A": {
+          "en": "Remains constant at 100 C",
+          "hi": "100 C पर स्थिर रहता है"
+        },
+        "B": {
+          "en": "Increases slowly at first, then rapidly",
+          "hi": "पहले धीरे-धीरे बढ़ता है, फिर तेजी से बढ़ता है"
+        },
+        "C": {
+          "en": "Increases rapidly at first, then slowly",
+          "hi": "पहले तेजी से बढ़ता है, फिर धीरे-धीरे बढ़ता है"
+        },
+        "D": {
+          "en": "Decreases linearly",
+          "hi": "रैखिक रूप से घटता है"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Steam saturation curve T vs P is concave downward. Step 2: Big jump from 1 to 10 bar (100 to 180 C), smaller jump from 100 to 200 bar (311 to 366 C). Step 3: Stops at critical point (374.15 C).",
+      "explanation_hi": "Step 1: T बनाम P संतृप्ति वक्र नीचे की ओर मुड़ा होता है। Step 2: कम दाब पर तापमान तेजी से बढ़ता है, उच्च दाब पर धीरे। Step 3: 374.15 C पर समाप्त होता है।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2017,
+      "exam_date": "02.03.2017",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 563
+    },
+    {
+      "id": "PPE-P6-S16-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Latent Heat Trend",
+      "topic_hi": "गुप्त ऊष्मा प्रवृत्ति",
+      "question_en": "How does the latent heat of vaporization ($h_{fg}$) of water vary as operating pressure increases toward the critical pressure?",
+      "question_hi": "परिचालन दाब को क्रांतिक दाब की ओर बढ़ाने पर जल की वाष्पन गुप्त ऊष्मा ($h_{fg}$) कैसे बदलती है?",
+      "options": {
+        "A": {
+          "en": "First increases then becomes negative",
+          "hi": "पहले बढ़ती है फिर ऋणात्मक होती है"
+        },
+        "B": {
+          "en": "Decreases continuously to zero at critical point",
+          "hi": "लगातार घटकर क्रांतिक बिंदु पर शून्य हो जाती है"
+        },
+        "C": {
+          "en": "Increases continuously",
+          "hi": "लगातार बढ़ती है"
+        },
+        "D": {
+          "en": "Remains constant at 2257 kJ/kg",
+          "hi": "2257 kJ/kg पर स्थिर रहती है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: At 1 atm, h_fg = 2257 kJ/kg. Step 2: As pressure rises, h_f and h_g move closer, shrinking h_fg. Step 3: At 221.2 bar, h_fg = 0.",
+      "explanation_hi": "Step 1: 1 atm पर h_fg = 2257 kJ/kg होती है। Step 2: दाब बढ़ने पर द्रव व वाष्प के गुण करीब आते हैं और h_fg घटती है। Step 3: क्रांतिक दाब पर h_fg = 0।",
+      "formula_used": "h_{fg}(P_c) = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2013,
+      "exam_date": "Not mentioned",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P7-S21-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Quality of Wet Steam from Entropy",
+      "topic_hi": "एन्ट्रॉपी से भाप गुणवत्ता",
+      "question_en": "At 10 bar, saturated liquid entropy is $s_f = 2.138\\text{ kJ/kg-K}$ and vaporization entropy is $s_{fg} = 4.448\\text{ kJ/kg-K}$. If a steam sample at 10 bar has entropy $5.474\\text{ kJ/kg-K}$, what is its dryness fraction?",
+      "question_hi": "10 bar दाब पर संतृप्त द्रव एन्ट्रॉपी $s_f = 2.138\\text{ kJ/kg-K}$ और वाष्पन एन्ट्रॉपी $s_{fg} = 4.448\\text{ kJ/kg-K}$ है। यदि भाप की एन्ट्रॉपी $5.474\\text{ kJ/kg-K}$ हो, तो शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        "B": {
+          "en": "0.85",
+          "hi": "0.85"
+        },
+        "C": {
+          "en": "0.65",
+          "hi": "0.65"
+        },
+        "D": {
+          "en": "0.90",
+          "hi": "0.90"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: s = s_f + x * s_fg => x = (s - s_f) / s_fg. Step 2: (5.474 - 2.138) / 4.448 = 3.336 / 4.448 = 0.75. Step 3: Notice 3.336 is 3/4 of 4.448.",
+      "explanation_hi": "Step 1: x = (s - s_f) / s_fg। Step 2: (5.474 - 2.138) / 4.448 = 3.336 / 4.448 = 0.75। Step 3: सीधे 3/4 का अनुपात देखें।",
+      "formula_used": "x = \\frac{s - s_f}{s_{fg}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P7-S21-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam from Latent Heat",
+      "topic_hi": "गुप्त ऊष्मा से आर्द्र भाप एन्थैल्पी",
+      "question_en": "If the sensible heat of water is 760 kJ/kg and latent heat of vaporization is 2000 kJ/kg, what is the specific enthalpy of wet steam with 15% moisture by mass?",
+      "question_hi": "यदि जल की संवेदी ऊष्मा 760 kJ/kg और वाष्पन की गुप्त ऊष्मा 2000 kJ/kg है, तो द्रव्यमान के अनुसार 15% नमी वाली आर्द्र भाप की विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "1060 kJ/kg",
+          "hi": "1060 kJ/kg"
+        },
+        "B": {
+          "en": "2460 kJ/kg",
+          "hi": "2460 kJ/kg"
+        },
+        "C": {
+          "en": "2360 kJ/kg",
+          "hi": "2360 kJ/kg"
+        },
+        "D": {
+          "en": "2560 kJ/kg",
+          "hi": "2560 kJ/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Moisture = 15% => Dryness fraction x = 1 - 0.15 = 0.85. Step 2: h = 760 + 0.85 * 2000 = 760 + 1700 = 2460 kJ/kg. Step 3: Trap—do not put x = 0.15.",
+      "explanation_hi": "Step 1: 15% नमी मतलब x = 0.85। Step 2: h = 760 + 0.85 × 2000 = 760 + 1700 = 2460 kJ/kg। Step 3: नमी को 1 में से घटाकर x निकालें।",
+      "formula_used": "h = h_f + (1 - m) h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P8-S23-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam",
+      "topic_hi": "आर्द्र भाप की एन्थैल्पी",
+      "question_en": "At 8 bar, $h_f = 721\\text{ kJ/kg}$ and $h_{fg} = 2048\\text{ kJ/kg}$. What is the specific enthalpy of steam if its dryness fraction is 0.75?",
+      "question_hi": "8 bar दाब पर $h_f = 721\\text{ kJ/kg}$ और $h_{fg} = 2048\\text{ kJ/kg}$ है। यदि भाप का शुष्कता अंश 0.75 हो, तो विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2257 kJ/kg",
+          "hi": "2257 kJ/kg"
+        },
+        "B": {
+          "en": "2157 kJ/kg",
+          "hi": "2157 kJ/kg"
+        },
+        "C": {
+          "en": "2357 kJ/kg",
+          "hi": "2357 kJ/kg"
+        },
+        "D": {
+          "en": "2057 kJ/kg",
+          "hi": "2057 kJ/kg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: h = h_f + x * h_fg. Step 2: 0.75 = 3/4, so (3/4) * 2048 = 1536; h = 721 + 1536 = 2257 kJ/kg. Step 3: Using fraction 3/4 saves time over decimal multiplication.",
+      "explanation_hi": "Step 1: h = h_f + x × h_fg। Step 2: 0.75 = 3/4, इसलिए (3/4) × 2048 = 1536; h = 721 + 1536 = 2257 kJ/kg। Step 3: 3/4 भिन्न से जल्दी हल होगा।",
+      "formula_used": "h = h_f + x h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P8-S23-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Specific Volume at Critical Point",
+      "topic_hi": "क्रांतिक बिंदु पर विशिष्ट आयतन",
+      "question_en": "At the critical point of a pure substance, what is the value of $v_{fg} = v_g - v_f$?",
+      "question_hi": "किसी शुद्ध पदार्थ के क्रांतिक बिंदु (critical point) पर $v_{fg} = v_g - v_f$ का मान कितना होता है?",
+      "options": {
+        "A": {
+          "en": "Unity (1.0)",
+          "hi": "इकाई (1.0)"
+        },
+        "B": {
+          "en": "Infinity",
+          "hi": "अनंत"
+        },
+        "C": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "D": {
+          "en": "0.00317 m^3/kg",
+          "hi": "0.00317 m^3/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Saturated liquid and saturated vapour states become identical at the critical point. Step 2: Therefore v_g = v_f, giving v_fg = 0. Step 3: Similarly h_fg = 0 and u_fg = 0.",
+      "explanation_hi": "Step 1: क्रांतिक बिंदु पर संतृप्त द्रव और संतृप्त वाष्प अवस्था समान हो जाती है। Step 2: इसलिए v_g = v_f और v_fg = 0 होता है। Step 3: इसी तरह h_fg = 0 और u_fg = 0 होते हैं।",
+      "formula_used": "v_{fg} = v_g - v_f = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "25.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 552
+    },
+    {
+      "id": "PPE-P9-S25-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Steam Properties Statements",
+      "topic_hi": "भाप गुण कथन",
+      "question_en": "Consider the following statements about water at its triple point:\n1. Solid, liquid, and vapour phases coexist in equilibrium.\n2. The degrees of freedom according to Gibbs phase rule is 1.\nWhich of the statements given above is/are correct?",
+      "question_hi": "जल के त्रिक बिंदु के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. ठोस, द्रव और वाष्प तीनों प्रावस्थाएँ साम्यावस्था में सह-अस्तित्व में रहती हैं।\n2. गिब्स प्रावस्था नियम के अनुसार स्वातंत्र्य कोटि 1 होती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": {
+          "en": "Neither 1 nor 2",
+          "hi": "न तो 1 और न ही 2"
+        },
+        "B": {
+          "en": "Only 2",
+          "hi": "केवल 2"
+        },
+        "C": {
+          "en": "Only 1",
+          "hi": "केवल 1"
+        },
+        "D": {
+          "en": "Both 1 and 2",
+          "hi": "1 और 2 दोनों"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Triple point has P = 3 phases and C = 1 component. Step 2: F = C - P + 2 = 1 - 3 + 2 = 0, so statement 2 is incorrect. Step 3: Only statement 1 is correct.",
+      "explanation_hi": "Step 1: त्रिक बिंदु पर P = 3 और C = 1। Step 2: F = 1 - 3 + 2 = 0 होता है, इसलिए कथन 2 गलत है। Step 3: केवल कथन 1 सही है।",
+      "formula_used": "F = C - P + 2 = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Statement",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P9-S25-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Mollier Chart Curves",
+      "topic_hi": "मोलियर चार्ट वक्र",
+      "question_en": "On a Mollier (h-s) chart, which process is represented by a straight horizontal line?",
+      "question_hi": "मोलियर (h-s) चार्ट पर कौन-सी प्रक्रिया एक सीधी क्षैतिज रेखा द्वारा दर्शाई जाती है?",
+      "options": {
+        "A": {
+          "en": "Isentropic turbine expansion",
+          "hi": "समएन्ट्रॉपी टरबाइन प्रसार"
+        },
+        "B": {
+          "en": "Isochoric cooling",
+          "hi": "समआयतनिक शीतलन"
+        },
+        "C": {
+          "en": "Isenthalpic throttling process",
+          "hi": "समएन्थैल्पी थ्रॉटलिंग प्रक्रिया"
+        },
+        "D": {
+          "en": "Isobaric superheating",
+          "hi": "समदाबी अतितापन"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: h is on the vertical axis of a Mollier chart. Step 2: Constant h (throttling) is a horizontal straight line. Step 3: Constant s (isentropic) is vertical.",
+      "explanation_hi": "Step 1: मोलियर चार्ट में h ऊर्ध्वाधर अक्ष पर होता है। Step 2: नियत h (थ्रॉटलिंग) क्षैतिज रेखा होती है। Step 3: नियत s (समएन्ट्रॉपी) ऊर्ध्वाधर होती है।",
+      "formula_used": "h_1 = h_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "27.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 561
+    },
+    {
+      "id": "PPE-P9-S25-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Throttling Calorimeter Calculation",
+      "topic_hi": "थ्रॉटलिंग कैलोरीमीटर गणना",
+      "question_en": "In a throttling calorimeter, steam enters at 10 bar ($h_f = 763\\text{ kJ/kg}$, $h_{fg} = 2015\\text{ kJ/kg}$) and exits after throttling at 1 bar with enthalpy $2677\\text{ kJ/kg}$. What is the approximate dryness fraction?",
+      "question_hi": "एक थ्रॉटलिंग कैलोरीमीटर में भाप 10 bar ($h_f = 763\\text{ kJ/kg}$, $h_{fg} = 2015\\text{ kJ/kg}$) पर प्रवेश करती है और थ्रॉटलिंग के बाद 1 bar पर 2677 kJ/kg एन्थैल्पी के साथ निकलती है। लगभग शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.95",
+          "hi": "0.95"
+        },
+        "B": {
+          "en": "0.85",
+          "hi": "0.85"
+        },
+        "C": {
+          "en": "0.90",
+          "hi": "0.90"
+        },
+        "D": {
+          "en": "0.99",
+          "hi": "0.99"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: h_1 = h_2 => h_f + x*h_fg = 2677. Step 2: x = (2677 - 763) / 2015 = 1914 / 2015 ≈ 0.95. Step 3: Spot 1914 is ~95% of 2015.",
+      "explanation_hi": "Step 1: h_1 = h_2 => x = (2677 - 763) / 2015। Step 2: 1914 / 2015 ≈ 0.95। Step 3: 1914 मान 2015 के 95% के करीब है।",
+      "formula_used": "x = \\frac{h_2 - h_{f1}}{h_{fg1}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P10-S27-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam from Moisture",
+      "topic_hi": "नमी प्रतिशत से आर्द्र भाप एन्थैल्पी",
+      "question_en": "At 15 bar, saturated liquid enthalpy is 845 kJ/kg and saturated vapour enthalpy is 2792 kJ/kg. What is the specific enthalpy of steam containing 10% moisture by mass?",
+      "question_hi": "15 bar दाब पर संतृप्त द्रव एन्थैल्पी 845 kJ/kg और संतृप्त वाष्प एन्थैल्पी 2792 kJ/kg है। द्रव्यमान के अनुसार 10% नमी वाली भाप की विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2597.3 kJ/kg",
+          "hi": "2597.3 kJ/kg"
+        },
+        "B": {
+          "en": "2497.3 kJ/kg",
+          "hi": "2497.3 kJ/kg"
+        },
+        "C": {
+          "en": "1039.7 kJ/kg",
+          "hi": "1039.7 kJ/kg"
+        },
+        "D": {
+          "en": "2697.3 kJ/kg",
+          "hi": "2697.3 kJ/kg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Moisture = 10% => x = 0.90; h_fg = 2792 - 845 = 1947 kJ/kg. Step 2: h = 845 + 0.9 * 1947 = 845 + 1752.3 = 2597.3 kJ/kg. Step 3: Shortcut: 2792 - 0.1 * 1947 = 2597.3.",
+      "explanation_hi": "Step 1: 10% नमी मतलब x = 0.90; h_fg = 2792 - 845 = 1947 kJ/kg। Step 2: शॉर्टकट: h = h_g - 0.1 × h_fg = 2792 - 194.7 = 2597.3 kJ/kg। Step 3: नमी वाले पद को सीधे h_g से घटाएँ।",
+      "formula_used": "h = h_g - m h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P10-S27-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point Pressure in mm Hg",
+      "topic_hi": "त्रिक बिंदु दाब (mm Hg में)",
+      "question_en": "What is the triple point pressure of water expressed approximately in mm of mercury (Hg)?",
+      "question_hi": "जल का त्रिक बिंदु दाब लगभग पारे के कितने mm (mm of Hg) के बराबर होता है?",
+      "options": {
+        "A": {
+          "en": "4.58 mm Hg",
+          "hi": "4.58 mm Hg"
+        },
+        "B": {
+          "en": "1.01 mm Hg",
+          "hi": "1.01 mm Hg"
+        },
+        "C": {
+          "en": "10.33 mm Hg",
+          "hi": "10.33 mm Hg"
+        },
+        "D": {
+          "en": "7.60 mm Hg",
+          "hi": "7.60 mm Hg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P_triple = 0.611 kPa = 0.00611 bar. Step 2: 1 bar = 750 mm Hg (or 1 atm = 1.013 bar = 760 mm Hg) => 0.00611 * 750 ≈ 4.58 mm Hg. Step 3: T_triple = 0.01 C (273.16 K).",
+      "explanation_hi": "Step 1: P_triple = 0.611 kPa = 0.00611 bar। Step 2: 0.00611 × 750 ≈ 4.58 mm Hg। Step 3: त्रिक बिंदु ताप 0.01 C होता है।",
+      "formula_used": "P_t \\approx 0.611\\text{ kPa} \\approx 4.58\\text{ mm Hg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 549
+    },
+    {
+      "id": "PPE-P10-S27-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Superheated Steam Specific Heat",
+      "topic_hi": "अतितापित भाप विशिष्ट ऊष्मा",
+      "question_en": "In engineering practice, the specific heat ($C_p$) of superheated steam in kcal/kg-C is roughly on the order of:",
+      "question_hi": "व्यावहारिक गणनाओं में अतितापित भाप की विशिष्ट ऊष्मा ($C_p$) kcal/kg-C में लगभग कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "B": {
+          "en": "1.0",
+          "hi": "1.0"
+        },
+        "C": {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        "D": {
+          "en": "0.1",
+          "hi": "0.1"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Liquid water C_p = 1.0 kcal/kg-C (4.187 kJ/kg-K). Step 2: Superheated steam C_p ≈ 0.48–0.52 kcal/kg-C (~2.0–2.1 kJ/kg-K). Step 3: Watch units—kcal vs kJ.",
+      "explanation_hi": "Step 1: जल की C_p = 1.0 kcal/kg-C। Step 2: अतितापित भाप की C_p ≈ 0.5 kcal/kg-C (लगभग 2.1 kJ/kg-K)। Step 3: इकाई (kcal या kJ) का ध्यान रखें।",
+      "formula_used": "C_p \\approx 0.5\\text{ kcal/kg-}^\\circ\\text{C}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "23.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 558
+    },
+    {
+      "id": "PPE-P11-S29-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Vaporization from Table",
+      "topic_hi": "वाष्पन की एन्थैल्पी",
+      "question_en": "If a sample of wet steam at 5 bar has specific enthalpy $h = 2536\\text{ kJ/kg}$, saturated liquid enthalpy $h_f = 640\\text{ kJ/kg}$, and saturated vapour enthalpy $h_g = 2749\\text{ kJ/kg}$, what is its dryness fraction?",
+      "question_hi": "5 bar दाब पर एक आर्द्र भाप के नमूने की विशिष्ट एन्थैल्पी $h = 2536\\text{ kJ/kg}$, संतृप्त द्रव एन्थैल्पी $h_f = 640\\text{ kJ/kg}$ और संतृप्त वाष्प एन्थैल्पी $h_g = 2749\\text{ kJ/kg}$ है। इसका शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.85",
+          "hi": "0.85"
+        },
+        "B": {
+          "en": "0.90",
+          "hi": "0.90"
+        },
+        "C": {
+          "en": "0.95",
+          "hi": "0.95"
+        },
+        "D": {
+          "en": "0.80",
+          "hi": "0.80"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: h_fg = h_g - h_f = 2749 - 640 = 2109 kJ/kg. Step 2: x = (h - h_f) / h_fg = (2536 - 640) / 2109 = 1896 / 2109 ≈ 0.899 (~0.90). Step 3: Quick check: 2749 - 2536 = 213 ≈ 10% of 2109, so x ≈ 0.90.",
+      "explanation_hi": "Step 1: h_fg = 2749 - 640 = 2109 kJ/kg। Step 2: शॉर्टकट: h_g - h = 2749 - 2536 = 213, जो 2109 का ~10% है। Step 3: अतः शुष्कता अंश x ≈ 0.90।",
+      "formula_used": "x = \\frac{h - h_f}{h_g - h_f}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P11-S29-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point on U-V Diagram",
+      "topic_hi": "U-V आरेख पर त्रिक बिंदु",
+      "question_en": "How is the triple point of a pure substance represented on an internal energy-volume (U-V) diagram?",
+      "question_hi": "शुद्ध पदार्थ के आंतरिक ऊर्जा-आयतन (U-V) आरेख पर त्रिक बिंदु (triple point) को किस रूप में दर्शाया जाता है?",
+      "options": {
+        "A": {
+          "en": "A vertical asymptote",
+          "hi": "एक ऊर्ध्वाधर रेखा"
+        },
+        "B": {
+          "en": "A single point",
+          "hi": "एक एकल बिंदु"
+        },
+        "C": {
+          "en": "A triangle",
+          "hi": "एक त्रिभुज"
+        },
+        "D": {
+          "en": "A horizontal straight line",
+          "hi": "एक क्षैतिज सीधी रेखा"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: P-T chart = point; P-V and T-s charts = horizontal line. Step 2: U-V chart = triangle because both u and v differ across solid, liquid, and vapour. Step 3: Classic diagram question.",
+      "explanation_hi": "Step 1: P-T पर बिंदु; P-V व T-s पर क्षैतिज रेखा। Step 2: U-V आरेख पर यह एक त्रिभुज के रूप में दिखता है। Step 3: तीनों आरेखों का रूप याद रखें।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 553
+    },
+    {
+      "id": "PPE-P11-S29-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Phase Change at Constant Pressure",
+      "topic_hi": "नियत दाब पर प्रावस्था परिवर्तन",
+      "question_en": "When dry saturated steam is cooled at constant pressure so that part of it turns into liquid water, its temperature during condensation:",
+      "question_hi": "जब शुष्क संतृप्त भाप को नियत दाब पर ठंडा किया जाता है ताकि उसका कुछ भाग द्रव जल बन जाए, तो संघनन के दौरान उसका तापमान:",
+      "options": {
+        "A": {
+          "en": "Drops immediately to 0 C",
+          "hi": "तुरंत 0 C हो जाता है"
+        },
+        "B": {
+          "en": "Remains constant at saturation temperature",
+          "hi": "संतृप्ति तापमान पर स्थिर रहता है"
+        },
+        "C": {
+          "en": "Increases slightly",
+          "hi": "थोड़ा बढ़ता है"
+        },
+        "D": {
+          "en": "Decreases rapidly",
+          "hi": "तेजी से घटता है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Phase change at constant pressure is isothermal. Step 2: Latent heat is rejected without any temperature drop until all vapour becomes liquid. Step 3: Only after full condensation does subcooling lower T.",
+      "explanation_hi": "Step 1: नियत दाब पर प्रावस्था परिवर्तन समतापी (isothermal) होता है। Step 2: पूरी भाप पानी बनने तक तापमान स्थिर रहता है। Step 3: केवल गुप्त ऊष्मा बाहर निकलती है।",
+      "formula_used": "Q = m h_{fg}, \\; T = T_{sat}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "23.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 558
+    },
+    {
+      "id": "PPE-P11-S29-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Steam Quality Statement",
+      "topic_hi": "भाप गुणवत्ता कथन",
+      "question_en": "Consider the following statements about steam:\n1. Superheated steam behaves most closely like an ideal gas at low pressures.\n2. Wet steam has a dryness fraction strictly greater than 1.\nWhich of the statements given above is/are correct?",
+      "question_hi": "भाप के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. कम दाब पर अतितापित भाप आदर्श गैस के सबसे करीब व्यवहार करती है।\n2. आर्द्र भाप का शुष्कता अंश हमेशा 1 से अधिक होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": {
+          "en": "Both 1 and 2",
+          "hi": "1 और 2 दोनों"
+        },
+        "B": {
+          "en": "Only 2",
+          "hi": "केवल 2"
+        },
+        "C": {
+          "en": "Neither 1 nor 2",
+          "hi": "न तो 1 और न ही 2"
+        },
+        "D": {
+          "en": "Only 1",
+          "hi": "केवल 1"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Far from saturation at low P, superheated steam follows ideal gas behavior closely (1 is true). Step 2: Wet steam always has 0 < x < 1 (2 is false). Step 3: Select Only 1.",
+      "explanation_hi": "Step 1: कम दाब पर अतितापित भाप आदर्श गैस जैसा व्यवहार करती है (1 सही)। Step 2: आर्द्र भाप का शुष्कता अंश 0 और 1 के बीच होता है (2 गलत)। Step 3: केवल 1 सही है।",
+      "formula_used": "0 < x < 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "14.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Statement",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P12-S31-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam from Table",
+      "topic_hi": "आर्द्र भाप की एन्थैल्पी",
+      "question_en": "At 6 bar, saturated liquid enthalpy is 670 kJ/kg and latent heat of vaporization is 2086 kJ/kg. What is the specific enthalpy of wet steam with dryness fraction 0.70?",
+      "question_hi": "6 bar दाब पर संतृप्त द्रव एन्थैल्पी 670 kJ/kg और वाष्पन की गुप्त ऊष्मा 2086 kJ/kg है। 0.70 शुष्कता अंश वाली आर्द्र भाप की विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2230.2 kJ/kg",
+          "hi": "2230.2 kJ/kg"
+        },
+        "B": {
+          "en": "2130.2 kJ/kg",
+          "hi": "2130.2 kJ/kg"
+        },
+        "C": {
+          "en": "1930.2 kJ/kg",
+          "hi": "1930.2 kJ/kg"
+        },
+        "D": {
+          "en": "2030.2 kJ/kg",
+          "hi": "2030.2 kJ/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: h = h_f + x * h_fg. Step 2: 0.70 * 2086 = 1460.2; h = 670 + 1460.2 = 2130.2 kJ/kg. Step 3: Mental check: 670 + 1460 = 2130.",
+      "explanation_hi": "Step 1: h = h_f + x × h_fg। Step 2: 0.70 × 2086 = 1460.2; h = 670 + 1460.2 = 2130.2 kJ/kg। Step 3: सीधे गुणा करके जोड़ें।",
+      "formula_used": "h = h_f + x h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P12-S31-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Dryness Fraction Definition",
+      "topic_hi": "शुष्कता अंश की परिभाषा",
+      "question_en": "In a two-phase steam-water mixture, if the mass of water in suspension is 3 kg and the mass of dry steam is 27 kg, what is the dryness fraction?",
+      "question_hi": "एक दो-प्रावस्था भाप-जल मिश्रण में यदि निलंबित जल का द्रव्यमान 3 kg और शुष्क भाप का द्रव्यमान 27 kg है, तो शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.85",
+          "hi": "0.85"
+        },
+        "B": {
+          "en": "0.92",
+          "hi": "0.92"
+        },
+        "C": {
+          "en": "0.89",
+          "hi": "0.89"
+        },
+        "D": {
+          "en": "0.90",
+          "hi": "0.90"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: x = m_s / (m_s + m_w). Step 2: 27 / (27 + 3) = 27 / 30 = 0.90. Step 3: Total mass is 30 kg, not 27 kg.",
+      "explanation_hi": "Step 1: x = m_s / (m_s + m_w)। Step 2: 27 / (27 + 3) = 27 / 30 = 0.90। Step 3: हर में कुल द्रव्यमान 30 kg रखें।",
+      "formula_used": "x = \\frac{m_s}{m_s + m_w}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P12-S31-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Degree of Superheat",
+      "topic_hi": "अतितापन की कोटि",
+      "question_en": "Steam at 20 bar has a saturation temperature of 212.4 C. If it leaves the superheater at 312.4 C, what is its degree of superheat?",
+      "question_hi": "20 bar दाब पर भाप का संतृप्ति तापमान 212.4 C है। यदि यह सुपरहीटर से 312.4 C पर निकलती है, तो इसकी अतितापन की कोटि कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "312.4 C",
+          "hi": "312.4 C"
+        },
+        "B": {
+          "en": "212.4 C",
+          "hi": "212.4 C"
+        },
+        "C": {
+          "en": "100 C",
+          "hi": "100 C"
+        },
+        "D": {
+          "en": "524.8 C",
+          "hi": "524.8 C"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: DOSH = T_sup - T_sat. Step 2: 312.4 - 212.4 = 100 C (or 100 K). Step 3: Same difference in both Celsius and Kelvin.",
+      "explanation_hi": "Step 1: DOSH = T_sup - T_sat। Step 2: 312.4 - 212.4 = 100 C। Step 3: अंतर °C और K दोनों में बराबर होता है।",
+      "formula_used": "\\text{DOSH} = T_{sup} - T_{sat}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P12-S31-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Boiler Feedwater Hardness",
+      "topic_hi": "बॉयलर भरण जल कठोरता",
+      "question_en": "Which statement correctly distinguishes between sludge and scale inside a steam boiler?",
+      "question_hi": "निम्नलिखित में से कौन-सा कथन भाप बॉयलर के भीतर कीचड़ (sludge) और पपड़ी (scale) में सही अंतर बताता है?",
+      "options": {
+        "A": {
+          "en": "Scale is easily removed by blowing off while sludge must be chipped",
+          "hi": "पपड़ी आसानी से ब्लो-ऑफ से निकल जाती है और कीचड़ छीलना पड़ता है"
+        },
+        "B": {
+          "en": "Sludge forms only in superheaters",
+          "hi": "कीचड़ केवल सुपरहीटर में बनता है"
+        },
+        "C": {
+          "en": "Both are harmless and improve heat transfer",
+          "hi": "दोनों हानिरहित हैं और ऊष्मा अंतरण बढ़ाते हैं"
+        },
+        "D": {
+          "en": "Sludge is soft and loose and can be blown down; scale is hard and sticks tightly to heating surfaces",
+          "hi": "कीचड़ नरम व ढीला होता है जिसे ब्लो-डाउन से निकाला जा सकता है; पपड़ी कठोर होती है और सतह से मजबूती से चिपकती है"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Sludge = loose suspended precipitate -> removed by blow-off cock. Step 2: Scale = hard insulating crust -> causes overheating and tube failure. Step 3: Both come from dissolved mineral salts.",
+      "explanation_hi": "Step 1: कीचड़ (sludge) ढीला होता है और ब्लो-ऑफ कॉक से निकल जाता है। Step 2: पपड़ी (scale) कठोर परत बनाती है जो अतितापन का कारण बनती है। Step 3: जल उपचार से दोनों रुकते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 589
+    },
+    {
+      "id": "PPE-P13-S33-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Superheated Steam",
+      "topic_hi": "अतितापित भाप की एन्थैल्पी",
+      "question_en": "At 10 bar, saturated vapour enthalpy is $h_g = 2778\\text{ kJ/kg}$ and saturation temperature is $180^\\circ\\text{C}$. If steam is superheated to $260^\\circ\\text{C}$ ($C_p = 2.0\\text{ kJ/kg-K}$), find its specific enthalpy.",
+      "question_hi": "10 bar पर संतृप्त वाष्प एन्थैल्पी $h_g = 2778\\text{ kJ/kg}$ और संतृप्ति तापमान $180^\\circ\\text{C}$ है। यदि भाप को $260^\\circ\\text{C}$ ($C_p = 2.0\\text{ kJ/kg-K}$) तक अतितापित किया जाए, तो विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2618 kJ/kg",
+          "hi": "2618 kJ/kg"
+        },
+        "B": {
+          "en": "3038 kJ/kg",
+          "hi": "3038 kJ/kg"
+        },
+        "C": {
+          "en": "2838 kJ/kg",
+          "hi": "2838 kJ/kg"
+        },
+        "D": {
+          "en": "2938 kJ/kg",
+          "hi": "2938 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: h_sup = h_g + C_p * (T_sup - T_sat). Step 2: 2778 + 2.0 * (260 - 180) = 2778 + 160 = 2938 kJ/kg. Step 3: Delta T is 80 K.",
+      "explanation_hi": "Step 1: h_sup = h_g + C_p × (T_sup - T_sat)। Step 2: 2778 + 2.0 × 80 = 2778 + 160 = 2938 kJ/kg। Step 3: तापान्तर 80 C को सीधे 2 से गुणा करें।",
+      "formula_used": "h_{sup} = h_g + C_p(T_{sup} - T_{sat})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P13-S33-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Separating Calorimeter Numerical",
+      "topic_hi": "पृथक्कारी कैलोरीमीटर संख्यात्मक",
+      "question_en": "In a separating calorimeter test, 0.25 kg of water is separated in the chamber and 4.75 kg of dry steam is condensed in the barrel. What is the dryness fraction of the steam?",
+      "question_hi": "एक पृथक्कारी कैलोरीमीटर परीक्षण में 0.25 kg जल अलग होता है और 4.75 kg शुष्क भाप संघनित होती है। भाप का शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.95",
+          "hi": "0.95"
+        },
+        "B": {
+          "en": "0.90",
+          "hi": "0.90"
+        },
+        "C": {
+          "en": "0.98",
+          "hi": "0.98"
+        },
+        "D": {
+          "en": "0.92",
+          "hi": "0.92"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: x = m_s / (m_s + m_w). Step 2: 4.75 / (4.75 + 0.25) = 4.75 / 5.00 = 0.95. Step 3: Denominator sums neatly to 5.00 kg.",
+      "explanation_hi": "Step 1: x = m_s / (m_s + m_w)। Step 2: 4.75 / (4.75 + 0.25) = 4.75 / 5.00 = 0.95। Step 3: कुल द्रव्यमान 5 kg है।",
+      "formula_used": "x = \\frac{m_s}{m_s + m_w}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P13-S33-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Sublimation Process",
+      "topic_hi": "ऊर्ध्वपातन प्रक्रिया",
+      "question_en": "On a P-T phase diagram, which curve separates the solid phase region from the vapour phase region below the triple point?",
+      "question_hi": "P-T प्रावस्था आरेख पर त्रिक बिंदु के नीचे कौन-सा वक्र ठोस प्रावस्था क्षेत्र को वाष्प प्रावस्था क्षेत्र से अलग करता है?",
+      "options": {
+        "A": {
+          "en": "Sublimation curve",
+          "hi": "ऊर्ध्वपातन वक्र (Sublimation curve)"
+        },
+        "B": {
+          "en": "Vaporisation curve",
+          "hi": "वाष्पन वक्र"
+        },
+        "C": {
+          "en": "Fusion curve",
+          "hi": "गलन वक्र"
+        },
+        "D": {
+          "en": "Critical isotherm",
+          "hi": "क्रांतिक समताप वक्र"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Solid-vapour boundary = sublimation curve. Step 2: Solid-liquid = fusion curve; liquid-vapour = vaporisation curve. Step 3: All three meet at the triple point.",
+      "explanation_hi": "Step 1: ठोस-वाष्प सीमा = ऊर्ध्वपातन वक्र। Step 2: ठोस-द्रव = गलन वक्र; द्रव-वाष्प = वाष्पन वक्र। Step 3: तीनों त्रिक बिंदु पर मिलते हैं।",
+      "formula_used": "None",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 560
+    },
+    {
+      "id": "PPE-P13-S33-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Specific Volume Formula",
+      "topic_hi": "विशिष्ट आयतन सूत्र",
+      "question_en": "For a wet steam mixture with dryness fraction $x$, when $v_f$ is neglected as very small compared to $v_g$, the specific volume $v_{wet}$ simplifies to:",
+      "question_hi": "शुष्कता अंश $x$ वाली आर्द्र भाप के लिए जब $v_f$ को $v_g$ की तुलना में नगण्य मानकर छोड़ दिया जाए, तो विशिष्ट आयतन $v_{wet}$ क्या हो जाता है?",
+      "options": {
+        "A": {
+          "en": "$x \\cdot v_f$",
+          "hi": "$x \\cdot v_f$"
+        },
+        "B": {
+          "en": "$x \\cdot v_g$",
+          "hi": "$x \\cdot v_g$"
+        },
+        "C": {
+          "en": "$x^2 \\cdot v_g$",
+          "hi": "$x^2 \\cdot v_g$"
+        },
+        "D": {
+          "en": "$v_g / x$",
+          "hi": "$v_g / x$"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Exact formula: v = v_f + x*(v_g - v_f). Step 2: Since v_f << v_g, drop v_f -> v ≈ x * v_g. Step 3: Valid at low-to-moderate pressures.",
+      "explanation_hi": "Step 1: सटीक सूत्र: v = v_f + x(v_g - v_f)। Step 2: v_f बहुत छोटा होने से v ≈ x·v_g बचता है। Step 3: निम्न से मध्यम दाब पर यह सटीक बैठता है।",
+      "formula_used": "v_{wet} \\approx x v_g",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "11.12.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P14-S35-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam",
+      "topic_hi": "आर्द्र भाप की एन्थैल्पी",
+      "question_en": "At 12 bar, $h_f = 798\\text{ kJ/kg}$ and $h_{fg} = 1986\\text{ kJ/kg}$. Calculate the specific enthalpy of steam having 85% dryness fraction.",
+      "question_hi": "12 bar दाब पर $h_f = 798\\text{ kJ/kg}$ और $h_{fg} = 1986\\text{ kJ/kg}$ है। 85% शुष्कता अंश वाली भाप की विशिष्ट एन्थैल्पी ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "2586.1 kJ/kg",
+          "hi": "2586.1 kJ/kg"
+        },
+        "B": {
+          "en": "2286.1 kJ/kg",
+          "hi": "2286.1 kJ/kg"
+        },
+        "C": {
+          "en": "2386.1 kJ/kg",
+          "hi": "2386.1 kJ/kg"
+        },
+        "D": {
+          "en": "2486.1 kJ/kg",
+          "hi": "2486.1 kJ/kg"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: h = h_f + x * h_fg. Step 2: 0.85 * 1986 = 1688.1; h = 798 + 1688.1 = 2486.1 kJ/kg. Step 3: Quick check: 1986 - 0.15*1986 = 1688.1.",
+      "explanation_hi": "Step 1: h = h_f + x × h_fg। Step 2: 0.85 × 1986 = 1688.1; h = 798 + 1688.1 = 2486.1 kJ/kg। Step 3: 15% घटाकर गुणा करना आसान रहता है।",
+      "formula_used": "h = h_f + x h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P14-S35-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Superheated Steam Degree",
+      "topic_hi": "अतितापन की कोटि",
+      "question_en": "Water is converted into steam at 15 bar ($T_{sat} = 198.3^\\circ\\text{C}$) and superheated to $348.3^\\circ\\text{C}$. If $C_p = 2.2\\text{ kJ/kg-K}$, how much heat is added in the superheater per kg of steam?",
+      "question_hi": "15 bar ($T_{sat} = 198.3^\\circ\\text{C}$) पर बनी भाप को $348.3^\\circ\\text{C}$ तक अतितापित किया जाता है। यदि $C_p = 2.2\\text{ kJ/kg-K}$ हो, तो सुपरहीटर में प्रति kg भाप कितनी ऊष्मा दी गई?",
+      "options": {
+        "A": {
+          "en": "150 kJ/kg",
+          "hi": "150 kJ/kg"
+        },
+        "B": {
+          "en": "330 kJ/kg",
+          "hi": "330 kJ/kg"
+        },
+        "C": {
+          "en": "440 kJ/kg",
+          "hi": "440 kJ/kg"
+        },
+        "D": {
+          "en": "220 kJ/kg",
+          "hi": "220 kJ/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: q_sup = C_p * (T_sup - T_sat). Step 2: Delta T = 348.3 - 198.3 = 150 K; q_sup = 2.2 * 150 = 330 kJ/kg. Step 3: Instant mental math: 2.2 * 15 = 33, x10 = 330.",
+      "explanation_hi": "Step 1: q_sup = C_p × ΔT। Step 2: ΔT = 348.3 - 198.3 = 150 K; q_sup = 2.2 × 150 = 330 kJ/kg। Step 3: सीधे गुणा करें।",
+      "formula_used": "q_{sup} = C_p(T_{sup} - T_{sat})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P14-S35-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point Temperature",
+      "topic_hi": "त्रिक बिंदु तापमान",
+      "question_en": "What is the exact triple point temperature of pure water on the Kelvin scale?",
+      "question_hi": "केल्विन पैमाने पर शुद्ध जल का सटीक त्रिक बिंदु तापमान कितना होता है?",
+      "options": {
+        "A": {
+          "en": "273.15 K",
+          "hi": "273.15 K"
+        },
+        "B": {
+          "en": "373.15 K",
+          "hi": "373.15 K"
+        },
+        "C": {
+          "en": "273.16 K",
+          "hi": "273.16 K"
+        },
+        "D": {
+          "en": "273.00 K",
+          "hi": "273.00 K"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Water triple point = 0.01 C. Step 2: 0.01 + 273.15 = 273.16 K. Step 3: 273.15 K is the ice point at 1 atm, not triple point.",
+      "explanation_hi": "Step 1: जल का त्रिक बिंदु 0.01 C होता है। Step 2: 0.01 + 273.15 = 273.16 K। Step 3: 273.15 K सामान्य हिमांक है, त्रिक बिंदु नहीं।",
+      "formula_used": "T_t = 273.16\\text{ K}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 545
+    },
+    {
+      "id": "PPE-P14-S35-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Throttling Calorimeter Condition",
+      "topic_hi": "थ्रॉटलिंग कैलोरीमीटर शर्त",
+      "question_en": "In a throttling calorimeter, after passing wet steam through the throttle orifice, which pair of properties is measured to read enthalpy directly from steam tables?",
+      "question_hi": "थ्रॉटलिंग कैलोरीमीटर में आर्द्र भाप को थ्रॉटल छिद्र से गुजारने के बाद भाप सारणी से सीधे एन्थैल्पी पढ़ने के लिए कौन-से दो गुण मापे जाते हैं?",
+      "options": {
+        "A": {
+          "en": "Pressure and temperature",
+          "hi": "दाब और तापमान"
+        },
+        "B": {
+          "en": "Velocity and viscosity",
+          "hi": "वेग और श्यानता"
+        },
+        "C": {
+          "en": "Entropy and density",
+          "hi": "एन्ट्रॉपी और घनत्व"
+        },
+        "D": {
+          "en": "Mass and volume",
+          "hi": "द्रव्यमान और आयतन"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Exit steam must be superheated. Step 2: In superheated region P and T are independent, so measuring both fixes h_2 uniquely. Step 3: Equate h_1 = h_2 to find dryness fraction x.",
+      "explanation_hi": "Step 1: निकास भाप अतितापित होनी चाहिए। Step 2: अतितापित क्षेत्र में P और T स्वतंत्र होते हैं, अतः दोनों मापने से h_2 मिल जाता है। Step 3: h_1 = h_2 रखकर x निकालते हैं।",
+      "formula_used": "h_1 = h_2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P14-S35-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Steam Quality Equation",
+      "topic_hi": "भाप गुणवत्ता समीकरण",
+      "question_en": "On a P-v diagram, if horizontal tie-line segment from saturated liquid (f) to wet state (x) has length 12 cm and total tie-line from f to saturated vapour (g) is 15 cm, what is the dryness fraction?",
+      "question_hi": "P-v आरेख पर यदि संतृप्त द्रव बिंदु (f) से आर्द्र अवस्था (x) की क्षैतिज दूरी 12 cm है और f से संतृप्त वाष्प बिंदु (g) की कुल दूरी 15 cm है, तो शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.60",
+          "hi": "0.60"
+        },
+        "B": {
+          "en": "0.80",
+          "hi": "0.80"
+        },
+        "C": {
+          "en": "0.85",
+          "hi": "0.85"
+        },
+        "D": {
+          "en": "0.75",
+          "hi": "0.75"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Lever rule: x = (f-to-x length) / (f-to-g length). Step 2: 12 / 15 = 4 / 5 = 0.80. Step 3: Pure geometry.",
+      "explanation_hi": "Step 1: लीवर नियम: x = (f से x) / (f से g)। Step 2: 12 / 15 = 4/5 = 0.80। Step 3: सीधा अनुपात निकालें।",
+      "formula_used": "x = \\frac{v - v_f}{v_g - v_f}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "29.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 551
+    },
+    {
+      "id": "PPE-P14-S35-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Clausius-Clapeyron Equation",
+      "topic_hi": "क्लॉसियस-क्लैपेरॉन समीकरण",
+      "question_en": "Which thermodynamic equation links the slope of the saturation pressure-temperature curve (dP/dT) to latent heat and specific volume change during phase transition?",
+      "question_hi": "कौन-सा ऊष्मागतिकी समीकरण प्रावस्था परिवर्तन के दौरान संतृप्ति दाब-ताप वक्र की ढलान (dP/dT) को गुप्त ऊष्मा और विशिष्ट आयतन परिवर्तन से जोड़ता है?",
+      "options": {
+        "A": {
+          "en": "Clausius-Clapeyron equation",
+          "hi": "क्लॉसियस-क्लैपेरॉन समीकरण"
+        },
+        "B": {
+          "en": "Dulong equation",
+          "hi": "ड्यूलॉन्ग समीकरण"
+        },
+        "C": {
+          "en": "Continuity equation",
+          "hi": "सांतत्य समीकरण"
+        },
+        "D": {
+          "en": "Euler turbine equation",
+          "hi": "यूलर टरबाइन समीकरण"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: dP/dT = h_fg / (T * v_fg). Step 2: Explains why water's melting curve slopes negatively (ice expands on freezing). Step 3: Exact thermodynamic relation.",
+      "explanation_hi": "Step 1: dP/dT = h_fg / (T × v_fg)। Step 2: यह बताता है कि बर्फ के गलन वक्र की ढलान ऋणात्मक क्यों है। Step 3: मानक ऊष्मागतिकी सूत्र।",
+      "formula_used": "\\frac{dP}{dT} = \\frac{h_{fg}}{T v_{fg}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 552
+    },
+    {
+      "id": "PPE-P14-S35-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Specific Volume of Wet Steam",
+      "topic_hi": "आर्द्र भाप विशिष्ट आयतन",
+      "question_en": "A vessel holds wet steam at 4 bar where $v_f = 0.001\\text{ m}^3/\\text{kg}$ and $v_g = 0.462\\text{ m}^3/\\text{kg}$. If dryness fraction is 0.50, find the specific volume.",
+      "question_hi": "4 bar पर एक पात्र में आर्द्र भाप है जहाँ $v_f = 0.001\\text{ m}^3/\\text{kg}$ और $v_g = 0.462\\text{ m}^3/\\text{kg}$ है। यदि शुष्कता अंश 0.50 हो, तो विशिष्ट आयतन ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "0.4615 m^3/kg",
+          "hi": "0.4615 m^3/kg"
+        },
+        "B": {
+          "en": "0.2315 m^3/kg",
+          "hi": "0.2315 m^3/kg"
+        },
+        "C": {
+          "en": "0.1315 m^3/kg",
+          "hi": "0.1315 m^3/kg"
+        },
+        "D": {
+          "en": "0.3315 m^3/kg",
+          "hi": "0.3315 m^3/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: v = v_f + x * (v_g - v_f). Step 2: 0.001 + 0.50 * (0.461) = 0.001 + 0.2305 = 0.2315 m^3/kg. Step 3: Average of v_f and v_g since x = 0.5.",
+      "explanation_hi": "Step 1: x = 0.5 होने पर सीधे (v_f + v_g) / 2 निकालें। Step 2: (0.001 + 0.462) / 2 = 0.2315 m^3/kg। Step 3: सबसे तेज़ शॉर्टकट।",
+      "formula_used": "v = v_f + x(v_g - v_f)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P14-S35-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Vaporization Definition",
+      "topic_hi": "वाष्पन एन्थैल्पी की परिभाषा",
+      "question_en": "In steam tables, the quantity $h_{fg}$ represents the:",
+      "question_hi": "भाप सारणी (steam table) में राशि $h_{fg}$ क्या दर्शाती है?",
+      "options": {
+        "A": {
+          "en": "Total enthalpy of superheated steam",
+          "hi": "अतितापित भाप की कुल एन्थैल्पी"
+        },
+        "B": {
+          "en": "Work done by the boiler feed pump",
+          "hi": "फीड पम्प द्वारा किया गया कार्य"
+        },
+        "C": {
+          "en": "Enthalpy required to convert 1 kg of saturated liquid into 1 kg of dry saturated vapour at constant pressure",
+          "hi": "नियत दाब पर 1 kg संतृप्त द्रव को 1 kg शुष्क संतृप्त वाष्प में बदलने हेतु आवश्यक एन्थैल्पी"
+        },
+        "D": {
+          "en": "Sensible heat from 0 C to boiling point",
+          "hi": "0 C से क्वथनांक तक की संवेदी ऊष्मा"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: h_fg = h_g - h_f (latent heat of vaporization). Step 2: Constant P, constant T phase change. Step 3: Decreases as pressure rises, reaching 0 at critical point.",
+      "explanation_hi": "Step 1: h_fg = h_g - h_f (वाष्पन की गुप्त ऊष्मा)। Step 2: यह नियत दाब व ताप पर अवस्था परिवर्तन की ऊष्मा है। Step 3: क्रांतिक बिंदु पर यह शून्य होती है।",
+      "formula_used": "h_{fg} = h_g - h_f",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "24.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 557
+    },
+    {
+      "id": "PPE-P14-S35-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Steam Dome Boundary",
+      "topic_hi": "भाप डोम सीमा",
+      "question_en": "On a T-s diagram for water, what is the line forming the left side of the vapour dome (where dryness fraction $x = 0$)?",
+      "question_hi": "जल के T-s आरेख पर वाष्प डोम का बायाँ किनारा (जहाँ शुष्कता अंश $x = 0$) क्या कहलाता है?",
+      "options": {
+        "A": {
+          "en": "Saturated liquid line",
+          "hi": "संतृप्त द्रव रेखा (Saturated liquid line)"
+        },
+        "B": {
+          "en": "Constant enthalpy line",
+          "hi": "नियत एन्थैल्पी रेखा"
+        },
+        "C": {
+          "en": "Triple point line",
+          "hi": "त्रिक बिंदु रेखा"
+        },
+        "D": {
+          "en": "Saturated vapour line",
+          "hi": "संतृप्त वाष्प रेखा"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Left side of dome (x = 0) = saturated liquid line. Step 2: Right side (x = 1) = saturated vapour line. Step 3: Both meet at the critical point apex.",
+      "explanation_hi": "Step 1: डोम का बायाँ भाग (x = 0) = संतृप्त द्रव रेखा। Step 2: दायाँ भाग (x = 1) = संतृप्त वाष्प रेखा। Step 3: शीर्ष पर क्रांतिक बिंदु होता है।",
+      "formula_used": "x = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P14-S35-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Entropy Change of Liquid Heating",
+      "topic_hi": "द्रव तापन में एन्ट्रॉपी परिवर्तन",
+      "question_en": "What is the approximate entropy change per kg when liquid water ($c_w = 4.2\\text{ kJ/kg-K}$) is heated at constant pressure from 300 K to 330 K (use $\\ln(1.1) \\approx 0.0953$)?",
+      "question_hi": "यदि द्रव जल ($c_w = 4.2\\text{ kJ/kg-K}$) को नियत दाब पर 300 K से 330 K तक गर्म किया जाए ($\\ln(1.1) \\approx 0.0953$), तो प्रति kg एन्ट्रॉपी परिवर्तन लगभग कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.80 kJ/kg-K",
+          "hi": "0.80 kJ/kg-K"
+        },
+        "B": {
+          "en": "1.20 kJ/kg-K",
+          "hi": "1.20 kJ/kg-K"
+        },
+        "C": {
+          "en": "0.20 kJ/kg-K",
+          "hi": "0.20 kJ/kg-K"
+        },
+        "D": {
+          "en": "0.40 kJ/kg-K",
+          "hi": "0.40 kJ/kg-K"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: delta_s = c_w * ln(T_2 / T_1). Step 2: 4.2 * ln(330/300) = 4.2 * 0.0953 ≈ 0.400 kJ/kg-K. Step 3: Always use Kelvin inside the logarithm.",
+      "explanation_hi": "Step 1: Δs = c_w × ln(T_2 / T_1)। Step 2: 4.2 × 0.0953 ≈ 0.40 kJ/kg-K। Step 3: लघुगणक में हमेशा Kelvin तापमान रखें।",
+      "formula_used": "\\Delta s = c_w \\ln\\left(\\frac{T_2}{T_1}\\right)",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2024,
+      "exam_date": "06.11.2024",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 557
+    },
+    {
+      "id": "PPE-P15-S40-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam",
+      "topic_hi": "आर्द्र भाप की एन्थैल्पी",
+      "question_en": "At 10 bar, $h_f = 763\\text{ kJ/kg}$ and $h_{fg} = 2015\\text{ kJ/kg}$. What is the specific enthalpy of wet steam with dryness fraction 0.60?",
+      "question_hi": "10 bar दाब पर $h_f = 763\\text{ kJ/kg}$ और $h_{fg} = 2015\\text{ kJ/kg}$ है। 0.60 शुष्कता अंश वाली आर्द्र भाप की विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2072 kJ/kg",
+          "hi": "2072 kJ/kg"
+        },
+        "B": {
+          "en": "2172 kJ/kg",
+          "hi": "2172 kJ/kg"
+        },
+        "C": {
+          "en": "1972 kJ/kg",
+          "hi": "1972 kJ/kg"
+        },
+        "D": {
+          "en": "1872 kJ/kg",
+          "hi": "1872 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: h = h_f + x * h_fg. Step 2: 0.60 * 2015 = 1209; h = 763 + 1209 = 1972 kJ/kg. Step 3: Mental check: 763 + 1200 + 9 = 1972.",
+      "explanation_hi": "Step 1: h = h_f + x × h_fg। Step 2: 0.60 × 2015 = 1209; h = 763 + 1209 = 1972 kJ/kg। Step 3: 763 + 1200 + 9 = 1972।",
+      "formula_used": "h = h_f + x h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P15-S40-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Dryness Fraction from Mass",
+      "topic_hi": "द्रव्यमान से शुष्कता अंश",
+      "question_en": "A steam sample contains 36 kg of dry vapour and 4 kg of suspended liquid water. Find its dryness fraction.",
+      "question_hi": "एक भाप नमूने में 36 kg शुष्क वाष्प और 4 kg निलंबित जल है। इसका शुष्कता अंश ज्ञात कीजिए।",
+      "options": {
+        "A": {
+          "en": "0.88",
+          "hi": "0.88"
+        },
+        "B": {
+          "en": "0.85",
+          "hi": "0.85"
+        },
+        "C": {
+          "en": "0.90",
+          "hi": "0.90"
+        },
+        "D": {
+          "en": "0.92",
+          "hi": "0.92"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: x = m_s / (m_s + m_w). Step 2: 36 / (36 + 4) = 36 / 40 = 0.90. Step 3: Total mass is 40 kg.",
+      "explanation_hi": "Step 1: x = m_s / (m_s + m_w)। Step 2: 36 / 40 = 0.90। Step 3: हर में कुल द्रव्यमान 40 kg रखें।",
+      "formula_used": "x = \\frac{m_s}{m_s + m_w}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P15-S40-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Superheat Heat Addition",
+      "topic_hi": "अतितापन ऊष्मा",
+      "question_en": "If dry saturated steam at 180 C is superheated at constant pressure to 280 C with $C_p = 2.05\\text{ kJ/kg-K}$, how much heat is absorbed per kg?",
+      "question_hi": "यदि 180 C की शुष्क संतृप्त भाप को नियत दाब पर 280 C तक अतितापित किया जाए ($C_p = 2.05\\text{ kJ/kg-K}$), तो प्रति kg कितनी ऊष्मा अवशोषित होगी?",
+      "options": {
+        "A": {
+          "en": "410 kJ/kg",
+          "hi": "410 kJ/kg"
+        },
+        "B": {
+          "en": "305 kJ/kg",
+          "hi": "305 kJ/kg"
+        },
+        "C": {
+          "en": "205 kJ/kg",
+          "hi": "205 kJ/kg"
+        },
+        "D": {
+          "en": "105 kJ/kg",
+          "hi": "105 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: q_sup = C_p * (T_sup - T_sat). Step 2: 2.05 * (280 - 180) = 2.05 * 100 = 205 kJ/kg. Step 3: Multiplying by 100 shifts decimal two places.",
+      "explanation_hi": "Step 1: q_sup = C_p × ΔT। Step 2: 2.05 × 100 = 205 kJ/kg। Step 3: ΔT = 100 C है।",
+      "formula_used": "q_{sup} = C_p(T_{sup} - T_{sat})",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P15-S40-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Specific Volume Approximation",
+      "topic_hi": "विशिष्ट आयतन सन्निकटन",
+      "question_en": "At 5 bar, $v_g = 0.375\\text{ m}^3/\\text{kg}$. Neglecting $v_f$, what is the approximate specific volume of wet steam with quality 0.80?",
+      "question_hi": "5 bar पर $v_g = 0.375\\text{ m}^3/\\text{kg}$ है। $v_f$ को नगण्य मानकर 0.80 गुणवत्ता वाली आर्द्र भाप का विशिष्ट आयतन कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.300 m^3/kg",
+          "hi": "0.300 m^3/kg"
+        },
+        "B": {
+          "en": "0.325 m^3/kg",
+          "hi": "0.325 m^3/kg"
+        },
+        "C": {
+          "en": "0.350 m^3/kg",
+          "hi": "0.350 m^3/kg"
+        },
+        "D": {
+          "en": "0.250 m^3/kg",
+          "hi": "0.250 m^3/kg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: v ≈ x * v_g. Step 2: 0.80 * 0.375 = (4/5) * (3/8) = 3/10 = 0.300 m^3/kg. Step 3: Fractions make this instant.",
+      "explanation_hi": "Step 1: v ≈ x × v_g। Step 2: (4/5) × (3/8) = 3/10 = 0.300 m^3/kg। Step 3: भिन्न से 2 सेकंड में हल।",
+      "formula_used": "v \\approx x v_g",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P15-S40-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Internal Energy of Dry Steam",
+      "topic_hi": "शुष्क भाप की आंतरिक ऊर्जा",
+      "question_en": "Dry saturated steam at 500 kPa has $h_g = 2748\\text{ kJ/kg}$ and $v_g = 0.374\\text{ m}^3/\\text{kg}$. What is its specific internal energy $u_g$?",
+      "question_hi": "500 kPa पर शुष्क संतृप्त भाप की $h_g = 2748\\text{ kJ/kg}$ और $v_g = 0.374\\text{ m}^3/\\text{kg}$ है। इसकी विशिष्ट आंतरिक ऊर्जा $u_g$ कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "2561 kJ/kg",
+          "hi": "2561 kJ/kg"
+        },
+        "B": {
+          "en": "2461 kJ/kg",
+          "hi": "2461 kJ/kg"
+        },
+        "C": {
+          "en": "2661 kJ/kg",
+          "hi": "2661 kJ/kg"
+        },
+        "D": {
+          "en": "2935 kJ/kg",
+          "hi": "2935 kJ/kg"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: u_g = h_g - P * v_g. Step 2: 500 * 0.374 = 187 kJ/kg; u_g = 2748 - 187 = 2561 kJ/kg. Step 3: Unit check: kPa * m^3/kg = kJ/kg.",
+      "explanation_hi": "Step 1: u_g = h_g - P·v_g। Step 2: 500 × 0.374 = 187; u_g = 2748 - 187 = 2561 kJ/kg। Step 3: kPa × m^3/kg सीधे kJ/kg देता है।",
+      "formula_used": "u_g = h_g - P v_g",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Mains",
+      "exam_year": 2023,
+      "exam_date": "04.12.2023",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P15-S40-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Saturated Liquid Line",
+      "topic_hi": "संतृप्त द्रव रेखा",
+      "question_en": "Which condition corresponds to a state lying exactly on the saturated liquid line ($x = 0$)?",
+      "question_hi": "संतृप्त द्रव रेखा ($x = 0$) पर स्थित अवस्था निम्नलिखित में से किसे दर्शाती है?",
+      "options": {
+        "A": {
+          "en": "Dry saturated vapour",
+          "hi": "शुष्क संतृप्त वाष्प"
+        },
+        "B": {
+          "en": "Subcooled liquid well below boiling point",
+          "hi": "क्वथनांक से बहुत नीचे अवशीतित द्रव"
+        },
+        "C": {
+          "en": "Superheated vapour far above saturation",
+          "hi": "संतृप्ति से बहुत ऊपर अतितापित वाष्प"
+        },
+        "D": {
+          "en": "Liquid just about to vaporize at boiling point",
+          "hi": "क्वथनांक पर वाष्पित होने की कगार पर द्रव"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: x = 0 means 0% vapour, 100% liquid at saturation temperature. Step 2: Adding any more heat immediately starts boiling. Step 3: Left boundary of the vapour dome.",
+      "explanation_hi": "Step 1: x = 0 का अर्थ है संतृप्ति तापमान पर 100% द्रव। Step 2: थोड़ी भी ऊष्मा देने पर वाष्पन शुरू हो जाता है। Step 3: यह डोम की बाईं सीमा है।",
+      "formula_used": "x = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P15-S40-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Critical Pressure in kg/cm^2",
+      "topic_hi": "क्रांतिक दाब (kg/cm^2 में)",
+      "question_en": "What is the approximate critical pressure of water expressed in $kg_f/cm^2$?",
+      "question_hi": "जल का क्रांतिक दाब लगभग कितने $kg_f/cm^2$ होता है?",
+      "options": {
+        "A": {
+          "en": "225.6 kg/cm^2",
+          "hi": "225.6 kg/cm^2"
+        },
+        "B": {
+          "en": "150.5 kg/cm^2",
+          "hi": "150.5 kg/cm^2"
+        },
+        "C": {
+          "en": "374.2 kg/cm^2",
+          "hi": "374.2 kg/cm^2"
+        },
+        "D": {
+          "en": "100.0 kg/cm^2",
+          "hi": "100.0 kg/cm^2"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: P_c = 221.2 bar. Step 2: 1 bar ≈ 1.0197 kgf/cm^2 => 221.2 * 1.0197 ≈ 225.6 kgf/cm^2. Step 3: 374.15 is critical temperature in °C.",
+      "explanation_hi": "Step 1: P_c = 221.2 bar। Step 2: 221.2 × 1.02 ≈ 225.6 kg/cm^2। Step 3: 374.15 क्रांतिक तापमान (°C) है।",
+      "formula_used": "P_c = 221.2\\text{ bar} \\approx 225.6\\text{ kg}_f/\\text{cm}^2",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "22.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 559
+    },
+    {
+      "id": "PPE-P15-S40-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Throttling Steam Entropy",
+      "topic_hi": "थ्रॉटलिंग में एन्ट्रॉपी",
+      "question_en": "When wet steam passes irreversibly through a throttle valve, which property stays constant and which property increases?",
+      "question_hi": "जब आर्द्र भाप किसी थ्रॉटल वाल्व से अनुत्क्रमणीय रूप से गुजरती है, तो कौन-सा गुण स्थिर रहता है और कौन-सा बढ़ता है?",
+      "options": {
+        "A": {
+          "en": "Pressure stays constant; temperature increases",
+          "hi": "दाब स्थिर रहता है; तापमान बढ़ता है"
+        },
+        "B": {
+          "en": "Enthalpy stays constant; entropy increases",
+          "hi": "एन्थैल्पी स्थिर रहती है; एन्ट्रॉपी बढ़ती है"
+        },
+        "C": {
+          "en": "Entropy stays constant; enthalpy increases",
+          "hi": "एन्ट्रॉपी स्थिर रहती है; एन्ट्रॉपी बढ़ती है"
+        },
+        "D": {
+          "en": "Volume stays constant; enthalpy drops",
+          "hi": "आयतन स्थिर रहता है; एन्थैल्पी घटती है"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Throttling = adiabatic, no work -> h_1 = h_2. Step 2: Irreversible friction makes s_2 > s_1. Step 3: Dryness fraction improves while P and T drop.",
+      "explanation_hi": "Step 1: थ्रॉटलिंग में ऊष्मा व कार्य शून्य होता है, अतः h_1 = h_2। Step 2: अनुत्क्रमणीय घर्षण से एन्ट्रॉपी बढ़ती है। Step 3: दाब व ताप घटते हैं।",
+      "formula_used": "h_1 = h_2, \\; s_2 > s_1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "27.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 561
+    },
+    {
+      "id": "PPE-P15-S40-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Melting Curve of Common Substances",
+      "topic_hi": "सामान्य पदार्थों का गलन वक्र",
+      "question_en": "For substances that contract upon freezing (most pure substances other than water), the slope of the fusion curve on a P-T diagram is:",
+      "question_hi": "जमने पर सिकुड़ने वाले अधिकांश शुद्ध पदार्थों (जल को छोड़कर) के लिए P-T आरेख पर गलन वक्र की ढलान कैसी होती है?",
+      "options": {
+        "A": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "B": {
+          "en": "Undefined vertical",
+          "hi": "अपरिभाषित"
+        },
+        "C": {
+          "en": "Positive",
+          "hi": "धनात्मक (Positive)"
+        },
+        "D": {
+          "en": "Negative",
+          "hi": "ऋणात्मक (Negative)"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Contracting on freezing => v_solid < v_liquid => delta_v > 0 on melting. Step 2: Clausius-Clapeyron dP/dT > 0 (positive slope). Step 3: Water is the famous exception (negative slope).",
+      "explanation_hi": "Step 1: जमने पर सिकुड़ने वाले पदार्थों का ठोस आयतन द्रव से कम होता है। Step 2: अतः dP/dT धनात्मक होता है। Step 3: जल इसका अपवाद है (ऋणात्मक ढलान)।",
+      "formula_used": "\\frac{dP}{dT} > 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "25.01.2018",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 552
+    },
+    {
+      "id": "PPE-P15-S40-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point Properties",
+      "topic_hi": "त्रिक बिंदु गुण",
+      "question_en": "For water at its triple point, which of the following thermodynamic properties is conventionally set to zero in standard steam tables?",
+      "question_hi": "मानक भाप सारणी (steam table) में जल के त्रिक बिंदु पर निम्नलिखित में से किस गुण का मान पारंपरिक रूप से शून्य लिया जाता है?",
+      "options": {
+        "A": {
+          "en": "Critical volume",
+          "hi": "क्रांतिक आयतन"
+        },
+        "B": {
+          "en": "Specific internal energy (and entropy) of saturated liquid",
+          "hi": "संतृप्त द्रव की विशिष्ट आंतरिक ऊर्जा (और एन्ट्रॉपी)"
+        },
+        "C": {
+          "en": "Absolute temperature",
+          "hi": "परम तापमान"
+        },
+        "D": {
+          "en": "Absolute pressure",
+          "hi": "परम दाब"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: Steam tables set u_f = 0 and s_f = 0 at triple point (0.01 C). Step 2: Because h_f = u_f + P_t * v_f, h_f is tiny and slightly positive (~0.0006 kJ/kg), not exactly zero. Step 3: Only changes matter in engineering.",
+      "explanation_hi": "Step 1: मानक स्टीम टेबल में त्रिक बिंदु पर u_f = 0 और s_f = 0 माना जाता है। Step 2: h_f = u_f + P·v_f होने से एन्थैल्पी ठीक शून्य नहीं होती। Step 3: गणना में केवल अंतर महत्वपूर्ण होता है।",
+      "formula_used": "u_f = 0, \\; s_f = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "24.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Advanced",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 555
+    },
+    {
+      "id": "PPE-P16-S45-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Enthalpy of Wet Steam at 7 bar",
+      "topic_hi": "7 bar पर आर्द्र भाप एन्थैल्पी",
+      "question_en": "At 7 bar, $h_f = 697\\text{ kJ/kg}$ and $h_{fg} = 2067\\text{ kJ/kg}$. What is the specific enthalpy of wet steam with dryness fraction 0.50?",
+      "question_hi": "7 bar पर $h_f = 697\\text{ kJ/kg}$ और $h_{fg} = 2067\\text{ kJ/kg}$ है। 0.50 शुष्कता अंश वाली भाप की विशिष्ट एन्थैल्पी कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "1630.5 kJ/kg",
+          "hi": "1630.5 kJ/kg"
+        },
+        "B": {
+          "en": "1730.5 kJ/kg",
+          "hi": "1730.5 kJ/kg"
+        },
+        "C": {
+          "en": "1530.5 kJ/kg",
+          "hi": "1530.5 kJ/kg"
+        },
+        "D": {
+          "en": "1830.5 kJ/kg",
+          "hi": "1830.5 kJ/kg"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: h = h_f + 0.5 * h_fg. Step 2: 697 + 1033.5 = 1730.5 kJ/kg. Step 3: Halving 2067 gives 1033.5 directly.",
+      "explanation_hi": "Step 1: h = h_f + 0.5 × h_fg। Step 2: 697 + 1033.5 = 1730.5 kJ/kg। Step 3: 2067 का आधा 1033.5 जोड़ें।",
+      "formula_used": "h = h_f + x h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 550
+    },
+    {
+      "id": "PPE-P16-S45-Q02",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Dryness Fraction at 90% Moisture-Free",
+      "topic_hi": "शुष्कता अंश गणना",
+      "question_en": "A 20 kg wet steam sample contains 1.8 kg of water droplets in suspension. What is its dryness fraction?",
+      "question_hi": "20 kg आर्द्र भाप के नमूने में 1.8 kg जल कण निलंबित हैं। इसका शुष्कता अंश कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.91",
+          "hi": "0.91"
+        },
+        "B": {
+          "en": "0.89",
+          "hi": "0.89"
+        },
+        "C": {
+          "en": "0.93",
+          "hi": "0.93"
+        },
+        "D": {
+          "en": "0.95",
+          "hi": "0.95"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: x = (total - water) / total. Step 2: (20 - 1.8) / 20 = 18.2 / 20 = 0.91. Step 3: Or 1 - (1.8/20) = 1 - 0.09 = 0.91.",
+      "explanation_hi": "Step 1: x = 1 - (m_w / m_total)। Step 2: 1 - (1.8 / 20) = 1 - 0.09 = 0.91। Step 3: यह सबसे तेज़ तरीका है।",
+      "formula_used": "x = 1 - \\frac{m_w}{m_{total}}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2022,
+      "exam_date": "16.11.2022",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P16-S45-Q03",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Superheat Temperature",
+      "topic_hi": "अतितापित तापमान",
+      "question_en": "Steam at 10 bar ($T_{sat} = 180^\\circ\\text{C}$) has a degree of superheat of $65^\\circ\\text{C}$. What is its actual temperature?",
+      "question_hi": "10 bar ($T_{sat} = 180^\\circ\\text{C}$) पर भाप की अतितापन की कोटि $65^\\circ\\text{C}$ है। इसका वास्तविक तापमान कितना होगा?",
+      "options": {
+        "A": {
+          "en": "265 C",
+          "hi": "265 C"
+        },
+        "B": {
+          "en": "245 C",
+          "hi": "245 C"
+        },
+        "C": {
+          "en": "115 C",
+          "hi": "115 C"
+        },
+        "D": {
+          "en": "180 C",
+          "hi": "180 C"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: T_sup = T_sat + DOSH. Step 2: 180 + 65 = 245 C. Step 3: Never subtract DOSH from T_sat.",
+      "explanation_hi": "Step 1: T_sup = T_sat + DOSH। Step 2: 180 + 65 = 245 C। Step 3: घटाएँ नहीं, जोड़ें।",
+      "formula_used": "T_{sup} = T_{sat} + \\text{DOSH}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P16-S45-Q04",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Degree of Subcooling",
+      "topic_hi": "अवशीतलन कोटि",
+      "question_en": "Boiler feedwater at 4 bar ($T_{sat} = 143.6^\\circ\\text{C}$) enters at $93.6^\\circ\\text{C}$. What is the degree of subcooling?",
+      "question_hi": "4 bar ($T_{sat} = 143.6^\\circ\\text{C}$) पर बॉयलर फीडवॉटर $93.6^\\circ\\text{C}$ पर प्रवेश करता है। अवशीतलन की कोटि कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "40 C",
+          "hi": "40 C"
+        },
+        "B": {
+          "en": "93.6 C",
+          "hi": "93.6 C"
+        },
+        "C": {
+          "en": "60 C",
+          "hi": "60 C"
+        },
+        "D": {
+          "en": "50 C",
+          "hi": "50 C"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Subcooling = T_sat - T_actual. Step 2: 143.6 - 93.6 = 50 C. Step 3: Difference is identical in Kelvin.",
+      "explanation_hi": "Step 1: अवशीतलन = T_sat - T_actual। Step 2: 143.6 - 93.6 = 50 C। Step 3: अंतर K में भी 50 ही होगा।",
+      "formula_used": "\\Delta T_{sub} = T_{sat} - T_{act}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "27.10.2020",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 551
+    },
+    {
+      "id": "PPE-P16-S45-Q05",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Specific Volume of Superheated Steam",
+      "topic_hi": "अतितापित भाप विशिष्ट आयतन",
+      "question_en": "At the same pressure, how does the specific volume of superheated steam compare with that of dry saturated steam?",
+      "question_hi": "समान दाब पर अतितापित भाप का विशिष्ट आयतन शुष्क संतृप्त भाप की तुलना में कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Zero",
+          "hi": "शून्य"
+        },
+        "B": {
+          "en": "Smaller",
+          "hi": "कम"
+        },
+        "C": {
+          "en": "Greater",
+          "hi": "अधिक"
+        },
+        "D": {
+          "en": "Equal",
+          "hi": "बराबर"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Heating above T_sat at constant P expands the vapour. Step 2: Therefore v_sup > v_g. Step 3: Approximately follows Charles law (v/T = const).",
+      "explanation_hi": "Step 1: नियत दाब पर अधिक गर्म करने से भाप फैलती है। Step 2: अतः v_sup > v_g होता है। Step 3: यह लगभग चार्ल्स नियम मानती है।",
+      "formula_used": "v_{sup} > v_g",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "23.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 558
+    },
+    {
+      "id": "PPE-P16-S45-Q06",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Mollier Chart Constant Pressure",
+      "topic_hi": "मोलियर चार्ट नियत दाब रेखा",
+      "question_en": "On a Mollier (h-s) chart, as pressure increases in the superheated region, constant-pressure lines:",
+      "question_hi": "मोलियर (h-s) चार्ट के अतितापित क्षेत्र में दाब बढ़ने पर नियत-दाब रेखाएँ:",
+      "options": {
+        "A": {
+          "en": "Slope downward negatively",
+          "hi": "नीचे ऋणात्मक ढलान रखती हैं"
+        },
+        "B": {
+          "en": "Have steeper positive slopes",
+          "hi": "अधिक खड़ी धनात्मक ढलान रखती हैं"
+        },
+        "C": {
+          "en": "Become completely horizontal",
+          "hi": "पूरी तरह क्षैतिज हो जाती हैं"
+        },
+        "D": {
+          "en": "Converge to a single vertical line",
+          "hi": "एक ऊर्ध्वाधर रेखा में मिल जाती हैं"
+        }
+      },
+      "correct_option": "B",
+      "printed_option": "B",
+      "explanation_en": "Step 1: (dh/ds)_p = T. Step 2: Higher P means higher T_sat, so slope increases with temperature. Step 3: Constant-pressure lines diverge upward to the right.",
+      "explanation_hi": "Step 1: (dh/ds)_p = T। Step 2: अधिक दाब पर तापमान अधिक होने से ढलान बढ़ती जाती है। Step 3: रेखाएँ ऊपर की ओर फैलती हैं।",
+      "formula_used": "\\left(\\frac{\\partial h}{\\partial s}\\right)_p = T",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2018,
+      "exam_date": "23.01.2018",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Medium",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 557
+    },
+    {
+      "id": "PPE-P16-S45-Q07",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Separating Calorimeter Moisture",
+      "topic_hi": "पृथक्कारी कैलोरीमीटर",
+      "question_en": "In a separating calorimeter, if 0.6 kg of water is collected and 9.4 kg of dry steam passes through, what is the moisture percentage of the steam?",
+      "question_hi": "पृथक्कारी कैलोरीमीटर में यदि 0.6 kg जल जमा होता है और 9.4 kg शुष्क भाप गुजरती है, तो भाप में नमी प्रतिशत कितना है?",
+      "options": {
+        "A": {
+          "en": "10%",
+          "hi": "10%"
+        },
+        "B": {
+          "en": "8%",
+          "hi": "8%"
+        },
+        "C": {
+          "en": "4%",
+          "hi": "4%"
+        },
+        "D": {
+          "en": "6%",
+          "hi": "6%"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: % Moisture = m_w / (m_s + m_w) * 100. Step 2: 0.6 / (9.4 + 0.6) * 100 = 0.6 / 10 * 100 = 6%. Step 3: Question asks moisture %, not dryness (94%).",
+      "explanation_hi": "Step 1: नमी% = m_w / (m_s + m_w) × 100। Step 2: 0.6 / 10 × 100 = 6%। Step 3: प्रश्न में शुष्कता (94%) नहीं, नमी पूछी है।",
+      "formula_used": "m = \\frac{m_w}{m_s + m_w} \\times 100",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2024,
+      "exam_date": "05.06.2024",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P16-S45-Q08",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Gibbs Phase Rule Two Phases",
+      "topic_hi": "दो प्रावस्था स्वातंत्र्य कोटि",
+      "question_en": "For pure water existing as a two-phase wet liquid-vapour mixture, what is the number of degrees of freedom?",
+      "question_hi": "दो-प्रावस्था आर्द्र द्रव-वाष्प मिश्रण के रूप में शुद्ध जल के लिए स्वातंत्र्य कोटि कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "3",
+          "hi": "3"
+        },
+        "C": {
+          "en": "0",
+          "hi": "0"
+        },
+        "D": {
+          "en": "1",
+          "hi": "1"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: F = C - P + 2. Step 2: C = 1, P = 2 => F = 1 - 2 + 2 = 1. Step 3: Only one intensive property (P or T) can vary independently.",
+      "explanation_hi": "Step 1: F = C - P + 2। Step 2: 1 - 2 + 2 = 1। Step 3: केवल एक स्वतंत्र गहन गुण (P या T) बदल सकता है।",
+      "formula_used": "F = C - P + 2 = 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2020,
+      "exam_date": "28.10.2020",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 548
+    },
+    {
+      "id": "PPE-P16-S45-Q09",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Saturated Vapour Line",
+      "topic_hi": "संतृप्त वाष्प रेखा",
+      "question_en": "In a T-s diagram for water, what is the dryness fraction $x$ everywhere along the saturated vapour line?",
+      "question_hi": "जल के T-s आरेख में संतृप्त वाष्प रेखा पर प्रत्येक बिंदु पर शुष्कता अंश $x$ कितना होता है?",
+      "options": {
+        "A": {
+          "en": "x = 1",
+          "hi": "x = 1"
+        },
+        "B": {
+          "en": "x = 0",
+          "hi": "x = 0"
+        },
+        "C": {
+          "en": "x > 1",
+          "hi": "x > 1"
+        },
+        "D": {
+          "en": "x = 0.5",
+          "hi": "x = 0.5"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Left line = saturated liquid (x = 0). Step 2: Right line = saturated vapour (x = 1). Step 3: Outside right line is superheated.",
+      "explanation_hi": "Step 1: बाईं रेखा x = 0 (द्रव)। Step 2: दाईं रेखा x = 1 (वाष्प)। Step 3: इसके बाहर अतितापित क्षेत्र है।",
+      "formula_used": "x = 1",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2021,
+      "exam_date": "22.03.2021",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P16-S45-Q10",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Latent Heat at 1 atm",
+      "topic_hi": "1 atm पर गुप्त ऊष्मा",
+      "question_en": "At standard atmospheric pressure (101.325 kPa), how much heat is required to convert 2 kg of saturated water at 100 C into dry saturated steam at 100 C?",
+      "question_hi": "मानक वायुमंडलीय दाब पर 100 C के 2 kg संतृप्त जल को 100 C की शुष्क संतृप्त भाप में बदलने के लिए कितनी ऊष्मा लगेगी?",
+      "options": {
+        "A": {
+          "en": "8374 kJ",
+          "hi": "8374 kJ"
+        },
+        "B": {
+          "en": "5352 kJ",
+          "hi": "5352 kJ"
+        },
+        "C": {
+          "en": "2257 kJ",
+          "hi": "2257 kJ"
+        },
+        "D": {
+          "en": "4514 kJ",
+          "hi": "4514 kJ"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: Q = m * h_fg. Step 2: 2 * 2257 = 4514 kJ. Step 3: Remember latent heat at 100 C is 2257 kJ/kg.",
+      "explanation_hi": "Step 1: Q = m × h_fg। Step 2: 2 × 2257 = 4514 kJ। Step 3: 100 C पर गुप्त ऊष्मा 2257 kJ/kg है।",
+      "formula_used": "Q = m h_{fg}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 546
+    },
+    {
+      "id": "PPE-P16-S50-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Saturation Pressure",
+      "topic_hi": "संतृप्ति दाब",
+      "question_en": "At 100 C, the saturation pressure of pure water is approximately:",
+      "question_hi": "100 C पर शुद्ध जल का संतृप्ति दाब लगभग कितना होता है?",
+      "options": {
+        "A": {
+          "en": "101.3 kPa (1 atm)",
+          "hi": "101.3 kPa (1 atm)"
+        },
+        "B": {
+          "en": "500 kPa",
+          "hi": "500 kPa"
+        },
+        "C": {
+          "en": "10 kPa",
+          "hi": "10 kPa"
+        },
+        "D": {
+          "en": "1000 kPa",
+          "hi": "1000 kPa"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Normal boiling point of water = 100 C at 1 atm = 101.325 kPa. Step 2: Equals 760 mm Hg. Step 3: Fundamental steam table anchor.",
+      "explanation_hi": "Step 1: जल 100 C पर 1 atm (101.325 kPa) दाब पर उबलता है। Step 2: यह 760 mm Hg के बराबर है। Step 3: मूल संदर्भ मान।",
+      "formula_used": "P_{sat}(100^\\circ\\text{C}) = 101.325\\text{ kPa}",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 545
+    },
+    {
+      "id": "PPE-P16-S51-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Degree of Superheat Zero",
+      "topic_hi": "अतितापन शून्य",
+      "question_en": "What is the degree of superheat for dry saturated steam?",
+      "question_hi": "शुष्क संतृप्त भाप के लिए अतितापन की कोटि (degree of superheat) कितनी होती है?",
+      "options": {
+        "A": {
+          "en": "100 C",
+          "hi": "100 C"
+        },
+        "B": {
+          "en": "212 C",
+          "hi": "212 C"
+        },
+        "C": {
+          "en": "374 C",
+          "hi": "374 C"
+        },
+        "D": {
+          "en": "0 C",
+          "hi": "0 C"
+        }
+      },
+      "correct_option": "D",
+      "printed_option": "D",
+      "explanation_en": "Step 1: DOSH = T_sup - T_sat. Step 2: For dry saturated steam, T = T_sat, so DOSH = 0. Step 3: Only superheated steam has DOSH > 0.",
+      "explanation_hi": "Step 1: DOSH = T_sup - T_sat। Step 2: शुष्क संतृप्त भाप में T = T_sat, अतः DOSH = 0। Step 3: केवल अतितापित में धनात्मक।",
+      "formula_used": "\\text{DOSH} = 0",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2019,
+      "exam_date": "27.09.2019",
+      "shift": "Shift-I",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 565
+    },
+    {
+      "id": "PPE-P16-S52-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Moisture in Steam",
+      "topic_hi": "भाप में नमी",
+      "question_en": "If wet steam has a dryness fraction of 0.88, what is its percentage moisture content?",
+      "question_hi": "यदि आर्द्र भाप का शुष्कता अंश 0.88 है, तो इसमें नमी का प्रतिशत कितना होगा?",
+      "options": {
+        "A": {
+          "en": "22%",
+          "hi": "22%"
+        },
+        "B": {
+          "en": "88%",
+          "hi": "88%"
+        },
+        "C": {
+          "en": "12%",
+          "hi": "12%"
+        },
+        "D": {
+          "en": "8.8%",
+          "hi": "8.8%"
+        }
+      },
+      "correct_option": "C",
+      "printed_option": "C",
+      "explanation_en": "Step 1: Moisture = (1 - x) * 100. Step 2: (1 - 0.88) * 100 = 12%. Step 3: Dryness + Moisture = 100%.",
+      "explanation_hi": "Step 1: नमी% = (1 - 0.88) × 100 = 12%। Step 2: शुष्कता + नमी = 100%। Step 3: सीधा घटाव।",
+      "formula_used": "m = (1 - x)\\times 100\\%",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "09.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 547
+    },
+    {
+      "id": "PPE-P16-S53-Q01",
+      "ref_q_no": "Original-Derived",
+      "subject": "Power Plant Engineering",
+      "chapter_en": "Properties of Steam",
+      "chapter_hi": "भाप के गुण (Properties of Steam)",
+      "topic_en": "Triple Point Ice-Water-Vapour",
+      "topic_hi": "त्रिक बिंदु अंतिम जाँच",
+      "question_en": "At the triple point of water, how many phases exist together in equilibrium?",
+      "question_hi": "जल के त्रिक बिंदु पर कितनी प्रावस्थाएँ साम्यावस्था में एक साथ मौजूद होती हैं?",
+      "options": {
+        "A": {
+          "en": "3",
+          "hi": "3"
+        },
+        "B": {
+          "en": "1",
+          "hi": "1"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "4",
+          "hi": "4"
+        }
+      },
+      "correct_option": "A",
+      "printed_option": "A",
+      "explanation_en": "Step 1: Triple = three (solid, liquid, vapour). Step 2: At 0.01 C and 0.611 kPa. Step 3: Degrees of freedom = 0.",
+      "explanation_hi": "Step 1: त्रिक = तीन (ठोस, द्रव, वाष्प)। Step 2: ताप 0.01 C और दाब 0.611 kPa। Step 3: स्वातंत्र्य कोटि = 0।",
+      "formula_used": "P = 3",
+      "exam_name": "SSC JE Mechanical",
+      "exam_stage": "Pre",
+      "exam_year": 2023,
+      "exam_date": "11.10.2023",
+      "shift": "Shift-II",
+      "extra_tags": [
+        "Original-Derived",
+        "Properties of Steam"
+      ],
+      "question_type": "Conceptual",
+      "difficulty": "Basic",
+      "has_diagram": false,
+      "diagram_note": "No diagram required",
+      "verification_status": "verified",
+      "issue_note": "None",
+      "source_page": 545
+    }
+  ]
+}
