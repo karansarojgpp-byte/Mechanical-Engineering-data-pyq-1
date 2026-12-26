@@ -1,0 +1,712 @@
+{
+  "title": "RRB JE & SSE Thermodynamics PYQ Question Bank - Part 9 (Sets 41-42, 20 Questions)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(3).PDF",
+  "sets": [
+    {
+      "set_number": 41,
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 401,
+          "set": 41,
+          "question_en": "In the first law of thermodynamics, thermodynamic equilibrium requires satisfaction of which three equilibriums?",
+          "question_hi": "ऊष्मागतिक संतुलन (thermodynamic equilibrium) के लिए किन तीन संतुलनों का होना ज़रूरी है?",
+          "options": {
+            "A": {
+              "en": "Thermal, chemical, and mechanical equilibrium",
+              "hi": "तापीय, रासायनिक और यांत्रिक संतुलन"
+            },
+            "B": {
+              "en": "Thermal, electrical, and magnetic equilibrium",
+              "hi": "तापीय, विद्युत और चुंबकीय संतुलन"
+            },
+            "C": {
+              "en": "Mechanical, optical, and chemical equilibrium",
+              "hi": "यांत्रिक, प्रकाशीय और रासायनिक संतुलन"
+            },
+            "D": {
+              "en": "Thermal, phase, and nuclear equilibrium",
+              "hi": "तापीय, प्रावस्था और नाभिकीय संतुलन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A system is in thermodynamic equilibrium only when there is no temperature gradient (thermal), no chemical reaction/mass transfer (chemical), and no unbalanced forces (mechanical).",
+          "explanation_hi": "चरण 1: पूर्ण ऊष्मागतिक संतुलन के लिए तापीय (thermal), रासायनिक (chemical) और यांत्रिक (mechanical) तीनों संतुलन होने चाहिए।",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Temperature and Zeroth Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": 402,
+          "set": 41,
+          "question_en": "What is the value of triple point temperature of water in °C?",
+          "question_hi": "पानी के त्रिक बिंदु (triple point) का तापमान °C में कितना होता है?",
+          "options": {
+            "A": {
+              "en": "0 °C",
+              "hi": "0 °C"
+            },
+            "B": {
+              "en": "0.01 °C",
+              "hi": "0.01 °C"
+            },
+            "C": {
+              "en": "100 °C",
+              "hi": "100 °C"
+            },
+            "D": {
+              "en": "-273.15 °C",
+              "hi": "-273.15 °C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Triple point temperature of water is 273.16 K. Step 2: Subtracting 273.15 gives 0.01 °C.",
+          "explanation_hi": "चरण 1: पानी का त्रिक बिंदु 273.16 K होता है। चरण 2: सेल्सियस में यह 0.01 °C है।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Temperature and Zeroth Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": 403,
+          "set": 41,
+          "question_en": "In a closed system undergoing a reversible process, the heat interaction δQ equals:",
+          "question_hi": "बंद निकाय की उत्क्रमणीय प्रक्रिया में ऊष्मा अंतरण δQ किसके बराबर होता है?",
+          "options": {
+            "A": {
+              "en": "du - P dv",
+              "hi": "du - P dv"
+            },
+            "B": {
+              "en": "du + P dv",
+              "hi": "du + P dv"
+            },
+            "C": {
+              "en": "dh + V dP",
+              "hi": "dh + V dP"
+            },
+            "D": {
+              "en": "P dv - du",
+              "hi": "P dv - du"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: From the first law for a closed system, δQ = du + δW. Step 2: For a reversible process, δW = P dv, so δQ = du + P dv.",
+          "explanation_hi": "चरण 1: बंद निकाय के पहले नियम से δQ = du + δW। चरण 2: उत्क्रमणीय प्रक्रिया में δQ = du + P dv।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 404,
+          "set": 41,
+          "question_en": "Specific enthalpy (h) of a substance is given by:",
+          "question_hi": "किसी पदार्थ की विशिष्ट एन्थैल्पी (h) का सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "u - pv",
+              "hi": "u - pv"
+            },
+            "B": {
+              "en": "u + pv",
+              "hi": "u + pv"
+            },
+            "C": {
+              "en": "u / pv",
+              "hi": "u / pv"
+            },
+            "D": {
+              "en": "pv - u",
+              "hi": "pv - u"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Total enthalpy H = U + PV. Step 2: Dividing by mass gives specific enthalpy h = u + pv (in kJ/kg).",
+          "explanation_hi": "चरण 1: कुल एन्थैल्पी H = U + PV। चरण 2: प्रति इकाई द्रव्यमान h = u + pv।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "01-09-2015",
+          "shift": "Shift-II",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 405,
+          "set": 41,
+          "question_en": "For a closed system undergoing a reversible adiabatic process, what is the relation between work done and internal energy change?",
+          "question_hi": "उत्क्रमणीय रुद्धोष्म प्रक्रिया में कार्य और आंतरिक ऊर्जा परिवर्तन के बीच क्या संबंध है?",
+          "options": {
+            "A": {
+              "en": "W = ΔU",
+              "hi": "W = ΔU"
+            },
+            "B": {
+              "en": "W = -ΔU",
+              "hi": "W = -ΔU"
+            },
+            "C": {
+              "en": "W = 0",
+              "hi": "W = 0"
+            },
+            "D": {
+              "en": "ΔU = 0",
+              "hi": "ΔU = 0"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In an adiabatic process, Q = 0. Step 2: From Q = ΔU + W, we get 0 = ΔU + W, so W = -ΔU.",
+          "explanation_hi": "चरण 1: रुद्धोष्म प्रक्रिया में Q = 0। चरण 2: Q = ΔU + W से W = -ΔU।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "27-08-2015",
+          "shift": "Shift-III",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Basic",
+          "source_page": 58
+        },
+        {
+          "id": 406,
+          "set": 41,
+          "question_en": "In a free expansion process of an ideal gas, temperature:",
+          "question_hi": "आदर्श गैस के मुक्त विस्तार (free expansion) में तापमान:",
+          "options": {
+            "A": {
+              "en": "increases",
+              "hi": "बढ़ता है"
+            },
+            "B": {
+              "en": "decreases",
+              "hi": "घटता है"
+            },
+            "C": {
+              "en": "remains constant",
+              "hi": "स्थिर रहता है"
+            },
+            "D": {
+              "en": "becomes zero",
+              "hi": "शून्य हो जाता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For free expansion, Q = 0 and W = 0, so ΔU = 0. Step 2: Since U = f(T) for an ideal gas, temperature remains constant.",
+          "explanation_hi": "चरण 1: मुक्त विस्तार में ΔU = 0 होता है। चरण 2: आदर्श गैस के लिए तापमान स्थिर रहता है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 55
+        },
+        {
+          "id": 407,
+          "set": 41,
+          "question_en": "In a throttling process, what happens to pressure and entropy?",
+          "question_hi": "थ्रॉटलिंग प्रक्रिया में दाब और एन्ट्रॉपी का क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Pressure decreases, entropy increases",
+              "hi": "दाब घटता है, एन्ट्रॉपी बढ़ती है"
+            },
+            "B": {
+              "en": "Both remain constant",
+              "hi": "दोनों स्थिर रहते हैं"
+            },
+            "C": {
+              "en": "Pressure increases, entropy decreases",
+              "hi": "दाब बढ़ता है, एन्ट्रॉपी घटती है"
+            },
+            "D": {
+              "en": "Both decrease",
+              "hi": "दोनों घटते हैं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Throttling expands fluid through a restriction, so pressure drops. Step 2: Because it is irreversible, entropy increases.",
+          "explanation_hi": "चरण 1: थ्रॉटलिंग में दाब घटता है। चरण 2: अनुत्क्रमणीय होने के कारण एन्ट्रॉपी बढ़ती है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Entropy",
+          "difficulty": "Medium",
+          "source_page": 37
+        },
+        {
+          "id": 408,
+          "set": 41,
+          "question_en": "The slope of a constant pressure line on a T-S diagram is:",
+          "question_hi": "T-S आरेख पर स्थिर दाब (constant pressure) रेखा का ढलान होता है:",
+          "options": {
+            "A": {
+              "en": "T / Cp",
+              "hi": "T / Cp"
+            },
+            "B": {
+              "en": "T / Cv",
+              "hi": "T / Cv"
+            },
+            "C": {
+              "en": "Cp / T",
+              "hi": "Cp / T"
+            },
+            "D": {
+              "en": "Cv / T",
+              "hi": "Cv / T"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: At constant pressure, δQ = Cp dT = T dS (per unit mass). Step 2: Thus (dT/dS)_p = T / Cp.",
+          "explanation_hi": "चरण 1: स्थिर दाब पर δQ = Cp dT = T dS। चरण 2: अतः ढलान (dT/dS)_p = T / Cp।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "26.08.2015",
+          "shift": "Shift-II",
+          "question_type": "Entropy",
+          "difficulty": "Medium",
+          "source_page": 40
+        },
+        {
+          "id": 409,
+          "set": 41,
+          "question_en": "Which of the following is true for a diatomic gas compared to a monoatomic gas at the same temperature?",
+          "question_hi": "समान तापमान पर एकपरमाणुक गैस की तुलना में द्विपरमाणुक गैस के लिए क्या सही है?",
+          "options": {
+            "A": {
+              "en": "Higher γ",
+              "hi": "अधिक γ"
+            },
+            "B": {
+              "en": "Lower γ",
+              "hi": "कम γ"
+            },
+            "C": {
+              "en": "Same γ",
+              "hi": "समान γ"
+            },
+            "D": {
+              "en": "γ = 1",
+              "hi": "γ = 1"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Monoatomic gas γ = 5/3 ≈ 1.67; diatomic gas γ = 7/5 = 1.4. Step 2: Diatomic gas has a lower adiabatic index γ.",
+          "explanation_hi": "चरण 1: एकपरमाणुक गैस का γ ≈ 1.67 और द्विपरमाणुक गैस का γ = 1.4 होता है। चरण 2: अतः द्विपरमाणुक गैस का γ कम है।",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 49
+        },
+        {
+          "id": 410,
+          "set": 41,
+          "question_en": "In a reciprocating air compressor, what is the main effect of clearance volume?",
+          "question_hi": "प्रत्यागामी एयर कंप्रेसर में क्लीयरेंस आयतन (clearance volume) का मुख्य प्रभाव क्या है?",
+          "options": {
+            "A": {
+              "en": "Reduces volumetric efficiency",
+              "hi": "आयतनी दक्षता (volumetric efficiency) घटाता है"
+            },
+            "B": {
+              "en": "Increases volumetric efficiency",
+              "hi": "आयतनी दक्षता बढ़ाता है"
+            },
+            "C": {
+              "en": "Makes compression isothermal",
+              "hi": "संपीड़न को समतापी बनाता है"
+            },
+            "D": {
+              "en": "Eliminates valve losses",
+              "hi": "वाल्व हानियाँ समाप्त करता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Retained high-pressure air in the clearance volume expands on the suction stroke, delaying intake valve opening. Step 2: This lowers volumetric efficiency.",
+          "explanation_hi": "चरण 1: क्लीयरेंस में बची हवा सक्शन स्ट्रोक में फैलती है जिससे कम ताज़ा हवा अंदर आती है। चरण 2: इससे आयतनी दक्षता घटती है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "29-08-2019",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Medium",
+          "source_page": 65
+        }
+      ]
+    },
+    {
+      "set_number": 42,
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": 411,
+          "set": 42,
+          "question_en": "In an Otto cycle, which processes are isentropic?",
+          "question_hi": "ऑटो चक्र (Otto cycle) में कौन सी प्रक्रियाएँ समएन्ट्रॉपी (isentropic) होती हैं?",
+          "options": {
+            "A": {
+              "en": "Compression and expansion",
+              "hi": "संपीड़न और विस्तार"
+            },
+            "B": {
+              "en": "Heat addition and heat rejection",
+              "hi": "ऊष्मा जोड़ना और ऊष्मा निकालना"
+            },
+            "C": {
+              "en": "Compression and heat addition",
+              "hi": "संपीड़न और ऊष्मा जोड़ना"
+            },
+            "D": {
+              "en": "Expansion and heat rejection",
+              "hi": "विस्तार और ऊष्मा निकालना"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Process 1-2 (isentropic compression) and 3-4 (isentropic expansion) occur at constant entropy. Step 2: 2-3 and 4-1 are constant volume.",
+          "explanation_hi": "चरण 1: प्रक्रिया 1-2 (संपीड़न) और 3-4 (विस्तार) समएन्ट्रॉपी होती हैं।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "31-08-2019",
+          "shift": "Not mentioned",
+          "question_type": "Air Standard Cycle",
+          "difficulty": "Basic",
+          "source_page": 61
+        },
+        {
+          "id": 412,
+          "set": 42,
+          "question_en": "For a reversible cycle, the cyclic integral of δQ/T is:",
+          "question_hi": "उत्क्रमणीय चक्र (reversible cycle) के लिए ∮(δQ/T) का मान होता है:",
+          "options": {
+            "A": {
+              "en": "0",
+              "hi": "0"
+            },
+            "B": {
+              "en": "< 0",
+              "hi": "< 0"
+            },
+            "C": {
+              "en": "> 0",
+              "hi": "> 0"
+            },
+            "D": {
+              "en": "∞",
+              "hi": "∞"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By Clausius inequality, ∮(δQ/T) = 0 for a reversible cycle.",
+          "explanation_hi": "चरण 1: उत्क्रमणीय चक्र के लिए ∮(δQ/T) = 0 होता है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 27
+        },
+        {
+          "id": 413,
+          "set": 42,
+          "question_en": "Which of the following is true for entropy generation (S_gen) in a reversible process?",
+          "question_hi": "उत्क्रमणीय प्रक्रिया में एन्ट्रॉपी जनरेशन (S_gen) का मान क्या होता है?",
+          "options": {
+            "A": {
+              "en": "S_gen > 0",
+              "hi": "S_gen > 0"
+            },
+            "B": {
+              "en": "S_gen = 0",
+              "hi": "S_gen = 0"
+            },
+            "C": {
+              "en": "S_gen < 0",
+              "hi": "S_gen < 0"
+            },
+            "D": {
+              "en": "S_gen = ∞",
+              "hi": "S_gen = ∞"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Entropy generation is zero for reversible processes and strictly positive for irreversible processes.",
+          "explanation_hi": "चरण 1: उत्क्रमणीय प्रक्रिया में S_gen = 0 होता है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Entropy",
+          "difficulty": "Basic",
+          "source_page": 35
+        },
+        {
+          "id": 414,
+          "set": 42,
+          "question_en": "What is the relationship between pressure P and mean kinetic energy E per unit volume in kinetic theory?",
+          "question_hi": "गतिज सिद्धांत में दाब P और प्रति इकाई आयतन औसत गतिज ऊर्जा E का संबंध है:",
+          "options": {
+            "A": {
+              "en": "E = (3/2)P",
+              "hi": "E = (3/2)P"
+            },
+            "B": {
+              "en": "E = (1/2)P",
+              "hi": "E = (1/2)P"
+            },
+            "C": {
+              "en": "E = P",
+              "hi": "E = P"
+            },
+            "D": {
+              "en": "E = 3P",
+              "hi": "E = 3P"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Since P = (2/3)E, multiplying both sides by 3/2 gives E = (3/2)P.",
+          "explanation_hi": "चरण 1: P = (2/3)E से E = (3/2)P।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 43
+        },
+        {
+          "id": 415,
+          "set": 42,
+          "question_en": "In a single-acting reciprocating air compressor, air is compressed:",
+          "question_hi": "सिंगल-एक्टिंग प्रत्यागामी एयर कंप्रेसर में हवा कब संपीड़ित होती है?",
+          "options": {
+            "A": {
+              "en": "only on the upstroke (one stroke per revolution)",
+              "hi": "केवल एक स्ट्रोक (upstroke) में"
+            },
+            "B": {
+              "en": "on both upstroke and downstroke",
+              "hi": "दोनों स्ट्रोक में"
+            },
+            "C": {
+              "en": "continuously by impeller",
+              "hi": "इम्पेलर द्वारा लगातार"
+            },
+            "D": {
+              "en": "only during suction",
+              "hi": "केवल सक्शन के समय"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Unlike double-acting compressors, a single-acting compressor uses only one side of the piston, compressing once per revolution.",
+          "explanation_hi": "चरण 1: सिंगल-एक्टिंग कंप्रेसर में प्रति चक्कर केवल एक बार संपीड़न होता है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Basic",
+          "source_page": 67
+        },
+        {
+          "id": 416,
+          "set": 42,
+          "question_en": "Which of the following is an example of a rotary compressor?",
+          "question_hi": "निम्नलिखित में से कौन सा रोटरी कंप्रेसर का उदाहरण है?",
+          "options": {
+            "A": {
+              "en": "Roots blower",
+              "hi": "रूट्स ब्लोअर"
+            },
+            "B": {
+              "en": "Vane type compressor",
+              "hi": "वेन टाइप कंप्रेसर"
+            },
+            "C": {
+              "en": "Lysholm compressor",
+              "hi": "लाइसोल्म कंप्रेसर"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "ये सभी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Roots blowers, sliding vane compressors, and screw (Lysholm) compressors are all rotary positive-displacement compressors.",
+          "explanation_hi": "चरण 1: रूट्स ब्लोअर, वेन कंप्रेसर और लाइसोल्म कंप्रेसर सभी रोटरी कंप्रेसर हैं।",
+          "exam_name": "DMRC",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Paper-1",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Medium",
+          "source_page": 70
+        },
+        {
+          "id": 417,
+          "set": 42,
+          "question_en": "In a closed system, what is the work done during a constant volume (isochoric) process?",
+          "question_hi": "बंद निकाय की स्थिर आयतन प्रक्रिया में किया गया कार्य कितना होता है?",
+          "options": {
+            "A": {
+              "en": "Zero",
+              "hi": "शून्य"
+            },
+            "B": {
+              "en": "P(V2 - V1)",
+              "hi": "P(V2 - V1)"
+            },
+            "C": {
+              "en": "P1V1 ln(V2/V1)",
+              "hi": "P1V1 ln(V2/V1)"
+            },
+            "D": {
+              "en": "(P1V1 - P2V2)/(γ - 1)",
+              "hi": "(P1V1 - P2V2)/(γ - 1)"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: W = ∫P dV. Step 2: Since dV = 0 at constant volume, W = 0.",
+          "explanation_hi": "चरण 1: स्थिर आयतन पर dV = 0 होने से कार्य शून्य होता है।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Basic",
+          "source_page": 53
+        },
+        {
+          "id": 418,
+          "set": 42,
+          "question_en": "For a reversible adiabatic process of an ideal gas, the temperature-volume relation is:",
+          "question_hi": "आदर्श गैस की उत्क्रमणीय रुद्धोष्म प्रक्रिया में तापमान और आयतन का संबंध है:",
+          "options": {
+            "A": {
+              "en": "T2/T1 = (V1/V2)^(γ - 1)",
+              "hi": "T2/T1 = (V1/V2)^(γ - 1)"
+            },
+            "B": {
+              "en": "T2/T1 = V1/V2",
+              "hi": "T2/T1 = V1/V2"
+            },
+            "C": {
+              "en": "T2/T1 = (V2/V1)^γ",
+              "hi": "T2/T1 = (V2/V1)^γ"
+            },
+            "D": {
+              "en": "T2/T1 = (P1/P2)^γ",
+              "hi": "T2/T1 = (P1/P2)^γ"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: From PV^γ = C and PV = mRT, T2/T1 = (V1/V2)^(γ - 1).",
+          "explanation_hi": "चरण 1: PV^γ = C और PV = mRT से T2/T1 = (V1/V2)^(γ - 1)।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 59
+        },
+        {
+          "id": 419,
+          "set": 42,
+          "question_en": "Which of the following is the correct equation for shaft work in a steady-flow process?",
+          "question_hi": "स्टेडी फ्लो प्रक्रिया में शाफ्ट कार्य का सही समीकरण कौन सा है?",
+          "options": {
+            "A": {
+              "en": "W = -∫V dP",
+              "hi": "W = -∫V dP"
+            },
+            "B": {
+              "en": "W = ∫P dV",
+              "hi": "W = ∫P dV"
+            },
+            "C": {
+              "en": "W = T dS",
+              "hi": "W = T dS"
+            },
+            "D": {
+              "en": "W = dH",
+              "hi": "W = dH"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Open-system steady-flow reversible work (neglecting KE and PE) is W = -∫V dP.",
+          "explanation_hi": "चरण 1: खुले निकाय की स्टेडी फ्लो प्रक्रिया में कार्य W = -∫V dP।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 49
+        },
+        {
+          "id": 420,
+          "set": 42,
+          "question_en": "What is the relationship between compression index 'n' and work required for compression in a closed system?",
+          "question_hi": "बंद निकाय में संपीड़न सूचकांक 'n' बढ़ने पर संपीड़न कार्य पर क्या प्रभाव पड़ता है?",
+          "options": {
+            "A": {
+              "en": "Work increases with n",
+              "hi": "n बढ़ने पर कार्य बढ़ता है"
+            },
+            "B": {
+              "en": "Work decreases with n",
+              "hi": "n बढ़ने पर कार्य घटता है"
+            },
+            "C": {
+              "en": "Work is zero",
+              "hi": "कार्य शून्य होता है"
+            },
+            "D": {
+              "en": "Work is independent of n",
+              "hi": "कार्य n से स्वतंत्र है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Higher 'n' raises the P-V curve above the isothermal curve, increasing the area under the curve. Step 2: Hence compression work increases.",
+          "explanation_hi": "चरण 1: n बढ़ने से P-V वक्र के नीचे का क्षेत्रफल बढ़ता है, इसलिए कार्य बढ़ता है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Medium",
+          "source_page": 69
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 2,
+    "total_questions": 20,
+    "types_covered": [
+      "Air Compressor and its Cycles",
+      "Air Standard Cycle",
+      "Entropy",
+      "First Law of Thermodynamics",
+      "Ideal Gas and Gaseous laws",
+      "Second Law of Thermodynamics",
+      "Temperature and Zeroth Law of Thermodynamics",
+      "Thermodynamic Processes"
+    ]
+  }
+}

@@ -1,0 +1,1381 @@
+{
+  "part": "Part 3 (Sets 11–14)",
+  "sets": "11-14",
+  "questions": [
+    {
+      "question_en": "In a vapour compression refrigeration system, the sub-cooling of refrigerant in the condenser results in:",
+      "question_hi": "VCC सिस्टम में कंडेंसर के अंदर रेफ्रिजरेंट की sub-cooling से क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Decrease in COP of the system",
+          "hi": "सिस्टम का COP घटता है"
+        },
+        "B": {
+          "en": "Decrease in the size of the condenser",
+          "hi": "कंडेंसर का आकार घटता है"
+        },
+        "C": {
+          "en": "Increase in the size of the evaporator",
+          "hi": "इवेपोरेटर का आकार बढ़ता है"
+        },
+        "D": {
+          "en": "Increase in the size of the compressor",
+          "hi": "कंप्रेसर का आकार बढ़ता है"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Sub-cooling lowers liquid enthalpy before throttling, increasing refrigerating effect (RE).\nStep 2: As noted in the source explanation, to handle increased RE/enthalpy gain in the evaporator, a larger evaporator surface is indicated.",
+      "explanation_hi": "चरण 1: Sub-cooling से throttling के पहले enthalpy कम होती है और RE बढ़ती है।\nचरण 2: स्रोत के हल के अनुसार, बढ़े हुए refrigeration effect के लिए बड़े आकार का evaporator चाहिए।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Medium",
+      "source_page": 4,
+      "id": 101,
+      "set": 11
+    },
+    {
+      "question_en": "Tones of refrigeration mean:",
+      "question_hi": "Tones of refrigeration का क्या अर्थ है?",
+      "options": {
+        "A": {
+          "en": "the weight of the machine is one tone.",
+          "hi": "मशीन का वजन एक टन है।"
+        },
+        "B": {
+          "en": "the weight of the refrigerant is one tone.",
+          "hi": "रेफ्रिजरेंट का वजन एक टन है।"
+        },
+        "C": {
+          "en": "the rate of the heat extraction is one tone.",
+          "hi": "ऊष्मा निकालने की दर एक टन है।"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Ton of refrigeration (TR) measures cooling capacity, not machine weight.\nStep 2: It is the rate of heat extraction from the refrigerated space.",
+      "explanation_hi": "चरण 1: Ton of refrigeration मशीन या गैस का वजन नहीं है।\nचरण 2: यह ठंडी जगह से ऊष्मा निकालने की दर (rate) है।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Basic",
+      "source_page": 5,
+      "id": 102,
+      "set": 11
+    },
+    {
+      "question_en": "Bell-Coleman cycle is applicable to:",
+      "question_hi": "Bell-Coleman cycle किस पर लागू होता है?",
+      "options": {
+        "A": {
+          "en": "Vapour compressor refrigeration",
+          "hi": "Vapour compression refrigeration"
+        },
+        "B": {
+          "en": "Vapour absorption refrigeration",
+          "hi": "Vapour absorption refrigeration"
+        },
+        "C": {
+          "en": "Air refrigeration",
+          "hi": "Air refrigeration"
+        },
+        "D": {
+          "en": "All of them",
+          "hi": "सभी पर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Bell-Coleman cycle uses air as the working substance without phase change.\nStep 2: Hence it is applicable to air refrigeration.",
+      "explanation_hi": "चरण 1: Bell-Coleman cycle में हवा का उपयोग होता है।\nचरण 2: यह air refrigeration सिस्टम पर लागू होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 5,
+      "id": 103,
+      "set": 11
+    },
+    {
+      "question_en": "In a refrigeration cycle, if vapour is superheated after compression then it is called:",
+      "question_hi": "रेफ्रिजरेशन साइकिल में यदि compression के बाद वाष्प superheated हो जाए, तो इसे क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "dry compression",
+          "hi": "dry compression"
+        },
+        "B": {
+          "en": "wet compression",
+          "hi": "wet compression"
+        },
+        "C": {
+          "en": "subcooling",
+          "hi": "subcooling"
+        },
+        "D": {
+          "en": "vapour compression",
+          "hi": "vapour compression"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: When refrigerant vapour stays dry/superheated after compression, it is dry compression.\nStep 2: This protects compressor valves from liquid slugging.",
+      "explanation_hi": "चरण 1: Compression के बाद वाष्प के superheated रहने की प्रक्रिया को dry compression कहते हैं।\nचरण 2: इससे कंप्रेसर सुरक्षित रहता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 5,
+      "id": 104,
+      "set": 11
+    },
+    {
+      "question_en": "Ratio of refrigerating effect to the work supplied is called:",
+      "question_hi": "Refrigerating effect और दिए गए कार्य (work) के अनुपात को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Coefficient of Performance (COP)",
+          "hi": "Coefficient of Performance (COP)"
+        },
+        "B": {
+          "en": "Energy Performance Ratio (EPR)",
+          "hi": "Energy Performance Ratio (EPR)"
+        },
+        "C": {
+          "en": "Efficiency",
+          "hi": "दक्षता (Efficiency)"
+        },
+        "D": {
+          "en": "Relative COP",
+          "hi": "Relative COP"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: COP = Refrigerating effect / Work input.\nStep 2: Note that the PDF key also mentions EPR alongside COP, with (a) marked as primary answer.",
+      "explanation_hi": "चरण 1: COP = Refrigerating effect / Work input।\nचरण 2: इसे Coefficient of Performance (COP) कहते हैं।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Basic",
+      "source_page": 6,
+      "id": 105,
+      "set": 11
+    },
+    {
+      "question_en": "A refrigerant mostly used for reciprocating compressor is:",
+      "question_hi": "Reciprocating compressor के लिए आमतौर पर कौन सा रेफ्रिजरेंट उपयोग होता है?",
+      "options": {
+        "A": {
+          "en": "NH3",
+          "hi": "NH3"
+        },
+        "B": {
+          "en": "CO2",
+          "hi": "CO2"
+        },
+        "C": {
+          "en": "Freon-12",
+          "hi": "Freon-12"
+        },
+        "D": {
+          "en": "Freon-22",
+          "hi": "Freon-22"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Domestic refrigerators and small reciprocating compressors commonly use Freon-12 (R-12).\nStep 2: Central AC centrifugal units use R-11.",
+      "explanation_hi": "चरण 1: छोटे reciprocating compressor में Freon-12 (R-12) का उपयोग होता है।\nचरण 2: बड़े centrifugal कंप्रेसर में R-11 लगता है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 6,
+      "id": 106,
+      "set": 11
+    },
+    {
+      "question_en": "R-12 is generally preferred over R-22 in deep freezers since:",
+      "question_hi": "Deep freezers में R-22 के मुकाबले R-12 को क्यों प्राथमिकता दी जाती है?",
+      "options": {
+        "A": {
+          "en": "it has low operating pressure",
+          "hi": "इसका ऑपरेटिंग प्रेशर कम होता है"
+        },
+        "B": {
+          "en": "it gives higher coefficient of performance",
+          "hi": "इसका COP अधिक होता है"
+        },
+        "C": {
+          "en": "it is miscible with oil over large range of temperatures",
+          "hi": "यह बड़े तापमान रेंज में ऑयल के साथ घुलनशील है"
+        },
+        "D": {
+          "en": "all of the above",
+          "hi": "ऊपर के सभी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Oil return is critical at low freezer temperatures.\nStep 2: R-12 is miscible with lubricating oil over a wide temperature range.",
+      "explanation_hi": "चरण 1: कम तापमान पर कंप्रेसर की लुब्रिकेशन ज़रूरी होती है।\nचरण 2: R-12 बड़े तापमान रेंज में ऑयल के साथ आसानी से घुल जाता है।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 6,
+      "id": 107,
+      "set": 11
+    },
+    {
+      "question_en": "An undesirable property of a refrigerant is:",
+      "question_hi": "रेफ्रिजरेंट का एक अवांछनीय (undesirable) गुण कौन सा है?",
+      "options": {
+        "A": {
+          "en": "High critical temperature",
+          "hi": "उच्च क्रांतिक तापमान"
+        },
+        "B": {
+          "en": "High latent heat of vapourisation",
+          "hi": "उच्च वाष्पीकरण गुप्त ऊष्मा"
+        },
+        "C": {
+          "en": "High boiling point",
+          "hi": "उच्च क्वथनांक (High boiling point)"
+        },
+        "D": {
+          "en": "Low specific heat of liquid",
+          "hi": "तरल की कम विशिष्ट ऊष्मा"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A good refrigerant needs low boiling point, high latent heat, and high critical temperature.\nStep 2: High boiling point is undesirable.",
+      "explanation_hi": "चरण 1: अच्छे रेफ्रिजरेंट का boiling point कम होना चाहिए।\nचरण 2: High boiling point अवांछनीय गुण है।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Basic",
+      "source_page": 7,
+      "id": 108,
+      "set": 11
+    },
+    {
+      "question_en": "A substance is said to be volatile if it has:",
+      "question_hi": "किसी पदार्थ को वाष्पशील (volatile) कब कहा जाता है?",
+      "options": {
+        "A": {
+          "en": "lower melting point",
+          "hi": "कम गलनांक"
+        },
+        "B": {
+          "en": "higher boiling point",
+          "hi": "अधिक क्वथनांक"
+        },
+        "C": {
+          "en": "high vapour pressure",
+          "hi": "अधिक वाष्प दाब (high vapour pressure)"
+        },
+        "D": {
+          "en": "high surface tension",
+          "hi": "अधिक पृष्ठ तनाव"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Volatility describes how readily a substance vaporizes.\nStep 2: Substances with high vapour pressure evaporate easily and are volatile.",
+      "explanation_hi": "चरण 1: जिस पदार्थ की भाप जल्दी बनती है उसे volatile कहते हैं।\nचरण 2: इसके लिए high vapour pressure होता है।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Thermodynamics Basics",
+      "difficulty": "Basic",
+      "source_page": 7,
+      "id": 109,
+      "set": 11
+    },
+    {
+      "question_en": "Which of the following refrigerants is highly toxic and flammable?",
+      "question_hi": "निम्नलिखित में से कौन सा रेफ्रिजरेंट अत्यधिक विषैला और ज्वलनशील है?",
+      "options": {
+        "A": {
+          "en": "Ammonia",
+          "hi": "अमोनिया (Ammonia)"
+        },
+        "B": {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        },
+        "C": {
+          "en": "Sulphur dioxide",
+          "hi": "सल्फर डाइऑक्साइड"
+        },
+        "D": {
+          "en": "R-12",
+          "hi": "R-12"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Ammonia (NH3) has excellent thermodynamic properties but is toxic and flammable.\nStep 2: It is mainly restricted to industrial plants and cold storages.",
+      "explanation_hi": "चरण 1: अमोनिया (NH3) विषैली और ज्वलनशील गैस है।\nचरण 2: इसलिए इसका उपयोग कोल्ड स्टोरेज और बड़े प्लांट तक सीमित रहता है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Basic",
+      "source_page": 7,
+      "id": 110,
+      "set": 11
+    },
+    {
+      "question_en": "In actual refrigeration systems, the compressor handles vapour only. What is this process commonly referred to as?",
+      "question_hi": "वास्तविक रेफ्रिजरेशन सिस्टम में कंप्रेसर केवल वाष्प को संपीड़ित करता है। इस प्रक्रिया को आमतौर पर क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Gas compression",
+          "hi": "गैस कंप्रेशन"
+        },
+        "B": {
+          "en": "Phase compression",
+          "hi": "फेज़ कंप्रेशन"
+        },
+        "C": {
+          "en": "Dry compression",
+          "hi": "ड्राई कंप्रेशन (Dry compression)"
+        },
+        "D": {
+          "en": "Wet compression",
+          "hi": "वेट कंप्रेशन"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Compressing dry/superheated vapour without liquid droplets is dry compression.\nStep 2: Option (C) is correct.",
+      "explanation_hi": "चरण 1: बिना तरल बूंदों के केवल वाष्प को दबाना dry compression कहलाता है।\nचरण 2: विकल्प (C) सही है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 7,
+      "id": 111,
+      "set": 12
+    },
+    {
+      "question_en": "The refrigeration plants are charged by refrigerants from the cylinder at the:",
+      "question_hi": "रेफ्रिजरेशन प्लांट में सिलेंडर से रेफ्रिजरेंट किस हिस्से में चार्ज किया जाता है?",
+      "options": {
+        "A": {
+          "en": "suction of compressor",
+          "hi": "कंप्रेसर के सक्शन पर"
+        },
+        "B": {
+          "en": "crank case of compressor",
+          "hi": "कंप्रेसर के क्रैंक केस में"
+        },
+        "C": {
+          "en": "evaporator",
+          "hi": "इवेपोरेटर में"
+        },
+        "D": {
+          "en": "receiver",
+          "hi": "रिसीवर (receiver) में"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Liquid refrigerant charging in plants is done at the receiver (per source explanation).\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: स्रोत के अनुसार प्लांट में रेफ्रिजरेंट चार्जिंग receiver पर की जाती है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 8,
+      "id": 112,
+      "set": 12
+    },
+    {
+      "question_en": "Find the odd one out:",
+      "question_hi": "इनमें से अलग (odd one out) कौन सा है?",
+      "options": {
+        "A": {
+          "en": "Compressor",
+          "hi": "कंप्रेसर"
+        },
+        "B": {
+          "en": "Refrigerator",
+          "hi": "रेफ्रिजरेटर"
+        },
+        "C": {
+          "en": "Receiver",
+          "hi": "रिसीवर"
+        },
+        "D": {
+          "en": "Evaporator",
+          "hi": "इवेपोरेटर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Compressor, receiver, and evaporator are individual components of a refrigeration system.\nStep 2: Refrigerator is the complete appliance/system.",
+      "explanation_hi": "चरण 1: कंप्रेसर, रिसीवर और इवेपोरेटर सिस्टम के हिस्से हैं।\nचरण 2: रेफ्रिजरेटर पूरा सिस्टम है, इसलिए यह अलग है।",
+      "exam_name": "RRB Kolkata SSE / DMRC",
+      "exam_year": "2012 / 2017",
+      "exam_date": "09.09.2012 / 18.02.2017",
+      "shift": "8:30 AM",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 8,
+      "id": 113,
+      "set": 12
+    },
+    {
+      "question_en": "In a refrigeration system, the refrigerant gains heat at:",
+      "question_hi": "रेफ्रिजरेशन सिस्टम में रेफ्रिजरेंट कहाँ से ऊष्मा (heat) ग्रहण करता है?",
+      "options": {
+        "A": {
+          "en": "Compressor",
+          "hi": "कंप्रेसर"
+        },
+        "B": {
+          "en": "Condenser",
+          "hi": "कंडेंसर"
+        },
+        "C": {
+          "en": "Expansion valve",
+          "hi": "एक्सपेंशन वाल्व"
+        },
+        "D": {
+          "en": "Evaporator",
+          "hi": "इवेपोरेटर"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Heat absorption from the cooled space occurs in the evaporator.\nStep 2: Refrigerant changes phase from liquid to vapour there.",
+      "explanation_hi": "चरण 1: ठंडी जगह से गर्मी सोखने का काम evaporator में होता है।\nचरण 2: यहाँ रेफ्रिजरेंट तरल से भाप बनता है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 9,
+      "id": 114,
+      "set": 12
+    },
+    {
+      "question_en": "The throttling operation in a refrigeration cycle is carried out in:",
+      "question_hi": "रेफ्रिजरेशन साइकिल में throttling की प्रक्रिया किसमें होती है?",
+      "options": {
+        "A": {
+          "en": "Evaporator",
+          "hi": "इवेपोरेटर"
+        },
+        "B": {
+          "en": "Discharge valve",
+          "hi": "डिस्चार्ज वाल्व"
+        },
+        "C": {
+          "en": "Capillary tube",
+          "hi": "कैपिलरी ट्यूब"
+        },
+        "D": {
+          "en": "Expansion valve",
+          "hi": "एक्सपेंशन वाल्व"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Throttling reduces refrigerant pressure from condenser to evaporator level.\nStep 2: It is carried out in the expansion valve (device).",
+      "explanation_hi": "चरण 1: प्रेशर कम करने की throttling प्रक्रिया expansion valve में होती है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 9,
+      "id": 115,
+      "set": 12
+    },
+    {
+      "question_en": "Pick up the correct statement:",
+      "question_hi": "सही कथन चुनें:",
+      "options": {
+        "A": {
+          "en": "The refrigerant should have high thermal conductivity and low freezing temperature",
+          "hi": "रेफ्रिजरेंट में उच्च ऊष्मा चालकता और कम हिमांक होना चाहिए"
+        },
+        "B": {
+          "en": "The refrigerant should have low heat transfer coefficient and high latent heat",
+          "hi": "कम हीट ट्रांसफर गुणांक और उच्च गुप्त ऊष्मा होनी चाहिए"
+        },
+        "C": {
+          "en": "The refrigerant should have high specific volume and high latent heat",
+          "hi": "उच्च विशिष्ट आयतन और उच्च गुप्त ऊष्मा होनी चाहिए"
+        },
+        "D": {
+          "en": "The refrigerant should have high specific volume and low latent heat",
+          "hi": "उच्च विशिष्ट आयतन और कम गुप्त ऊष्मा होनी चाहिए"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Desirable refrigerant properties include high thermal conductivity, high latent heat, and low freezing point.\nStep 2: Option (A) matches these requirements.",
+      "explanation_hi": "चरण 1: अच्छे रेफ्रिजरेंट की thermal conductivity अधिक और freezing point कम होना चाहिए।\nचरण 2: विकल्प (A) सही है।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 10,
+      "id": 116,
+      "set": 12
+    },
+    {
+      "question_en": "The refrigerant for a refrigerator should have:",
+      "question_hi": "रेफ्रिजरेटर के रेफ्रिजरेंट में क्या होना चाहिए?",
+      "options": {
+        "A": {
+          "en": "high sensible heat",
+          "hi": "अधिक संवेदी ऊष्मा"
+        },
+        "B": {
+          "en": "high total heat",
+          "hi": "अधिक कुल ऊष्मा"
+        },
+        "C": {
+          "en": "high latent heat",
+          "hi": "अधिक गुप्त ऊष्मा (high latent heat)"
+        },
+        "D": {
+          "en": "low latent heat",
+          "hi": "कम गुप्त ऊष्मा"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: High latent heat of vaporization maximizes heat absorbed per kg of refrigerant.\nStep 2: Option (C) is correct.",
+      "explanation_hi": "चरण 1: कम मात्रा में अधिक ठंडक के लिए latent heat अधिक होनी चाहिए।\nचरण 2: विकल्प (C) सही है।",
+      "exam_name": "RRB Jammu JE / RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Basic",
+      "source_page": 10,
+      "id": 117,
+      "set": 12
+    },
+    {
+      "question_en": "Aircraft refrigeration system is based upon:",
+      "question_hi": "हवाई जहाज का रेफ्रिजरेशन सिस्टम किस साइकिल पर आधारित है?",
+      "options": {
+        "A": {
+          "en": "Joule cycle",
+          "hi": "Joule cycle"
+        },
+        "B": {
+          "en": "Brayton cycle (reversed)",
+          "hi": "Brayton cycle (reversed)"
+        },
+        "C": {
+          "en": "Carnot cycle",
+          "hi": "Carnot cycle"
+        },
+        "D": {
+          "en": "Vapour compression cycle",
+          "hi": "Vapour compression cycle"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Air cycle refrigeration in aircraft uses the reversed Brayton (Bell-Coleman) cycle.\nStep 2: Option (B) is correct.",
+      "explanation_hi": "चरण 1: हवाई जहाज में एयर रेफ्रिजरेशन reversed Brayton cycle पर काम करता है।\nचरण 2: विकल्प (B) सही है।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Aircraft Refrigeration",
+      "difficulty": "Basic",
+      "source_page": 10,
+      "id": 118,
+      "set": 12
+    },
+    {
+      "question_en": "Which of the following cycles uses air as the refrigerant?",
+      "question_hi": "निम्नलिखित में से किस साइकिल में हवा (air) को रेफ्रिजरेंट के रूप में उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Ericsson",
+          "hi": "Ericsson"
+        },
+        "B": {
+          "en": "Stirling",
+          "hi": "Stirling"
+        },
+        "C": {
+          "en": "Carnot",
+          "hi": "Carnot"
+        },
+        "D": {
+          "en": "Bell-Coleman",
+          "hi": "Bell-Coleman"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Bell-Coleman cycle is the standard air refrigeration cycle.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: Bell-Coleman cycle हवा को रेफ्रिजरेंट के रूप में इस्तेमाल करता है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 10,
+      "id": 119,
+      "set": 12
+    },
+    {
+      "question_en": "Which is not true in respect of an ideal refrigerant?",
+      "question_hi": "आदर्श रेफ्रिजरेंट (ideal refrigerant) के बारे में कौन सा कथन सही नहीं है?",
+      "options": {
+        "A": {
+          "en": "high latent heat of vapourisation and low specific heat",
+          "hi": "उच्च वाष्पीकरण गुप्त ऊष्मा और कम विशिष्ट ऊष्मा"
+        },
+        "B": {
+          "en": "critical pressure and temperature well above the maximum operating pressure and temperature limits",
+          "hi": "ऑपरेटिंग सीमा से अधिक क्रांतिक दाब और तापमान"
+        },
+        "C": {
+          "en": "low value of specific volume",
+          "hi": "विशिष्ट आयतन का कम मान"
+        },
+        "D": {
+          "en": "high value of thermal conductivity",
+          "hi": "ऊष्मा चालकता का उच्च मान"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Statements B, C, and D describe desirable refrigerant traits.\nStep 2: Per the source answer key, option (A) is marked as the intended answer.",
+      "explanation_hi": "चरण 1: स्रोत की उत्तर कुंजी के अनुसार विकल्प (A) को चुना गया है।\nचरण 2: सामान्यतः आदर्श रेफ्रिजरेंट में उच्च latent heat और कम specific heat होती है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 11,
+      "id": 120,
+      "set": 12
+    },
+    {
+      "question_en": "In vapour compression refrigeration cycle, heat is rejected by the refrigerant in:",
+      "question_hi": "VCC साइकिल में रेफ्रिजरेंट द्वारा ऊष्मा कहाँ छोड़ी जाती है?",
+      "options": {
+        "A": {
+          "en": "compressor",
+          "hi": "कंप्रेसर"
+        },
+        "B": {
+          "en": "condenser",
+          "hi": "कंडेंसर"
+        },
+        "C": {
+          "en": "expansion valve",
+          "hi": "एक्सपेंशन वाल्व"
+        },
+        "D": {
+          "en": "evaporator",
+          "hi": "इवेपोरेटर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: High-pressure vapour enters the condenser and rejects heat to the surroundings.\nStep 2: Option (B) is correct.",
+      "explanation_hi": "चरण 1: कंडेंसर में रेफ्रिजरेंट बाहर वातावरण में ऊष्मा छोड़ता है।\nचरण 2: विकल्प (B) सही है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 11,
+      "id": 121,
+      "set": 13
+    },
+    {
+      "question_en": "Presence of moisture in a refrigerant affects the working of:",
+      "question_hi": "रेफ्रिजरेंट में नमी की मौजूदगी किसके काम को प्रभावित करती है?",
+      "options": {
+        "A": {
+          "en": "Compressor",
+          "hi": "कंप्रेसर"
+        },
+        "B": {
+          "en": "Condenser",
+          "hi": "कंडेंसर"
+        },
+        "C": {
+          "en": "Evaporator",
+          "hi": "इवेपोरेटर"
+        },
+        "D": {
+          "en": "Expansion valve",
+          "hi": "एक्सपेंशन वाल्व"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Moisture freezes at the expansion valve orifice, blocking refrigerant flow.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: नमी जमने से expansion valve का काम बाधित होता है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Medium",
+      "source_page": 11,
+      "id": 122,
+      "set": 13
+    },
+    {
+      "question_en": "One ton of refrigerator is equal to the refrigeration effect corresponding to melting of 1000 kg ice:",
+      "question_hi": "1 टन रेफ्रिजरेशन कितने समय में 1000 kg बर्फ पिघलने के बराबर कूलिंग इफेक्ट है?",
+      "options": {
+        "A": {
+          "en": "In 1 hour",
+          "hi": "1 घंटे में"
+        },
+        "B": {
+          "en": "In 1 minute",
+          "hi": "1 मिनट में"
+        },
+        "C": {
+          "en": "In 24 hours",
+          "hi": "24 घंटे में"
+        },
+        "D": {
+          "en": "in 12 hours",
+          "hi": "12 घंटे में"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: By definition, 1 TR is heat extracted to freeze/melt 1000 kg (1 metric ton) of water at 0 °C in 24 hours.\nStep 2: Option (C) is correct.",
+      "explanation_hi": "चरण 1: परिभाषा के अनुसार 1 TR, 24 घंटे में 1000 kg बर्फ पिघलने के बराबर है।\nचरण 2: विकल्प (C) सही है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Basic",
+      "source_page": 11,
+      "id": 123,
+      "set": 13
+    },
+    {
+      "question_en": "Air refrigeration works on which cycle?",
+      "question_hi": "एयर रेफ्रिजरेशन किस साइकिल पर काम करता है?",
+      "options": {
+        "A": {
+          "en": "Rankine",
+          "hi": "Rankine"
+        },
+        "B": {
+          "en": "Bell-Coleman cycle",
+          "hi": "Bell-Coleman cycle"
+        },
+        "C": {
+          "en": "Reversed Carnot cycle",
+          "hi": "Reversed Carnot cycle"
+        },
+        "D": {
+          "en": "Both B and C",
+          "hi": "B और C दोनों"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Practical air refrigeration systems operate on the Bell-Coleman (reversed Brayton) cycle.\nStep 2: Option (B) is correct.",
+      "explanation_hi": "चरण 1: एयर रेफ्रिजरेशन Bell-Coleman cycle पर काम करता है।\nचरण 2: विकल्प (B) सही है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 11,
+      "id": 124,
+      "set": 13
+    },
+    {
+      "question_en": "At lower temperatures and pressures, the latent heat of vaporisation of a refrigerant:",
+      "question_hi": "कम तापमान और दबाव पर रेफ्रिजरेंट की latent heat of vaporisation:",
+      "options": {
+        "A": {
+          "en": "decreases drastically",
+          "hi": "बहुत तेजी से घटती है"
+        },
+        "B": {
+          "en": "increases",
+          "hi": "बढ़ती है"
+        },
+        "C": {
+          "en": "unchanged",
+          "hi": "अपरिवर्तित रहती है"
+        },
+        "D": {
+          "en": "depends on other factors",
+          "hi": "अन्य कारकों पर निर्भर करती है"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Away from the critical point (lower T and P), latent heat of vaporization is higher.\nStep 2: Option (B) is correct.",
+      "explanation_hi": "चरण 1: कम तापमान और दबाव पर वाष्पीकरण की गुप्त ऊष्मा (latent heat) अधिक होती है।\nचरण 2: विकल्प (B) सही है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 12,
+      "id": 125,
+      "set": 13
+    },
+    {
+      "question_en": "The suction pipe diameter of a refrigerating unit compressor in comparison to the delivery side is:",
+      "question_hi": "रेफ्रिजरेशन यूनिट के कंप्रेसर में delivery side की तुलना में suction pipe का व्यास (diameter) कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "bigger",
+          "hi": "बड़ा (bigger)"
+        },
+        "B": {
+          "en": "smaller",
+          "hi": "छोटा"
+        },
+        "C": {
+          "en": "equal",
+          "hi": "बराबर"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Suction vapour has a much larger specific volume than high-pressure discharge gas.\nStep 2: A bigger suction pipe reduces friction loss and compressor work.",
+      "explanation_hi": "चरण 1: सक्शन लाइन में गैस का आयतन अधिक होता है।\nचरण 2: घर्षण कम रखने के लिए suction pipe बड़ा रखा जाता है।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 12,
+      "id": 126,
+      "set": 13
+    },
+    {
+      "question_en": "Condensing temperature in a refrigerator is the temperature:",
+      "question_hi": "रेफ्रिजरेटर में condensing temperature वह तापमान है:",
+      "options": {
+        "A": {
+          "en": "of freezing zone",
+          "hi": "फ्रीजिंग ज़ोन का"
+        },
+        "B": {
+          "en": "of compressor",
+          "hi": "कंप्रेसर का"
+        },
+        "C": {
+          "en": "At which refrigerant has become liquid",
+          "hi": "जिस पर रेफ्रिजरेंट तरल बन जाता है"
+        },
+        "D": {
+          "en": "of cooling medium",
+          "hi": "कूलिंग माध्यम का"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Condensation is the phase change from vapour to liquid at constant pressure.\nStep 2: The temperature at which it liquefies is the condensing temperature.",
+      "explanation_hi": "चरण 1: जिस तापमान पर रेफ्रिजरेंट वाष्प से तरल बनता है, उसे condensing temperature कहते हैं।\nचरण 2: विकल्प (C) सही है।",
+      "exam_name": "RRB Mumbai JE / RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 13,
+      "id": 127,
+      "set": 13
+    },
+    {
+      "question_en": "Formation of frost on the evaporator in a refrigerator:",
+      "question_hi": "रेफ्रिजरेटर के इवेपोरेटर पर पाला (frost) जमने से क्या होता है?",
+      "options": {
+        "A": {
+          "en": "is essential for energy conservation",
+          "hi": "ऊर्जा बचत के लिए ज़रूरी है"
+        },
+        "B": {
+          "en": "Can be avoided by proper design",
+          "hi": "उचित डिज़ाइन से टाला जा सकता है"
+        },
+        "C": {
+          "en": "Increases heat transfer rate",
+          "hi": "हीट ट्रांसफर दर बढ़ाता है"
+        },
+        "D": {
+          "en": "Results in loss of heat due to poor heat transfer",
+          "hi": "खराब हीट ट्रांसफर के कारण ऊष्मा की हानि होती है"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Frost acts as a thermal insulator on evaporator coils.\nStep 2: It reduces heat transfer efficiency and cooling performance.",
+      "explanation_hi": "चरण 1: इवेपोरेटर पर पाला जमने से हीट ट्रांसफर कम हो जाता है।\nचरण 2: इससे कूलिंग घटती है और नुकसान होता है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 13,
+      "id": 128,
+      "set": 13
+    },
+    {
+      "question_en": "The co-efficient of performance (COP) of a refrigeration system is defined as:",
+      "question_hi": "रेफ्रिजरेशन सिस्टम के COP की परिभाषा क्या है?",
+      "options": {
+        "A": {
+          "en": "the ratio of the work supplied to the heat absorbed by the system",
+          "hi": "दिए गए कार्य और अवशोषित ऊष्मा का अनुपात"
+        },
+        "B": {
+          "en": "the difference of the heat generated in a system to the work supplied",
+          "hi": "उत्पन्न ऊष्मा और कार्य का अंतर"
+        },
+        "C": {
+          "en": "the product of heat generated in a system to the work done",
+          "hi": "ऊष्मा और कार्य का गुणनफल"
+        },
+        "D": {
+          "en": "the ratio of heat absorbed in a system to the work supplied",
+          "hi": "सिस्टम द्वारा अवशोषित ऊष्मा और दिए गए कार्य का अनुपात"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: COP_Ref = Heat absorbed in evaporator / Work supplied.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: COP = अवशोषित ऊष्मा / दिया गया कार्य।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Basic",
+      "source_page": 13,
+      "id": 129,
+      "set": 13
+    },
+    {
+      "question_en": "The rate at which the heat is absorbed in a cycle from the interior space to be cooled is called as:",
+      "question_hi": "ठंडी की जाने वाली जगह से ऊष्मा सोखने की दर को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Thermal efficiency",
+          "hi": "तापीय दक्षता"
+        },
+        "B": {
+          "en": "Refrigerating effect",
+          "hi": "रेफ्रिजरेशन इफेक्ट (Refrigerating effect)"
+        },
+        "C": {
+          "en": "COP",
+          "hi": "COP"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Heat extracted per unit time from the cooled space is the refrigerating effect (capacity).\nStep 2: Option (B) is correct.",
+      "explanation_hi": "चरण 1: अंदर से ऊष्मा निकालने की दर को refrigerating effect कहते हैं।\nचरण 2: विकल्प (B) सही है।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Basic",
+      "source_page": 13,
+      "id": 130,
+      "set": 13
+    },
+    {
+      "question_en": "In a household refrigerator, the cooling is achieved by:",
+      "question_hi": "घरेलू रेफ्रिजरेटर में ठंडक किस हिस्से से मिलती है?",
+      "options": {
+        "A": {
+          "en": "evaporator",
+          "hi": "इवेपोरेटर"
+        },
+        "B": {
+          "en": "driers",
+          "hi": "ड्रायर्स"
+        },
+        "C": {
+          "en": "compressor",
+          "hi": "कंप्रेसर"
+        },
+        "D": {
+          "en": "condenser",
+          "hi": "कंडेंसर"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: The evaporator absorbs heat inside the cabinet.\nStep 2: Option (A) is correct.",
+      "explanation_hi": "चरण 1: कैबिनेट के अंदर गर्मी सोखकर ठंडक evaporator देता है।\nचरण 2: विकल्प (A) सही है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 14,
+      "id": 131,
+      "set": 14
+    },
+    {
+      "question_en": "When the discharge pressure is too high in a refrigeration system, why is high pressure control installed?",
+      "question_hi": "रेफ्रिजरेशन सिस्टम में discharge pressure बहुत अधिक होने पर high pressure control क्यों लगाया जाता है?",
+      "options": {
+        "A": {
+          "en": "To stop the cooling fan",
+          "hi": "कूलिंग फैन रोकने के लिए"
+        },
+        "B": {
+          "en": "To stop the water circulating pump",
+          "hi": "पानी पंप रोकने के लिए"
+        },
+        "C": {
+          "en": "To regulate the flow of cooling water",
+          "hi": "कूलिंग वाटर का बहाव नियंत्रित करने के लिए"
+        },
+        "D": {
+          "en": "To stop the compressor",
+          "hi": "कंप्रेसर को बंद करने के लिए"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Excessive discharge pressure risks mechanical damage and oil breakdown.\nStep 2: The high-pressure cut-out stops the compressor.",
+      "explanation_hi": "चरण 1: ज़्यादा दबाव से कंप्रेसर खराब हो सकता है।\nचरण 2: High pressure control कंप्रेसर को बंद कर देता है।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Medium",
+      "source_page": 14,
+      "id": 132,
+      "set": 14
+    },
+    {
+      "question_en": "Bell-Coleman cycle is:",
+      "question_hi": "Bell-Coleman cycle क्या है?",
+      "options": {
+        "A": {
+          "en": "Reversed Carnot cycle",
+          "hi": "Reversed Carnot cycle"
+        },
+        "B": {
+          "en": "Reversed Rankine cycle",
+          "hi": "Reversed Rankine cycle"
+        },
+        "C": {
+          "en": "Reversed Joule cycle",
+          "hi": "Reversed Joule cycle"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Bell-Coleman cycle is also called the Reversed Joule or Reversed Brayton cycle.\nStep 2: Option (C) is correct.",
+      "explanation_hi": "चरण 1: Bell-Coleman cycle को Reversed Joule या Reversed Brayton cycle कहते हैं।\nचरण 2: विकल्प (C) सही है।",
+      "exam_name": "RRB Malda SSE / RRB JE",
+      "exam_year": "2009 / 2015",
+      "exam_date": "25.10.2009 / 04-01-2015",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 15,
+      "id": 133,
+      "set": 14
+    },
+    {
+      "question_en": "The capillary tube, as an expansion device, is used in:",
+      "question_hi": "Expansion device के रूप में capillary tube का उपयोग कहाँ होता है?",
+      "options": {
+        "A": {
+          "en": "Domestic refrigerators",
+          "hi": "घरेलू रेफ्रिजरेटर"
+        },
+        "B": {
+          "en": "Water coolers",
+          "hi": "वाटर कूलर"
+        },
+        "C": {
+          "en": "Room air-conditioner",
+          "hi": "रूम एयर-कंडीशनर"
+        },
+        "D": {
+          "en": "All of these",
+          "hi": "इन सभी में"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Capillary tubes are used in small hermetically sealed systems including domestic fridges, water coolers, and room ACs.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: छोटे सिस्टम जैसे घरेलू फ्रिज, वाटर कूलर और रूम AC में capillary tube लगता है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 15,
+      "id": 134,
+      "set": 14
+    },
+    {
+      "question_en": "A vapour absorption refrigeration uses ________ as refrigerant:",
+      "question_hi": "Vapour absorption refrigeration में रेफ्रिजरेंट के रूप में किसका उपयोग होता है?",
+      "options": {
+        "A": {
+          "en": "Water",
+          "hi": "पानी"
+        },
+        "B": {
+          "en": "Ammonia",
+          "hi": "अमोनिया (Ammonia)"
+        },
+        "C": {
+          "en": "Aqua ammonia",
+          "hi": "एक्वा अमोनिया"
+        },
+        "D": {
+          "en": "Freon",
+          "hi": "फ्रीऑन"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: In standard aqua-ammonia absorption refrigeration, ammonia is the primary refrigerant and water is the absorbent.\nStep 2: Option (B) is correct.",
+      "explanation_hi": "चरण 1: Aqua-ammonia सिस्टम में अमोनिया रेफ्रिजरेंट होता है।\nचरण 2: विकल्प (B) सही है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Medium",
+      "source_page": 23,
+      "id": 135,
+      "set": 14
+    },
+    {
+      "question_en": "In the absorption refrigeration cycle, the compressor of vapour compression refrigeration cycle is replaced by:",
+      "question_hi": "Absorption refrigeration cycle में VCC के कंप्रेसर की जगह क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Liquid pump",
+          "hi": "लिक्विड पंप"
+        },
+        "B": {
+          "en": "Generator",
+          "hi": "जनरेटर"
+        },
+        "C": {
+          "en": "Absorber and Generator",
+          "hi": "एब्जॉर्बर और जनरेटर"
+        },
+        "D": {
+          "en": "Absorber, Liquid pump and Generator",
+          "hi": "एब्जॉर्बर, लिक्विड पंप और जनरेटर"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: VAS replaces the compressor with an absorber, liquid pump, generator, and pressure-reducing valve.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: VAS में कंप्रेसर की जगह absorber, liquid pump, generator और pressure reducer होते हैं।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Medium",
+      "source_page": 23,
+      "id": 136,
+      "set": 14
+    },
+    {
+      "question_en": "Ammonia refrigerant is:",
+      "question_hi": "अमोनिया रेफ्रिजरेंट कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Non-toxic",
+          "hi": "गैर-विषैला"
+        },
+        "B": {
+          "en": "Non-inflammable",
+          "hi": "अज्वलनशील"
+        },
+        "C": {
+          "en": "Toxic and non inflammable",
+          "hi": "विषैला और अज्वलनशील"
+        },
+        "D": {
+          "en": "Highly toxic and inflammable",
+          "hi": "अत्यधिक विषैला और ज्वलनशील"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Ammonia is highly toxic and flammable.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: अमोनिया अत्यधिक विषैला और ज्वलनशील होता है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Basic",
+      "source_page": 23,
+      "id": 137,
+      "set": 14
+    },
+    {
+      "question_en": "Which refrigerant is used in vapour absorption refrigerator?",
+      "question_hi": "Vapour absorption refrigerator में कौन सा रेफ्रिजरेंट उपयोग होता है?",
+      "options": {
+        "A": {
+          "en": "Freon",
+          "hi": "फ्रीऑन"
+        },
+        "B": {
+          "en": "Sulphur dioxide",
+          "hi": "सल्फर डाइऑक्साइड"
+        },
+        "C": {
+          "en": "Water",
+          "hi": "पानी"
+        },
+        "D": {
+          "en": "Aqua-Ammonia",
+          "hi": "एक्वा-अमोनिया"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Per the source answer key, Aqua-Ammonia is selected.\nStep 2: Option (D) is correct.",
+      "explanation_hi": "चरण 1: स्रोत की उत्तर कुंजी के अनुसार Aqua-Ammonia सही है।\nचरण 2: विकल्प (D) सही है।",
+      "exam_name": "Konkan Railway SSE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Medium",
+      "source_page": 23,
+      "id": 138,
+      "set": 14
+    },
+    {
+      "question_en": "In vapour absorption refrigeration systems, which of the following fluids are commonly used?",
+      "question_hi": "Vapour absorption refrigeration systems में आमतौर पर कौन से द्रव उपयोग होते हैं?",
+      "options": {
+        "A": {
+          "en": "air and water",
+          "hi": "हवा और पानी"
+        },
+        "B": {
+          "en": "sulphur dioxide and water",
+          "hi": "सल्फर डाइऑक्साइड और पानी"
+        },
+        "C": {
+          "en": "ammonia and water",
+          "hi": "अमोनिया और पानी"
+        },
+        "D": {
+          "en": "freon and water",
+          "hi": "फ्रीऑन और पानी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Common refrigerant-absorbent pairs in VAS are ammonia-water and water-LiBr.\nStep 2: Option (C) is correct.",
+      "explanation_hi": "चरण 1: VAS में ammonia और water सबसे आम जोड़ी है।\nचरण 2: विकल्प (C) सही है।",
+      "exam_name": "DMRC JE / RRB Mumbai SSE",
+      "exam_year": "2018 / 2008",
+      "exam_date": "20.04.2018 / 05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Basic",
+      "source_page": 24,
+      "id": 139,
+      "set": 14
+    },
+    {
+      "question_en": "Which of the following is used in vapour compression refrigeration system?",
+      "question_hi": "Vapour compression refrigeration system में निम्नलिखित में से किसका उपयोग होता है?",
+      "options": {
+        "A": {
+          "en": "Throttle valve",
+          "hi": "थ्रॉटल वाल्व"
+        },
+        "B": {
+          "en": "Expansion cylinder",
+          "hi": "एक्सपेंशन सिलेंडर"
+        },
+        "C": {
+          "en": "Both throttle valve and expansion cylinder",
+          "hi": "दोनों"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: VCC uses a throttle valve (or capillary tube) rather than an expansion cylinder.\nStep 2: Option (A) is correct.",
+      "explanation_hi": "चरण 1: VCC में expansion cylinder की जगह throttle valve लगता है।\nचरण 2: विकल्प (A) सही है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 25,
+      "id": 140,
+      "set": 14
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 4,
+    "total_questions": 40,
+    "types_covered": [
+      "Advanced Refrigeration Systems",
+      "Aircraft Refrigeration",
+      "Components & Equipment",
+      "Conceptual / Cycle Basics",
+      "Leak Detection & Safety",
+      "Refrigerant Properties",
+      "Thermodynamics Basics",
+      "Units & Definitions",
+      "Vapour Absorption System"
+    ]
+  }
+}

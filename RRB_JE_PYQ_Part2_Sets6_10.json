@@ -1,0 +1,1722 @@
+{
+  "part": "Part 2 (Sets 6–10)",
+  "sets": "6-10",
+  "questions": [
+    {
+      "id": 51,
+      "set": 6,
+      "question_en": "An Electrolux refrigerator has which of the following working substance(s)?",
+      "question_hi": "Electrolux रेफ्रिजरेटर में निम्नलिखित में से कौन से कार्यशील पदार्थ होते हैं?",
+      "options": {
+        "A": {
+          "en": "Ammonia, water and hydrogen",
+          "hi": "अमोनिया, पानी और हाइड्रोजन"
+        },
+        "B": {
+          "en": "Ammonia and hydrogen",
+          "hi": "अमोनिया और हाइड्रोजन"
+        },
+        "C": {
+          "en": "Hydrogen",
+          "hi": "हाइड्रोजन"
+        },
+        "D": {
+          "en": "Ammonia and water",
+          "hi": "अमोनिया और पानी"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: An Electrolux refrigerator is a three-fluid absorption system.\nStep 2: It uses ammonia (refrigerant), water (absorbent), and hydrogen (inert gas to maintain constant total pressure).",
+      "explanation_hi": "चरण 1: Electrolux एक तीन-द्रव (three-fluid) एब्जॉर्प्शन सिस्टम है।\nचरण 2: इसमें अमोनिया (रेफ्रिजरेंट), पानी (एब्जॉर्बेंट) और हाइड्रोजन गैस का उपयोग होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Medium",
+      "source_page": 17
+    },
+    {
+      "id": 52,
+      "set": 6,
+      "question_en": "In a vapour compression refrigeration system, if liquid heat at temperature T_1 and T_2 are 100 kJ/kg and 25 kJ/kg respectively and the dryness fraction at 'a' is 0.5, find the latent heat of the refrigerant:",
+      "question_hi": "एक VCC सिस्टम में तापमान T_1 और T_2 पर liquid heat क्रमशः 100 kJ/kg और 25 kJ/kg है और बिंदु 'a' पर dryness fraction 0.5 है, तो रेफ्रिजरेंट की latent heat कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "200 kJ/kg",
+          "hi": "200 kJ/kg"
+        },
+        "B": {
+          "en": "300 kJ/kg",
+          "hi": "300 kJ/kg"
+        },
+        "C": {
+          "en": "150 kJ/kg",
+          "hi": "150 kJ/kg"
+        },
+        "D": {
+          "en": "350 kJ/kg",
+          "hi": "350 kJ/kg"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Use enthalpy formula h_a = h_f + x × h_fg.\nStep 2: Given 100 = 25 + 0.5 × h_fg.\nStep 3: 75 = 0.5 × h_fg -> h_fg = 150 kJ/kg.",
+      "explanation_hi": "चरण 1: सूत्र: h_a = h_f + x × h_fg।\nचरण 2: 100 = 25 + 0.5 × h_fg।\nचरण 3: 75 = 0.5 × h_fg -> h_fg = 150 kJ/kg।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 17
+    },
+    {
+      "id": 53,
+      "set": 6,
+      "question_en": "In a Lithium-Bromide refrigeration system, Lithium-Bromide is used as:",
+      "question_hi": "Lithium-Bromide रेफ्रिजरेशन सिस्टम में Lithium-Bromide का उपयोग किस रूप में होता है?",
+      "options": {
+        "A": {
+          "en": "Primary refrigerant",
+          "hi": "मुख्य रेफ्रिजरेंट"
+        },
+        "B": {
+          "en": "Secondary refrigerant",
+          "hi": "द्वितीयक रेफ्रिजरेंट"
+        },
+        "C": {
+          "en": "Absorbent",
+          "hi": "एब्जॉर्बेंट (Absorbent)"
+        },
+        "D": {
+          "en": "None of above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a LiBr-water absorption system, water acts as the refrigerant.\nStep 2: Lithium-Bromide is a hygroscopic salt that acts as the absorbent.",
+      "explanation_hi": "चरण 1: LiBr-पानी सिस्टम में पानी रेफ्रिजरेंट का काम करता है।\nचरण 2: Lithium-Bromide एक नमक है जो पानी की वाष्प को सोखने वाले एब्जॉर्बेंट (absorbent) का काम करता है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Medium",
+      "source_page": 17
+    },
+    {
+      "id": 54,
+      "set": 6,
+      "question_en": "The reduced ambient air cooling system has:",
+      "question_hi": "Reduced ambient air cooling system में क्या होता है?",
+      "options": {
+        "A": {
+          "en": "One cooling turbine and one heat exchanger",
+          "hi": "एक कूलिंग टर्बाइन और एक हीट एक्सचेंजर"
+        },
+        "B": {
+          "en": "One cooling turbine and two heat exchangers",
+          "hi": "एक कूलिंग टर्बाइन और दो हीट एक्सचेंजर"
+        },
+        "C": {
+          "en": "Two cooling turbines and one heat exchanger",
+          "hi": "दो कूलिंग टर्बाइन और एक हीट एक्सचेंजर"
+        },
+        "D": {
+          "en": "Two cooling turbines and two heat exchangers",
+          "hi": "दो कूलिंग टर्बाइन और दो हीट एक्सचेंजर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Used in very high-speed aircraft where ram air temperature is high.\nStep 2: It consists of two cooling turbines and one heat exchanger.",
+      "explanation_hi": "चरण 1: यह बहुत तेज़ उड़ने वाले हवाई जहाजों में उपयोग होता है।\nचरण 2: इसमें दो कूलिंग टर्बाइन और एक हीट एक्सचेंजर होता है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Aircraft Refrigeration",
+      "difficulty": "Advanced",
+      "source_page": 17
+    },
+    {
+      "id": 55,
+      "set": 6,
+      "question_en": "All mechanical seals have two flat sealing surfaces:",
+      "question_hi": "सभी मैकेनिकल सीलों में दो समतल सीलिंग सतहें होती हैं:",
+      "options": {
+        "A": {
+          "en": "at right angles to the axis of rotation",
+          "hi": "घूर्णन अक्ष के समकोण (90°) पर"
+        },
+        "B": {
+          "en": "parallel to the axis of rotation",
+          "hi": "घूर्णन अक्ष के समानांतर"
+        },
+        "C": {
+          "en": "parallel to the end plate",
+          "hi": "एंड प्लेट के समानांतर"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Mechanical seals prevent fluid leakage along rotating shafts.\nStep 2: Their two flat sealing faces are positioned perpendicular (at right angles) to the axis of rotation.",
+      "explanation_hi": "चरण 1: मैकेनिकल सील घूमने वाली शाफ्ट से लीकेज रोकती है।\nचरण 2: इसकी दो समतल सतहें घूमने की अक्ष से समकोण (right angle) पर होती हैं।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 18
+    },
+    {
+      "id": 56,
+      "set": 6,
+      "question_en": "Subcooling occurs when the vapour:",
+      "question_hi": "Subcooling तब होती है जब वाष्प:",
+      "options": {
+        "A": {
+          "en": "Has high latent heat",
+          "hi": "अधिक latent heat रखती है"
+        },
+        "B": {
+          "en": "Has low latent heat",
+          "hi": "कम latent heat रखती है"
+        },
+        "C": {
+          "en": "Removes sensible heat from refrigerant",
+          "hi": "रेफ्रिजरेंट से sensible heat निकालती है"
+        },
+        "D": {
+          "en": "Has high thermal conductivity",
+          "hi": "अधिक thermal conductivity रखती है"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Subcooling cools the liquid refrigerant below its saturation temperature at condenser pressure.\nStep 2: This involves removing sensible heat from the refrigerant.",
+      "explanation_hi": "चरण 1: Subcooling में तरल रेफ्रिजरेंट को कंडेंसिंग तापमान से भी नीचे ठंडा किया जाता है।\nचरण 2: इसमें रेफ्रिजरेंट से sensible heat निकाली जाती है।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Medium",
+      "source_page": 18
+    },
+    {
+      "id": 57,
+      "set": 6,
+      "question_en": "Condition of refrigerant after leaving the compressor and before entering the condenser is:",
+      "question_hi": "कंप्रेसर से निकलने के बाद और कंडेंसर में जाने से पहले रेफ्रिजरेंट की अवस्था क्या होती है?",
+      "options": {
+        "A": {
+          "en": "Super heated vapour",
+          "hi": "सुपर हीटेड वाष्प (Superheated vapour)"
+        },
+        "B": {
+          "en": "Saturated liquid",
+          "hi": "संतृप्त तरल"
+        },
+        "C": {
+          "en": "Saturated mixture",
+          "hi": "संतृप्त मिश्रण"
+        },
+        "D": {
+          "en": "Saturated Vapour",
+          "hi": "संतृप्त वाष्प"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Isentropic compression raises both pressure and temperature of dry vapour.\nStep 2: At the compressor exit, the refrigerant is a high-pressure superheated vapour.",
+      "explanation_hi": "चरण 1: कंप्रेसर में दबाव बढ़ाने से वाष्प का तापमान बहुत बढ़ जाता है।\nचरण 2: इसलिए कंडेंसर में जाने से पहले वह superheated vapour अवस्था में होता है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Medium",
+      "source_page": 18
+    },
+    {
+      "id": 58,
+      "set": 6,
+      "question_en": "The amount of heat transfer to convert unit mass of solid directly to vapour is called:",
+      "question_hi": "इकाई द्रव्यमान ठोस को सीधे वाष्प में बदलने के लिए आवश्यक ऊष्मा को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "latent heat of sublimation",
+          "hi": "उर्ध्वपातन की गुप्त ऊष्मा (latent heat of sublimation)"
+        },
+        "B": {
+          "en": "latent heat of fusion",
+          "hi": "गलन की गुप्त ऊष्मा"
+        },
+        "C": {
+          "en": "latent heat of freezing",
+          "hi": "जमने की गुप्त ऊष्मा"
+        },
+        "D": {
+          "en": "latent heat of vaporisation",
+          "hi": "वाष्पीकरण की गुप्त ऊष्मा"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Direct phase change from solid to vapour is called sublimation.\nStep 2: The heat required per unit mass is the latent heat of sublimation.",
+      "explanation_hi": "चरण 1: ठोस का सीधे वाष्प में बदलना sublimation कहलाता है।\nचरण 2: इसमें लगने वाली ऊष्मा को latent heat of sublimation कहते हैं।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Thermodynamics Basics",
+      "difficulty": "Medium",
+      "source_page": 18
+    },
+    {
+      "id": 59,
+      "set": 6,
+      "question_en": "Waste heat can be effectively used in which one of the following refrigeration systems?",
+      "question_hi": "निम्नलिखित में से किस रेफ्रिजरेशन सिस्टम में बेकार ऊष्मा (waste heat) का प्रभावी उपयोग किया जा सकता है?",
+      "options": {
+        "A": {
+          "en": "Vapour compression cycle",
+          "hi": "Vapour compression cycle"
+        },
+        "B": {
+          "en": "Vapour absorption cycle",
+          "hi": "Vapour absorption cycle"
+        },
+        "C": {
+          "en": "Air refrigeration cycle",
+          "hi": "Air refrigeration cycle"
+        },
+        "D": {
+          "en": "Vortex refrigeration system",
+          "hi": "Vortex refrigeration system"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Vapour absorption systems run on low-grade heat energy instead of mechanical shaft work.\nStep 2: Thus, waste heat from engines or solar collectors can be used effectively.",
+      "explanation_hi": "चरण 1: Vapour absorption सिस्टम को बिजली की जगह सीधे गर्मी (low-grade energy) से चलाया जा सकता है।\nचरण 2: इसलिए इसमें waste heat का उपयोग होता है।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 60,
+      "set": 6,
+      "question_en": "A hermetically sealed unit implies:",
+      "question_hi": "Hermetically sealed unit का क्या मतलब है?",
+      "options": {
+        "A": {
+          "en": "compressor is sealed",
+          "hi": "कंप्रेसर सील होता है"
+        },
+        "B": {
+          "en": "compressor motor is sealed",
+          "hi": "कंप्रेसर मोटर सील होती है"
+        },
+        "C": {
+          "en": "refrigerant cycle sealed",
+          "hi": "रेफ्रिजरेंट साइकिल सील होता है"
+        },
+        "D": {
+          "en": "compressor and motor are sealed",
+          "hi": "कंप्रेसर और मोटर दोनों एक साथ सील होते हैं"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: In a hermetically sealed compressor unit, both the compressor and the driving motor are enclosed inside a single welded steel shell.",
+      "explanation_hi": "चरण 1: Hermetically sealed unit में कंप्रेसर और उसकी मोटर दोनों एक ही वेल्डेड स्टील शेल के अंदर बंद रहते हैं।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24 Feb. 2019",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 19
+    },
+    {
+      "id": 61,
+      "set": 7,
+      "question_en": "In a vapour compression refrigeration system, a liquid-to-suction heat exchanger is used to:",
+      "question_hi": "VCC सिस्टम में liquid-to-suction heat exchanger का उपयोग किसलिए किया जाता है?",
+      "options": {
+        "A": {
+          "en": "keep the COP constant",
+          "hi": "COP को स्थिर रखने के लिए"
+        },
+        "B": {
+          "en": "prevent the liquid refrigerant from entering the compressor",
+          "hi": "कंप्रेसर में तरल रेफ्रिजरेंट जाने से रोकने के लिए"
+        },
+        "C": {
+          "en": "sub-cool the liquid refrigerant leaving the condenser",
+          "hi": "कंडेंसर से निकलने वाले तरल रेफ्रिजरेंट को सब-कूल करने के लिए"
+        },
+        "D": {
+          "en": "sub-cool the vapour refrigerant from the evaporator",
+          "hi": "इवेपोरेटर से आने वाली वाष्प को सब-कूल करने के लिए"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: The LSHX transfers heat from the warm liquid leaving the condenser to the cool suction vapour leaving the evaporator.\nStep 2: Its primary effect is to sub-cool the liquid refrigerant leaving the condenser.",
+      "explanation_hi": "चरण 1: LSHX कंडेंसर से निकलने वाले गर्म तरल की ऊष्मा इवेपोरेटर से आती ठंडी वाष्प को देता है।\nचरण 2: इसका मुख्य काम कंडेंसर से निकलने वाले तरल को sub-cool करना है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Advanced",
+      "source_page": 19
+    },
+    {
+      "id": 62,
+      "set": 7,
+      "question_en": "Moisture in a Freon refrigeration system causes:",
+      "question_hi": "Freon रेफ्रिजरेशन सिस्टम में नमी (moisture) से क्या होता है?",
+      "options": {
+        "A": {
+          "en": "ineffective refrigeration",
+          "hi": "कम कूलिंग"
+        },
+        "B": {
+          "en": "high power consumption",
+          "hi": "अधिक बिजली की खपत"
+        },
+        "C": {
+          "en": "freezing of automatic regulating valve",
+          "hi": "ऑटोमैटिक रेगुलेटिंग वाल्व का जम जाना"
+        },
+        "D": {
+          "en": "corrosion of whole system",
+          "hi": "पूरे सिस्टम में जंग लगना"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Moisture freezes at the lowest temperature point in the flow path.\nStep 2: This clogs and freezes the automatic regulating/expansion valve.",
+      "explanation_hi": "चरण 1: सिस्टम में मौजूद नमी सबसे ठंडे हिस्से में बर्फ बनकर जम जाती है।\nचरण 2: इससे ऑटोमैटिक रेगुलेटिंग वाल्व जाम (freeze) हो जाता है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Advanced",
+      "source_page": 20
+    },
+    {
+      "id": 63,
+      "set": 7,
+      "question_en": "Fittings in an ammonia absorption refrigeration system are made of:",
+      "question_hi": "अमोनिया एब्जॉर्प्शन रेफ्रिजरेशन सिस्टम की फिटिंग किससे बनाई जाती हैं?",
+      "options": {
+        "A": {
+          "en": "Cast steel or forgings",
+          "hi": "कास्ट स्टील या फोर्जिंग (Cast steel or forgings)"
+        },
+        "B": {
+          "en": "Copper",
+          "hi": "ताँबा"
+        },
+        "C": {
+          "en": "Brass",
+          "hi": "पीतल"
+        },
+        "D": {
+          "en": "Aluminium",
+          "hi": "एल्यूमीनियम"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Ammonia reacts chemically with copper and brass, corroding them.\nStep 2: Therefore, fittings in ammonia systems are made of cast steel or forgings.",
+      "explanation_hi": "चरण 1: अमोनिया ताँबे और पीतल के साथ रिएक्शन कर उन्हें गला देती है।\nचरण 2: इसलिए इसकी फिटिंग कास्ट स्टील या फोर्जिंग से बनाई जाती हैं।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 64,
+      "set": 7,
+      "question_en": "The purpose of installing a flash chamber in the refrigeration circuit is to:",
+      "question_hi": "रेफ्रिजरेशन सर्किट में flash chamber लगाने का उद्देश्य क्या है?",
+      "options": {
+        "A": {
+          "en": "improve overall heat transfer coefficient",
+          "hi": "समग्र हीट ट्रांसफर गुणांक बढ़ाना"
+        },
+        "B": {
+          "en": "reduce pressure losses through the evaporator",
+          "hi": "इवेपोरेटर में दबाव की हानि कम करना"
+        },
+        "C": {
+          "en": "reduce the size of the evaporator by avoiding vapours going to the evaporator",
+          "hi": "वाष्प को इवेपोरेटर में जाने से रोककर उसका आकार छोटा करना"
+        },
+        "D": {
+          "en": "all of the above",
+          "hi": "ऊपर के सभी"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: A flash chamber separates flash vapour formed during throttling before it enters the evaporator.\nStep 2: This improves heat transfer, lowers pressure drop, and reduces evaporator size.",
+      "explanation_hi": "चरण 1: Flash chamber throttling के दौरान बनी वाष्प को अलग कर देता है ताकि इवेपोरेटर में केवल तरल जाए।\nचरण 2: इससे हीट ट्रांसफर बढ़ता है, प्रेशर लॉस कम होता है और इवेपोरेटर छोटा लगता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 65,
+      "set": 7,
+      "question_en": "The function of a brine agitator in an ice plant is to:",
+      "question_hi": "आइस प्लांट में brine agitator का क्या काम है?",
+      "options": {
+        "A": {
+          "en": "increase refrigeration effect",
+          "hi": "रेफ्रिजरेशन इफेक्ट बढ़ाना"
+        },
+        "B": {
+          "en": "increase COP",
+          "hi": "COP बढ़ाना"
+        },
+        "C": {
+          "en": "reduce compressor power",
+          "hi": "कंप्रेसर पावर कम करना"
+        },
+        "D": {
+          "en": "obtain uniform temperature of brine",
+          "hi": "ब्राइन का समान तापमान बनाए रखना"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Agitators keep the chilled brine solution continuously moving around the ice cans.\nStep 2: This ensures uniform brine temperature and better heat transfer.",
+      "explanation_hi": "चरण 1: Agitator ब्राइन के घोल को लगातार घुमाता रहता है।\nचरण 2: इससे पूरे टैंक में ब्राइन का तापमान एक जैसा बना रहता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "20.04.2018",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 66,
+      "set": 7,
+      "question_en": "In a simple saturated vapour compression refrigeration cycle, the heat rejected in the condenser is 160 kJ/kg and compressor work is 32 kJ/kg. Then the COP will be:",
+      "question_hi": "एक VCC साइकिल में कंडेंसर में छोड़ी गई ऊष्मा 160 kJ/kg और कंप्रेसर का कार्य 32 kJ/kg है। तो COP कितना होगा?",
+      "options": {
+        "A": {
+          "en": "4",
+          "hi": "4"
+        },
+        "B": {
+          "en": "5",
+          "hi": "5"
+        },
+        "C": {
+          "en": "6",
+          "hi": "6"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Q_R = Q_e + W -> 160 = Q_e + 32 -> Q_e = 128 kJ/kg.\nStep 2: (COP)_Ref = Q_e / W = 128 / 32 = 4.",
+      "explanation_hi": "चरण 1: Q_e = Q_R - W = 160 - 32 = 128 kJ/kg।\nचरण 2: COP = 128 / 32 = 4।",
+      "exam_name": "RRB Bhopal TM SSE / Konkan Railway",
+      "exam_year": "2009 / 2015",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 67,
+      "set": 7,
+      "question_en": "Due to suction vapour superheating in a vapour compression cycle, the COP increases in the case of which refrigerant?",
+      "question_hi": "VCC में suction vapour superheating के कारण किस रेफ्रिजरेंट का COP बढ़ता है?",
+      "options": {
+        "A": {
+          "en": "R-22",
+          "hi": "R-22"
+        },
+        "B": {
+          "en": "NH3",
+          "hi": "NH3"
+        },
+        "C": {
+          "en": "R-12",
+          "hi": "R-12"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In general, superheating decreases COP due to higher compressor work.\nStep 2: However, for R-12, the gain in refrigerating effect outweighs the extra work, so COP increases.",
+      "explanation_hi": "चरण 1: आमतौर पर superheating से COP घटता है।\nचरण 2: लेकिन R-12 के मामले में कूलिंग इफेक्ट बढ़ने के कारण COP बढ़ जाता है।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 68,
+      "set": 7,
+      "question_en": "In an ideal vapour absorption system, the absorber pressure is equal to the pressure of:",
+      "question_hi": "एक आदर्श Vapour Absorption System में absorber का दबाव किसके बराबर होता है?",
+      "options": {
+        "A": {
+          "en": "generator",
+          "hi": "जनरेटर"
+        },
+        "B": {
+          "en": "condenser",
+          "hi": "कंडेंसर"
+        },
+        "C": {
+          "en": "evaporator",
+          "hi": "इवेपोरेटर"
+        },
+        "D": {
+          "en": "expansion device",
+          "hi": "एक्सपेंशन डिवाइस"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a VAS, the absorber and evaporator are on the low-pressure side.\nStep 2: The generator and condenser are on the high-pressure side. Thus, absorber pressure = evaporator pressure.",
+      "explanation_hi": "चरण 1: VAS में absorber और evaporator कम दबाव (low-pressure) वाली साइड में होते हैं।\nचरण 2: इसलिए absorber pressure = evaporator pressure।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 69,
+      "set": 7,
+      "question_en": "In a vapour absorption refrigerator, heat is rejected in:",
+      "question_hi": "Vapour absorption रेफ्रिजरेटर में ऊष्मा (heat) कहाँ से बाहर निकाली जाती है?",
+      "options": {
+        "A": {
+          "en": "condenser only",
+          "hi": "केवल कंडेंसर से"
+        },
+        "B": {
+          "en": "generator only",
+          "hi": "केवल जनरेटर से"
+        },
+        "C": {
+          "en": "absorber only",
+          "hi": "केवल एब्जॉर्बर से"
+        },
+        "D": {
+          "en": "condenser and absorber",
+          "hi": "कंडेंसर और एब्जॉर्बर दोनों से"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Heat is supplied in the generator and absorbed in the evaporator.\nStep 2: Heat is rejected to the surroundings in both the condenser and the absorber.",
+      "explanation_hi": "चरण 1: गर्मी जनरेटर और इवेपोरेटर में अंदर ली जाती है।\nचरण 2: बाहर निकालने का काम कंडेंसर और एब्जॉर्बर दोनों में होता है।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 70,
+      "set": 7,
+      "question_en": "The vapour compression refrigeration cycle employs which cycle?",
+      "question_hi": "Vapour compression refrigeration किस साइकिल पर काम करता है?",
+      "options": {
+        "A": {
+          "en": "Rankine",
+          "hi": "Rankine"
+        },
+        "B": {
+          "en": "Carnot",
+          "hi": "Carnot"
+        },
+        "C": {
+          "en": "Reversed Rankine",
+          "hi": "Reversed Rankine"
+        },
+        "D": {
+          "en": "Reversed Carnot",
+          "hi": "Reversed Carnot"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A Rankine cycle generates power using steam/vapour.\nStep 2: When modified for refrigeration using a throttling valve instead of an expander, it is called the Reversed Rankine cycle.",
+      "explanation_hi": "चरण 1: Rankine cycle भाप से पावर बनाता है।\nचरण 2: जब इसे रेफ्रिजरेशन के लिए उल्टा चलाते हैं, तो इसे Reversed Rankine cycle कहते हैं।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Advanced",
+      "source_page": 23
+    },
+    {
+      "id": 71,
+      "set": 8,
+      "question_en": "In an absorption refrigeration system, which component removes any traces of water from the refrigerant?",
+      "question_hi": "Absorption refrigeration system में रेफ्रिजरेंट से पानी के अंश को कौन सा हिस्सा हटाता है?",
+      "options": {
+        "A": {
+          "en": "condenser",
+          "hi": "कंडेंसर"
+        },
+        "B": {
+          "en": "generator",
+          "hi": "जनरेटर"
+        },
+        "C": {
+          "en": "rectifier",
+          "hi": "रेक्टिफायर (rectifier)"
+        },
+        "D": {
+          "en": "absorber",
+          "hi": "एब्जॉर्बर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In aqua-ammonia systems, water vapour can escape with ammonia from the generator.\nStep 2: The rectifier cools the mixture so water condenses back, leaving pure NH3 vapour.",
+      "explanation_hi": "चरण 1: जनरेटर से अमोनिया के साथ थोड़ी पानी की भाप भी निकल सकती है।\nचरण 2: रेक्टिफायर उसे ठंडा करके पानी को अलग कर देता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 24
+    },
+    {
+      "id": 72,
+      "set": 8,
+      "question_en": "Sub-cooling in a vapour compression cycle:",
+      "question_hi": "VCC में sub-cooling से क्या होता है?",
+      "options": {
+        "A": {
+          "en": "increases the required work and decreases the refrigeration effect",
+          "hi": "कार्य बढ़ता है और कूलिंग घटती है"
+        },
+        "B": {
+          "en": "increases the required work and refrigeration effect",
+          "hi": "कार्य और कूलिंग दोनों बढ़ते हैं"
+        },
+        "C": {
+          "en": "decreases the required work and refrigeration effect",
+          "hi": "कार्य और कूलिंग दोनों घटते हैं"
+        },
+        "D": {
+          "en": "does not affect the required work and increases the refrigeration effect",
+          "hi": "कार्य पर असर नहीं पड़ता और कूलिंग बढ़ती है"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Sub-cooling shifts state 3 to 3' to the left on the P-h diagram.\nStep 2: Compressor work (h_2 - h_1) remains unchanged, while refrigeration effect (h_1 - h_4') increases.",
+      "explanation_hi": "चरण 1: Sub-cooling से P-h डायग्राम पर लाइन 3 बाईं ओर खिसकती है।\nचरण 2: इससे कंप्रेसर का काम वही रहता है, लेकिन कूलिंग इफेक्ट बढ़ जाता है।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24 Feb. 2019",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Advanced",
+      "source_page": 24
+    },
+    {
+      "id": 73,
+      "set": 8,
+      "question_en": "Lowering the evaporator pressure in a vapour compression cycle:",
+      "question_hi": "VCC में इवेपोरेटर का दबाव कम करने से क्या होता है?",
+      "options": {
+        "A": {
+          "en": "increases the required work and decreases the COP",
+          "hi": "कार्य बढ़ता है और COP घटता है"
+        },
+        "B": {
+          "en": "decreases the required work and COP",
+          "hi": "कार्य और COP दोनों घटते हैं"
+        },
+        "C": {
+          "en": "decreases the required work and increases COP",
+          "hi": "कार्य घटता है और COP बढ़ता है"
+        },
+        "D": {
+          "en": "increases the required work and COP",
+          "hi": "कार्य और COP दोनों बढ़ते हैं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Lowering evaporator pressure increases the pressure ratio across the compressor.\nStep 2: This increases compressor work required and lowers the COP.",
+      "explanation_hi": "चरण 1: इवेपोरेटर का प्रेशर कम होने पर कंप्रेसर को ज़्यादा मेहनत करनी पड़ती है।\nचरण 2: इसलिए कार्य बढ़ जाता है और COP कम हो जाता है।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Advanced",
+      "source_page": 24
+    },
+    {
+      "id": 74,
+      "set": 8,
+      "question_en": "What is the idea behind replacing an expander with a throttle valve in vapour compression refrigeration systems?",
+      "question_hi": "VCC सिस्टम में expander की जगह throttle valve क्यों इस्तेमाल किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Because it considerably reduces the system weight",
+          "hi": "क्योंकि यह वजन कम करता है"
+        },
+        "B": {
+          "en": "Because it improves the COP as the condenser is small",
+          "hi": "क्योंकि यह COP बढ़ाता है"
+        },
+        "C": {
+          "en": "Because the positive work in isentropic expansion of liquid is very small",
+          "hi": "क्योंकि तरल के expansion से मिलने वाला कार्य बहुत कम होता है"
+        },
+        "D": {
+          "en": "Because it leads to significant cost reduction",
+          "hi": "क्योंकि यह लागत कम करता है"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: During liquid expansion, the specific volume change is tiny, so work recovered by an expander is negligible.\nStep 2: Hence, an expensive expander is replaced by a simple throttle valve.",
+      "explanation_hi": "चरण 1: तरल का expansion होने पर उससे बहुत कम पावर मिलती है जो expander की कीमत को सही नहीं ठहराती।\nचरण 2: इसलिए सस्ता throttle valve लगा देते हैं।",
+      "exam_name": "RRB Allahabad SSE / RRB Bhopal SE",
+      "exam_year": "2010 / 2002",
+      "exam_date": "19.12.2010 / 24.11.2002",
+      "shift": "Not mentioned",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 75,
+      "set": 8,
+      "question_en": "The expansion process in the throttling device of a vapour compression cycle is:",
+      "question_hi": "VCC के throttling device में होने वाला expansion प्रोसेस कौन सा होता है?",
+      "options": {
+        "A": {
+          "en": "isenthalpic process",
+          "hi": "isenthalpic process (स्थिर एन्थैल्पी)"
+        },
+        "B": {
+          "en": "adiabatic process",
+          "hi": "adiabatic process"
+        },
+        "C": {
+          "en": "isentropic process",
+          "hi": "isentropic process"
+        },
+        "D": {
+          "en": "isothermal process",
+          "hi": "isothermal process"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: In throttling, there is no heat transfer (Q=0) and no shaft work (W=0).\nStep 2: Enthalpy remains constant (h_3 = h_4), making it an isenthalpic process.",
+      "explanation_hi": "चरण 1: Throttling में न तो ऊष्मा का आदान-प्रदान होता है और न ही कोई कार्य मिलता है।\nचरण 2: इसमें enthalpy स्थिर रहती है, इसलिए इसे isenthalpic process कहते हैं।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 76,
+      "set": 8,
+      "question_en": "The refrigerant used for absorption refrigerators working on heat from solar collectors is a mixture of water and which substance?",
+      "question_hi": "सोलर कलेक्टर की गर्मी से चलने वाले absorption रेफ्रिजरेटर में पानी के साथ किस पदार्थ का मिश्रण होता है?",
+      "options": {
+        "A": {
+          "en": "Carbon dioxide",
+          "hi": "कार्बन डाइऑक्साइड"
+        },
+        "B": {
+          "en": "Sulphur dioxide",
+          "hi": "सल्फर डाइऑक्साइड"
+        },
+        "C": {
+          "en": "Lithium bromide",
+          "hi": "लिथियम ब्रोमाइड (Lithium bromide)"
+        },
+        "D": {
+          "en": "Freon 12",
+          "hi": "फ्रीऑन 12"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Solar-powered absorption systems operate at moderate generator temperatures for air conditioning.\nStep 2: They commonly use the water–Lithium bromide (H2O–LiBr) pair.",
+      "explanation_hi": "चरण 1: सोलर हीट से चलने वाले सिस्टम सामान्य एयर कंडीशनिंग के लिए होते हैं।\nचरण 2: इनमें पानी और लिथियम ब्रोमाइड (LiBr) के मिश्रण का उपयोग होता है।",
+      "exam_name": "RRB Mumbai JE / RRB Kolkata ME",
+      "exam_year": "2008 / 2005",
+      "exam_date": "05.10.2008 / 06.02.2005",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 25
+    },
+    {
+      "id": 77,
+      "set": 8,
+      "question_en": "In a four-stroke diesel engine, the exhaust valve opens before the piston reaches the Bottom Dead Center to:",
+      "question_hi": "चार-स्ट्रोक डीजल इंजन में पिस्टन के BDC पहुँचने से पहले ही exhaust valve क्यों खुल जाता है?",
+      "options": {
+        "A": {
+          "en": "improve fuel atomization",
+          "hi": "फ्यूल एटॉमाइजेशन बेहतर करने के लिए"
+        },
+        "B": {
+          "en": "reduce pumping losses",
+          "hi": "पंपिंग लॉस कम करने के लिए"
+        },
+        "C": {
+          "en": "enhance air-fuel mixing",
+          "hi": "एयर-फ्यूल मिक्सिंग बढ़ाने के लिए"
+        },
+        "D": {
+          "en": "increase the compression ratio",
+          "hi": "कंप्रेशन रेश्यो बढ़ाने के लिए"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Opening the exhaust valve early helps release cylinder pressure before the exhaust stroke starts.\nStep 2: Per the official RRB answer key noted in the source, it improves fuel atomization (reducing cylinder pressure leads to better atomization during injection).",
+      "explanation_hi": "चरण 1: Exhaust valve जल्दी खुलने से सिलेंडर का दबाव कम हो जाता है।\nचरण 2: स्रोत के उत्तर के अनुसार, इससे फ्यूल एटॉमाइजेशन (fuel atomization) बेहतर होता है।",
+      "exam_name": "RRB JE (Re-Exam)",
+      "exam_year": "2025",
+      "exam_date": "04.06.2025",
+      "shift": "Not mentioned",
+      "question_type": "IC Engines",
+      "difficulty": "Advanced",
+      "source_page": 26
+    },
+    {
+      "id": 78,
+      "set": 8,
+      "question_en": "In a two-stroke petrol engine, which of the following best describes the sequence of events during an exhaust stroke?",
+      "question_hi": "दो-स्ट्रोक पेट्रोल इंजन में exhaust stroke के दौरान सही क्रम क्या है?",
+      "options": {
+        "A": {
+          "en": "Both ports open simultaneously.",
+          "hi": "दोनों पोर्ट एक साथ खुलते हैं।"
+        },
+        "B": {
+          "en": "The exhaust port opens and closes before the transfer port opens.",
+          "hi": "ट्रांसफर पोर्ट खुलने से पहले एग्जॉस्ट पोर्ट खुलकर बंद हो जाता है।"
+        },
+        "C": {
+          "en": "The transfer port opens first, followed by the exhaust port.",
+          "hi": "पहले ट्रांसफर पोर्ट खुलता है, फिर एग्जॉस्ट पोर्ट।"
+        },
+        "D": {
+          "en": "The exhaust port opens first, followed by the transfer port.",
+          "hi": "पहले एग्जॉस्ट पोर्ट खुलता है, फिर ट्रांसफर पोर्ट।"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: In a 2-stroke engine, the exhaust port is uncovered first to let burnt gases escape.\nStep 2: Then the transfer port opens to admit the fresh charge.",
+      "explanation_hi": "चरण 1: 2-स्ट्रोक इंजन में पहले exhaust port खुलता है ताकि जली हुई गैस बाहर निकले।\nचरण 2: उसके बाद transfer port खुलता है जिससे नया मिक्सचर अंदर आता है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "9:00 AM-11:00 AM",
+      "question_type": "IC Engines",
+      "difficulty": "Advanced",
+      "source_page": 26
+    },
+    {
+      "id": 79,
+      "set": 8,
+      "question_en": "In a two-stroke petrol engine, the primary function of the crankcase is to:",
+      "question_hi": "दो-स्ट्रोक पेट्रोल इंजन में crankcase का मुख्य काम क्या है?",
+      "options": {
+        "A": {
+          "en": "cool the engine",
+          "hi": "इंजन को ठंडा करना"
+        },
+        "B": {
+          "en": "act as a primary pumping chamber for the air-fuel mixture",
+          "hi": "एयर-फ्यूल मिक्सचर के लिए प्राइमरी पंपिंग चैंबर की तरह काम करना"
+        },
+        "C": {
+          "en": "store lubricating oil",
+          "hi": "लुब्रिकेटिंग ऑयल स्टोर करना"
+        },
+        "D": {
+          "en": "house the transfer port",
+          "hi": "ट्रांसफर पोर्ट को जगह देना"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Unlike 4-stroke engines, 2-stroke petrol engines use crankcase compression.\nStep 2: The piston movement draws the air-fuel mixture into the crankcase and pumps it up through the transfer port.",
+      "explanation_hi": "चरण 1: 2-स्ट्रोक इंजन में crankcase में ही हवा-पेट्रोल का मिश्रण दबाया जाता है।\nचरण 2: यह एक पंपिंग चैंबर की तरह काम करता है।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "2:30-4:30 PM",
+      "question_type": "IC Engines",
+      "difficulty": "Advanced",
+      "source_page": 26
+    },
+    {
+      "id": 80,
+      "set": 8,
+      "question_en": "In a four-stroke cycle, the minimum temperature inside the engine cylinder occurs at the:",
+      "question_hi": "चार-स्ट्रोक साइकिल में इंजन सिलेंडर के अंदर सबसे कम तापमान कब होता है?",
+      "options": {
+        "A": {
+          "en": "Beginning of exhaust stroke",
+          "hi": "exhaust stroke की शुरुआत में"
+        },
+        "B": {
+          "en": "Beginning of suction stroke",
+          "hi": "suction stroke की शुरुआत में"
+        },
+        "C": {
+          "en": "End of exhaust stroke",
+          "hi": "exhaust stroke के अंत में"
+        },
+        "D": {
+          "en": "End of suction stroke",
+          "hi": "suction stroke के अंत में"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Fresh cool air/charge enters the cylinder at the beginning of the suction stroke.\nStep 2: Therefore, minimum temperature occurs at the beginning of suction stroke.",
+      "explanation_hi": "चरण 1: ताज़ी ठंडी हवा suction stroke की शुरुआत में अंदर आती है।\nचरण 2: इसलिए सबसे कम तापमान यहीं होता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "IC Engines",
+      "difficulty": "Advanced",
+      "source_page": 26
+    },
+    {
+      "id": 81,
+      "set": 9,
+      "question_en": "In a four-stroke engine, the working cycle is completed in:",
+      "question_hi": "चार-स्ट्रोक इंजन में एक वर्किंग साइकिल कितने चक्कर में पूरा होता है?",
+      "options": {
+        "A": {
+          "en": "One revolution of the crankshaft",
+          "hi": "क्रैंकशाफ्ट के 1 चक्कर में"
+        },
+        "B": {
+          "en": "Two revolutions of the crankshaft",
+          "hi": "क्रैंकशाफ्ट के 2 चक्कर में"
+        },
+        "C": {
+          "en": "Three revolutions of the crankshaft",
+          "hi": "क्रैंकशाफ्ट के 3 चक्कर में"
+        },
+        "D": {
+          "en": "Four revolutions of the crankshaft",
+          "hi": "क्रैंकशाफ्ट के 4 चक्कर में"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Each stroke corresponds to 180° of crankshaft rotation.\nStep 2: Four strokes take 4 × 180° = 720°, which is 2 revolutions of the crankshaft.",
+      "explanation_hi": "चरण 1: एक स्ट्रोक में क्रैंकशाफ्ट 180° घूमता है।\nचरण 2: चार स्ट्रोक = 4 × 180° = 720°, यानी क्रैंकशाफ्ट के 2 चक्कर।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "IC Engines",
+      "difficulty": "Advanced",
+      "source_page": 26
+    },
+    {
+      "id": 82,
+      "set": 9,
+      "question_en": "For each crankshaft revolution, the camshaft revolves:",
+      "question_hi": "क्रैंकशाफ्ट के हर एक चक्कर के लिए कैमशाफ्ट कितना घूमता है?",
+      "options": {
+        "A": {
+          "en": "one-half turn",
+          "hi": "आधा चक्कर (one-half turn)"
+        },
+        "B": {
+          "en": "two turns",
+          "hi": "दो चक्कर"
+        },
+        "C": {
+          "en": "four turns",
+          "hi": "चार चक्कर"
+        },
+        "D": {
+          "en": "as many turns as the number of valves in the engine",
+          "hi": "इंजन में वाल्व की संख्या के बराबर"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: In a 4-stroke engine, valves open once per cycle (every 2 crankshaft revolutions).\nStep 2: Therefore, the camshaft rotates at half the speed of the crankshaft (one-half turn per crankshaft revolution).",
+      "explanation_hi": "चरण 1: 4-स्ट्रोक इंजन में क्रैंकशाफ्ट के 2 चक्कर में वाल्व एक बार खुलते हैं।\nचरण 2: इसलिए कैमशाफ्ट क्रैंकशाफ्ट से आधी रफ्तार पर (आधा चक्कर) घूमता है।",
+      "exam_name": "RRB SSE / RRB Kolkata Apprentice",
+      "exam_year": "2015 / 2001",
+      "exam_date": "03.09.2015 / 14.10.2001",
+      "shift": "Shift-I",
+      "question_type": "IC Engines",
+      "difficulty": "Advanced",
+      "source_page": 26
+    },
+    {
+      "id": 83,
+      "set": 9,
+      "question_en": "Determine the COP of a refrigeration system if its condenser rejects heat at the rate of 100 kW and compressor consumes a power of 50 kW:",
+      "question_hi": "यदि किसी रेफ्रिजरेशन सिस्टम का कंडेंसर 100 kW ऊष्मा छोड़ता है और कंप्रेसर 50 kW पावर लेता है, तो उसका COP कितना है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "3",
+          "hi": "3"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "1",
+          "hi": "1"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: (COP)_HP = Q_R / W = 100 / 50 = 2.\nStep 2: (COP)_Ref = (COP)_HP - 1 = 2 - 1 = 1.\nNote: Source PDF printed option D as 0.5 by typo while solving (COP)_Ref = 1 in the explanation.",
+      "explanation_hi": "चरण 1: (COP)_HP = 100 / 50 = 2।\nचरण 2: (COP)_Ref = 2 - 1 = 1।\nनोट: मूल PDF के हल में भी सही उत्तर 1 निकाला गया है।",
+      "exam_name": "RRB JE/SSE",
+      "exam_year": "Not mentioned",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Advanced",
+      "source_page": 12
+    },
+    {
+      "id": 84,
+      "set": 9,
+      "question_en": "The centrifugal compressors are generally used for refrigerants that require:",
+      "question_hi": "सेंट्रीफ्यूगल कंप्रेसर आमतौर पर किन रेफ्रिजरेंट्स के लिए उपयोग किए जाते हैं?",
+      "options": {
+        "A": {
+          "en": "smaller displacements and low condensing pressures",
+          "hi": "कम विस्थापन और कम कंडेंसिंग प्रेशर"
+        },
+        "B": {
+          "en": "large displacements and high condensing pressures",
+          "hi": "अधिक विस्थापन और अधिक कंडेंसिंग प्रेशर"
+        },
+        "C": {
+          "en": "small displacements and high condensing pressure",
+          "hi": "कम विस्थापन और अधिक कंडेंसिंग प्रेशर"
+        },
+        "D": {
+          "en": "large displacements and low condensing pressures",
+          "hi": "अधिक विस्थापन और कम कंडेंसिंग प्रेशर"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Centrifugal compressors handle high volume flow rates smoothly.\nStep 2: They are suited for refrigerants requiring large displacements and low condensing pressures (like R-11 and R-113).",
+      "explanation_hi": "चरण 1: सेंट्रीफ्यूगल कंप्रेसर बहुत ज़्यादा मात्रा वाली गैस के लिए अच्छे होते हैं।\nचरण 2: इसलिए ये large displacements और low condensing pressures वाले रेफ्रिजरेंट (जैसे R-11) के लिए इस्तेमाल होते हैं।",
+      "exam_name": "BMRCL JE",
+      "exam_year": "2019",
+      "exam_date": "24 Feb. 2019",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 12
+    },
+    {
+      "id": 85,
+      "set": 9,
+      "question_en": "The refrigeration effect in a dry evaporator compared to a flooded evaporator in a similar plant is:",
+      "question_hi": "एक जैसे प्लांट में dry evaporator का refrigeration effect, flooded evaporator की तुलना में कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "Same",
+          "hi": "बराबर"
+        },
+        "B": {
+          "en": "more",
+          "hi": "अधिक"
+        },
+        "C": {
+          "en": "less",
+          "hi": "कम"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a flooded evaporator, the entire coil surface stays in contact with liquid refrigerant.\nStep 2: In a dry evaporator, only part is wet with liquid, so its heat transfer and refrigeration effect are less.",
+      "explanation_hi": "चरण 1: Flooded evaporator में पूरी कॉइल तरल रेफ्रिजरेंट से भरी रहती है जिससे ज़्यादा ठंडक मिलती है।\nचरण 2: Dry evaporator में यह कम होती है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 86,
+      "set": 9,
+      "question_en": "In an ideal Brayton refrigeration cycle, the refrigerant:",
+      "question_hi": "एक आदर्श Brayton refrigeration cycle में रेफ्रिजरेंट:",
+      "options": {
+        "A": {
+          "en": "Remains as a liquid throughout",
+          "hi": "पूरे साइकिल में तरल रहता है"
+        },
+        "B": {
+          "en": "Remains as a gas throughout",
+          "hi": "पूरे साइकिल में गैस रहता है"
+        },
+        "C": {
+          "en": "Changes phase from liquid initially to gas",
+          "hi": "तरल से गैस में बदलता है"
+        },
+        "D": {
+          "en": "Changes phase from gas initially to liquid",
+          "hi": "गैस से तरल में बदलता है"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: The Brayton refrigeration cycle uses a gas (usually air) as its working fluid.\nStep 2: It does not undergo phase change and remains a gas throughout the cycle.",
+      "explanation_hi": "चरण 1: Brayton रेफ्रिजरेशन साइकिल में हवा/गैस का उपयोग होता है।\nचरण 2: इसमें कोई फेज़ चेंज नहीं होता और वह पूरे साइकिल में गैस ही बनी रहती है।",
+      "exam_name": "Konkan Railway STA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Advanced",
+      "source_page": 13
+    },
+    {
+      "id": 87,
+      "set": 9,
+      "question_en": "Which statements are correct?\nI. Practically all common refrigerants have approximately the same COP and power requirement.\nII. Ammonia mixes freely with lubricating oil and this helps lubrication of compressors.\nIII. Dielectric strength of refrigerants is an important property in hermetically sealed compressor units.\nIV. Leakage of ammonia can be detected by halide torch method.",
+      "question_hi": "कौन से कथन सही हैं?\nI. लगभग सभी आम रेफ्रिजरेंट्स का COP और पावर आवश्यकता एक जैसी होती है।\nII. अमोनिया लुब्रिकेटिंग ऑयल में आसानी से घुल जाती है।\nIII. हर्मेटिकली सील्ड कंप्रेसर में रेफ्रिजरेंट की dielectric strength एक ज़रूरी गुण है।\nIV. अमोनिया के लीकेज की जांच halide torch से की जाती है।",
+      "options": {
+        "A": {
+          "en": "I and II",
+          "hi": "I और II"
+        },
+        "B": {
+          "en": "I and III",
+          "hi": "I और III"
+        },
+        "C": {
+          "en": "III and IV",
+          "hi": "III और IV"
+        },
+        "D": {
+          "en": "I, II, III and IV",
+          "hi": "I, II, III और IV"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Statement I is true and Statement III is true (motor windings touch the refrigerant in hermetic units).\nStep 2: Statement II is false (NH3 is immiscible with mineral oil) and IV is false (NH3 leak is detected by sulphur sticks, not halide torch).",
+      "explanation_hi": "चरण 1: कथन I और III सही हैं।\nचरण 2: कथन II गलत है और IV गलत है (अमोनिया लीकेज sulphur stick से चेक होता है)।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Advanced",
+      "source_page": 14
+    },
+    {
+      "id": 88,
+      "set": 9,
+      "question_en": "In the construction of drinking water coolers, the water chilling circuit is normally:",
+      "question_hi": "पीने के पानी के कूलर (water cooler) में पानी ठंडा करने वाला सर्किट आमतौर पर कैसा होता है?",
+      "options": {
+        "A": {
+          "en": "of the tube-in-tube type",
+          "hi": "ट्यूब-इन-ट्यूब टाइप"
+        },
+        "B": {
+          "en": "made with the refrigerant coiled wound outside a water tank",
+          "hi": "पानी के टैंक के बाहर रेफ्रिजरेंट कॉइल लिपटी होती है"
+        },
+        "C": {
+          "en": "made with the refrigerant coiled wound outside a water storage tank",
+          "hi": "पानी के स्टोरेज टैंक के बाहर रेफ्रिजरेंट कॉइल लिपटी होती है"
+        },
+        "D": {
+          "en": "of the shell-and-tube type",
+          "hi": "शेल-एंड-ट्यूब टाइप"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In storage-type water coolers, the evaporator coil is soldered/wound outside the walls of the water storage tank.",
+      "explanation_hi": "चरण 1: स्टोरेज टाइप वाटर कूलर में इवेपोरेटर कॉइल टैंक के बाहर की दीवार पर लपेटी जाती है।",
+      "exam_name": "RRB SSE / RRB JE",
+      "exam_year": "2015",
+      "exam_date": "02-09-2015 / 04-01-2015",
+      "shift": "Shift-II",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 15
+    },
+    {
+      "id": 89,
+      "set": 9,
+      "question_en": "Which of the following statements about Ozone is true?",
+      "question_hi": "ओज़ोन (Ozone) के बारे में कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "en": "Ozone is the major constituent of photochemical smog",
+          "hi": "ओज़ोन फोटोकेमिकल स्मॉग का मुख्य घटक है"
+        },
+        "B": {
+          "en": "Ozone is highly reactive",
+          "hi": "ओज़ोन बहुत प्रतिक्रियाशील है"
+        },
+        "C": {
+          "en": "Ozone protects us from the harmful UV radiation of sun",
+          "hi": "ओज़ोन हमें सूर्य की हानिकारक UV किरणों से बचाती है"
+        },
+        "D": {
+          "en": "All of the options",
+          "hi": "सभी विकल्प"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Stratospheric ozone shields against UV radiation.\nStep 2: Ground-level ozone is reactive and forms a major part of photochemical smog.\nStep 3: Thus, all options are correct.",
+      "explanation_hi": "चरण 1: ऊपरी परत की ओज़ोन UV किरणों से बचाती है।\nचरण 2: ज़मीनी स्तर की ओज़ोन स्मॉग का हिस्सा होती है।\nचरण 3: इसलिए सभी विकल्प सही हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Advanced",
+      "source_page": 15
+    },
+    {
+      "id": 90,
+      "set": 9,
+      "question_en": "What is the name of sources of energy which are being produced continuously in nature and are inexhaustible?",
+      "question_hi": "प्रकृति में लगातार बनने वाले और कभी न खत्म होने वाले ऊर्जा स्रोतों को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Conventional source of energy",
+          "hi": "पारंपरिक ऊर्जा स्रोत"
+        },
+        "B": {
+          "en": "Renewable source of energy",
+          "hi": "नवीकरणीय ऊर्जा स्रोत (Renewable)"
+        },
+        "C": {
+          "en": "Exhaustible source of energy",
+          "hi": "खत्म होने वाले स्रोत"
+        },
+        "D": {
+          "en": "Non-renewable source of energy",
+          "hi": "गैर-नवीकरणीय स्रोत"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Energy sources like solar, wind, hydro, and geothermal are naturally replenished and inexhaustible.\nStep 2: They are called renewable sources of energy.",
+      "explanation_hi": "चरण 1: सूरज, हवा और पानी जैसे ऊर्जा स्रोत प्रकृति में लगातार बनते हैं।\nचरण 2: इन्हें नवीकरणीय (renewable) ऊर्जा स्रोत कहते हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 91,
+      "set": 10,
+      "question_en": "All ecosystems begin with energy input from:",
+      "question_hi": "सभी इको-सिस्टम में ऊर्जा की शुरुआत किससे होती है?",
+      "options": {
+        "A": {
+          "en": "Firewood",
+          "hi": "जलाऊ लकड़ी"
+        },
+        "B": {
+          "en": "Sun",
+          "hi": "सूर्य (Sun)"
+        },
+        "C": {
+          "en": "Water",
+          "hi": "पानी"
+        },
+        "D": {
+          "en": "Air",
+          "hi": "हवा"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Producers convert sunlight into chemical energy via photosynthesis.\nStep 2: Therefore, all ecosystems begin with energy from the Sun.",
+      "explanation_hi": "चरण 1: पेड़-पौधे सूर्य के प्रकाश से भोजन बनाते हैं।\nचरण 2: इसलिए सभी इको-सिस्टम की ऊर्जा का मुख्य स्रोत सूर्य है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 92,
+      "set": 10,
+      "question_en": "Global atmospheric temperatures are likely to be increased due to:",
+      "question_hi": "दुनिया का वायुमंडलीय तापमान बढ़ने का मुख्य कारण क्या है?",
+      "options": {
+        "A": {
+          "en": "Sound pollution",
+          "hi": "ध्वनि प्रदूषण"
+        },
+        "B": {
+          "en": "Burning of fossil fuels",
+          "hi": "जीवाश्म ईंधन का जलना (Burning of fossil fuels)"
+        },
+        "C": {
+          "en": "Soil erosion",
+          "hi": "मिट्टी का कटाव"
+        },
+        "D": {
+          "en": "Water pollution",
+          "hi": "जल प्रदूषण"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Burning fossil fuels (coal, oil, gas) releases CO2 and other greenhouse gases.\nStep 2: These gases trap heat in the atmosphere, raising global temperatures.",
+      "explanation_hi": "चरण 1: कोयला, तेल और गैस जलाने से CO2 गैस निकलती है।\nचरण 2: इससे ग्रीनहाउस इफेक्ट होता है और पृथ्वी का तापमान बढ़ता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 93,
+      "set": 10,
+      "question_en": "Heat is absorbed by a refrigerant during a refrigeration cycle in a:",
+      "question_hi": "रेफ्रिजरेशन साइकिल में रेफ्रिजरेंट द्वारा ऊष्मा कहाँ सोखी जाती है?",
+      "options": {
+        "A": {
+          "en": "Compressor",
+          "hi": "कंप्रेसर"
+        },
+        "B": {
+          "en": "Throttle valve",
+          "hi": "थ्रॉटल वाल्व"
+        },
+        "C": {
+          "en": "Condenser",
+          "hi": "कंडेंसर"
+        },
+        "D": {
+          "en": "Evaporator",
+          "hi": "इवेपोरेटर (Evaporator)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: In a refrigeration cycle, cooling occurs in the evaporator.\nStep 2: The liquid refrigerant absorbs heat from the refrigerated space and evaporates.",
+      "explanation_hi": "चरण 1: ठंडक पैदा करने का काम इवेपोरेटर में होता है।\nचरण 2: यहाँ रेफ्रिजरेंट अंदर से गर्मी सोखकर भाप बन जाता है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 16
+    },
+    {
+      "id": 94,
+      "set": 10,
+      "question_en": "In an Electrolux refrigerator:",
+      "question_hi": "Electrolux रेफ्रिजरेटर में क्या होता है?",
+      "options": {
+        "A": {
+          "en": "Ammonia is absorbed in hydrogen",
+          "hi": "अमोनिया हाइड्रोजन में घुल जाती है"
+        },
+        "B": {
+          "en": "Ammonia is absorbed in water",
+          "hi": "अमोनिया पानी में घुल जाती है"
+        },
+        "C": {
+          "en": "Ammonia evaporates in hydrogen",
+          "hi": "अमोनिया हाइड्रोजन की मौजूदगी में वाष्पित होती है"
+        },
+        "D": {
+          "en": "Hydrogen evaporates in ammonia",
+          "hi": "हाइड्रोजन अमोनिया में वाष्पित होती है"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Hydrogen lowers the partial pressure of ammonia in the evaporator.\nStep 2: This allows liquid ammonia to evaporate in the presence of hydrogen.",
+      "explanation_hi": "चरण 1: हाइड्रोजन गैस इवेपोरेटर में अमोनिया का आंशिक दबाव कम कर देती है।\nचरण 2: जिससे अमोनिया हाइड्रोजन की मौजूदगी में वाष्पित होकर ठंडक पैदा करती है।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 17
+    },
+    {
+      "id": 95,
+      "set": 10,
+      "question_en": "Compared to a vapour compression refrigeration system, a vapour absorption system requires ________ effort to compress the fluid refrigerant.",
+      "question_hi": "VCC की तुलना में VAS में रेफ्रिजरेंट को कंप्रेस करने के लिए ________ मेहनत (effort) लगती है।",
+      "options": {
+        "A": {
+          "en": "less",
+          "hi": "कम"
+        },
+        "B": {
+          "en": "either more or less",
+          "hi": "कम या ज़्यादा"
+        },
+        "C": {
+          "en": "more",
+          "hi": "अधिक"
+        },
+        "D": {
+          "en": "unpredictable",
+          "hi": "अनिश्चित"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: A VAS pumps a liquid solution instead of compressing a large volume of vapour.\nStep 2: Liquid pumping requires much less mechanical work than vapour compression.",
+      "explanation_hi": "चरण 1: VAS में भाप को दबाने की जगह तरल को पंप किया जाता है।\nचरण 2: तरल को पंप करने में बहुत कम यांत्रिक कार्य (effort) लगता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 17
+    },
+    {
+      "id": 96,
+      "set": 10,
+      "question_en": "Moisture in a refrigerant system is removed by:\nA. Driers\nB. Filter driers\nC. Desiccants",
+      "question_hi": "रेफ्रिजरेंट सिस्टम से नमी किसके द्वारा हटाई जाती है?\nA. Driers\nB. Filter driers\nC. Desiccants",
+      "options": {
+        "A": {
+          "en": "only A",
+          "hi": "केवल A"
+        },
+        "B": {
+          "en": "only B",
+          "hi": "केवल B"
+        },
+        "C": {
+          "en": "only C",
+          "hi": "केवल C"
+        },
+        "D": {
+          "en": "A, B and C",
+          "hi": "A, B और C"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Driers, filter driers, and desiccants (like silica gel) are all used to absorb and remove moisture from refrigerants.",
+      "explanation_hi": "चरण 1: नमी हटाने के लिए driers, filter driers और desiccants तीनों का उपयोग किया जाता है।",
+      "exam_name": "RRB Patna JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Advanced",
+      "source_page": 20
+    },
+    {
+      "id": 97,
+      "set": 10,
+      "question_en": "Leaks in a refrigeration system using Freon are detected by:",
+      "question_hi": "Freon उपयोग करने वाले रेफ्रिजरेशन सिस्टम में लीकेज किससे पकड़ा जाता है?",
+      "options": {
+        "A": {
+          "en": "A halide torch, which on detection produces greenish flame lighting",
+          "hi": "हलाइड टॉर्च से, जो लीकेज पर हरी लौ देती है"
+        },
+        "B": {
+          "en": "Sulphur sticks, which on detection gives white smoke",
+          "hi": "सल्फर स्टिक से, जो सफेद धुआँ देती है"
+        },
+        "C": {
+          "en": "Using reagents",
+          "hi": "रिएजेंट्स के उपयोग से"
+        },
+        "D": {
+          "en": "Sensing reduction in pressure",
+          "hi": "प्रेशर कम होने से"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Halide torch is standard for Freon leak detection (turns blue flame greenish).\nStep 2: Sulphur sticks are for ammonia leaks.",
+      "explanation_hi": "चरण 1: फ्रीऑन लीकेज के लिए हलाइड टॉर्च इस्तेमाल होती है जो नीली लौ को हरा कर देती है।\nचरण 2: सल्फर स्टिक अमोनिया के लिए होती है।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Advanced",
+      "source_page": 20
+    },
+    {
+      "id": 98,
+      "set": 10,
+      "question_en": "Leaks in a Brine system can be detected by:",
+      "question_hi": "Brine सिस्टम में लीकेज किसके द्वारा पकड़ा जाता है?",
+      "options": {
+        "A": {
+          "en": "Halide torch which on detection produces greenish flame lighting",
+          "hi": "हलाइड टॉर्च से"
+        },
+        "B": {
+          "en": "Sulphur sticks which on detection produces greenish flame lighting",
+          "hi": "सल्फर स्टिक से"
+        },
+        "C": {
+          "en": "Using reagents",
+          "hi": "रिएजेंट्स के उपयोग से"
+        },
+        "D": {
+          "en": "Smelling",
+          "hi": "सूँघकर"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Brine is a salt-water solution, so flame or smell tests do not work.\nStep 2: Leaks in brine systems are detected using chemical reagents.",
+      "explanation_hi": "चरण 1: ब्राइन नमक-पानी का घोल है, इसलिए इसे टॉर्च या सूँघकर नहीं पकड़ा जा सकता।\nचरण 2: इसके लीकेज की जांच रिएजेंट्स (reagents) से की जाती है।",
+      "exam_name": "RRB Bangalore SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Advanced",
+      "source_page": 21
+    },
+    {
+      "id": 99,
+      "set": 10,
+      "question_en": "In aqua-ammonia and LiBr-water absorption refrigeration systems, the refrigerants are respectively:",
+      "question_hi": "Aqua-ammonia और LiBr-water एब्जॉर्प्शन सिस्टम में रेफ्रिजरेंट क्रमशः कौन से हैं?",
+      "options": {
+        "A": {
+          "en": "Water and LiBr",
+          "hi": "पानी और LiBr"
+        },
+        "B": {
+          "en": "Water and Water",
+          "hi": "पानी और पानी"
+        },
+        "C": {
+          "en": "Ammonia and LiBr",
+          "hi": "अमोनिया और LiBr"
+        },
+        "D": {
+          "en": "Ammonia and Water",
+          "hi": "अमोनिया और पानी"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: In Aqua-Ammonia system, Ammonia is the refrigerant and water is the absorbent.\nStep 2: In LiBr-Water system, Water is the refrigerant and LiBr is the absorbent.",
+      "explanation_hi": "चरण 1: Aqua-Ammonia सिस्टम में अमोनिया रेफ्रिजरेंट है।\nचरण 2: LiBr-Water सिस्टम में पानी रेफ्रिजरेंट है।",
+      "exam_name": "RRB Gorakhpur RDSO SSE / RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 22
+    },
+    {
+      "id": 100,
+      "set": 10,
+      "question_en": "Which of the following refrigerating plants requires no electricity?",
+      "question_hi": "निम्नलिखित में से किस रेफ्रिजरेशन प्लांट को बिजली की ज़रूरत नहीं होती है?",
+      "options": {
+        "A": {
+          "en": "vapour absorption",
+          "hi": "vapour absorption"
+        },
+        "B": {
+          "en": "vapour compression",
+          "hi": "vapour compression"
+        },
+        "C": {
+          "en": "air-refrigeration",
+          "hi": "air-refrigeration"
+        },
+        "D": {
+          "en": "vortex tube",
+          "hi": "vortex tube"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Vapour absorption systems use low-grade heat energy (waste heat, solar, gas flame) rather than electricity.\nStep 2: Therefore, they can operate without electricity.",
+      "explanation_hi": "चरण 1: Vapour absorption प्लांट बिजली की जगह सीधे गर्मी (हीट एनर्जी) से चलते हैं।\nचरण 2: इसलिए इन्हें बिजली की ज़रूरत नहीं होती।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Vapour Absorption System",
+      "difficulty": "Advanced",
+      "source_page": 24
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Advanced Refrigeration Systems",
+      "Aircraft Refrigeration",
+      "Components & Equipment",
+      "Conceptual / Cycle Basics",
+      "Environment / General Science",
+      "IC Engines",
+      "Leak Detection & Safety",
+      "Numerical",
+      "Thermodynamics Basics",
+      "Vapour Absorption System"
+    ]
+  }
+}

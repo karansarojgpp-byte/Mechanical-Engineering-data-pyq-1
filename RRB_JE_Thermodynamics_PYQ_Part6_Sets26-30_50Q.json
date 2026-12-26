@@ -1,0 +1,1749 @@
+{
+  "title": "RRB JE & SSE Thermodynamics PYQ Question Bank - Part 6 (Sets 26-30, 50 Questions)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(3).PDF",
+  "sets": [
+    {
+      "set_number": 26,
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 251,
+          "set": 26,
+          "question_en": "Which of the following is the correct equation for a closed cyclic process?",
+          "question_hi": "एक पूर्ण बंद चक्रीय प्रक्रिया (complete closed cyclic process) के लिए निम्नलिखित में से कौन सा समीकरण सही है?",
+          "options": {
+            "A": {
+              "en": "W = Q",
+              "hi": "W = Q"
+            },
+            "B": {
+              "en": "Q ≤ W",
+              "hi": "Q ≤ W"
+            },
+            "C": {
+              "en": "Q ≠ W",
+              "hi": "Q ≠ W"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: From the first law of thermodynamics, Q = ΔU + W. Step 2: For any complete cycle, initial and final states are identical, so ΔU = 0. Step 3: Therefore, ∮δQ = ∮δW, or W = Q.",
+          "explanation_hi": "चरण 1: ऊष्मागतिकी के पहले नियम से Q = ΔU + W। चरण 2: एक पूर्ण चक्र में प्रारंभिक और अंतिम अवस्था समान होती है, इसलिए ΔU = 0। चरण 3: अतः W = Q।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 10
+        },
+        {
+          "id": 252,
+          "set": 26,
+          "question_en": "When a closed system undergoes a thermodynamic cycle, the net heat transfer is equal to the net work transfer. This statement is associated with:",
+          "question_hi": "'जब कोई बंद निकाय एक ऊष्मागतिक चक्र से गुजरता है, तो कुल ऊष्मा अंतरण कुल कार्य अंतरण के बराबर होता है।' यह कथन किससे संबंधित है?",
+          "options": {
+            "A": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "B": {
+              "en": "Zeroth law of thermodynamics",
+              "hi": "ऊष्मागतिकी का शून्यवाँ नियम"
+            },
+            "C": {
+              "en": "Second law of thermodynamics",
+              "hi": "ऊष्मागतिकी का दूसरा नियम"
+            },
+            "D": {
+              "en": "First law of thermodynamics",
+              "hi": "ऊष्मागतिकी का पहला नियम"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For a cycle, ΔU = 0. Step 2: The equality ∮δQ = ∮δW is the mathematical form of the First Law of Thermodynamics for a cycle.",
+          "explanation_hi": "चरण 1: एक चक्र के लिए ΔU = 0 होता है। चरण 2: ∮δQ = ∮δW ऊष्मागतिकी के पहले नियम का चक्रीय रूप है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "12:15-2:30 PM",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 253,
+          "set": 26,
+          "question_en": "For which of the following substances are the internal energy and enthalpy functions of temperature only?",
+          "question_hi": "निम्नलिखित में से किस पदार्थ के लिए आंतरिक ऊर्जा और एन्थैल्पी केवल तापमान का फलन होती हैं?",
+          "options": {
+            "A": {
+              "en": "Any gas",
+              "hi": "कोई भी गैस"
+            },
+            "B": {
+              "en": "Saturated steam",
+              "hi": "संतृप्त भाप"
+            },
+            "C": {
+              "en": "Water",
+              "hi": "पानी"
+            },
+            "D": {
+              "en": "Perfect gas",
+              "hi": "आदर्श गैस (Perfect gas)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: By Joule's law, for a perfect (ideal) gas, du = Cv dT and dh = Cp dT. Step 2: Therefore, both U and H depend on temperature only.",
+          "explanation_hi": "चरण 1: जूल के नियम से आदर्श गैस के लिए du = Cv dT और dh = Cp dT होता है। चरण 2: इसलिए आंतरिक ऊर्जा और एन्थैल्पी केवल तापमान पर निर्भर करती हैं।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 254,
+          "set": 26,
+          "question_en": "A process in which the temperature of the working substance remains constant during expansion or compression is called:",
+          "question_hi": "वह प्रक्रिया जिसमें विस्तार या संपीड़न के दौरान कार्यकारी पदार्थ का तापमान स्थिर रहता है, कहलाती है:",
+          "options": {
+            "A": {
+              "en": "adiabatic process",
+              "hi": "रुद्धोष्म प्रक्रिया"
+            },
+            "B": {
+              "en": "isothermal process",
+              "hi": "समतापी प्रक्रिया (isothermal)"
+            },
+            "C": {
+              "en": "polytropic process",
+              "hi": "पॉलीट्रॉपिक प्रक्रिया"
+            },
+            "D": {
+              "en": "hyperbolic process",
+              "hi": "अतिपरवलयिक प्रक्रिया"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: 'Isothermal' literally means constant temperature (T = C).",
+          "explanation_hi": "चरण 1: समतापी (isothermal) प्रक्रिया का अर्थ स्थिर तापमान (T = C) है।",
+          "exam_name": "DMRC",
+          "exam_year": "2017",
+          "exam_date": "18.02.2017",
+          "shift": "8:30 AM",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 43
+        },
+        {
+          "id": 255,
+          "set": 26,
+          "question_en": "Which one of the following physical quantities is constant in Gay-Lussac's law?",
+          "question_hi": "गे-लुसैक के नियम में निम्नलिखित में से कौन सी भौतिक राशि स्थिर रहती है?",
+          "options": {
+            "A": {
+              "en": "Pressure",
+              "hi": "दाब"
+            },
+            "B": {
+              "en": "Volume",
+              "hi": "आयतन"
+            },
+            "C": {
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            "D": {
+              "en": "Weight",
+              "hi": "भार"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Gay-Lussac's law states P ∝ T at constant volume (isochoric).",
+          "explanation_hi": "चरण 1: गे-लुसैक के नियम में आयतन स्थिर रहता है और P ∝ T होता है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 50
+        },
+        {
+          "id": 256,
+          "set": 26,
+          "question_en": "Gases have how many specific heats?",
+          "question_hi": "गैसों की कितनी विशिष्ट ऊष्माएँ (specific heats) होती हैं?",
+          "options": {
+            "A": {
+              "en": "two specific heats",
+              "hi": "दो विशिष्ट ऊष्माएँ"
+            },
+            "B": {
+              "en": "three specific heats",
+              "hi": "तीन विशिष्ट ऊष्माएँ"
+            },
+            "C": {
+              "en": "one specific heat",
+              "hi": "एक विशिष्ट ऊष्मा"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Unlike solids/liquids, gases change both pressure and volume on heating. Step 2: Hence they have two main specific heats: Cp (constant pressure) and Cv (constant volume).",
+          "explanation_hi": "चरण 1: गर्म करने पर गैसों का दाब और आयतन दोनों बदलते हैं। चरण 2: इसलिए इनकी दो विशिष्ट ऊष्माएँ (Cp और Cv) होती हैं।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 42
+        },
+        {
+          "id": 257,
+          "set": 26,
+          "question_en": "What is the heat energy stored in a gas used for raising the temperature of the gas known as?",
+          "question_hi": "गैस का तापमान बढ़ाने में प्रयुक्त संचित ऊष्मा ऊर्जा को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "External energy",
+              "hi": "बाह्य ऊर्जा"
+            },
+            "B": {
+              "en": "Internal energy",
+              "hi": "आंतरिक ऊर्जा"
+            },
+            "C": {
+              "en": "Kinetic energy",
+              "hi": "गतिज ऊर्जा"
+            },
+            "D": {
+              "en": "Molecular energy",
+              "hi": "आणविक ऊर्जा"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For an ideal gas, du = mCv dT. Step 2: The stored energy responsible for raising temperature is internal energy.",
+          "explanation_hi": "चरण 1: आदर्श गैस के लिए du = mCv dT। चरण 2: तापमान बढ़ाने वाली संचित ऊर्जा आंतरिक ऊर्जा कहलाती है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 44
+        },
+        {
+          "id": 258,
+          "set": 26,
+          "question_en": "Which one of the following is a law of perfect gases?",
+          "question_hi": "निम्नलिखित में से कौन सा आदर्श गैस (perfect gas) का नियम है?",
+          "options": {
+            "A": {
+              "en": "Boyle's law",
+              "hi": "बॉयल का नियम"
+            },
+            "B": {
+              "en": "Gay-Lussac's law",
+              "hi": "गे-लुसैक का नियम"
+            },
+            "C": {
+              "en": "Charles's law",
+              "hi": "चार्ल्स का नियम"
+            },
+            "D": {
+              "en": "All of the above",
+              "hi": "उपरोक्त सभी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Boyle's (T=C), Charles's (P=C), and Gay-Lussac's (V=C) are all laws of perfect gases.",
+          "explanation_hi": "चरण 1: बॉयल, चार्ल्स और गे-लुसैक तीनों आदर्श गैस के नियम हैं।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 44
+        },
+        {
+          "id": 259,
+          "set": 26,
+          "question_en": "According to Boyle's law, which statement is correct?",
+          "question_hi": "बॉयल के नियम के अनुसार कौन सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "P ∝ (1/V)",
+              "hi": "P ∝ (1/V)"
+            },
+            "B": {
+              "en": "P ∝ V",
+              "hi": "P ∝ V"
+            },
+            "C": {
+              "en": "T ∝ (1/V)",
+              "hi": "T ∝ (1/V)"
+            },
+            "D": {
+              "en": "T ∝ V",
+              "hi": "T ∝ V"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: At constant temperature, PV = constant. Step 2: Therefore, P ∝ (1/V).",
+          "explanation_hi": "चरण 1: स्थिर तापमान पर PV = स्थिर। चरण 2: अतः P ∝ (1/V)।",
+          "exam_name": "RRB Mumbai C&G SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 43
+        },
+        {
+          "id": 260,
+          "set": 26,
+          "question_en": "The enthalpy of an ideal gas depends on:",
+          "question_hi": "आदर्श गैस की एन्थैल्पी किस पर निर्भर करती है?",
+          "options": {
+            "A": {
+              "en": "pressure and volume",
+              "hi": "दाब और आयतन"
+            },
+            "B": {
+              "en": "pressure and temperature",
+              "hi": "दाब और तापमान"
+            },
+            "C": {
+              "en": "only pressure",
+              "hi": "केवल दाब"
+            },
+            "D": {
+              "en": "only temperature",
+              "hi": "केवल तापमान"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For an ideal gas, dh = mCp dT. Step 2: Hence enthalpy h = f(T) depends on temperature only.",
+          "explanation_hi": "चरण 1: आदर्श गैस के लिए dh = mCp dT। चरण 2: इसलिए एन्थैल्पी केवल तापमान पर निर्भर करती है।",
+          "exam_name": "RRB JE Bhopal",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Basic",
+          "source_page": 43
+        }
+      ]
+    },
+    {
+      "set_number": 27,
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 261,
+          "set": 27,
+          "question_en": "A perpetual motion machine is:",
+          "question_hi": "शाश्वत गति मशीन (perpetual motion machine) क्या होती है?",
+          "options": {
+            "A": {
+              "en": "a thermodynamic machine",
+              "hi": "एक ऊष्मागतिक मशीन"
+            },
+            "B": {
+              "en": "a non-thermodynamic machine",
+              "hi": "एक गैर-ऊष्मागतिक मशीन"
+            },
+            "C": {
+              "en": "a hypothetical machine whose operation would violate the laws of thermodynamics",
+              "hi": "एक काल्पनिक मशीन जो ऊष्मागतिकी के नियमों का उल्लंघन करती है"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: PMM-I violates the 1st law and PMM-II violates the 2nd law. Step 2: Therefore, it is a hypothetical impossible machine.",
+          "explanation_hi": "चरण 1: PMM-I पहले नियम और PMM-II दूसरे नियम का उल्लंघन करती है। चरण 2: यह एक काल्पनिक मशीन है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": 262,
+          "set": 27,
+          "question_en": "Entropy change depends on:",
+          "question_hi": "एन्ट्रॉपी परिवर्तन किस पर निर्भर करता है?",
+          "options": {
+            "A": {
+              "en": "heat transfer",
+              "hi": "ऊष्मा अंतरण (heat transfer)"
+            },
+            "B": {
+              "en": "mass transfer",
+              "hi": "द्रव्यमान अंतरण"
+            },
+            "C": {
+              "en": "change of temperature",
+              "hi": "तापमान परिवर्तन"
+            },
+            "D": {
+              "en": "thermodynamic state",
+              "hi": "ऊष्मागतिक अवस्था"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By definition, dS = ∫(δQ/T). Step 2: Entropy change directly depends on heat transfer (increases with heat addition, decreases with heat rejection).",
+          "explanation_hi": "चरण 1: dS = ∫(δQ/T)। चरण 2: एन्ट्रॉपी परिवर्तन ऊष्मा अंतरण पर निर्भर करता है।",
+          "exam_name": "RRB Bhopal SSE / Konkan Railway TA",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 263,
+          "set": 27,
+          "question_en": "The statement that energy can neither be created nor destroyed but can only be converted from one form to another is known as:",
+          "question_hi": "'ऊर्जा को न तो बनाया जा सकता है और न ही नष्ट किया जा सकता है, केवल एक रूप से दूसरे रूप में बदला जा सकता है।' इसे क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Avogadro's hypothesis",
+              "hi": "अवोगाद्रो की परिकल्पना"
+            },
+            "B": {
+              "en": "Gay-Lussac's law",
+              "hi": "गे-लुसैक का नियम"
+            },
+            "C": {
+              "en": "Second law of thermodynamics",
+              "hi": "ऊष्मागतिकी का दूसरा नियम"
+            },
+            "D": {
+              "en": "First law of thermodynamics",
+              "hi": "ऊष्मागतिकी का पहला नियम"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Conservation of energy is the core statement of the First Law of Thermodynamics.",
+          "explanation_hi": "चरण 1: ऊर्जा संरक्षण ऊष्मागतिकी के पहले नियम का मूल कथन है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 264,
+          "set": 27,
+          "question_en": "Which of the following is the correct statement for Kelvin-Planck's statement of the second law?",
+          "question_hi": "ऊष्मागतिकी के दूसरे नियम का केल्विन-प्लैंक कथन किससे संबंधित है?",
+          "options": {
+            "A": {
+              "en": "Conservation of work",
+              "hi": "कार्य का संरक्षण"
+            },
+            "B": {
+              "en": "Conservation of heat",
+              "hi": "ऊष्मा का संरक्षण"
+            },
+            "C": {
+              "en": "Conversion of heat into work",
+              "hi": "ऊष्मा का कार्य में रूपांतरण"
+            },
+            "D": {
+              "en": "Conversion of work into heat",
+              "hi": "कार्य का ऊष्मा में रूपांतरण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Kelvin-Planck states that no cyclic heat engine can convert 100% of heat into work using a single reservoir. Step 2: Thus it deals with conversion of heat into work.",
+          "explanation_hi": "चरण 1: केल्विन-प्लैंक कथन ऊष्मा को कार्य में बदलने (heat engine) से संबंधित है।",
+          "exam_name": "RRB JE / DMRC JE",
+          "exam_year": "2015",
+          "exam_date": "04-01-2015",
+          "shift": "Yellow Paper",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": 265,
+          "set": 27,
+          "question_en": "All steam engines work on:",
+          "question_hi": "सभी भाप इंजन (steam engines) किस नियम पर कार्य करते हैं?",
+          "options": {
+            "A": {
+              "en": "Zeroth law of thermodynamics",
+              "hi": "शून्यवाँ नियम"
+            },
+            "B": {
+              "en": "First law of thermodynamics",
+              "hi": "पहला नियम"
+            },
+            "C": {
+              "en": "Second law of thermodynamics",
+              "hi": "दूसरा नियम"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Steam engines are heat engines converting thermal energy into mechanical work. Step 2: This is governed by the second law of thermodynamics.",
+          "explanation_hi": "चरण 1: भाप इंजन ऊष्मा को यांत्रिक कार्य में बदलते हैं, जो दूसरे नियम पर आधारित है।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 29
+        },
+        {
+          "id": 266,
+          "set": 27,
+          "question_en": "Heat transfer takes place according to:",
+          "question_hi": "ऊष्मा अंतरण (Heat transfer) किस नियम के अनुसार होता है?",
+          "options": {
+            "A": {
+              "en": "Zeroth Law of Thermodynamics",
+              "hi": "शून्यवाँ नियम"
+            },
+            "B": {
+              "en": "First Law of Thermodynamics",
+              "hi": "पहला नियम"
+            },
+            "C": {
+              "en": "Second Law of Thermodynamics",
+              "hi": "दूसरा नियम"
+            },
+            "D": {
+              "en": "Third Law of Thermodynamics",
+              "hi": "तीसरा नियम"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The Clausius statement of the second law defines the natural direction of heat flow (high T to low T).",
+          "explanation_hi": "चरण 1: दूसरे नियम का क्लॉसियस कथन ऊष्मा प्रवाह की दिशा निर्धारित करता है।",
+          "exam_name": "RRB JE / RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "28-08-2015",
+          "shift": "Shift-III",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Basic",
+          "source_page": 32
+        },
+        {
+          "id": 267,
+          "set": 27,
+          "question_en": "Entropy:",
+          "question_hi": "एन्ट्रॉपी (Entropy):",
+          "options": {
+            "A": {
+              "en": "is a point function",
+              "hi": "एक बिंदु फलन है"
+            },
+            "B": {
+              "en": "in a reversible adiabatic process always increases",
+              "hi": "उत्क्रमणीय रुद्धोष्म में हमेशा बढ़ती है"
+            },
+            "C": {
+              "en": "is a path function",
+              "hi": "एक पथ फलन है"
+            },
+            "D": {
+              "en": "has the unit of kJ/kg",
+              "hi": "की इकाई kJ/kg होती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Entropy is a thermodynamic property depending only on initial and final states. Step 2: Therefore, it is a point function.",
+          "explanation_hi": "चरण 1: एन्ट्रॉपी केवल प्रारंभिक और अंतिम अवस्थाओं पर निर्भर करती है। चरण 2: यह एक बिंदु फलन (point function) है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "17.04.2018",
+          "shift": "4:30-6:45 PM",
+          "question_type": "Entropy",
+          "difficulty": "Basic",
+          "source_page": 32
+        },
+        {
+          "id": 268,
+          "set": 27,
+          "question_en": "Which of the following is true for a reversible adiabatic process?",
+          "question_hi": "उत्क्रमणीय रुद्धोष्म प्रक्रिया (reversible adiabatic process) के लिए निम्नलिखित में से कौन सा सही है?",
+          "options": {
+            "A": {
+              "en": "PV^γ = constant",
+              "hi": "PV^γ = constant"
+            },
+            "B": {
+              "en": "PV = constant",
+              "hi": "PV = constant"
+            },
+            "C": {
+              "en": "P = constant",
+              "hi": "P = constant"
+            },
+            "D": {
+              "en": "V = constant",
+              "hi": "V = constant"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Reversible adiabatic (isentropic) process of an ideal gas obeys PV^γ = constant.",
+          "explanation_hi": "चरण 1: उत्क्रमणीय रुद्धोष्म प्रक्रिया का समीकरण PV^γ = constant होता है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Basic",
+          "source_page": 58
+        },
+        {
+          "id": 269,
+          "set": 27,
+          "question_en": "Stirling and Ericsson cycles are:",
+          "question_hi": "स्टर्लिंग और एरिक्सन चक्र होते हैं:",
+          "options": {
+            "A": {
+              "en": "reversible cycles",
+              "hi": "उत्क्रमणीय चक्र (reversible)"
+            },
+            "B": {
+              "en": "irreversible cycles",
+              "hi": "अनुत्क्रमणीय चक्र"
+            },
+            "C": {
+              "en": "quasi-static only",
+              "hi": "केवल क्वासी-स्टैटिक"
+            },
+            "D": {
+              "en": "semi-reversible cycles",
+              "hi": "अर्ध-उत्क्रमणीय चक्र"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: With ideal regeneration, both Stirling and Ericsson cycles are totally reversible and attain Carnot efficiency.",
+          "explanation_hi": "चरण 1: आदर्श पुनर्योजन के साथ स्टर्लिंग और एरिक्सन दोनों उत्क्रमणीय चक्र हैं।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Air Standard Cycle",
+          "difficulty": "Basic",
+          "source_page": 64
+        },
+        {
+          "id": 270,
+          "set": 27,
+          "question_en": "Rotary compressors are suitable for:",
+          "question_hi": "रोटरी कंप्रेसर किसके लिए उपयुक्त होते हैं?",
+          "options": {
+            "A": {
+              "en": "large discharge at high pressure",
+              "hi": "उच्च दाब पर अधिक डिस्चार्ज"
+            },
+            "B": {
+              "en": "low discharge at high pressure",
+              "hi": "उच्च दाब पर कम डिस्चार्ज"
+            },
+            "C": {
+              "en": "large discharge at low pressure",
+              "hi": "कम दाब पर अधिक डिस्चार्ज"
+            },
+            "D": {
+              "en": "low discharge at low pressure",
+              "hi": "कम दाब पर कम डिस्चार्ज"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Rotary compressors are positive-displacement or dynamic units designed for high continuous flow at low pressure.",
+          "explanation_hi": "चरण 1: रोटरी कंप्रेसर कम दाब पर अधिक डिस्चार्ज के लिए उपयुक्त होते हैं।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Basic",
+          "source_page": 68
+        }
+      ]
+    },
+    {
+      "set_number": 28,
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 271,
+          "set": 28,
+          "question_en": "According to Kelvin-Planck statement, it is NOT possible to have efficiency of a heat engine:",
+          "question_hi": "केल्विन-प्लैंक कथन के अनुसार किसी हीट इंजन की दक्षता कितनी होना संभव नहीं है?",
+          "options": {
+            "A": {
+              "en": "less than 100%",
+              "hi": "100% से कम"
+            },
+            "B": {
+              "en": "equal to 100%",
+              "hi": "100% के बराबर"
+            },
+            "C": {
+              "en": "zero",
+              "hi": "शून्य"
+            },
+            "D": {
+              "en": "slightly less than 100%",
+              "hi": "100% से थोड़ा कम"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Heat cannot be completely converted into work in a cycle without rejecting some heat to a sink. Step 2: Thus η = 100% is impossible.",
+          "explanation_hi": "चरण 1: चक्र में पूरी ऊष्मा को कार्य में नहीं बदला जा सकता। चरण 2: इसलिए η = 100% असंभव है।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": 272,
+          "set": 28,
+          "question_en": "Clausius' statement and Kelvin-Planck's statement are:",
+          "question_hi": "क्लॉसियस का कथन और केल्विन-प्लैंक का कथन आपस में:",
+          "options": {
+            "A": {
+              "en": "not connected",
+              "hi": "संबंधित नहीं हैं"
+            },
+            "B": {
+              "en": "two parallel statements of the second law",
+              "hi": "दूसरे नियम के दो समानांतर (समतुल्य) कथन हैं"
+            },
+            "C": {
+              "en": "violation of one does not violate the other",
+              "hi": "एक का उल्लंघन दूसरे का उल्लंघन नहीं है"
+            },
+            "D": {
+              "en": "false statements",
+              "hi": "असत्य कथन हैं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Violation of Kelvin-Planck leads to violation of Clausius, and vice versa. Step 2: Hence they are two parallel/equivalent statements of the second law.",
+          "explanation_hi": "चरण 1: एक का उल्लंघन दूसरे का भी उल्लंघन करता है। चरण 2: इसलिए ये दोनों दूसरे नियम के समानांतर कथन हैं।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 26
+        },
+        {
+          "id": 273,
+          "set": 28,
+          "question_en": "Which relation clearly depicts the absolute thermodynamic temperature scale?",
+          "question_hi": "निम्नलिखित में से कौन सा संबंध परम ऊष्मागतिक तापमान पैमाने (absolute thermodynamic temperature scale) को दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "Q1/Q2 = T1/T2",
+              "hi": "Q1/Q2 = T1/T2"
+            },
+            "B": {
+              "en": "Q2/Q1 = T1/T2",
+              "hi": "Q2/Q1 = T1/T2"
+            },
+            "C": {
+              "en": "Both A and B",
+              "hi": "A और B दोनों"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For a reversible Carnot engine, heat exchanged is directly proportional to absolute temperature. Step 2: Thus Q1/Q2 = T1/T2.",
+          "explanation_hi": "चरण 1: उत्क्रमणीय कार्नोट इंजन में Q ∝ T होता है। चरण 2: अतः Q1/Q2 = T1/T2।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 25
+        },
+        {
+          "id": 274,
+          "set": 28,
+          "question_en": "The efficiency of a reversible Carnot cycle operating between source T1 and sink T2 is given by:",
+          "question_hi": "स्रोत तापमान T1 और सिंक तापमान T2 के बीच कार्य करने वाले उत्क्रमणीय कार्नोट चक्र की दक्षता क्या होती है?",
+          "options": {
+            "A": {
+              "en": "T2 / (T1 - T2)",
+              "hi": "T2 / (T1 - T2)"
+            },
+            "B": {
+              "en": "T1 / (T1 - T2)",
+              "hi": "T1 / (T1 - T2)"
+            },
+            "C": {
+              "en": "(T1 - T2) / T1",
+              "hi": "(T1 - T2) / T1"
+            },
+            "D": {
+              "en": "(T2 - T1) / T1",
+              "hi": "(T2 - T1) / T1"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: η = 1 - (T2/T1) = (T1 - T2) / T1.",
+          "explanation_hi": "चरण 1: η = 1 - T2/T1 = (T1 - T2)/T1।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 29
+        },
+        {
+          "id": 275,
+          "set": 28,
+          "question_en": "In Clausius inequality, which represents an impossible cycle?",
+          "question_hi": "क्लॉसियस असमानता में निम्नलिखित में से कौन सा एक असंभव (impossible) चक्र को दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "∮(dQ/T) = 0",
+              "hi": "∮(dQ/T) = 0"
+            },
+            "B": {
+              "en": "∮(dQ/T) > 0",
+              "hi": "∮(dQ/T) > 0"
+            },
+            "C": {
+              "en": "∮(dQ/T) < 0",
+              "hi": "∮(dQ/T) < 0"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: ∮(dQ/T) ≤ 0 for any possible cycle. Step 2: Therefore, ∮(dQ/T) > 0 represents an impossible cycle.",
+          "explanation_hi": "चरण 1: किसी संभव चक्र के लिए ∮(dQ/T) ≤ 0। चरण 2: अतः ∮(dQ/T) > 0 असंभव चक्र है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Entropy",
+          "difficulty": "Medium",
+          "source_page": 33
+        },
+        {
+          "id": 276,
+          "set": 28,
+          "question_en": "Which equation best represents the entropy of a system with two parts having entropies x and y respectively?",
+          "question_hi": "यदि किसी निकाय के दो भागों की एन्ट्रॉपी क्रमशः x और y है, तो कुल एन्ट्रॉपी s का समीकरण क्या होगा?",
+          "options": {
+            "A": {
+              "en": "s = x + y",
+              "hi": "s = x + y"
+            },
+            "B": {
+              "en": "s = x - y",
+              "hi": "s = x - y"
+            },
+            "C": {
+              "en": "s < x + y",
+              "hi": "s < x + y"
+            },
+            "D": {
+              "en": "s > x + y",
+              "hi": "s > x + y"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Entropy is an extensive (additive) property. Step 2: Total entropy is the sum of the parts: s = x + y.",
+          "explanation_hi": "चरण 1: एन्ट्रॉपी एक विस्तृत गुण है, इसलिए इसे जोड़ा जा सकता है: s = x + y।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Entropy",
+          "difficulty": "Medium",
+          "source_page": 33
+        },
+        {
+          "id": 277,
+          "set": 28,
+          "question_en": "When two gases suddenly mix with each other, the resultant entropy of the system will:",
+          "question_hi": "जब दो गैसें अचानक आपस में मिल जाती हैं, तो निकाय की परिणामी एन्ट्रॉपी:",
+          "options": {
+            "A": {
+              "en": "decrease",
+              "hi": "घटेगी"
+            },
+            "B": {
+              "en": "increase",
+              "hi": "बढ़ेगी"
+            },
+            "C": {
+              "en": "remain same",
+              "hi": "स्थिर रहेगी"
+            },
+            "D": {
+              "en": "may increase or decrease",
+              "hi": "बढ़ या घट सकती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Mixing of gases is an irreversible spontaneous process that increases molecular disorder. Step 2: Hence entropy increases.",
+          "explanation_hi": "चरण 1: गैसों का मिश्रण एक अनुत्क्रमणीय प्रक्रिया है जिससे अव्यवस्था बढ़ती है। चरण 2: इसलिए एन्ट्रॉपी बढ़ेगी।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Entropy",
+          "difficulty": "Medium",
+          "source_page": 36
+        },
+        {
+          "id": 278,
+          "set": 28,
+          "question_en": "In an isothermal process, the heat transfer is:",
+          "question_hi": "समतापी प्रक्रिया (isothermal process) में ऊष्मा अंतरण होता है:",
+          "options": {
+            "A": {
+              "en": "less than or equal to work transfer",
+              "hi": "कार्य अंतरण से कम या बराबर"
+            },
+            "B": {
+              "en": "equal to work transfer",
+              "hi": "कार्य अंतरण के बराबर"
+            },
+            "C": {
+              "en": "more than work transfer",
+              "hi": "कार्य अंतरण से अधिक"
+            },
+            "D": {
+              "en": "less than work transfer",
+              "hi": "कार्य अंतरण से कम"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For an ideal gas, ΔU = 0 at constant temperature. Step 2: From δQ = dU + δW, we get δQ = δW.",
+          "explanation_hi": "चरण 1: समतापी प्रक्रिया में ΔU = 0 होता है। चरण 2: अतः δQ = δW (कार्य अंतरण के बराबर)।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 55
+        },
+        {
+          "id": 279,
+          "set": 28,
+          "question_en": "Which of the following is true for a reversible polytropic process?",
+          "question_hi": "उत्क्रमणीय पॉलीट्रॉपिक प्रक्रिया के लिए निम्नलिखित में से कौन सा सही है?",
+          "options": {
+            "A": {
+              "en": "Temperature remains constant",
+              "hi": "तापमान स्थिर रहता है"
+            },
+            "B": {
+              "en": "Entropy remains constant",
+              "hi": "एन्ट्रॉपी स्थिर रहती है"
+            },
+            "C": {
+              "en": "Enthalpy remains constant",
+              "hi": "एन्थैल्पी स्थिर रहती है"
+            },
+            "D": {
+              "en": "Some heat transfer takes place",
+              "hi": "कुछ ऊष्मा अंतरण होता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In a polytropic process (1 < n < γ), Q = ((γ-n)/(γ-1)) W ≠ 0. Step 2: Therefore, some heat transfer takes place.",
+          "explanation_hi": "चरण 1: पॉलीट्रॉपिक प्रक्रिया में Q = ((γ-n)/(γ-1)) W ≠ 0। चरण 2: अतः कुछ ऊष्मा अंतरण होता है।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 53
+        },
+        {
+          "id": 280,
+          "set": 28,
+          "question_en": "Compressed air coming out from a punctured football:",
+          "question_hi": "पंचर हुए फुटबॉल से बाहर निकलती हुई संपीड़ित हवा:",
+          "options": {
+            "A": {
+              "en": "becomes hotter",
+              "hi": "गर्म हो जाती है"
+            },
+            "B": {
+              "en": "becomes cooler",
+              "hi": "ठंडी हो जाती है"
+            },
+            "C": {
+              "en": "remains at the same temperature",
+              "hi": "समान तापमान पर रहती है"
+            },
+            "D": {
+              "en": "depends on humidity",
+              "hi": "आर्द्रता पर निर्भर करती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Air expands rapidly as it escapes through the puncture. Step 2: Work is done at the expense of internal energy, causing the temperature to drop (air becomes cooler).",
+          "explanation_hi": "चरण 1: हवा तेजी से फैलती है जिससे आंतरिक ऊर्जा खर्च होती है। चरण 2: इसलिए हवा ठंडी हो जाती है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 47
+        }
+      ]
+    },
+    {
+      "set_number": 29,
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 281,
+          "set": 29,
+          "question_en": "Which equation correctly represents the entropy change during an isothermal process for m kg of gas?",
+          "question_hi": "m kg गैस के लिए समतापी प्रक्रिया के दौरान एन्ट्रॉपी परिवर्तन का सही समीकरण कौन सा है?",
+          "options": {
+            "A": {
+              "en": "mCv ln(T2/T1)",
+              "hi": "mCv ln(T2/T1)"
+            },
+            "B": {
+              "en": "mCp ln(T2/T1)",
+              "hi": "mCp ln(T2/T1)"
+            },
+            "C": {
+              "en": "mR ln(V2/V1)",
+              "hi": "mR ln(V2/V1)"
+            },
+            "D": {
+              "en": "mCv((n-γ)/(n-1)) ln(T2/T1)",
+              "hi": "mCv((n-γ)/(n-1)) ln(T2/T1)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: ΔS = mCv ln(T2/T1) + mR ln(V2/V1). Step 2: Since T2 = T1 (isothermal), ln(T2/T1) = 0, so ΔS = mR ln(V2/V1).",
+          "explanation_hi": "चरण 1: समतापी में T2 = T1 होने से ln(T2/T1) = 0। चरण 2: अतः ΔS = mR ln(V2/V1)।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": 282,
+          "set": 29,
+          "question_en": "Which of the following statements is INCORRECT?",
+          "question_hi": "निम्नलिखित में से कौन सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "Work is high grade energy",
+              "hi": "कार्य उच्च श्रेणी की ऊर्जा है"
+            },
+            "B": {
+              "en": "Work and heat are not equivalent forms of energies",
+              "hi": "कार्य और ऊष्मा ऊर्जा के समतुल्य रूप नहीं हैं"
+            },
+            "C": {
+              "en": "Heat is low grade energy",
+              "hi": "ऊष्मा निम्न श्रेणी की ऊर्जा है"
+            },
+            "D": {
+              "en": "Heat is high grade energy",
+              "hi": "ऊष्मा उच्च श्रेणी की ऊर्जा है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Work can be completely converted into heat (high grade). Step 2: Heat cannot be completely converted into work in a cycle (low grade).",
+          "explanation_hi": "चरण 1: कार्य उच्च श्रेणी और ऊष्मा निम्न श्रेणी की ऊर्जा है। चरण 2: इसलिए 'ऊष्मा उच्च श्रेणी की ऊर्जा है' गलत है।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 28
+        },
+        {
+          "id": 283,
+          "set": 29,
+          "question_en": "If the source temperature of a Carnot engine is increased by t and the sink temperature is decreased by t, how are the initial (η1) and final (η2) efficiencies related?",
+          "question_hi": "यदि कार्नोट इंजन के स्रोत का तापमान t बढ़ा दिया जाए और सिंक का तापमान t घटा दिया जाए, तो प्रारंभिक (η1) और नई (η2) दक्षता में क्या संबंध होगा?",
+          "options": {
+            "A": {
+              "en": "η1 > η2",
+              "hi": "η1 > η2"
+            },
+            "B": {
+              "en": "η1 < η2",
+              "hi": "η1 < η2"
+            },
+            "C": {
+              "en": "η1 = η2",
+              "hi": "η1 = η2"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: η1 = 1 - (T2/T1). Step 2: η2 = 1 - (T2 - t)/(T1 + t). Since (T2 - t)/(T1 + t) < T2/T1, we have η2 > η1 (i.e., η1 < η2).",
+          "explanation_hi": "चरण 1: (T2 - t)/(T1 + t) का मान T2/T1 से छोटा होगा। चरण 2: इसलिए नई दक्षता अधिक होगी, अर्थात् η1 < η2।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 25
+        },
+        {
+          "id": 284,
+          "set": 29,
+          "question_en": "What is the amount of maximum work that can be extracted per unit heat supply from a Carnot engine working between 100 K and 1000 K?",
+          "question_hi": "100 K और 1000 K के बीच कार्य करने वाले कार्नोट इंजन से प्रति इकाई ऊष्मा आपूर्ति पर अधिकतम कार्य कितना प्राप्त किया जा सकता है?",
+          "options": {
+            "A": {
+              "en": "0.1",
+              "hi": "0.1"
+            },
+            "B": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "C": {
+              "en": "0.9",
+              "hi": "0.9"
+            },
+            "D": {
+              "en": "0.99",
+              "hi": "0.99"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: W/QA = η = 1 - (TL/TH). Step 2: W/QA = 1 - (100/1000) = 0.9.",
+          "explanation_hi": "चरण 1: W/QA = 1 - 100/1000 = 0.9।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 27
+        },
+        {
+          "id": 285,
+          "set": 29,
+          "question_en": "In a reversible adiabatic process, which of the following does NOT change?",
+          "question_hi": "उत्क्रमणीय रुद्धोष्म प्रक्रिया के दौरान निम्नलिखित में से क्या नहीं बदलता है?",
+          "options": {
+            "A": {
+              "en": "Internal energy",
+              "hi": "आंतरिक ऊर्जा"
+            },
+            "B": {
+              "en": "Entropy",
+              "hi": "एन्ट्रॉपी"
+            },
+            "C": {
+              "en": "Enthalpy",
+              "hi": "एन्थैल्पी"
+            },
+            "D": {
+              "en": "Temperature",
+              "hi": "तापमान"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Reversible adiabatic = Isentropic. Step 2: Entropy remains constant (dS = 0).",
+          "explanation_hi": "चरण 1: उत्क्रमणीय रुद्धोष्म प्रक्रिया समएन्ट्रॉपी होती है, जिसमें एन्ट्रॉपी स्थिर रहती है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "First Law of Thermodynamics",
+          "difficulty": "Medium",
+          "source_page": 18
+        },
+        {
+          "id": 286,
+          "set": 29,
+          "question_en": "For an irreversible process, the cyclic integral of dQ/T is:",
+          "question_hi": "अनुत्क्रमणीय प्रक्रिया (irreversible process) के लिए ∮(dQ/T) का मान होता है:",
+          "options": {
+            "A": {
+              "en": "Less than zero",
+              "hi": "शून्य से कम"
+            },
+            "B": {
+              "en": "Greater than zero",
+              "hi": "शून्य से अधिक"
+            },
+            "C": {
+              "en": "Equal to zero",
+              "hi": "शून्य के बराबर"
+            },
+            "D": {
+              "en": "Any one of these",
+              "hi": "इनमें से कोई भी"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: By Clausius inequality, ∮(dQ/T) < 0 for irreversible cycles.",
+          "explanation_hi": "चरण 1: क्लॉसियस असमानता के अनुसार अनुत्क्रमणीय चक्र के लिए ∮(dQ/T) < 0 होता है।",
+          "exam_name": "RRB SSE Secunderabad",
+          "exam_year": "2014",
+          "exam_date": "21.12.2014",
+          "shift": "Red Paper",
+          "question_type": "Entropy",
+          "difficulty": "Medium",
+          "source_page": 40
+        },
+        {
+          "id": 287,
+          "set": 29,
+          "question_en": "The difference between two specific heats, Cp and Cv, for a gas represents:",
+          "question_hi": "किसी गैस की दो विशिष्ट ऊष्माओं (Cp - Cv) का अंतर क्या दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "Increase in kinetic energy of gas molecules",
+              "hi": "गतिज ऊर्जा में वृद्धि"
+            },
+            "B": {
+              "en": "Increase in potential energy of gas molecules",
+              "hi": "स्थितिज ऊर्जा में वृद्धि"
+            },
+            "C": {
+              "en": "External work done",
+              "hi": "बाह्य किया गया कार्य (External work done)"
+            },
+            "D": {
+              "en": "Increase in volume",
+              "hi": "आयतन में वृद्धि"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Cp - Cv = R = PV / T. Step 2: It represents external work done per unit mass per degree temperature rise at constant pressure.",
+          "explanation_hi": "चरण 1: Cp - Cv = R = PV/T। चरण 2: यह स्थिर दाब पर किया गया बाह्य कार्य दर्शाता है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 46
+        },
+        {
+          "id": 288,
+          "set": 29,
+          "question_en": "The universal gas constant of a gas is the product of molecular weight of the gas and:",
+          "question_hi": "सार्वभौमिक गैस नियतांक (Ru) गैस के अणुभार और किसका गुणनफल होता है?",
+          "options": {
+            "A": {
+              "en": "Gas constant",
+              "hi": "विशिष्ट गैस नियतांक (R)"
+            },
+            "B": {
+              "en": "Specific heat at constant pressure",
+              "hi": "स्थिर दाब विशिष्ट ऊष्मा"
+            },
+            "C": {
+              "en": "Specific heat at constant volume",
+              "hi": "स्थिर आयतन विशिष्ट ऊष्मा"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Ru = M × R, where M is molecular weight and R is characteristic gas constant.",
+          "explanation_hi": "चरण 1: Ru = M × R।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 46
+        },
+        {
+          "id": 289,
+          "set": 29,
+          "question_en": "If a gas or vapour is allowed to expand through a very minute aperture, the process is called:",
+          "question_hi": "यदि किसी गैस या वाष्प को बहुत छोटे छिद्र से फैलने दिया जाए, तो इस प्रक्रिया को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "free expansion",
+              "hi": "मुक्त विस्तार"
+            },
+            "B": {
+              "en": "throttling",
+              "hi": "थ्रॉटलिंग (throttling)"
+            },
+            "C": {
+              "en": "hyperbolic expansion",
+              "hi": "अतिपरवलयिक विस्तार"
+            },
+            "D": {
+              "en": "parabolic expansion",
+              "hi": "परवलयिक विस्तार"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Expansion through a narrow orifice or slightly open valve at constant enthalpy is called throttling.",
+          "explanation_hi": "चरण 1: संकरे छिद्र या आंशिक खुले वाल्व से स्थिर एन्थैल्पी पर विस्तार थ्रॉटलिंग कहलाता है।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 47
+        },
+        {
+          "id": 290,
+          "set": 29,
+          "question_en": "Gas laws are least valid in the case of:",
+          "question_hi": "गैस नियम (gas laws) निम्नलिखित में से किसके लिए सबसे कम मान्य (least valid) हैं?",
+          "options": {
+            "A": {
+              "en": "Mono-atomic gases",
+              "hi": "एकपरमाणुक गैसें"
+            },
+            "B": {
+              "en": "Real gases",
+              "hi": "वास्तविक गैसें"
+            },
+            "C": {
+              "en": "Vapours",
+              "hi": "वाष्प (Vapours)"
+            },
+            "D": {
+              "en": "Mixture of gases",
+              "hi": "गैसों का मिश्रण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Vapours are close to their condensation point and contain suspended liquid particles, violating ideal gas assumptions.",
+          "explanation_hi": "चरण 1: वाष्प में द्रव के कण होते हैं और यह संघनन बिंदु के पास होती है, इसलिए गैस नियम सबसे कम मान्य होते हैं।",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 51
+        }
+      ]
+    },
+    {
+      "set_number": 30,
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": 291,
+          "set": 30,
+          "question_en": "In a closed system, the change in internal energy equals heat transferred if the reversible process takes place at constant:",
+          "question_hi": "बंद निकाय में आंतरिक ऊर्जा में परिवर्तन स्थानांतरित ऊष्मा के बराबर होता है यदि उत्क्रमणीय प्रक्रिया किस पर हो?",
+          "options": {
+            "A": {
+              "en": "Pressure",
+              "hi": "दाब"
+            },
+            "B": {
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            "C": {
+              "en": "Volume",
+              "hi": "आयतन"
+            },
+            "D": {
+              "en": "Internal energy",
+              "hi": "आंतरिक ऊर्जा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: δQ = dU + PdV. Step 2: At constant volume (dV = 0), δQ = dU.",
+          "explanation_hi": "चरण 1: δQ = dU + PdV। चरण 2: स्थिर आयतन (dV = 0) पर δQ = dU।",
+          "exam_name": "DMRC JE / RRB Mumbai C&G SSE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 57
+        },
+        {
+          "id": 292,
+          "set": 30,
+          "question_en": "For an isochoric process, the change in entropy per unit mass is given by dS =:",
+          "question_hi": "समआयतनी (isochoric) प्रक्रिया के लिए प्रति इकाई द्रव्यमान एन्ट्रॉपी परिवर्तन dS है:",
+          "options": {
+            "A": {
+              "en": "Cv × ln(T2/T1)",
+              "hi": "Cv × ln(T2/T1)"
+            },
+            "B": {
+              "en": "R × ln(V2/V1)",
+              "hi": "R × ln(V2/V1)"
+            },
+            "C": {
+              "en": "Cp × ln(T2/T1)",
+              "hi": "Cp × ln(T2/T1)"
+            },
+            "D": {
+              "en": "0",
+              "hi": "0"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: At constant volume, dW = 0, so δQ = Cv dT. Step 2: dS = ∫(Cv dT / T) = Cv ln(T2/T1).",
+          "explanation_hi": "चरण 1: स्थिर आयतन पर δQ = Cv dT। चरण 2: ΔS = Cv ln(T2/T1)।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 58
+        },
+        {
+          "id": 293,
+          "set": 30,
+          "question_en": "Under ideal conditions, isothermal, isobaric, isochoric, and adiabatic processes are:",
+          "question_hi": "आदर्श परिस्थितियों में समतापी, समदाबी, समआयतनी और रुद्धोष्म प्रक्रियाएँ होती हैं:",
+          "options": {
+            "A": {
+              "en": "static processes",
+              "hi": "स्थैतिक प्रक्रियाएँ"
+            },
+            "B": {
+              "en": "dynamic processes",
+              "hi": "गतिक प्रक्रियाएँ"
+            },
+            "C": {
+              "en": "quasi-static processes",
+              "hi": "क्वासी-स्टैटिक प्रक्रियाएँ"
+            },
+            "D": {
+              "en": "stable processes",
+              "hi": "स्थिर प्रक्रियाएँ"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Ideal thermodynamic processes pass through a continuous sequence of equilibrium states. Step 2: Such processes are quasi-static.",
+          "explanation_hi": "चरण 1: आदर्श प्रक्रियाएँ संतुलन अवस्थाओं की श्रृंखला से गुजरती हैं, इसलिए इन्हें क्वासी-स्टैटिक कहते हैं।",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 58
+        },
+        {
+          "id": 294,
+          "set": 30,
+          "question_en": "What is the work done required for compression in a closed system when the index of compression 'n' increases?",
+          "question_hi": "बंद निकाय में संपीड़न सूचकांक 'n' का मान बढ़ने पर संपीड़न कार्य:",
+          "options": {
+            "A": {
+              "en": "increases",
+              "hi": "बढ़ता है"
+            },
+            "B": {
+              "en": "decreases",
+              "hi": "घटता है"
+            },
+            "C": {
+              "en": "remains the same",
+              "hi": "समान रहता है"
+            },
+            "D": {
+              "en": "first increases then decreases",
+              "hi": "पहले बढ़ता है फिर घटता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: On a P-V diagram, a higher 'n' gives a steeper compression curve with larger area under it. Step 2: Therefore, compression work increases.",
+          "explanation_hi": "चरण 1: n बढ़ने पर P-V वक्र अधिक खड़ी (steep) होती है और क्षेत्रफल बढ़ता है। चरण 2: इसलिए कार्य बढ़ता है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Medium",
+          "source_page": 69
+        },
+        {
+          "id": 295,
+          "set": 30,
+          "question_en": "For a minimum work compressor operating between pressures P1 and P3, the intercooler pressure P2 is given by:",
+          "question_hi": "P1 और P3 दाब सीमाओं के बीच न्यूनतम कार्य वाले कंप्रेसर के लिए इंटरकूलर दाब P2 होता है:",
+          "options": {
+            "A": {
+              "en": "√(P1 + P3)",
+              "hi": "√(P1 + P3)"
+            },
+            "B": {
+              "en": "√(P1 - P3)",
+              "hi": "√(P1 - P3)"
+            },
+            "C": {
+              "en": "√(P1 × P3)",
+              "hi": "√(P1 × P3)"
+            },
+            "D": {
+              "en": "P1 + P3",
+              "hi": "P1 + P3"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Equal pressure ratios per stage minimize work: P2/P1 = P3/P2. Step 2: Therefore, P2 = √(P1 × P3).",
+          "explanation_hi": "चरण 1: समान दाब अनुपात P2/P1 = P3/P2 से P2 = √(P1 × P3)।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Medium",
+          "source_page": 67
+        },
+        {
+          "id": 296,
+          "set": 30,
+          "question_en": "The air expanding from a very minute hole of a cycle tube into an evacuated room does work equal to:",
+          "question_hi": "साइकिल ट्यूब के बहुत छोटे छेद से निर्वात कमरे में फैलने वाली हवा द्वारा किया गया कार्य कितना होता है?",
+          "options": {
+            "A": {
+              "en": "negative",
+              "hi": "ऋणात्मक"
+            },
+            "B": {
+              "en": "positive",
+              "hi": "धनात्मक"
+            },
+            "C": {
+              "en": "zero",
+              "hi": "शून्य (zero)"
+            },
+            "D": {
+              "en": "minimum",
+              "hi": "न्यूनतम"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Expanding into an evacuated room (vacuum) is free expansion / throttling. Step 2: External pressure is zero, so work done is zero.",
+          "explanation_hi": "चरण 1: निर्वात में विस्तार (मुक्त विस्तार/थ्रॉटलिंग) के दौरान बाह्य दाब शून्य होता है, इसलिए कार्य शून्य होता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamic Processes",
+          "difficulty": "Medium",
+          "source_page": 57
+        },
+        {
+          "id": 297,
+          "set": 30,
+          "question_en": "In a centrifugal air compressor, the pressure developed depends on:",
+          "question_hi": "अपकेंद्री एयर कंप्रेसर में विकसित दाब किस पर निर्भर करता है?",
+          "options": {
+            "A": {
+              "en": "Impeller tip velocity",
+              "hi": "इम्पेलर टिप वेग"
+            },
+            "B": {
+              "en": "Inlet tip velocity",
+              "hi": "इनलेट टिप वेग"
+            },
+            "C": {
+              "en": "Compression Index",
+              "hi": "संपीड़न सूचकांक"
+            },
+            "D": {
+              "en": "All the above",
+              "hi": "उपरोक्त सभी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Pressure rise depends on blade tip speeds (impeller & inlet) and the polytropic compression index.",
+          "explanation_hi": "चरण 1: विकसित दाब इम्पेलर टिप वेग, इनलेट वेग और संपीड़न सूचकांक तीनों पर निर्भर करता है।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Air Compressor and its Cycles",
+          "difficulty": "Advanced",
+          "source_page": 67
+        },
+        {
+          "id": 298,
+          "set": 30,
+          "question_en": "According to the Kelvin-Planck statement, which mathematical inequality represents a valid heat engine cycle?",
+          "question_hi": "केल्विन-प्लैंक कथन के अनुसार कौन सा गणितीय व्यंजक सही है?",
+          "options": {
+            "A": {
+              "en": "W_cycle ≤ 0",
+              "hi": "W_cycle ≤ 0"
+            },
+            "B": {
+              "en": "W_cycle = 0",
+              "hi": "W_cycle = 0"
+            },
+            "C": {
+              "en": "W_cycle ≥ 0",
+              "hi": "W_cycle ≥ 0"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For a single-reservoir device, net work cannot be positive (PMM-2 impossible), so for a valid two-reservoir heat engine, W_cycle ≥ 0 as per PDF answer key.",
+          "explanation_hi": "चरण 1: PDF की उत्तर कुंजी के अनुसार W_cycle ≥ 0।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Second Law of Thermodynamics",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": 299,
+          "set": 30,
+          "question_en": "When wet steam undergoes adiabatic expansion, its dryness fraction:",
+          "question_hi": "जब गीली भाप (wet steam) का रुद्धोष्म विस्तार होता है, तो उसका शुष्कता अंश (dryness fraction):",
+          "options": {
+            "A": {
+              "en": "increases",
+              "hi": "बढ़ता है"
+            },
+            "B": {
+              "en": "decreases",
+              "hi": "घटता है"
+            },
+            "C": {
+              "en": "may increase or decrease",
+              "hi": "बढ़ या घट सकता है"
+            },
+            "D": {
+              "en": "remains constant",
+              "hi": "स्थिर रहता है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: If the adiabatic expansion is reversible (isentropic), dryness fraction decreases. Step 2: If it is irreversible (with friction/throttling), dryness fraction may increase.",
+          "explanation_hi": "चरण 1: उत्क्रमणीय रुद्धोष्म विस्तार में शुष्कता अंश घटता है। चरण 2: अनुत्क्रमणीय विस्तार (घर्षण) में यह बढ़ सकता है।",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Entropy",
+          "difficulty": "Advanced",
+          "source_page": 37
+        },
+        {
+          "id": 300,
+          "set": 30,
+          "question_en": "The degree of disorder when two gases are mixed is:",
+          "question_hi": "जब दो गैसों को मिलाया जाता है, तो अव्यवस्था की डिग्री (degree of disorder) होती है:",
+          "options": {
+            "A": {
+              "en": "Less than that of individual gases",
+              "hi": "अलग-अलग गैसों से कम"
+            },
+            "B": {
+              "en": "Higher than that of individual gases",
+              "hi": "अलग-अलग गैसों से अधिक"
+            },
+            "C": {
+              "en": "Unpredictable",
+              "hi": "अनिश्चित"
+            },
+            "D": {
+              "en": "Same as individual gases",
+              "hi": "अलग-अलग गैसों के समान"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Mixing increases the volume available to each gas and causes molecular collisions. Step 2: Thus disorder (entropy) increases.",
+          "explanation_hi": "चरण 1: मिश्रण से प्रत्येक गैस के लिए उपलब्ध स्थान और टक्करें बढ़ती हैं। चरण 2: इसलिए अव्यवस्था अधिक होती है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Ideal Gas and Gaseous laws",
+          "difficulty": "Medium",
+          "source_page": 42
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Air Compressor and its Cycles",
+      "Air Standard Cycle",
+      "Entropy",
+      "First Law of Thermodynamics",
+      "Ideal Gas and Gaseous laws",
+      "Second Law of Thermodynamics",
+      "Thermodynamic Processes"
+    ]
+  }
+}

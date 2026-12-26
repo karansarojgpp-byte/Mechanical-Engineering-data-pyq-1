@@ -1,0 +1,662 @@
+{
+  "title": "RRB JE/SSE Heat Transfer PYQ Bank (Part 4 - Final Sets 16-17)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(5).PDF",
+  "sets": [
+    {
+      "set_number": 16,
+      "set_title": "Set 16 - Final Radiation & Modes Review",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 151,
+          "question_en": "Which one of the following is NOT a property of a black body?",
+          "question_hi": "निम्नलिखित में से कौन सा ब्लैक बॉडी (black body) का गुण नहीं है?",
+          "options": {
+            "A": {
+              "en": "Absorptivity = 1",
+              "hi": "अवशोषकता = 1"
+            },
+            "B": {
+              "en": "Reflectivity = 0",
+              "hi": "परावर्तकता = 0"
+            },
+            "C": {
+              "en": "Transmissivity = 0",
+              "hi": "पारगम्यता = 0"
+            },
+            "D": {
+              "en": "Emissivity = 0",
+              "hi": "उत्सर्जकता = 0"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A black body absorbs all incident radiation (α = 1, ρ = 0, τ = 0). Step 2: By Kirchhoff's law, its emissivity is also maximum, i.e., ε = 1 (not 0).",
+          "explanation_hi": "Step 1: ब्लैक बॉडी के लिए α = 1, ρ = 0, τ = 0 होता है। Step 2: इसकी उत्सर्जकता ε = 1 होती है, 0 नहीं।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "27.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 24
+        },
+        {
+          "id": 152,
+          "question_en": "The ratio of the emissive power of a body to the emissive power of a black body at the same temperature is known as:",
+          "question_hi": "समान तापमान पर किसी वस्तु की उत्सर्जन शक्ति और ब्लैक बॉडी की उत्सर्जन शक्ति के अनुपात को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Absorptivity",
+              "hi": "अवशोषकता"
+            },
+            "B": {
+              "en": "Reflectivity",
+              "hi": "परावर्तकता"
+            },
+            "C": {
+              "en": "Transmissivity",
+              "hi": "पारगम्यता"
+            },
+            "D": {
+              "en": "Emissivity",
+              "hi": "उत्सर्जकता (Emissivity)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: By definition, emissivity ε = E / Eb at the same temperature and wavelength.",
+          "explanation_hi": "Step 1: परिभाषा के अनुसार ε = E / Eb को उत्सर्जकता कहते हैं।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": 153,
+          "question_en": "In radiative heat transfer, a gray surface is one:",
+          "question_hi": "विकिरण ऊष्मा स्थानांतरण में ग्रे सतह (gray surface) किसे कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Which appears gray to the eye",
+              "hi": "जो आँख को धूसर दिखती है"
+            },
+            "B": {
+              "en": "Whose emissivity is independent of wavelength",
+              "hi": "जिसकी उत्सर्जकता तरंगदैर्ध्य से स्वतंत्र होती है"
+            },
+            "C": {
+              "en": "Which has reflectivity equal to zero",
+              "hi": "जिसकी परावर्तकता शून्य होती है"
+            },
+            "D": {
+              "en": "Which appears equally bright from all directions",
+              "hi": "जो सभी दिशाओं से एक समान चमकती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A gray body has constant emissivity (0 < ε < 1) independent of wavelength.",
+          "explanation_hi": "Step 1: ग्रे सतह की उत्सर्जकता सभी तरंगदैर्ध्य के लिए समान (स्थिर) होती है।",
+          "exam_name": "RRB Malda SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": 154,
+          "question_en": "According to Stefan-Boltzmann law, the relation between the total emission from a black body per unit area and per unit time (Eb) and the absolute temperature (T) is given as:",
+          "question_hi": "स्टीफन-बोल्ट्जमैन नियम के अनुसार Eb और परम तापमान T के बीच क्या संबंध है?",
+          "options": {
+            "A": {
+              "en": "Eb ∝ T^4",
+              "hi": "Eb ∝ T^4"
+            },
+            "B": {
+              "en": "Eb ∝ T^3",
+              "hi": "Eb ∝ T^3"
+            },
+            "C": {
+              "en": "Eb ∝ T^2",
+              "hi": "Eb ∝ T^2"
+            },
+            "D": {
+              "en": "Eb ∝ T",
+              "hi": "Eb ∝ T"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Stefan-Boltzmann law gives Eb = σ * T^4, so Eb ∝ T^4.",
+          "explanation_hi": "Step 1: Eb = σ * T^4, इसलिए Eb ∝ T^4।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": 155,
+          "question_en": "The process in which heat energy is transmitted by means of electromagnetic waves is known as:",
+          "question_hi": "विद्युत चुम्बकीय तरंगों द्वारा ऊष्मा ऊर्जा के संचरण की प्रक्रिया क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Heat conduction",
+              "hi": "ऊष्मा चालन"
+            },
+            "B": {
+              "en": "Heat convection",
+              "hi": "ऊष्मा संवहन"
+            },
+            "C": {
+              "en": "Heat radiation",
+              "hi": "ऊष्मा विकिरण (Heat radiation)"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Transmission of heat energy via electromagnetic waves without requiring a medium is heat radiation.",
+          "explanation_hi": "Step 1: बिना माध्यम के विद्युत चुम्बकीय तरंगों से ऊष्मा प्रवाह विकिरण (radiation) कहलाता है।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": 156,
+          "question_en": "The material medium between the heat source and receiver is not affected during the process of heat transmission by:",
+          "question_hi": "किस प्रक्रिया में ऊष्मा स्रोत और प्राप्तकर्ता के बीच का माध्यम गर्म/प्रभावित नहीं होता है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "Conduction as well as convection",
+              "hi": "चालन और संवहन दोनों"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Radiation passes through transparent media or vacuum without heating the intervening medium.",
+          "explanation_hi": "Step 1: विकिरण बीच के पारदर्शी माध्यम को प्रभावित किए बिना आगे बढ़ता है।",
+          "exam_name": "RRB JE Allahabad",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": 157,
+          "question_en": "Radiation of a black body, in terms of its temperature, follows:",
+          "question_hi": "ब्लैक बॉडी का विकिरण तापमान के संदर्भ में किस नियम का पालन करता है?",
+          "options": {
+            "A": {
+              "en": "Newton's law of cooling",
+              "hi": "न्यूटन का शीतलन नियम"
+            },
+            "B": {
+              "en": "Planck's law",
+              "hi": "प्लैंक का नियम"
+            },
+            "C": {
+              "en": "Stefan's law",
+              "hi": "स्टीफन का नियम (Stefan's law)"
+            },
+            "D": {
+              "en": "Einstein-Bose equation",
+              "hi": "आइंस्टीन-बोस समीकरण"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Total black body emissive power follows Stefan-Boltzmann law: Eb = σT^4.",
+          "explanation_hi": "Step 1: ब्लैक बॉडी की कुल उत्सर्जन शक्ति स्टीफन के नियम (Eb = σT^4) का पालन करती है।",
+          "exam_name": "RRB SSE Secunderabad (Green paper)",
+          "exam_year": "2014",
+          "exam_date": "21.12.2014",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": 158,
+          "question_en": "Stefan-Boltzmann law is applicable for heat transfer by:",
+          "question_hi": "स्टीफन-बोल्ट्जमैन नियम किस विधि द्वारा ऊष्मा स्थानांतरण पर लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "ये सभी"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Stefan-Boltzmann law applies exclusively to radiative heat transfer.",
+          "explanation_hi": "Step 1: यह नियम केवल विकिरण (radiation) ऊष्मा स्थानांतरण पर लागू होता है।",
+          "exam_name": "RRB SSE Secunderabad (Red paper)",
+          "exam_year": "2014",
+          "exam_date": "21.12.2014",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Basic",
+          "source_page": 25
+        },
+        {
+          "id": 159,
+          "question_en": "Fourier's law of heat conduction gives the heat flow for:",
+          "question_hi": "फूरियर का ऊष्मा चालन नियम किस स्थिति के लिए ऊष्मा प्रवाह देता है?",
+          "options": {
+            "A": {
+              "en": "Irregular surface",
+              "hi": "अनियमित सतह"
+            },
+            "B": {
+              "en": "Non-uniform temperature surface",
+              "hi": "असमान तापमान सतह"
+            },
+            "C": {
+              "en": "One dimensional cases only",
+              "hi": "केवल एक-विमीय (1D) स्थिति"
+            },
+            "D": {
+              "en": "Two dimensional cases only",
+              "hi": "केवल द्वि-विमीय स्थिति"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The basic form Q = -kA(dT/dx) assumes steady-state, one-dimensional conduction.",
+          "explanation_hi": "Step 1: Q = -kA(dT/dx) मुख्य रूप से एक-विमीय (1D) चालन के लिए लागू होता है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "27.08.2015",
+          "shift": "Shift-I",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 160,
+          "question_en": "Critical radius of a hollow cylinder is defined as:",
+          "question_hi": "एक खोखले बेलन की क्रिटिकल रेडियस की परिभाषा क्या है?",
+          "options": {
+            "A": {
+              "en": "Outer radius which gives maximum heat flow",
+              "hi": "बाहरी त्रिज्या जो अधिकतम ऊष्मा प्रवाह दे"
+            },
+            "B": {
+              "en": "Outer radius which gives minimum heat flow",
+              "hi": "बाहरी त्रिज्या जो न्यूनतम ऊष्मा प्रवाह दे"
+            },
+            "C": {
+              "en": "Inner radius which gives minimum heat flow",
+              "hi": "आंतरिक त्रिज्या जो न्यूनतम ऊष्मा प्रवाह दे"
+            },
+            "D": {
+              "en": "Inner radius which gives maximum heat flow",
+              "hi": "आंतरिक त्रिज्या जो अधिकतम ऊष्मा प्रवाह दे"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: At the critical outer radius (r_cr = k/h), total thermal resistance is minimum and heat flow rate is maximum.",
+          "explanation_hi": "Step 1: क्रिटिकल बाहरी त्रिज्या पर कुल ऊष्मा प्रतिरोध न्यूनतम और ऊष्मा प्रवाह अधिकतम होता है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation",
+          "difficulty": "Basic",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "set_number": 17,
+      "set_title": "Set 17 - Final 9 Mixed PYQs (Complete PDF Coverage)",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 161,
+          "question_en": "In an automobile radiator used to cool cooling water of the engine, the mode of heat transfer between radiator body and surrounding is:",
+          "question_hi": "ऑटोमोबाइल रेडिएटर और परिवेश (हवा) के बीच ऊष्मा स्थानांतरण का मुख्य माध्यम है:",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण"
+            },
+            "D": {
+              "en": "All the above",
+              "hi": "उपरोक्त सभी"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Air flowing across the radiator fins removes heat predominantly by convection.",
+          "explanation_hi": "Step 1: रेडिएटर पर बहती हवा संवहन (convection) द्वारा ऊष्मा बाहर ले जाती है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": 162,
+          "question_en": "The unit of overall coefficient of heat transfer in MKS/metric units is:",
+          "question_hi": "MKS/मीट्रिक इकाई में ओवरऑल हीट ट्रांसफर कोएफिशिएंट की इकाई क्या है?",
+          "options": {
+            "A": {
+              "en": "kcal/m^2",
+              "hi": "kcal/m^2"
+            },
+            "B": {
+              "en": "kcal/hr°C",
+              "hi": "kcal/hr°C"
+            },
+            "C": {
+              "en": "kcal/m^2 hr °C",
+              "hi": "kcal/m^2 hr °C"
+            },
+            "D": {
+              "en": "kcal/m hr °C",
+              "hi": "kcal/m hr °C"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: U = Q / (A * ΔT). Step 2: In metric heat units, Q is kcal/hr, A is m^2, ΔT is °C, giving kcal/(m^2 hr °C).",
+          "explanation_hi": "Step 1: U = Q / (A * ΔT)। Step 2: मीट्रिक इकाई में kcal/m^2 hr °C।",
+          "exam_name": "RRB Malda SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": 163,
+          "question_en": "Stefan-Boltzmann law is expressed as:",
+          "question_hi": "स्टीफन-बोल्ट्जमैन नियम को किस सूत्र से व्यक्त किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Eb = σ T^4",
+              "hi": "Eb = σ T^4"
+            },
+            "B": {
+              "en": "Eb = σ (ΔT)^4",
+              "hi": "Eb = σ (ΔT)^4"
+            },
+            "C": {
+              "en": "Eb = σ (Δ1 T)^4",
+              "hi": "Eb = σ (Δ1 T)^4"
+            },
+            "D": {
+              "en": "Eb = σ T^1.4",
+              "hi": "Eb = σ T^1.4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For a black body per unit area, Eb = σ * T^4.",
+          "explanation_hi": "Step 1: ब्लैक बॉडी के लिए Eb = σ * T^4।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Medium",
+          "source_page": 23
+        },
+        {
+          "id": 164,
+          "question_en": "A perfect black body is one which:",
+          "question_hi": "एक आदर्श ब्लैक बॉडी (perfect black body) वह है जो:",
+          "options": {
+            "A": {
+              "en": "Is black in colour",
+              "hi": "रंग में काली होती है"
+            },
+            "B": {
+              "en": "Absorbs heat radiations of all wavelengths falling on it",
+              "hi": "अपने ऊपर पड़ने वाली सभी तरंगदैर्ध्य की ऊष्मा विकिरण अवशोषित करती है"
+            },
+            "C": {
+              "en": "Reflects all the heat radiations",
+              "hi": "सभी ऊष्मा विकिरण परावर्तित करती है"
+            },
+            "D": {
+              "en": "Transmits the heat radiations",
+              "hi": "ऊष्मा विकिरण पारित करती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A perfect black body absorbs all incident radiation regardless of wavelength or angle (α = 1, ρ = 0, τ = 0).",
+          "explanation_hi": "Step 1: आदर्श ब्लैक बॉडी सभी तरंगदैर्ध्य के विकिरण को पूरी तरह अवशोषित कर लेती है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "27.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 24
+        },
+        {
+          "id": 165,
+          "question_en": "Absorptivity of a body is equal to its emissivity:",
+          "question_hi": "किसी वस्तु की अवशोषकता (α) उसकी उत्सर्जकता (ε) के बराबर कब होती है?",
+          "options": {
+            "A": {
+              "en": "For a polished body",
+              "hi": "पॉलिश की गई वस्तु के लिए"
+            },
+            "B": {
+              "en": "Under thermal equilibrium",
+              "hi": "थर्मल संतुलन की स्थिति में"
+            },
+            "C": {
+              "en": "At one particular temperature",
+              "hi": "केवल एक विशेष तापमान पर"
+            },
+            "D": {
+              "en": "At shorter wavelengths",
+              "hi": "कम तरंगदैर्ध्य पर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Kirchhoff's law states α = ε when the body is in thermal equilibrium with its surroundings.",
+          "explanation_hi": "Step 1: किरचॉफ के नियम के अनुसार थर्मल संतुलन में α = ε होता है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "27.08.2015",
+          "shift": "Shift-I",
+          "question_type": "Radiation Laws",
+          "difficulty": "Medium",
+          "source_page": 25
+        },
+        {
+          "id": 166,
+          "question_en": "The rate of energy emission from unit surface area through unit solid angle, along a normal to the surface, is known as:",
+          "question_hi": "सतह के लंबवत इकाई क्षेत्रफल और इकाई ठोस कोण से ऊर्जा उत्सर्जन की दर को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Emissivity",
+              "hi": "उत्सर्जकता"
+            },
+            "B": {
+              "en": "Transmissivity",
+              "hi": "पारगम्यता"
+            },
+            "C": {
+              "en": "Reflectivity",
+              "hi": "परावर्तकता"
+            },
+            "D": {
+              "en": "Intensity of radiation",
+              "hi": "विकिरण की तीव्रता (Intensity of radiation)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Energy emitted per unit normal area per unit solid angle per unit time is defined as intensity of radiation.",
+          "explanation_hi": "Step 1: इसे विकिरण की तीव्रता (intensity of radiation) कहते हैं।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": 167,
+          "question_en": "Regarding nucleate boiling, which statement is selected in the PDF answer key?",
+          "question_hi": "न्यूक्लिएट बॉइलिंग (nucleate boiling) के संबंध में कौन सा कथन PDF की उत्तर कुंजी में सही दिया गया है?",
+          "options": {
+            "A": {
+              "en": "Surface temperature is greater than saturation temperature of liquid",
+              "hi": "सतह का तापमान द्रव के संतृप्ति तापमान से अधिक होता है"
+            },
+            "B": {
+              "en": "Bubbles are created at small cavities in the surface",
+              "hi": "सतह के सूक्ष्म गड्ढों में बुलबुले बनते हैं"
+            },
+            "C": {
+              "en": "The temperature is greater than that of film boiling",
+              "hi": "तापमान फिल्म बॉइलिंग से अधिक होता है"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Note — the PDF answer key explicitly marks (C), though physically nucleate boiling occurs at lower excess temperature than film boiling.",
+          "explanation_hi": "Step 1: नोट — PDF की उत्तर कुंजी में (C) दिया गया है।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Convection & Phase Change",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": 168,
+          "question_en": "Drive by wire is a technology in which:",
+          "question_hi": "ड्राइव बाय वायर (Drive by wire) एक ऐसी तकनीक है जिसमें:",
+          "options": {
+            "A": {
+              "en": "Wheels are steered with strong wires",
+              "hi": "पहिए मजबूत तारों से मुड़ते हैं"
+            },
+            "B": {
+              "en": "It reduces CO emission",
+              "hi": "CO उत्सर्जन कम होता है"
+            },
+            "C": {
+              "en": "Vehicle control system is achieved by electro-mechanical actuator",
+              "hi": "वाहन नियंत्रण इलेक्ट्रो-मैकेनिकल एक्चुएटर से होता है"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Included in the Heat Transfer PDF chapter; drive-by-wire replaces mechanical linkages with electronic/electro-mechanical actuators.",
+          "explanation_hi": "Step 1: ड्राइव बाय वायर में यांत्रिक लिंक की जगह इलेक्ट्रो-मैकेनिकल एक्चुएटर का उपयोग किया जाता है।",
+          "exam_name": "JMRC JE",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "Miscellaneous (PDF Included)",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": 169,
+          "question_en": "Stefan Boltzmann's constant value in SI units is approximately:",
+          "question_hi": "SI इकाई में स्टीफन-बोल्ट्जमैन स्थिरांक (σ) का मान लगभग कितना होता है?",
+          "options": {
+            "A": {
+              "en": "5.67 x 10^-8 W/m^2K^4",
+              "hi": "5.67 x 10^-8 W/m^2K^4"
+            },
+            "B": {
+              "en": "6.67 x 10^-11 W/m^2K^4",
+              "hi": "6.67 x 10^-11 W/m^2K^4"
+            },
+            "C": {
+              "en": "1.38 x 10^-23 W/m^2K^4",
+              "hi": "1.38 x 10^-23 W/m^2K^4"
+            },
+            "D": {
+              "en": "2.90 x 10^-3 W/m^2K^4",
+              "hi": "2.90 x 10^-3 W/m^2K^4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: From the PDF explanations, Stefan-Boltzmann constant σ = 5.67 x 10^-8 W/m^2K^4.",
+          "explanation_hi": "Step 1: PDF के अनुसार स्टीफन-बोल्ट्जमैन स्थिरांक σ = 5.67 x 10^-8 W/m^2K^4 होता है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Ist Shift",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Medium",
+          "source_page": 19
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 2,
+    "total_questions": 19,
+    "types_covered": [
+      "Conduction - Conceptual",
+      "Convection & Phase Change",
+      "Convection - Conceptual",
+      "Critical Radius & Insulation",
+      "Miscellaneous (PDF Included)",
+      "Modes of Heat Transfer",
+      "Radiation - Conceptual",
+      "Radiation Laws",
+      "Units & Dimensions"
+    ]
+  }
+}

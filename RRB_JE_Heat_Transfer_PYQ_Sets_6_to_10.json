@@ -1,0 +1,1721 @@
+{
+  "title": "RRB JE/SSE Heat Transfer PYQ Bank (Sets 6-10)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(5).PDF",
+  "sets": [
+    {
+      "set_number": 6,
+      "set_title": "Set 6 - Conduction, Insulation & Material Properties",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 51,
+          "question_en": "In water cooling, the water in the jackets obtains heat from the cylinders due to:",
+          "question_hi": "वॉटर कूलिंग में, जैकेट में मौजूद पानी को सिलेंडर से ऊष्मा किस कारण प्राप्त होती है?",
+          "options": {
+            "A": {
+              "en": "Combined convection and radiation",
+              "hi": "संयुक्त संवहन और विकिरण"
+            },
+            "B": {
+              "en": "Radiation",
+              "hi": "विकिरण"
+            },
+            "C": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "D": {
+              "en": "Convection",
+              "hi": "संवहन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Water circulates through cooling jackets around the hot cylinder walls. Step 2: Heat transfers from the hot metal surface to the moving water primarily by convection.",
+          "explanation_hi": "Step 1: पानी गर्म सिलेंडर की दीवारों के चारों ओर कूलिंग जैकेट में घूमता है। Step 2: गर्म धातु की सतह से बहते पानी में ऊष्मा संवहन (convection) द्वारा जाती है।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": 52,
+          "question_en": "The MKS unit of diffusion coefficient (thermal diffusivity) is:",
+          "question_hi": "डिफ्यूजन कोएफिशिएंट (थर्मल डिफ्यूज़िविटी) की MKS इकाई क्या है?",
+          "options": {
+            "A": {
+              "en": "m^2 s^1",
+              "hi": "m^2 s^1"
+            },
+            "B": {
+              "en": "m^2 s^-1",
+              "hi": "m^2 s^-1"
+            },
+            "C": {
+              "en": "m^2 s^2",
+              "hi": "m^2 s^2"
+            },
+            "D": {
+              "en": "m^2 s^-2",
+              "hi": "m^2 s^-2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Thermal diffusivity α = k / (ρ * Cp). Step 2: It has the same unit as kinematic viscosity, which is m^2/s or m^2 s^-1.",
+          "explanation_hi": "Step 1: थर्मल डिफ्यूज़िविटी α = k / (ρ * Cp)। Step 2: इसकी इकाई काइनेमैटिक विस्कोसिटी के बराबर m^2/s या m^2 s^-1 होती है।",
+          "exam_name": "RRB Mumbai C&G SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": 53,
+          "question_en": "Thermal diffusivity is:",
+          "question_hi": "थर्मल डिफ्यूज़िविटी (thermal diffusivity) क्या है?",
+          "options": {
+            "A": {
+              "en": "A physical property of the material",
+              "hi": "पदार्थ का एक भौतिक गुण"
+            },
+            "B": {
+              "en": "Function of temperature only",
+              "hi": "केवल तापमान का फलन"
+            },
+            "C": {
+              "en": "A dimensionless parameter",
+              "hi": "एक विमाहीन पैरामीटर"
+            },
+            "D": {
+              "en": "Useful in case of radiative heat transfer",
+              "hi": "विकिरण ऊष्मा स्थानांतरण में उपयोगी"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: α = k / (ρ * Cp) depends on thermal conductivity, density, and specific heat. Step 2: Therefore, it is a thermophysical property of the material that measures how fast heat propagates through it.",
+          "explanation_hi": "Step 1: α = k / (ρ * Cp) पदार्थ की चालकता, घनत्व और विशिष्ट ऊष्मा पर निर्भर करती है। Step 2: इसलिए यह पदार्थ का एक भौतिक गुण है जो ऊष्मा फैलने की गति बताता है।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": 54,
+          "question_en": "Unit of thermal diffusivity is:",
+          "question_hi": "थर्मल डिफ्यूज़िविटी की इकाई क्या है?",
+          "options": {
+            "A": {
+              "en": "m^2/hr",
+              "hi": "m^2/hr"
+            },
+            "B": {
+              "en": "m^2/hr°C",
+              "hi": "m^2/hr°C"
+            },
+            "C": {
+              "en": "kcal/m^2 hr",
+              "hi": "kcal/m^2 hr"
+            },
+            "D": {
+              "en": "kcal/m hr",
+              "hi": "kcal/m hr"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The dimension of thermal diffusivity is L^2 / T. Step 2: In time unit of hours, it is expressed as m^2/hr (or m^2/s in SI).",
+          "explanation_hi": "Step 1: थर्मल डिफ्यूज़िविटी की विमा L^2 / T होती है। Step 2: घंटे के रूप में इसकी इकाई m^2/hr है।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": 55,
+          "question_en": "The following has least value of thermal conductivity:",
+          "question_hi": "निम्नलिखित में से किसकी थर्मल कंडक्टिविटी सबसे कम होती है?",
+          "options": {
+            "A": {
+              "en": "Rubber",
+              "hi": "रबर"
+            },
+            "B": {
+              "en": "Air",
+              "hi": "हवा (Air)"
+            },
+            "C": {
+              "en": "Water",
+              "hi": "पानी"
+            },
+            "D": {
+              "en": "Plastic",
+              "hi": "प्लास्टिक"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Gases have widely spaced molecules compared to liquids and solids. Step 2: Air has a very low thermal conductivity (~0.024 W/mK), lower than rubber, water, and plastic.",
+          "explanation_hi": "Step 1: गैसों में अणु बहुत दूर-दूर होते हैं। Step 2: हवा की थर्मल कंडक्टिविटी (~0.024 W/mK) दिए गए सभी विकल्पों में सबसे कम है।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": 56,
+          "question_en": "Cork is a good insulator because it has:",
+          "question_hi": "कॉर्क एक अच्छा इंसुलेटर (कुचालक) क्यों होता है?",
+          "options": {
+            "A": {
+              "en": "Low density",
+              "hi": "कम घनत्व"
+            },
+            "B": {
+              "en": "Atoms colliding frequency",
+              "hi": "अणुओं की टक्कर आवृत्ति"
+            },
+            "C": {
+              "en": "Free electrons",
+              "hi": "मुक्त इलेक्ट्रॉन"
+            },
+            "D": {
+              "en": "Porous body",
+              "hi": "छिद्रयुक्त (Porous) संरचना"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Cork has a porous structure containing many tiny air pockets. Step 2: Trapped still air is a very poor conductor of heat, making cork an excellent thermal insulator.",
+          "explanation_hi": "Step 1: कॉर्क की संरचना छिद्रयुक्त (porous) होती है जिसमें हवा फंसी रहती है। Step 2: रुकी हुई हवा ऊष्मा की कुचालक होती है, इसलिए कॉर्क अच्छा इंसुलेटर है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": 57,
+          "question_en": "As per Fourier's law of heat conduction in one dimension, which is correct?",
+          "question_hi": "एक विमा (one dimension) में फूरियर के ऊष्मा चालन नियम का सही सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "-kA dT/dx",
+              "hi": "-kA dT/dx"
+            },
+            "B": {
+              "en": "kA dT/dx",
+              "hi": "kA dT/dx"
+            },
+            "C": {
+              "en": "-kA dx/dT",
+              "hi": "-kA dx/dT"
+            },
+            "D": {
+              "en": "kA dx/dT",
+              "hi": "kA dx/dT"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Heat flows in the direction of decreasing temperature. Step 2: Therefore, a negative sign is included in Fourier's law: Q = -kA (dT/dx).",
+          "explanation_hi": "Step 1: ऊष्मा उच्च तापमान से निम्न तापमान की ओर बहती है। Step 2: इसलिए फूरियर के नियम में ऋणात्मक चिन्ह आता है: Q = -kA (dT/dx)।",
+          "exam_name": "DMRC JE / Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 58,
+          "question_en": "The conduction in gases occurs due to:",
+          "question_hi": "गैसों में ऊष्मा चालन (conduction) किस कारण होता है?",
+          "options": {
+            "A": {
+              "en": "Conduction is not possible in gases",
+              "hi": "गैसों में चालन संभव नहीं है"
+            },
+            "B": {
+              "en": "Kinetic theory (molecular collisions)",
+              "hi": "गैसों का अणुगति सिद्धांत (अणुओं की टक्कर)"
+            },
+            "C": {
+              "en": "Free electrons",
+              "hi": "मुक्त इलेक्ट्रॉन"
+            },
+            "D": {
+              "en": "Lattice vibration",
+              "hi": "लैटिस कंपन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Gases lack free electrons and a fixed lattice. Step 2: Conduction in gases happens through molecular momentum transfer and collisions as explained by kinetic theory.",
+          "explanation_hi": "Step 1: गैसों में मुक्त इलेक्ट्रॉन या ठोस लैटिस नहीं होता। Step 2: गैसों में चालन अणुओं की आपसी टक्कर और गतिज ऊर्जा के आदान-प्रदान (kinetic theory) से होता है।",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 59,
+          "question_en": "Thermal conductivity of air with rise in temperature:",
+          "question_hi": "तापमान बढ़ने पर हवा की थर्मल कंडक्टिविटी पर क्या प्रभाव पड़ता है?",
+          "options": {
+            "A": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "C": {
+              "en": "Remains constant",
+              "hi": "स्थिर रहती है"
+            },
+            "D": {
+              "en": "May increase or decrease depending on temperature",
+              "hi": "तापमान के अनुसार बढ़ या घट सकती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For gases, k ∝ √(T / M). Step 2: As temperature T rises, molecular velocity and collision frequency increase, so thermal conductivity of air increases.",
+          "explanation_hi": "Step 1: गैसों के लिए k ∝ √(T / M)। Step 2: तापमान बढ़ने पर अणुओं की गति और टक्कर बढ़ती है, इसलिए हवा की थर्मल कंडक्टिविटी बढ़ती है।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Conductivity",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 60,
+          "question_en": "Metals are good heat conductors because:",
+          "question_hi": "धातुएँ ऊष्मा की अच्छी सुचालक (good conductors) क्यों होती हैं?",
+          "options": {
+            "A": {
+              "en": "Of free electrons present",
+              "hi": "मुक्त इलेक्ट्रॉनों की उपस्थिति के कारण"
+            },
+            "B": {
+              "en": "Their atoms are relatively far apart",
+              "hi": "उनके परमाणु काफी दूर होते हैं"
+            },
+            "C": {
+              "en": "Their atoms collide frequently",
+              "hi": "उनके परमाणु बार-बार टकराते हैं"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In metals, heat conduction is dominated by the rapid movement of free electrons. Step 2: Non-metals rely mainly on lattice vibrations, which are much slower.",
+          "explanation_hi": "Step 1: धातुओं में ऊष्मा चालन मुख्य रूप से मुक्त इलेक्ट्रॉनों के कारण होता है। Step 2: अधातुओं में यह केवल लैटिस कंपन से होता है जो धीमा है।",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "set_number": 7,
+      "set_title": "Set 7 - Modes, Radiation Basics & Heat Transfer Applications",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 61,
+          "question_en": "The transfer of heat by molecular collision is known as:",
+          "question_hi": "अणुओं की टक्कर (molecular collision) द्वारा ऊष्मा के स्थानांतरण को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन (Conduction)"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "None of the above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Conduction transfers heat without bulk motion of matter, via molecular collisions, lattice vibration, and free electrons. Step 2: Therefore, option (A) is correct.",
+          "explanation_hi": "Step 1: चालन में पदार्थ के कण अपनी जगह छोड़े बिना टक्कर और कंपन से ऊष्मा ट्रांसफर करते हैं। Step 2: इसलिए सही उत्तर चालन (Conduction) है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "28.08.2015",
+          "shift": "Shift-I",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": 62,
+          "question_en": "In which one of the following materials is the heat energy propagation minimum due to conduction heat transfer?",
+          "question_hi": "निम्नलिखित में से किस पदार्थ में चालन द्वारा ऊष्मा ऊर्जा का प्रसार न्यूनतम होता है?",
+          "options": {
+            "A": {
+              "en": "Lead",
+              "hi": "सीसा (Lead)"
+            },
+            "B": {
+              "en": "Copper",
+              "hi": "ताँबा (Copper)"
+            },
+            "C": {
+              "en": "Water",
+              "hi": "पानी (Water)"
+            },
+            "D": {
+              "en": "Air",
+              "hi": "हवा (Air)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Compare thermal conductivities: Copper > Lead > Water > Air. Step 2: Air has the lowest thermal conductivity, so conduction heat propagation is minimum in air.",
+          "explanation_hi": "Step 1: चालकता का क्रम: ताँबा > सीसा > पानी > हवा। Step 2: हवा में ऊष्मा का चालन सबसे कम होता है।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "03.09.2015",
+          "shift": "Shift-III",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 63,
+          "question_en": "The process of heat transfer from one particle of the body to another without the actual motion of the particle is known as:",
+          "question_hi": "कणों की वास्तविक गति के बिना एक कण से दूसरे कण में ऊष्मा स्थानांतरण की प्रक्रिया क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन (Conduction)"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Without actual motion of particles, heat moves by direct contact/vibration. Step 2: This defines conduction.",
+          "explanation_hi": "Step 1: कणों की वास्तविक गति के बिना ऊष्मा प्रवाह सीधे संपर्क या कंपन से होता है। Step 2: इसे चालन (Conduction) कहते हैं।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 64,
+          "question_en": "When heat is transferred from one particle of a hot body to another by actual motion of the heated particles, it is referred to as heat transfer by:",
+          "question_hi": "जब गर्म कणों की वास्तविक गति से ऊष्मा एक स्थान से दूसरे स्थान पर जाती है, तो इसे क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण"
+            },
+            "D": {
+              "en": "Conduction and convection",
+              "hi": "चालन और संवहन"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Actual bulk motion of heated fluid particles is the definition of convection. Step 2: Therefore, option (B) is correct.",
+          "explanation_hi": "Step 1: गर्म कणों की वास्तविक गति द्वारा ऊष्मा स्थानांतरण संवहन (Convection) कहलाता है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": 65,
+          "question_en": "Forced convection is primarily characterised by:",
+          "question_hi": "फोर्स्ड कन्वेक्शन (forced convection) की मुख्य पहचान क्या है?",
+          "options": {
+            "A": {
+              "en": "The absence of any temperature gradients in the fluid",
+              "hi": "तरल में तापमान प्रवणता का न होना"
+            },
+            "B": {
+              "en": "Heat transfer occurring solely through radiation",
+              "hi": "केवल विकिरण से ऊष्मा स्थानांतरण"
+            },
+            "C": {
+              "en": "The natural buoyancy-driven flow of the fluid",
+              "hi": "उत्प्लावन बल से प्राकृतिक प्रवाह"
+            },
+            "D": {
+              "en": "The use of external devices such as fans or pumps to move the fluid",
+              "hi": "तरल को चलाने के लिए पंखे या पंप जैसे बाहरी यंत्रों का उपयोग"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Natural convection is driven by buoyancy differences. Step 2: Forced convection uses external mechanical devices like fans, pumps, or blowers.",
+          "explanation_hi": "Step 1: नेचुरल कन्वेक्शन उत्प्लावन बल से होता है। Step 2: फोर्स्ड कन्वेक्शन में पंखे, पंप या ब्लोअर का उपयोग होता है।",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": "2025",
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 66,
+          "question_en": "The law governing the rate of heat transfer from a solid surface to a fluid is:",
+          "question_hi": "किसी ठोस सतह से तरल पदार्थ में ऊष्मा स्थानांतरण की दर किस नियम द्वारा दी जाती है?",
+          "options": {
+            "A": {
+              "en": "Newton's law of cooling",
+              "hi": "न्यूटन का शीतलन नियम"
+            },
+            "B": {
+              "en": "Fourier's law",
+              "hi": "फूरियर का नियम"
+            },
+            "C": {
+              "en": "Kirchhoff's law",
+              "hi": "किरचॉफ का नियम"
+            },
+            "D": {
+              "en": "Stefan's law",
+              "hi": "स्टीफन का नियम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Heat transfer between a solid surface and a moving fluid is convection. Step 2: Convection is governed by Newton's law of cooling: Q = hA(Ts - T∞).",
+          "explanation_hi": "Step 1: ठोस सतह और तरल के बीच ऊष्मा प्रवाह संवहन है। Step 2: इसे न्यूटन के शीतलन नियम Q = hA(Ts - T∞) से व्यक्त किया जाता है।",
+          "exam_name": "RRB Mumbai SSE / DMRC JE",
+          "exam_year": "2008 / 2013",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 17
+        },
+        {
+          "id": 67,
+          "question_en": "For an opaque body, sum of absorptivity and reflectivity is:",
+          "question_hi": "एक अपारदर्शी वस्तु (opaque body) के लिए अवशोषकता (α) और परावर्तकता (ρ) का योग होता है:",
+          "options": {
+            "A": {
+              "en": "0",
+              "hi": "0"
+            },
+            "B": {
+              "en": "1.0",
+              "hi": "1.0"
+            },
+            "C": {
+              "en": "Less than 1.0",
+              "hi": "1.0 से कम"
+            },
+            "D": {
+              "en": "Greater than 1.0",
+              "hi": "1.0 से अधिक"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In general, α + ρ + τ = 1. Step 2: For an opaque body, transmissivity τ = 0, so α + ρ = 1.0.",
+          "explanation_hi": "Step 1: सामान्यतः α + ρ + τ = 1। Step 2: अपारदर्शी वस्तु के लिए τ = 0 होता है, इसलिए α + ρ = 1.0।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": 68,
+          "question_en": "The range of emissivity (ε) in radiation is:",
+          "question_hi": "विकिरण में उत्सर्जकता (ε) की सीमा (range) क्या होती है?",
+          "options": {
+            "A": {
+              "en": "0 <= ε <= ∞",
+              "hi": "0 <= ε <= ∞"
+            },
+            "B": {
+              "en": "-∞ <= ε <= +∞",
+              "hi": "-∞ <= ε <= +∞"
+            },
+            "C": {
+              "en": "0 <= ε <= 1",
+              "hi": "0 <= ε <= 1"
+            },
+            "D": {
+              "en": "1 <= ε <= ∞",
+              "hi": "1 <= ε <= ∞"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Emissivity is the ratio of emissive power of a body to that of a black body. Step 2: Since no body emits more than a black body, 0 <= ε <= 1.",
+          "explanation_hi": "Step 1: उत्सर्जकता किसी वस्तु और ब्लैक बॉडी की उत्सर्जन शक्ति का अनुपात है। Step 2: इसलिए इसका मान 0 से 1 के बीच होता है: 0 <= ε <= 1।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": 69,
+          "question_en": "The heat transfer equation Q = σ A T^4 is called:",
+          "question_hi": "ऊष्मा स्थानांतरण समीकरण Q = σ A T^4 को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Newton's law",
+              "hi": "न्यूटन का नियम"
+            },
+            "B": {
+              "en": "Stefan-Boltzmann law",
+              "hi": "स्टीफन-बोल्ट्जमैन नियम"
+            },
+            "C": {
+              "en": "Poisson law",
+              "hi": "पॉइसन नियम"
+            },
+            "D": {
+              "en": "Fourier law",
+              "hi": "फूरियर का नियम"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Stefan-Boltzmann law states total radiation emitted by a black body is proportional to the fourth power of absolute temperature T: Q = σAT^4.",
+          "explanation_hi": "Step 1: स्टीफन-बोल्ट्जमैन नियम के अनुसार ब्लैक बॉडी से निकलने वाली कुल विकिरण ऊर्जा परम तापमान की चौथी घात के समानुपाती होती है: Q = σAT^4।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Basic",
+          "source_page": 22
+        },
+        {
+          "id": 70,
+          "question_en": "All radiations in a black body are:",
+          "question_hi": "एक ब्लैक बॉडी में पड़ने वाली सभी विकिरणें क्या होती हैं?",
+          "options": {
+            "A": {
+              "en": "Reflected",
+              "hi": "परावर्तित"
+            },
+            "B": {
+              "en": "Refracted",
+              "hi": "अपवर्तित"
+            },
+            "C": {
+              "en": "Transmitted",
+              "hi": "पारित"
+            },
+            "D": {
+              "en": "Absorbed",
+              "hi": "अवशोषित (Absorbed)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For a black body, α = 1, ρ = 0, τ = 0. Step 2: Therefore, all incident radiation is completely absorbed.",
+          "explanation_hi": "Step 1: ब्लैक बॉडी के लिए α = 1, ρ = 0, τ = 0। Step 2: इसलिए यह सभी आपतित विकिरण को अवशोषित कर लेती है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "26.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 24
+        }
+      ]
+    },
+    {
+      "set_number": 8,
+      "set_title": "Set 8 - Intermediate Concepts (Convection, Boiling, Fins & Radiation)",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 71,
+          "question_en": "Which of the following fluid flow conditions has the highest heat transfer coefficient?",
+          "question_hi": "निम्नलिखित में से किस द्रव प्रवाह स्थिति में हीट ट्रांसफर कोएफिशिएंट (h) सबसे अधिक होता है?",
+          "options": {
+            "A": {
+              "en": "Free convection in air",
+              "hi": "हवा में फ्री कन्वेक्शन"
+            },
+            "B": {
+              "en": "Forced convection in air",
+              "hi": "हवा में फोर्स्ड कन्वेक्शन"
+            },
+            "C": {
+              "en": "Free convection in water",
+              "hi": "पानी में फ्री कन्वेक्शन"
+            },
+            "D": {
+              "en": "Condensation of steam",
+              "hi": "भाप का संघनन (Condensation of steam)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Phase change processes (boiling and condensation) involve large latent heat transfer. Step 2: Condensation of steam typically has h = 2500 to 100,000 W/m^2K, much higher than free or forced convection in air/water.",
+          "explanation_hi": "Step 1: अवस्था परिवर्तन (उबालना या संघनन) में बहुत अधिक गुप्त ऊष्मा स्थानांतरित होती है। Step 2: भाप के संघनन का h मान सबसे अधिक (2500–100,000 W/m^2K) होता है।",
+          "exam_name": "RRB SSE Secunderabad",
+          "exam_year": "2015",
+          "exam_date": "01.09.2015",
+          "shift": "Shift-I",
+          "question_type": "Convection & Phase Change",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": 72,
+          "question_en": "A high value of thermal diffusivity represents:",
+          "question_hi": "थर्मल डिफ्यूज़िविटी का उच्च मान क्या दर्शाता है?",
+          "options": {
+            "A": {
+              "en": "High storage, less conduction of heat",
+              "hi": "ऊष्मा का अधिक भंडारण, कम चालन"
+            },
+            "B": {
+              "en": "Less storage, more conduction of heat",
+              "hi": "ऊष्मा का कम भंडारण, अधिक चालन"
+            },
+            "C": {
+              "en": "Always equal amount of conduction and storage",
+              "hi": "हमेशा बराबर चालन और भंडारण"
+            },
+            "D": {
+              "en": "It has no relevance",
+              "hi": "इसका कोई महत्व नहीं है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: α = k / (ρ * Cp) = (Conduction) / (Heat storage capacity). Step 2: High α means large conduction k and/or small storage capacity (ρ*Cp).",
+          "explanation_hi": "Step 1: α = k / (ρ * Cp) = चालन / ऊष्मा भंडारण क्षमता। Step 2: अधिक α का अर्थ है कम भंडारण और अधिक चालन।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": 73,
+          "question_en": "Unsteady state of heat flow occurs in:",
+          "question_hi": "अस्थायी अवस्था (unsteady state) ऊष्मा प्रवाह किसमें होता है?",
+          "options": {
+            "A": {
+              "en": "Flow of heat through insulated pipe with constant surface temperature",
+              "hi": "स्थिर सतह तापमान वाले इंसुलेटेड पाइप में"
+            },
+            "B": {
+              "en": "Flow of heat through furnace walls",
+              "hi": "भट्टी की दीवारों में"
+            },
+            "C": {
+              "en": "Annealing of castings",
+              "hi": "कास्टिंग की एनीलिंग (Annealing) में"
+            },
+            "D": {
+              "en": "Flow of heat through refrigerator walls",
+              "hi": "रेफ्रिजरेटर की दीवारों में"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In unsteady state, temperature varies with time (∂T/∂t ≠ 0). Step 2: During annealing of castings, the casting cools slowly over time, making it unsteady state heat transfer.",
+          "explanation_hi": "Step 1: अस्थायी अवस्था में तापमान समय के साथ बदलता है। Step 2: कास्टिंग की एनीलिंग में तापमान समय के साथ धीरे-धीरे बदलता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Transient Conduction",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": 74,
+          "question_en": "Temperature of steam at around 540°C can be measured by:",
+          "question_hi": "लगभग 540°C तापमान वाली भाप का तापमान किस यंत्र से मापा जा सकता है?",
+          "options": {
+            "A": {
+              "en": "Thermometer",
+              "hi": "थर्मामीटर"
+            },
+            "B": {
+              "en": "Radiation pyrometer",
+              "hi": "रेडिएशन पायरोमीटर"
+            },
+            "C": {
+              "en": "Thermistor",
+              "hi": "थर्मिस्टर"
+            },
+            "D": {
+              "en": "Thermocouple",
+              "hi": "थर्मोकपल (Thermocouple)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Steam at 540°C is above normal mercury thermometer/thermistor range. Step 2: A thermocouple (working on the Seebeck effect) is widely used to measure steam temperatures around 540°C.",
+          "explanation_hi": "Step 1: 540°C साधारण थर्मामीटर की सीमा से अधिक है। Step 2: सीबेक प्रभाव पर आधारित थर्मोकपल का उपयोग 540°C के आसपास भाप का तापमान मापने में होता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Instrumentation",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": 75,
+          "question_en": "The ratio (surface conduction resistance / internal convection resistance) — as stated in the question, actually referring to conduction resistance to convection resistance — is known as:",
+          "question_hi": "चालन प्रतिरोध और संवहन प्रतिरोध के अनुपात को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Grashof number",
+              "hi": "ग्रेशॉफ संख्या"
+            },
+            "B": {
+              "en": "Biot number",
+              "hi": "बायोट संख्या (Biot number)"
+            },
+            "C": {
+              "en": "Stanton number",
+              "hi": "स्टैंटन संख्या"
+            },
+            "D": {
+              "en": "Prandtl number",
+              "hi": "प्रांटल संख्या"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Biot number Bi = (Internal conduction resistance) / (External convection resistance) = (h * Lc) / k.",
+          "explanation_hi": "Step 1: बायोट संख्या Bi = (आंतरिक चालन प्रतिरोध) / (बाहरी संवहन प्रतिरोध) = (h * Lc) / k।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Dimensionless Numbers",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": 76,
+          "question_en": "With an increase in the thickness of insulation around a circular pipe, heat loss to surroundings due to:",
+          "question_hi": "एक गोल पाइप के चारों ओर इंसुलेशन की मोटाई बढ़ाने पर परिवेश में ऊष्मा हानि:",
+          "options": {
+            "A": {
+              "en": "Convection increases, whereas due to conduction decreases",
+              "hi": "संवहन से बढ़ती है, जबकि चालन से घटती है"
+            },
+            "B": {
+              "en": "Convection decreases, whereas due to conduction increases",
+              "hi": "संवहन से घटती है, जबकि चालन से बढ़ती है"
+            },
+            "C": {
+              "en": "Both convection and conduction decrease",
+              "hi": "संवहन और चालन दोनों से घटती है"
+            },
+            "D": {
+              "en": "Both convection and conduction increase",
+              "hi": "संवहन और चालन दोनों से बढ़ती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Increasing thickness increases conduction resistance ln(r2/r1)/(2πkL), so conduction heat transfer decreases. Step 2: Increasing outer radius increases outer surface area 2πr2L, reducing convection resistance 1/(hA), so convection increases.",
+          "explanation_hi": "Step 1: मोटाई बढ़ने से चालन प्रतिरोध बढ़ता है, इसलिए चालन घटता है। Step 2: बाहरी क्षेत्रफल बढ़ने से संवहन प्रतिरोध घटता है, इसलिए संवहन बढ़ता है।",
+          "exam_name": "RRB Bhopal TM SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": 77,
+          "question_en": "On a heat transfer surface, fins are provided in order to:",
+          "question_hi": "हीट ट्रांसफर सतह पर फिन (fins) क्यों लगाए जाते हैं?",
+          "options": {
+            "A": {
+              "en": "Increase temperature gradient so as to enhance heat transfer",
+              "hi": "तापमान प्रवणता बढ़ाने के लिए"
+            },
+            "B": {
+              "en": "Increase turbulence in flow",
+              "hi": "प्रवाह में टर्बुलेंस बढ़ाने के लिए"
+            },
+            "C": {
+              "en": "Decrease the pressure drop of the fluid",
+              "hi": "तरल का दाब पतन कम करने के लिए"
+            },
+            "D": {
+              "en": "Increase surface area to promote the rate of heat transfer",
+              "hi": "ऊष्मा स्थानांतरण की दर बढ़ाने के लिए सतह क्षेत्रफल बढ़ाने हेतु"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Convective heat transfer rate Q = hAΔT. Step 2: Fins extend the surface area A to increase heat dissipation.",
+          "explanation_hi": "Step 1: संवहन सूत्र Q = hAΔT है। Step 2: फिन सतह क्षेत्रफल A को बढ़ाकर ऊष्मा निष्कासन बढ़ाते हैं।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Fins & Extended Surfaces",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": 78,
+          "question_en": "Which dimensionless number has the significant role in forced convection?",
+          "question_hi": "फोर्स्ड कन्वेक्शन में किस विमाहीन संख्या की मुख्य भूमिका होती है?",
+          "options": {
+            "A": {
+              "en": "Mach number",
+              "hi": "मैक संख्या"
+            },
+            "B": {
+              "en": "Reynolds number",
+              "hi": "रेनॉल्ड्स संख्या"
+            },
+            "C": {
+              "en": "Prandtl number",
+              "hi": "प्रांटल संख्या"
+            },
+            "D": {
+              "en": "Peclet number",
+              "hi": "पेकलेट संख्या"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: As marked in the PDF answer key, Prandtl number (Pr = μCp/k) plays a significant role in forced convection relating momentum and thermal diffusivity.",
+          "explanation_hi": "Step 1: PDF के अनुसार फोर्स्ड कन्वेक्शन में प्रांटल संख्या (Pr = μCp/k) महत्वपूर्ण भूमिका निभाती है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Dimensionless Numbers",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": 79,
+          "question_en": "The time constant of a thermocouple is the time taken to:",
+          "question_hi": "थर्मोकपल का टाइम कांस्टेंट (time constant) वह समय है जो उसे लगता है:",
+          "options": {
+            "A": {
+              "en": "Attain the final value",
+              "hi": "अंतिम मान प्राप्त करने में"
+            },
+            "B": {
+              "en": "Attain 63.2% of the value of initial temperature difference",
+              "hi": "प्रारंभिक तापमान अंतर का 63.2% प्राप्त करने में"
+            },
+            "C": {
+              "en": "Attain 50% of initial temperature difference",
+              "hi": "प्रारंभिक तापमान अंतर का 50% प्राप्त करने में"
+            },
+            "D": {
+              "en": "Minimum time taken to record a temperature reading",
+              "hi": "रीडिंग लेने का न्यूनतम समय"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In a first-order thermal response, at t = τ, (T - T∞)/(Ti - T∞) = e^-1 ≈ 0.368. Step 2: Therefore, the thermocouple has covered 1 - 0.368 = 63.2% of the initial temperature difference.",
+          "explanation_hi": "Step 1: प्रथम-क्रम प्रतिक्रिया में t = τ पर (1 - e^-1) = 1 - 0.368 = 0.632 या 63.2% परिवर्तन पूरा होता है।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Instrumentation",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": 80,
+          "question_en": "At thermal equilibrium, the absorptivity and emissivity are:",
+          "question_hi": "थर्मल संतुलन (thermal equilibrium) में अवशोषकता (α) और उत्सर्जकता (ε) होती हैं:",
+          "options": {
+            "A": {
+              "en": "Unity",
+              "hi": "इकाई (1)"
+            },
+            "B": {
+              "en": "Zero",
+              "hi": "शून्य (0)"
+            },
+            "C": {
+              "en": "Different",
+              "hi": "अलग-अलग"
+            },
+            "D": {
+              "en": "Equal",
+              "hi": "बराबर (Equal)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: According to Kirchhoff's law of thermal radiation, at thermal equilibrium emissivity equals absorptivity (ε = α).",
+          "explanation_hi": "Step 1: किरचॉफ के नियम के अनुसार थर्मल संतुलन की स्थिति में ε = α होता है।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Medium",
+          "source_page": 22
+        }
+      ]
+    },
+    {
+      "set_number": 9,
+      "set_title": "Set 9 - Radiation Laws, Optical Properties & Boundary Layers",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 81,
+          "question_en": "The Prandtl number for a liquid, which has velocity boundary layer much thicker than thermal boundary layer, is:",
+          "question_hi": "जिस द्रव में वेलोसिटी बाउंड्री लेयर थर्मल बाउंड्री लेयर से बहुत मोटी होती है, उसकी प्रांटल संख्या (Pr) होती है:",
+          "options": {
+            "A": {
+              "en": "Pr >> 1",
+              "hi": "Pr >> 1"
+            },
+            "B": {
+              "en": "Pr << 1",
+              "hi": "Pr << 1"
+            },
+            "C": {
+              "en": "Pr = 1",
+              "hi": "Pr = 1"
+            },
+            "D": {
+              "en": "Pr = 0",
+              "hi": "Pr = 0"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Relation δ_h / δ_t = (Pr)^(1/3). Step 2: If δ_h >> δ_t, then Pr >> 1.",
+          "explanation_hi": "Step 1: सूत्र δ_h / δ_t = (Pr)^(1/3)। Step 2: यदि δ_h >> δ_t है, तो Pr >> 1 होगा।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "01.09.2015",
+          "shift": "Shift-II",
+          "question_type": "Boundary Layer Theory",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": 82,
+          "question_en": "What happens when the thickness of insulation on a pipe exceeds the critical value?",
+          "question_hi": "जब किसी पाइप पर इंसुलेशन की मोटाई क्रिटिकल मान से अधिक हो जाती है, तो क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Heat transfer rate increases",
+              "hi": "ऊष्मा स्थानांतरण दर बढ़ती है"
+            },
+            "B": {
+              "en": "Heat transfer rate decreases",
+              "hi": "ऊष्मा स्थानांतरण दर घटती है"
+            },
+            "C": {
+              "en": "Heat transfer rate remains constant",
+              "hi": "स्थिर रहती है"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Heat transfer is maximum at critical radius r_cr = k/h. Step 2: Adding insulation beyond r_cr increases total thermal resistance, so heat transfer rate decreases.",
+          "explanation_hi": "Step 1: क्रिटिकल त्रिज्या पर ऊष्मा प्रवाह अधिकतम होता है। Step 2: इससे आगे इंसुलेशन बढ़ाने पर कुल प्रतिरोध बढ़ता है और ऊष्मा दर घटती है।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": 83,
+          "question_en": "The non-dimensional number that gives the relationship between the thermal boundary layer and hydrodynamic boundary layer is:",
+          "question_hi": "थर्मल बाउंड्री लेयर और हाइड्रोडायनेमिक बाउंड्री लेयर के बीच संबंध बताने वाली विमाहीन संख्या है:",
+          "options": {
+            "A": {
+              "en": "Rayleigh number",
+              "hi": "रेले संख्या"
+            },
+            "B": {
+              "en": "Peclet number",
+              "hi": "पेकलेट संख्या"
+            },
+            "C": {
+              "en": "Grashof number",
+              "hi": "ग्रेशॉफ संख्या"
+            },
+            "D": {
+              "en": "Prandtl number",
+              "hi": "प्रांटल संख्या (Prandtl number)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: δ_h / δ_t ≈ (Pr)^(1/3). Step 2: Thus Prandtl number connects the two boundary layer thicknesses.",
+          "explanation_hi": "Step 1: δ_h / δ_t ≈ (Pr)^(1/3)। Step 2: इसलिए प्रांटल संख्या दोनों बाउंड्री लेयर को जोड़ती है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Dimensionless Numbers",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": 84,
+          "question_en": "Intensity of radiation varies with the:",
+          "question_hi": "विकिरण की तीव्रता (intensity of radiation) दूरी के साथ कैसे बदलती है?",
+          "options": {
+            "A": {
+              "en": "Square of the distance",
+              "hi": "दूरी के वर्ग के समानुपाती"
+            },
+            "B": {
+              "en": "Inverse square of the distance",
+              "hi": "दूरी के वर्ग के व्युत्क्रमानुपाती"
+            },
+            "C": {
+              "en": "Cube of the distance",
+              "hi": "दूरी के घन के समानुपाती"
+            },
+            "D": {
+              "en": "Fourth power of the distance",
+              "hi": "दूरी की चौथी घात के समानुपाती"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: By the inverse square law, radiation intensity I ∝ 1 / d^2, where d is the distance from the source.",
+          "explanation_hi": "Step 1: व्युत्क्रम वर्ग नियम के अनुसार I ∝ 1 / d^2 होती है।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Radiation Laws",
+          "difficulty": "Medium",
+          "source_page": 18
+        },
+        {
+          "id": 85,
+          "question_en": "Which non-metallic body is expected to have the highest value of emissivity?",
+          "question_hi": "निम्नलिखित में से किस अधात्विक वस्तु की उत्सर्जकता (emissivity) सबसे अधिक होती है?",
+          "options": {
+            "A": {
+              "en": "Iron oxide",
+              "hi": "आयरन ऑक्साइड"
+            },
+            "B": {
+              "en": "Carbon",
+              "hi": "कार्बन"
+            },
+            "C": {
+              "en": "Ice",
+              "hi": "बर्फ (Ice)"
+            },
+            "D": {
+              "en": "Paper",
+              "hi": "कागज"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Emissivity of ice is approximately 0.97, paper is ~0.86. Step 2: Among the given choices, ice has the highest emissivity.",
+          "explanation_hi": "Step 1: बर्फ की उत्सर्जकता लगभग 0.97 होती है जो दिए गए विकल्पों में सबसे अधिक है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": 86,
+          "question_en": "Which surface will have the least emissivity?",
+          "question_hi": "निम्नलिखित में से किस सतह की उत्सर्जकता (emissivity) सबसे कम होगी?",
+          "options": {
+            "A": {
+              "en": "Smooth glass",
+              "hi": "चिकना काँच"
+            },
+            "B": {
+              "en": "Plaster",
+              "hi": "प्लास्टर"
+            },
+            "C": {
+              "en": "Aluminium foil",
+              "hi": "एल्यूमीनियम फ़ॉइल"
+            },
+            "D": {
+              "en": "Concrete",
+              "hi": "कंक्रीट"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Polished metals reflect most thermal radiation and emit very little. Step 2: Aluminium foil has an emissivity around 0.04, much lower than glass, plaster, or concrete.",
+          "explanation_hi": "Step 1: चमकदार धातुएँ अधिकांश विकिरण परावर्तित कर देती हैं। Step 2: एल्यूमीनियम फ़ॉइल की उत्सर्जकता केवल ~0.04 होती है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": 87,
+          "question_en": "According to Wien's displacement law, the wavelength corresponding to maximum energy varies with absolute temperature T as:",
+          "question_hi": "वीन के विस्थापन नियम के अनुसार अधिकतम ऊर्जा के संगत तरंगदैर्ध्य (λm) परम तापमान T के साथ कैसे बदलती है?",
+          "options": {
+            "A": {
+              "en": "T^-1",
+              "hi": "T^-1"
+            },
+            "B": {
+              "en": "T^2",
+              "hi": "T^2"
+            },
+            "C": {
+              "en": "T^3",
+              "hi": "T^3"
+            },
+            "D": {
+              "en": "T^4",
+              "hi": "T^4"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Wien's displacement law states λm * T = b (constant). Step 2: Therefore, λm ∝ 1/T = T^-1.",
+          "explanation_hi": "Step 1: λm * T = स्थिरांक। Step 2: इसलिए λm ∝ T^-1।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": 88,
+          "question_en": "Fraction of radiative energy leaving one surface that strikes the other surface is called:",
+          "question_hi": "एक सतह से निकलने वाली विकिरण ऊर्जा का वह अंश जो दूसरी सतह से टकराता है, कहलाता है:",
+          "options": {
+            "A": {
+              "en": "Radiative flux",
+              "hi": "रेडिएटिव फ्लक्स"
+            },
+            "B": {
+              "en": "Emission power of the first surface",
+              "hi": "पहली सतह की उत्सर्जन शक्ति"
+            },
+            "C": {
+              "en": "View factor",
+              "hi": "व्यू फैक्टर (View factor)"
+            },
+            "D": {
+              "en": "Re-radiation flux",
+              "hi": "री-रेडिएशन फ्लक्स"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: This geometric fraction is known as the view factor, shape factor, or configuration factor.",
+          "explanation_hi": "Step 1: इस ज्यामितीय अंश को व्यू फैक्टर (या शेप फैक्टर) कहा जाता है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "16.09.2015",
+          "shift": "Shift-III",
+          "question_type": "Shape Factor - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 24
+        },
+        {
+          "id": 89,
+          "question_en": "Standard value of the solar constant is:",
+          "question_hi": "सोलर कांस्टेंट (solar constant) का मानक मान क्या है?",
+          "options": {
+            "A": {
+              "en": "1353 W/m^2",
+              "hi": "1353 W/m^2"
+            },
+            "B": {
+              "en": "1353 kW/m^2",
+              "hi": "1353 kW/m^2"
+            },
+            "C": {
+              "en": "1000 W/m^2",
+              "hi": "1000 W/m^2"
+            },
+            "D": {
+              "en": "1353 MW/m^2",
+              "hi": "1353 MW/m^2"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: The standard solar constant just outside Earth's atmosphere is 1353 W/m^2 (1.353 kW/m^2).",
+          "explanation_hi": "Step 1: पृथ्वी के वायुमंडल के ठीक बाहर सोलर कांस्टेंट का मानक मान 1353 W/m^2 है।",
+          "exam_name": "RRB SSE Secunderabad",
+          "exam_year": "2015",
+          "exam_date": "01.09.2015",
+          "shift": "Shift-I",
+          "question_type": "Solar Radiation",
+          "difficulty": "Medium",
+          "source_page": 25
+        },
+        {
+          "id": 90,
+          "question_en": "Intensity of radiation at a surface in perpendicular direction is equal to:",
+          "question_hi": "किसी सतह पर लंबवत दिशा में विकिरण की तीव्रता (I) किसके बराबर होती है?",
+          "options": {
+            "A": {
+              "en": "Product of emissivity of surface and 1/π",
+              "hi": "उत्सर्जकता और 1/π का गुणनफल"
+            },
+            "B": {
+              "en": "Product of emissivity of surface and π",
+              "hi": "उत्सर्जकता और π का गुणनफल"
+            },
+            "C": {
+              "en": "Product of emissive power of surface and 1/π",
+              "hi": "उत्सर्जन शक्ति और 1/π का गुणनफल"
+            },
+            "D": {
+              "en": "Product of emissive power of surface and π",
+              "hi": "उत्सर्जन शक्ति और π का गुणनफल"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For a diffuse surface, hemispherical emissive power Eb = π * I. Step 2: Therefore, I = Eb * (1/π).",
+          "explanation_hi": "Step 1: Eb = π * I। Step 2: इसलिए I = Eb * (1/π)।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "30.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Radiation Laws",
+          "difficulty": "Medium",
+          "source_page": 24
+        }
+      ]
+    },
+    {
+      "set_number": 10,
+      "set_title": "Set 10 - Advanced Analysis, Radiation Ratios & Analytical Problems",
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": 91,
+          "question_en": "In a cylinder under steady state conduction with uniform heat generation, the temperature gradient at half the radius location will be:",
+          "question_hi": "एकसमान ऊष्मा उत्पादन वाले बेलन में स्टेडी स्टेट चालन के दौरान आधी त्रिज्या (R/2) पर तापमान प्रवणता (dT/dr) सतह की तुलना में कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "One half of that at surface",
+              "hi": "सतह पर मान का आधा"
+            },
+            "B": {
+              "en": "One fourth of that at surface",
+              "hi": "सतह पर मान का एक-चौथाई"
+            },
+            "C": {
+              "en": "Twice that at surface",
+              "hi": "सतह पर मान का दोगुना"
+            },
+            "D": {
+              "en": "Four times that at surface",
+              "hi": "सतह पर मान का चार गुना"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Heat generated = heat conducted radially: q * πr^2 * L = -k * (2πrL) * (dT/dr). Step 2: dT/dr = -qr / (2k), which is directly proportional to radius r. Step 3: At r = R/2, temperature gradient is half of that at r = R.",
+          "explanation_hi": "Step 1: dT/dr = -qr / (2k), जो त्रिज्या r के समानुपाती है। Step 2: r = R/2 पर यह सतह (r = R) के मान का आधा होगा।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Conduction with Heat Generation",
+          "difficulty": "Advanced",
+          "source_page": 4
+        },
+        {
+          "id": 92,
+          "question_en": "Two balls of same material and finish have their diameters in the ratio of 2:1 and both are heated to same temperature and allowed to cool by radiation. Rate of cooling by big ball as compared to smaller one will be in the ratio of:",
+          "question_hi": "समान पदार्थ की दो गेंदों के व्यास का अनुपात 2:1 है। दोनों को समान तापमान तक गर्म करके विकिरण द्वारा ठंडा किया जाता है। बड़ी और छोटी गेंद के ऊष्मा हानि दर (Q1/Q2) का अनुपात क्या होगा?",
+          "options": {
+            "A": {
+              "en": "2:1",
+              "hi": "2:1"
+            },
+            "B": {
+              "en": "1:2",
+              "hi": "1:2"
+            },
+            "C": {
+              "en": "4:1",
+              "hi": "4:1"
+            },
+            "D": {
+              "en": "1:4",
+              "hi": "1:4"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By Stefan-Boltzmann law, Q = εσAT^4. Since material, finish, and temperature are same, Q ∝ A ∝ d^2. Step 2: Q1/Q2 = (d1/d2)^2 = (2/1)^2 = 4/1.",
+          "explanation_hi": "Step 1: Q = εσAT^4 => Q ∝ A ∝ d^2। Step 2: Q1/Q2 = (2/1)^2 = 4:1।",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 19
+        },
+        {
+          "id": 93,
+          "question_en": "Assuming the Sun to be a black body emitting radiation with maximum intensity at wavelength 4753 Å, the surface temperature of the sun will be:",
+          "question_hi": "यदि सूर्य को ब्लैक बॉडी माना जाए जो 4753 Å तरंगदैर्ध्य पर अधिकतम तीव्रता से विकिरण उत्सर्जित करता है, तो सूर्य की सतह का तापमान कितना होगा?",
+          "options": {
+            "A": {
+              "en": "491.4 K",
+              "hi": "491.4 K"
+            },
+            "B": {
+              "en": "6100 K",
+              "hi": "6100 K"
+            },
+            "C": {
+              "en": "49140 K",
+              "hi": "49140 K"
+            },
+            "D": {
+              "en": "491.4°C",
+              "hi": "491.4°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Wien's law: λm * T = b = 2.9 * 10^-3 m·K. Step 2: T = (2.9 * 10^-3) / (4753 * 10^-10) ≈ 6101 K ≈ 6100 K.",
+          "explanation_hi": "Step 1: T = b / λm = (2.9 * 10^-3) / (4753 * 10^-10)। Step 2: हल करने पर T ≈ 6100 K।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Wien's Displacement Law - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": 94,
+          "question_en": "In radiation, heat transfers between infinitely long parallel plates. If a higher emissivity radiation shield compared to the plates is used, then heat transfer between the plates would:",
+          "question_hi": "दो अनंत समानांतर प्लेटों के बीच यदि प्लेटों से अधिक उत्सर्जकता वाली रेडिएशन शील्ड रखी जाए, तो ऊष्मा स्थानांतरण पर क्या प्रभाव पड़ेगा?",
+          "options": {
+            "A": {
+              "en": "Decreases and then increases",
+              "hi": "पहले घटता है फिर बढ़ता है"
+            },
+            "B": {
+              "en": "Increases and then decreases",
+              "hi": "पहले बढ़ता है फिर घटता है"
+            },
+            "C": {
+              "en": "Decrease",
+              "hi": "घटेगा (Decrease)"
+            },
+            "D": {
+              "en": "Remain same irrespective of emissivity of the shield",
+              "hi": "समान रहेगा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Adding any radiation shield inserts additional thermal resistances in series, so overall radiation heat transfer decreases.",
+          "explanation_hi": "Step 1: दो प्लेटों के बीच कोई भी शील्ड लगाने से अतिरिक्त ऊष्मा प्रतिरोध जुड़ जाते हैं, इसलिए ऊष्मा स्थानांतरण हमेशा घटता है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Shield - Conceptual",
+          "difficulty": "Advanced",
+          "source_page": 19
+        },
+        {
+          "id": 95,
+          "question_en": "The heat transfer by conduction through a hollow cylindrical pipe is given by the relation:",
+          "question_hi": "एक खोखले बेलनाकार पाइप से चालन द्वारा ऊष्मा स्थानांतरण का सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "Q = πLk(T1 - T2) / ln(A2/A1)",
+              "hi": "Q = πLk(T1 - T2) / ln(A2/A1)"
+            },
+            "B": {
+              "en": "Q = 2πkL(T1 - T2) / ln(r2/r1)",
+              "hi": "Q = 2πkL(T1 - T2) / ln(r2/r1)"
+            },
+            "C": {
+              "en": "Q = 2πkL / (T1 - T2)",
+              "hi": "Q = 2πkL / (T1 - T2)"
+            },
+            "D": {
+              "en": "Q = 4πkr1r2(T1 - T2) / (r2 - r1)",
+              "hi": "Q = 4πkr1r2(T1 - T2) / (r2 - r1)"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Integrating Fourier's law radially from r1 to r2 for a cylinder gives Q = 2πkL(T1 - T2) / ln(r2/r1).",
+          "explanation_hi": "Step 1: बेलन के लिए फूरियर नियम का समाकलन करने पर Q = 2πkL(T1 - T2) / ln(r2/r1) मिलता है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Cylinder Conduction - Derivation",
+          "difficulty": "Advanced",
+          "source_page": 10
+        },
+        {
+          "id": 96,
+          "question_en": "Two insulating materials of thermal conductivity k and 2k are available for lagging a pipe carrying a hot fluid. If the radial thickness of each material is the same:",
+          "question_hi": "गर्म तरल ले जा रहे पाइप पर इंसुलेशन के लिए k और 2k चालकता वाले दो पदार्थ हैं। यदि दोनों की मोटाई बराबर हो, तो:",
+          "options": {
+            "A": {
+              "en": "Higher k should be used for inner layer and lower k for outer",
+              "hi": "अधिक k वाला अंदर और कम k वाला बाहर"
+            },
+            "B": {
+              "en": "Lower k should be used for inner layer and higher k for outer",
+              "hi": "कम k वाला अंदर और अधिक k वाला बाहर"
+            },
+            "C": {
+              "en": "Sequence is immaterial",
+              "hi": "क्रम का कोई फर्क नहीं पड़ता"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Since cylindrical thermal resistance contains ln(r2/r1)/k, the inner layer has a larger ratio ln((r+t)/r) than the outer layer. Step 2: Placing lower k inside maximizes total resistance and minimizes heat loss.",
+          "explanation_hi": "Step 1: बेलनाकार प्रतिरोध में अंदर की परत के लिए ln(r2/r1) बड़ा होता है। Step 2: कम चालकता (k) वाले पदार्थ को अंदर रखने से कुल प्रतिरोध अधिकतम और ऊष्मा हानि न्यूनतम होती है।",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation",
+          "difficulty": "Advanced",
+          "source_page": 9
+        },
+        {
+          "id": 97,
+          "question_en": "The rate of heat transfer through a hollow cylinder of inner and outer radii r1 and r2, respectively, depends on:",
+          "question_hi": "आंतरिक त्रिज्या r1 और बाहरी त्रिज्या r2 वाले खोखले बेलन से ऊष्मा स्थानांतरण की दर किस पर निर्भर करती है?",
+          "options": {
+            "A": {
+              "en": "Difference of radii (r2 - r1)",
+              "hi": "त्रिज्याओं के अंतर (r2 - r1) पर"
+            },
+            "B": {
+              "en": "Sum of radii (r2 + r1)",
+              "hi": "त्रिज्याओं के योग (r2 + r1) पर"
+            },
+            "C": {
+              "en": "Product of radii (r1 * r2)",
+              "hi": "त्रिज्याओं के गुणनफल पर"
+            },
+            "D": {
+              "en": "Ratio of radii (r2 / r1)",
+              "hi": "त्रिज्याओं के अनुपात (r2 / r1) पर"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Q = 2πkL(T1 - T2) / ln(r2/r1). Step 2: Thus it depends on the ratio of radii (r2/r1).",
+          "explanation_hi": "Step 1: सूत्र Q = 2πkL(T1 - T2) / ln(r2/r1) से यह स्पष्ट है कि यह अनुपात (r2/r1) पर निर्भर करता है।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Cylinder Conduction - Conceptual",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": 98,
+          "question_en": "Addition of a fin to the surface increases the heat transfer if √(hA / kP) is:",
+          "question_hi": "किसी सतह पर फिन लगाने से ऊष्मा स्थानांतरण तब बढ़ता है जब √(hA / kP) का मान हो:",
+          "options": {
+            "A": {
+              "en": "Equal to one",
+              "hi": "1 के बराबर"
+            },
+            "B": {
+              "en": "Greater than one",
+              "hi": "1 से अधिक"
+            },
+            "C": {
+              "en": "Less than one",
+              "hi": "1 से कम"
+            },
+            "D": {
+              "en": "Greater than one but less than two",
+              "hi": "1 और 2 के बीच"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Fin effectiveness ε = √(kP / hA). Step 2: Adding a fin is useful only when ε > 1, which means √(hA / kP) < 1.",
+          "explanation_hi": "Step 1: फिन प्रभावशीलता ε = √(kP / hA)। Step 2: ε > 1 होने के लिए √(hA / kP) < 1 होना चाहिए।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Fins & Extended Surfaces",
+          "difficulty": "Advanced",
+          "source_page": 17
+        },
+        {
+          "id": 99,
+          "question_en": "A 100 W electric bulb was switched on in a 2.5 m x 3 m x 3 m size thermally insulated room having a temperature of 20°C. The room temperature at the end of 24 hours will be nearly:",
+          "question_hi": "20°C तापमान वाले 2.5 m x 3 m x 3 m के थर्मली इंसुलेटेड कमरे में 100 W का बल्ब जलाया जाता है। 24 घंटे बाद कमरे का तापमान लगभग क्या होगा?",
+          "options": {
+            "A": {
+              "en": "321°C",
+              "hi": "321°C"
+            },
+            "B": {
+              "en": "341°C",
+              "hi": "341°C"
+            },
+            "C": {
+              "en": "450°C",
+              "hi": "450°C"
+            },
+            "D": {
+              "en": "470°C",
+              "hi": "470°C"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Total heat Q = 100 W * 24 * 3600 s = 8,640 kJ. Step 2: Volume = 2.5 * 3 * 3 = 22.5 m^3. Mass m = 22.5 * 1.29 = 29.025 kg. Step 3: Q = m * Cp * ΔT => 8640 = 29.025 * 1.005 * ΔT => ΔT ≈ 296°C (PDF uses 1.028 => 297.7°C). Step 4: Final T ≈ 20 + 298 ≈ 318–321°C.",
+          "explanation_hi": "Step 1: कुल ऊष्मा Q = 100 * 24 * 3600 = 8640 kJ। Step 2: हवा का द्रव्यमान m = 22.5 * 1.29 = 29.025 kg। Step 3: ΔT ≈ 298°C। Step 4: अंतिम तापमान ≈ 318–321°C।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Energy Balance - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": 100,
+          "question_en": "The peak frequency at which energy is radiated from a blackbody radiator is dependent on:",
+          "question_hi": "ब्लैकबॉडी रेडिएटर से ऊर्जा उत्सर्जन की पीक फ़्रीक्वेंसी किस पर निर्भर करती है?",
+          "options": {
+            "A": {
+              "en": "Color",
+              "hi": "रंग"
+            },
+            "B": {
+              "en": "Distance",
+              "hi": "दूरी"
+            },
+            "C": {
+              "en": "Intensity",
+              "hi": "तीव्रता"
+            },
+            "D": {
+              "en": "Temperature",
+              "hi": "तापमान (Temperature)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: By Wien's displacement law, peak wavelength (and therefore peak frequency) depends solely on the absolute temperature T of the blackbody.",
+          "explanation_hi": "Step 1: वीन के विस्थापन नियम के अनुसार अधिकतम ऊर्जा की तरंगदैर्ध्य/फ़्रीक्वेंसी केवल ब्लैकबॉडी के तापमान पर निर्भर करती है।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "02.09.2015",
+          "shift": "Shift-II",
+          "question_type": "Radiation Laws",
+          "difficulty": "Advanced",
+          "source_page": 25
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Boundary Layer Theory",
+      "Conduction - Conceptual",
+      "Conduction with Heat Generation",
+      "Convection & Phase Change",
+      "Convection - Conceptual",
+      "Critical Radius & Insulation",
+      "Cylinder Conduction - Conceptual",
+      "Cylinder Conduction - Derivation",
+      "Dimensionless Numbers",
+      "Energy Balance - Numerical",
+      "Fins & Extended Surfaces",
+      "Instrumentation",
+      "Modes of Heat Transfer",
+      "Radiation - Conceptual",
+      "Radiation - Numerical",
+      "Radiation Laws",
+      "Radiation Shield - Conceptual",
+      "Shape Factor - Conceptual",
+      "Solar Radiation",
+      "Thermal Conductivity",
+      "Thermal Diffusivity",
+      "Transient Conduction",
+      "Units & Dimensions",
+      "Wien's Displacement Law - Numerical"
+    ]
+  }
+}

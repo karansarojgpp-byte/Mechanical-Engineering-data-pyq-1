@@ -1,0 +1,1724 @@
+{
+  "title": "RRB JE/SSE Heat Transfer PYQ Bank (Sets 1-5)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(5).PDF",
+  "sets": [
+    {
+      "set_number": 1,
+      "set_title": "Set 1 - Basic Concepts & Units (Conduction, Convection, Radiation)",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 1,
+          "question_en": "Which of the following materials is likely to have the highest thermal conductivity?",
+          "question_hi": "निम्नलिखित में से किस पदार्थ की थर्मल कंडक्टिविटी (ऊष्मा चालकता) सबसे अधिक होने की संभावना है?",
+          "options": {
+            "A": {
+              "en": "Aluminium",
+              "hi": "एल्यूमीनियम"
+            },
+            "B": {
+              "en": "Rubber",
+              "hi": "रबर"
+            },
+            "C": {
+              "en": "Air",
+              "hi": "हवा"
+            },
+            "D": {
+              "en": "Wood",
+              "hi": "लकड़ी"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Compare the given materials (metal vs non-metals/insulators). Step 2: Metals have free electrons that transfer heat very efficiently. Step 3: Aluminium is a metal, whereas rubber, air, and wood are thermal insulators. Therefore, Aluminium has the highest thermal conductivity.",
+          "explanation_hi": "Step 1: दिए गए पदार्थों की तुलना करें (धातु बनाम अधातु/इंसुलेटर)। Step 2: धातुओं में मुक्त इलेक्ट्रॉन होते हैं जो ऊष्मा को बहुत तेज़ी से ट्रांसफर करते हैं। Step 3: एल्यूमीनियम एक धातु है, जबकि रबर, हवा और लकड़ी ऊष्मा के कुचालक हैं। इसलिए एल्यूमीनियम की थर्मल कंडक्टिविटी सबसे अधिक होती है।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": 2,
+          "question_en": "The unit of overall coefficient of heat transfer is:",
+          "question_hi": "ओवरऑल हीट ट्रांसफर कोएफिशिएंट (U) की इकाई (unit) क्या है?",
+          "options": {
+            "A": {
+              "en": "W/m^2K",
+              "hi": "W/m^2K"
+            },
+            "B": {
+              "en": "W/m^2",
+              "hi": "W/m^2"
+            },
+            "C": {
+              "en": "W/mK",
+              "hi": "W/mK"
+            },
+            "D": {
+              "en": "W/m",
+              "hi": "W/m"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Use the overall heat transfer formula Q = U * A * ΔT. Step 2: Rearrange for U: U = Q / (A * ΔT). Step 3: Substitute SI units: W / (m^2 * K) = W/m^2K.",
+          "explanation_hi": "Step 1: सूत्र Q = U * A * ΔT का उपयोग करें। Step 2: U के लिए लिखें: U = Q / (A * ΔT)। Step 3: SI इकाइयाँ रखें: W / (m^2 * K) = W/m^2K।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": 3,
+          "question_en": "Unit of thermal conductivity in SI unit is:",
+          "question_hi": "SI पद्धति में थर्मल कंडक्टिविटी (k) की इकाई क्या है?",
+          "options": {
+            "A": {
+              "en": "J/m/s",
+              "hi": "J/m/s"
+            },
+            "B": {
+              "en": "W/m^2F",
+              "hi": "W/m^2F"
+            },
+            "C": {
+              "en": "W/mK",
+              "hi": "W/mK"
+            },
+            "D": {
+              "en": "J/°C",
+              "hi": "J/°C"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By Fourier's Law, Q = -k * A * (dT/dx). Step 2: Solve for k: k = Q * dx / (A * dT). Step 3: Put SI units: (W * m) / (m^2 * K) = W/mK.",
+          "explanation_hi": "Step 1: फूरियर के नियम से Q = -k * A * (dT/dx)। Step 2: k = Q * dx / (A * dT)। Step 3: SI इकाइयाँ रखें: (W * m) / (m^2 * K) = W/mK।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "26.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": 4,
+          "question_en": "The thermal diffusivity is given by the expression [k - thermal conductivity, ρ - density, Cp - specific heat capacity, μ - dynamic viscosity]:",
+          "question_hi": "थर्मल डिफ्यूज़िविटी (α) का सूत्र क्या होता है [k - थर्मल कंडक्टिविटी, ρ - घनत्व, Cp - विशिष्ट ऊष्मा, μ - डायनेमिक विस्कोसिटी]?",
+          "options": {
+            "A": {
+              "en": "(μ * Cp) / k",
+              "hi": "(μ * Cp) / k"
+            },
+            "B": {
+              "en": "k / (μ * Cp)",
+              "hi": "k / (μ * Cp)"
+            },
+            "C": {
+              "en": "k / (ρ * Cp)",
+              "hi": "k / (ρ * Cp)"
+            },
+            "D": {
+              "en": "ε * T",
+              "hi": "ε * T"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Thermal diffusivity α is defined as the ratio of heat conducted to heat stored per unit volume. Step 2: Therefore, α = k / (ρ * Cp), with SI unit m^2/s.",
+          "explanation_hi": "Step 1: थर्मल डिफ्यूज़िविटी (α) प्रति इकाई आयतन में चालित ऊष्मा और संग्रहित ऊष्मा का अनुपात है। Step 2: इसलिए α = k / (ρ * Cp), और इसकी SI इकाई m^2/s होती है।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": 5,
+          "question_en": "The heat flow through solids only by:",
+          "question_hi": "ठोस पदार्थों (solids) में ऊष्मा का प्रवाह केवल किस माध्यम से होता है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन (Conduction)"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "Does not flow",
+              "hi": "प्रवाहित नहीं होता"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In solids, molecules are fixed in place and cannot move freely for bulk mixing (convection). Step 2: Heat transfers through molecular vibrations and free electrons, which is conduction.",
+          "explanation_hi": "Step 1: ठोस में अणु अपनी जगह पर बंधे होते हैं, इसलिए वे संवहन (convection) की तरह घूम नहीं सकते। Step 2: ठोस में ऊष्मा अणुओं के कंपन और मुक्त इलेक्ट्रॉनों से आगे बढ़ती है, जिसे चालन (conduction) कहते हैं।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "27.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 6,
+          "question_en": "Which of the following is not a method of heat transfer?",
+          "question_hi": "निम्नलिखित में से कौन सी ऊष्मा स्थानांतरण (heat transfer) की विधि नहीं है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन (Conduction)"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Condensation",
+              "hi": "संघनन (Condensation)"
+            },
+            "D": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: There are three fundamental modes of heat transfer: conduction, convection, and radiation. Step 2: Condensation is a phase change process (vapor to liquid), not a basic mode of heat transfer.",
+          "explanation_hi": "Step 1: ऊष्मा स्थानांतरण की केवल तीन मुख्य विधियाँ हैं: चालन, संवहन और विकिरण। Step 2: संघनन (condensation) एक अवस्था परिवर्तन (phase change) की प्रक्रिया है, ऊष्मा स्थानांतरण की मुख्य विधि नहीं है।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "02.09.2015",
+          "shift": "Shift-III",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 7,
+          "question_en": "Heat transfer in liquid and gases takes place by:",
+          "question_hi": "द्रव और गैसों में ऊष्मा का स्थानांतरण मुख्य रूप से किस विधि से होता है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन (Conduction)"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन (Convection)"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "Conduction and convection both",
+              "hi": "चालन और संवहन दोनों"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Liquids and gases are fluids where particles can physically move. Step 2: Bulk movement of warmer and cooler fluid portions transfers heat by convection.",
+          "explanation_hi": "Step 1: द्रव और गैसें तरल (fluid) होते हैं जिनमें कण आसानी से एक जगह से दूसरी जगह जा सकते हैं। Step 2: गर्म और ठंडे कणों के वास्तविक मिश्रण से ऊष्मा का प्रवाह संवहन (convection) कहलाता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": 8,
+          "question_en": "What is the primary mechanism by which thermal radiation transfers energy?",
+          "question_hi": "थर्मल रेडिएशन (विकिरण) द्वारा ऊर्जा स्थानांतरित करने का मुख्य माध्यम क्या है?",
+          "options": {
+            "A": {
+              "en": "Convection due to fluid motion",
+              "hi": "तरल गति के कारण संवहन"
+            },
+            "B": {
+              "en": "Direct transfer via physical contact",
+              "hi": "सीधे संपर्क द्वारा स्थानांतरण"
+            },
+            "C": {
+              "en": "Conduction through molecular collisions",
+              "hi": "अणुओं की टक्कर से चालन"
+            },
+            "D": {
+              "en": "Electromagnetic waves",
+              "hi": "विद्युत चुम्बकीय तरंगें (Electromagnetic waves)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Radiation does not need any material medium. Step 2: It transfers thermal energy through electromagnetic waves, even in a vacuum.",
+          "explanation_hi": "Step 1: विकिरण (radiation) के लिए किसी भौतिक माध्यम की आवश्यकता नहीं होती। Step 2: यह निर्वात (vacuum) में भी विद्युत चुम्बकीय तरंगों के रूप में ऊष्मा पहुँचाता है।",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": "2025",
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": 9,
+          "question_en": "Emissivity of a black body is:",
+          "question_hi": "एक ब्लैक बॉडी (black body) की उत्सर्जकता (emissivity) कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "1",
+              "hi": "1"
+            },
+            "B": {
+              "en": "0",
+              "hi": "0"
+            },
+            "C": {
+              "en": "Infinity",
+              "hi": "अनंत"
+            },
+            "D": {
+              "en": "Cannot be determined",
+              "hi": "निर्धारित नहीं की जा सकती"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Emissivity ε = E / Eb, where Eb is the emissive power of a black body. Step 2: For a black body itself, E = Eb, so ε = 1.",
+          "explanation_hi": "Step 1: उत्सर्जकता ε = E / Eb होती है, जहाँ Eb ब्लैक बॉडी की उत्सर्जन शक्ति है। Step 2: ब्लैक बॉडी के लिए E = Eb होता है, इसलिए ε = 1 होता है।",
+          "exam_name": "RRB Gorakhpur RDSO SSE / RRB JE Bhopal",
+          "exam_year": "2009 / 2014",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": 10,
+          "question_en": "Stefan Boltzmann's constant is expressed in the unit:",
+          "question_hi": "स्टीफन-बोल्ट्जमैन स्थिरांक (σ) की इकाई क्या होती है?",
+          "options": {
+            "A": {
+              "en": "W/m^2K^2",
+              "hi": "W/m^2K^2"
+            },
+            "B": {
+              "en": "Wm^2K^2",
+              "hi": "Wm^2K^2"
+            },
+            "C": {
+              "en": "W/m^2K^4",
+              "hi": "W/m^2K^4"
+            },
+            "D": {
+              "en": "W/m^2K",
+              "hi": "W/m^2K"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Stefan-Boltzmann law states Eb = σ * T^4. Step 2: Rearrange: σ = Eb / T^4. Step 3: Units: (W/m^2) / K^4 = W/m^2K^4.",
+          "explanation_hi": "Step 1: स्टीफन-बोल्ट्जमैन नियम से Eb = σ * T^4। Step 2: σ = Eb / T^4। Step 3: इकाइयाँ रखने पर: (W/m^2) / K^4 = W/m^2K^4।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Ist Shift",
+          "question_type": "Units & Dimensions",
+          "difficulty": "Basic",
+          "source_page": 18
+        }
+      ]
+    },
+    {
+      "set_number": 2,
+      "set_title": "Set 2 - Fundamental Laws & Conceptual Applications",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 11,
+          "question_en": "Steady state heat flow implies:",
+          "question_hi": "स्टेडी स्टेट (steady state) हीट फ्लो का क्या अर्थ है?",
+          "options": {
+            "A": {
+              "en": "Negligible heat flow",
+              "hi": "नगण्य ऊष्मा प्रवाह"
+            },
+            "B": {
+              "en": "No difference of temperature between the bodies",
+              "hi": "वस्तुओं के बीच तापमान का कोई अंतर नहीं"
+            },
+            "C": {
+              "en": "Constant heat flow rate i.e., heat flow rate independent of time",
+              "hi": "स्थिर ऊष्मा प्रवाह दर यानी समय से स्वतंत्र ऊष्मा प्रवाह दर"
+            },
+            "D": {
+              "en": "Uniform rate in temperature rise of a body",
+              "hi": "वस्तु के तापमान में एकसमान वृद्धि दर"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: In steady state, temperature at any point does not change with time (∂T/∂t = 0). Step 2: Consequently, the rate of heat flow remains constant and independent of time.",
+          "explanation_hi": "Step 1: स्टेडी स्टेट में किसी भी बिंदु पर तापमान समय के साथ नहीं बदलता (∂T/∂t = 0)। Step 2: इसलिए ऊष्मा प्रवाह की दर स्थिर और समय से स्वतंत्र रहती है।",
+          "exam_name": "RRB SSE Bilaspur (Yellow paper)",
+          "exam_year": "2014",
+          "exam_date": "21.12.2014",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 1
+        },
+        {
+          "id": 12,
+          "question_en": "Heat is transferred by all three modes of transfer, viz, conduction, convection and radiation in:",
+          "question_hi": "तीनों विधियों (चालन, संवहन और विकिरण) द्वारा ऊष्मा का स्थानांतरण किसमें होता है?",
+          "options": {
+            "A": {
+              "en": "Electric heater",
+              "hi": "इलेक्ट्रिक हीटर"
+            },
+            "B": {
+              "en": "Steam condenser",
+              "hi": "स्टीम कंडेंसर"
+            },
+            "C": {
+              "en": "Melting of ice",
+              "hi": "बर्फ का पिघलना"
+            },
+            "D": {
+              "en": "Boiler",
+              "hi": "बॉयलर"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In a boiler furnace, heat reaches water walls primarily by radiation. Step 2: Heat moves through tube walls by conduction. Step 3: Flue gases and water exchange heat by convection. Thus all three modes occur.",
+          "explanation_hi": "Step 1: बॉयलर भट्टी में ऊष्मा दीवारों तक मुख्य रूप से विकिरण से पहुँचती है। Step 2: पाइप की दीवारों से ऊष्मा चालन से गुज़रती है। Step 3: धुएँ की गैसों और पानी के बीच ऊष्मा संवहन से ट्रांसफर होती है।",
+          "exam_name": "RRB JE Ajmer",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": 13,
+          "question_en": "Which one of the following has the highest thermal conductivity?",
+          "question_hi": "निम्नलिखित में से किसकी थर्मल कंडक्टिविटी सबसे अधिक होती है?",
+          "options": {
+            "A": {
+              "en": "Boiling water",
+              "hi": "उबलता पानी"
+            },
+            "B": {
+              "en": "Steam",
+              "hi": "भाप"
+            },
+            "C": {
+              "en": "Solid ice",
+              "hi": "ठोस बर्फ (Solid ice)"
+            },
+            "D": {
+              "en": "Rain water",
+              "hi": "बारिश का पानी"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Compare phases: solids generally have much closer molecular packing than liquids and gases. Step 2: Solid ice has a crystalline lattice structure, giving it higher thermal conductivity than liquid water or steam.",
+          "explanation_hi": "Step 1: अवस्थाओं की तुलना करें: ठोस में अणु द्रव और गैस की तुलना में बहुत पास होते हैं। Step 2: ठोस बर्फ की क्रिस्टल संरचना के कारण इसकी थर्मल कंडक्टिविटी पानी और भाप से अधिक होती है।",
+          "exam_name": "RRB JE / RRB JE Jharkhand",
+          "exam_year": "2015 / 2014",
+          "exam_date": "28.08.2015",
+          "shift": "Shift-I",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 2
+        },
+        {
+          "id": 14,
+          "question_en": "Which of the following is an example of forced convection?",
+          "question_hi": "निम्नलिखित में से कौन सा फोर्स्ड कन्वेक्शन (forced convection) का उदाहरण है?",
+          "options": {
+            "A": {
+              "en": "Air blown over a car radiator by a fan",
+              "hi": "पंखे द्वारा कार रेडिएटर पर हवा फूँकना"
+            },
+            "B": {
+              "en": "Thermal energy transmitted by electromagnetic waves",
+              "hi": "विद्युत चुम्बकीय तरंगों द्वारा ऊष्मा स्थानांतरण"
+            },
+            "C": {
+              "en": "Heat transfer through a stationary fluid layer",
+              "hi": "स्थिर तरल परत से ऊष्मा स्थानांतरण"
+            },
+            "D": {
+              "en": "Warm air naturally rising from a hot surface",
+              "hi": "गर्म सतह से गर्म हवा का अपने आप ऊपर उठना"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Forced convection uses an external device (fan, pump, blower) to move the fluid. Step 2: A fan blowing air over a car radiator is a classic example of forced convection.",
+          "explanation_hi": "Step 1: फोर्स्ड कन्वेक्शन में तरल को चलाने के लिए बाहरी यंत्र (पंखा, पंप, ब्लोअर) का उपयोग किया जाता है। Step 2: पंखे से कार रेडिएटर पर हवा फेंकना इसका सीधा उदाहरण है।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": 15,
+          "question_en": "According to Newton's law of cooling, the rate of heat transfer from a solid surface of area A, at a temperature t1, to a fluid at temperature t2 is given by:",
+          "question_hi": "न्यूटन के शीतलन नियम (Newton's law of cooling) के अनुसार, क्षेत्रफल A और तापमान t1 वाली ठोस सतह से t2 तापमान वाले तरल में ऊष्मा स्थानांतरण की दर है:",
+          "options": {
+            "A": {
+              "en": "Q = hA(t1 + t2)",
+              "hi": "Q = hA(t1 + t2)"
+            },
+            "B": {
+              "en": "Q = hA(t1 - t2)",
+              "hi": "Q = hA(t1 - t2)"
+            },
+            "C": {
+              "en": "Q = (h/A)(t1 - t2)",
+              "hi": "Q = (h/A)(t1 - t2)"
+            },
+            "D": {
+              "en": "Q = (A/h)(t1 + t2)",
+              "hi": "Q = (A/h)(t1 + t2)"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Newton's law of cooling states convective heat transfer rate Q is proportional to surface area A and temperature difference (t1 - t2). Step 2: Introducing convective heat transfer coefficient h gives Q = hA(t1 - t2).",
+          "explanation_hi": "Step 1: न्यूटन के शीतलन नियम के अनुसार संवहन ऊष्मा दर Q सतह क्षेत्रफल A और तापमान अंतर (t1 - t2) के समानुपाती होती है। Step 2: समानुपाती स्थिरांक h लगाने पर Q = hA(t1 - t2) मिलता है।",
+          "exam_name": "RRB JE Ahmedabad",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 16
+        },
+        {
+          "id": 16,
+          "question_en": "Heat transfer takes place as per:",
+          "question_hi": "ऊष्मा का स्थानांतरण (heat transfer) ऊष्मागतिकी के किस नियम के अनुसार होता है?",
+          "options": {
+            "A": {
+              "en": "Zeroth law of thermodynamics",
+              "hi": "ऊष्मागतिकी का शून्यवाँ नियम"
+            },
+            "B": {
+              "en": "First law of thermodynamics",
+              "hi": "ऊष्मागतिकी का प्रथम नियम"
+            },
+            "C": {
+              "en": "Second law of thermodynamics",
+              "hi": "ऊष्मागतिकी का द्वितीय नियम"
+            },
+            "D": {
+              "en": "Third law of thermodynamics",
+              "hi": "ऊष्मागतिकी का तृतीय नियम"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Heat spontaneously flows from a higher temperature body to a lower temperature body. Step 2: The direction of heat flow is governed by the Second Law of Thermodynamics.",
+          "explanation_hi": "Step 1: ऊष्मा अपने आप गर्म वस्तु से ठंडी वस्तु की ओर बहती है। Step 2: ऊष्मा प्रवाह की यह दिशा ऊष्मागतिकी के द्वितीय नियम (Second Law) से तय होती है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": 17,
+          "question_en": "Which one of the following is NOT a temperature measuring instrument?",
+          "question_hi": "निम्नलिखित में से कौन सा तापमान मापने का यंत्र नहीं है?",
+          "options": {
+            "A": {
+              "en": "Thermocouple",
+              "hi": "थर्मोकपल"
+            },
+            "B": {
+              "en": "Rotameter",
+              "hi": "रोटामीटर"
+            },
+            "C": {
+              "en": "Thermistor",
+              "hi": "थर्मिस्टर"
+            },
+            "D": {
+              "en": "Pyrometer",
+              "hi": "पायरोमीटर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Thermocouple, thermistor, and pyrometer are all temperature sensors. Step 2: A rotameter measures the volumetric flow rate (discharge) of a fluid.",
+          "explanation_hi": "Step 1: थर्मोकपल, थर्मिस्टर और पायरोमीटर सभी तापमान मापते हैं। Step 2: रोटामीटर किसी तरल पदार्थ के प्रवाह की दर (discharge) मापने के काम आता है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Instrumentation",
+          "difficulty": "Basic",
+          "source_page": 13
+        },
+        {
+          "id": 18,
+          "question_en": "The Stefan-Boltzmann law is derived from:",
+          "question_hi": "स्टीफन-बोल्ट्जमैन नियम (Stefan-Boltzmann law) किस नियम से व्युत्पन्न (derive) किया गया है?",
+          "options": {
+            "A": {
+              "en": "Wien's Displacement Law",
+              "hi": "वीन का विस्थापन नियम"
+            },
+            "B": {
+              "en": "Kirchhoff's Law",
+              "hi": "किरचॉफ का नियम"
+            },
+            "C": {
+              "en": "Fourier's Law",
+              "hi": "फूरियर का नियम"
+            },
+            "D": {
+              "en": "Planck's Law",
+              "hi": "प्लैंक का नियम"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Planck's law describes spectral emissive power as a function of wavelength and temperature. Step 2: Integrating Planck's law over all wavelengths (0 to ∞) yields the Stefan-Boltzmann law (Eb = σT^4).",
+          "explanation_hi": "Step 1: प्लैंक का नियम तरंगदैर्ध्य और तापमान के अनुसार स्पेक्ट्रल उत्सर्जन शक्ति बताता है। Step 2: सभी तरंगदैर्ध्य (0 से ∞) पर प्लैंक के नियम का समाकलन (integration) करने पर स्टीफन-बोल्ट्जमैन नियम (Eb = σT^4) प्राप्त होता है।",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": "2025",
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": 19,
+          "question_en": "What defines a black body in the context of thermal radiation?",
+          "question_hi": "थर्मल रेडिएशन के संदर्भ में ब्लैक बॉडी की सही परिभाषा क्या है?",
+          "options": {
+            "A": {
+              "en": "An object with perfect thermal insulation",
+              "hi": "पूर्ण थर्मल इंसुलेशन वाली वस्तु"
+            },
+            "B": {
+              "en": "A material that only emits visible light",
+              "hi": "केवल दृश्य प्रकाश उत्सर्जित करने वाला पदार्थ"
+            },
+            "C": {
+              "en": "An idealised object that absorbs all incident radiation and emits the maximum possible radiation at a given temperature",
+              "hi": "एक आदर्श वस्तु जो अपने ऊपर पड़ने वाले सभी विकिरण को अवशोषित करती है और दिए गए तापमान पर अधिकतम विकिरण उत्सर्जित करती है"
+            },
+            "D": {
+              "en": "A surface that reflects all incident radiation without absorption",
+              "hi": "एक सतह जो बिना अवशोषण के सभी विकिरण परावर्तित करती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A black body is an ideal absorber (α = 1, ρ = 0, τ = 0). Step 2: It also acts as the ideal emitter at any given temperature.",
+          "explanation_hi": "Step 1: ब्लैक बॉडी एक आदर्श अवशोषक (α = 1, ρ = 0, τ = 0) है। Step 2: यह किसी भी दिए गए तापमान पर अधिकतम संभव विकिरण भी उत्सर्जित करती है।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 18
+        },
+        {
+          "id": 20,
+          "question_en": "A gray body is defined as a body that:",
+          "question_hi": "ग्रे बॉडी (gray body) किसे कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Reflects all radiation incident upon its surface",
+              "hi": "अपने ऊपर पड़ने वाले सभी विकिरण परावर्तित करती है"
+            },
+            "B": {
+              "en": "Has an emissivity that varies with wavelength of radiation",
+              "hi": "जिसकी उत्सर्जकता तरंगदैर्ध्य के साथ बदलती है"
+            },
+            "C": {
+              "en": "Absorbs all radiation incident upon its surface",
+              "hi": "सभी विकिरण अवशोषित करती है"
+            },
+            "D": {
+              "en": "Has emissivity less than 1 but constant for all wavelengths",
+              "hi": "जिसकी उत्सर्जकता 1 से कम होती है लेकिन सभी तरंगदैर्ध्य के लिए स्थिर रहती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For a real body, emissivity ε < 1. Step 2: If ε is constant and independent of wavelength at a given temperature, it is called a gray body.",
+          "explanation_hi": "Step 1: वास्तविक वस्तु की उत्सर्जकता ε < 1 होती है। Step 2: यदि ε सभी तरंगदैर्ध्य के लिए एक समान (स्थिर) रहे, तो उसे ग्रे बॉडी कहते हैं।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 18
+        }
+      ]
+    },
+    {
+      "set_number": 3,
+      "set_title": "Set 3 - Dimensionless Numbers, Fins & Critical Radius",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 21,
+          "question_en": "What is the ratio of thermal conductivity to electrical conductivity equal to?",
+          "question_hi": "थर्मल कंडक्टिविटी और इलेक्ट्रिकल कंडक्टिविटी के अनुपात को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Prandtl number",
+              "hi": "प्रांटल संख्या"
+            },
+            "B": {
+              "en": "Schmidt number",
+              "hi": "श्मिट संख्या"
+            },
+            "C": {
+              "en": "Lorenz number",
+              "hi": "लॉरेंज संख्या (Lorenz number)"
+            },
+            "D": {
+              "en": "Lewis number",
+              "hi": "लुईस संख्या"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By the Wiedemann-Franz law, the ratio of thermal conductivity (k) to electrical conductivity (σe) is proportional to absolute temperature T. Step 2: This ratio divided by T is the Lorenz number (L = k / (σe * T)); in the PDF it is stated directly as Lorenz number = thermal conductivity / electrical conductivity.",
+          "explanation_hi": "Step 1: वीडेमैन-फ्रांज नियम के अनुसार थर्मल कंडक्टिविटी और इलेक्ट्रिकल कंडक्टिविटी का अनुपात तापमान से जुड़ा होता है। Step 2: दिए गए विकल्पों में इसे लॉरेंज संख्या (Lorenz number) कहा जाता है।",
+          "exam_name": "RRB JE Bhopal Paper-I",
+          "exam_year": "2015",
+          "exam_date": "28.08.2015",
+          "shift": "Shift-II",
+          "question_type": "Dimensionless Numbers",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": 22,
+          "question_en": "The substance for which Prandtl number (Pr) << 1 is characterized by:",
+          "question_hi": "जिस पदार्थ के लिए प्रांटल संख्या (Pr) << 1 होती है, उसकी मुख्य विशेषता क्या है?",
+          "options": {
+            "A": {
+              "en": "High rate of heat diffusion",
+              "hi": "ऊष्मा विसरण (heat diffusion) की उच्च दर"
+            },
+            "B": {
+              "en": "Low rate of heat diffusion",
+              "hi": "ऊष्मा विसरण की कम दर"
+            },
+            "C": {
+              "en": "High rate of mass diffusion",
+              "hi": "द्रव्यमान विसरण की उच्च दर"
+            },
+            "D": {
+              "en": "Low rate of mass diffusion",
+              "hi": "द्रव्यमान विसरण की कम दर"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Pr = ν / α = (Momentum diffusivity) / (Thermal diffusivity). Step 2: If Pr << 1, thermal diffusivity α >> ν, meaning heat diffuses very quickly (e.g., in liquid metals).",
+          "explanation_hi": "Step 1: Pr = ν / α = संवेग विसरणशीलता / ऊष्मा विसरणशीलता। Step 2: जब Pr << 1 हो, तो α बहुत अधिक होती है, यानी ऊष्मा बहुत तेज़ी से फैलती है (जैसे तरल धातुओं में)।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "01.09.2015",
+          "shift": "Shift-III",
+          "question_type": "Dimensionless Numbers",
+          "difficulty": "Medium",
+          "source_page": 2
+        },
+        {
+          "id": 23,
+          "question_en": "The critical radius of insulation of a cylinder is given by:",
+          "question_hi": "एक बेलन (cylinder) के लिए इंसुलेशन की क्रिटिकल रेडियस का सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "k / h",
+              "hi": "k / h"
+            },
+            "B": {
+              "en": "2k / h",
+              "hi": "2k / h"
+            },
+            "C": {
+              "en": "k / 4h",
+              "hi": "k / 4h"
+            },
+            "D": {
+              "en": "k / 2h",
+              "hi": "k / 2h"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Critical radius is where total thermal resistance is minimum (heat transfer is maximum). Step 2: Differentiating total resistance of a cylinder gives r_cr = k / h (for a sphere it is 2k / h).",
+          "explanation_hi": "Step 1: क्रिटिकल रेडियस वह त्रिज्या है जिस पर कुल थर्मल रेजिस्टेंस न्यूनतम और हीट ट्रांसफर अधिकतम होता है। Step 2: बेलन (cylinder) के लिए यह r_cr = k / h होती है (गोले के लिए 2k / h)।",
+          "exam_name": "RRB Bhopal SSE / RRB SSE",
+          "exam_year": "2012 / 2015",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": 24,
+          "question_en": "The critical radius of insulation for spheres is given by (where k is thermal conductivity and h is convective heat transfer coefficient):",
+          "question_hi": "गोले (sphere) के लिए इंसुलेशन की क्रिटिकल रेडियस का सूत्र क्या है?",
+          "options": {
+            "A": {
+              "en": "k / h",
+              "hi": "k / h"
+            },
+            "B": {
+              "en": "k / (4πh)",
+              "hi": "k / (4πh)"
+            },
+            "C": {
+              "en": "h / (2k)",
+              "hi": "h / (2k)"
+            },
+            "D": {
+              "en": "2k / h",
+              "hi": "2k / h"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For a hollow sphere with outer insulation radius r, total resistance is (1/r1 - 1/r)/(4πk) + 1/(4πr^2 h). Step 2: Setting dR/dr = 0 gives r_cr = 2k / h.",
+          "explanation_hi": "Step 1: गोले के लिए कुल ऊष्मा प्रतिरोध का मान निकालकर r के सापेक्ष अवकलन (differentiate) करें। Step 2: dR/dr = 0 रखने पर r_cr = 2k / h प्राप्त होता है।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": 25,
+          "question_en": "Lumped parameter analysis for transient heat conduction is essentially valid for:",
+          "question_hi": "ट्रांज़िएंट हीट कंडक्शन में लम्प्ड पैरामीटर एनालिसिस (lumped parameter analysis) किसके लिए मान्य है?",
+          "options": {
+            "A": {
+              "en": "Bi < 0.1",
+              "hi": "Bi < 0.1"
+            },
+            "B": {
+              "en": "0.1 < Bi < 0.5",
+              "hi": "0.1 < Bi < 0.5"
+            },
+            "C": {
+              "en": "1 < Bi < 10",
+              "hi": "1 < Bi < 10"
+            },
+            "D": {
+              "en": "Bi -> ∞",
+              "hi": "Bi -> ∞"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Lumped capacitance assumes uniform temperature inside the solid. Step 2: This holds accurately when internal conduction resistance is negligible compared to surface convection resistance, i.e., Biot number Bi < 0.1.",
+          "explanation_hi": "Step 1: लम्प्ड एनालिसिस में माना जाता है कि ठोस के अंदर हर जगह तापमान एक समान है। Step 2: यह तभी सही होता है जब बायोट संख्या (Biot number) Bi < 0.1 हो।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Transient Conduction",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": 26,
+          "question_en": "In free convection heat transfer, Nusselt number is a function of:",
+          "question_hi": "फ्री (नेचुरल) कन्वेक्शन हीट ट्रांसफर में नुसेल्ट संख्या (Nu) किसका फलन (function) होती है?",
+          "options": {
+            "A": {
+              "en": "Grashof number and Reynolds number",
+              "hi": "ग्रेशॉफ संख्या और रेनॉल्ड्स संख्या"
+            },
+            "B": {
+              "en": "Prandtl number and Reynolds number",
+              "hi": "प्रांटल संख्या और रेनॉल्ड्स संख्या"
+            },
+            "C": {
+              "en": "Grashof number, Prandtl number and Reynolds number",
+              "hi": "ग्रेशॉफ, प्रांटल और रेनॉल्ड्स संख्या"
+            },
+            "D": {
+              "en": "Grashof number and Prandtl number",
+              "hi": "ग्रेशॉफ संख्या और प्रांटल संख्या"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In forced convection, Nu = f(Re, Pr). Step 2: In free/natural convection, buoyancy drives the flow instead of an external pump, so Grashof number (Gr) replaces Re: Nu = f(Gr, Pr).",
+          "explanation_hi": "Step 1: फोर्स्ड कन्वेक्शन में Nu = f(Re, Pr) होता है। Step 2: फ्री कन्वेक्शन में प्रवाह उत्प्लावन बल (buoyancy) से होता है, इसलिए Re की जगह Gr आ जाता है: Nu = f(Gr, Pr)।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Dimensionless Numbers",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": 27,
+          "question_en": "The ratio of the thickness of thermal boundary layer to the thickness of hydrodynamic boundary layer is equal to (Prandtl number)^n, where n is:",
+          "question_hi": "थर्मल बाउंड्री लेयर और हाइड्रोडायनेमिक बाउंड्री लेयर की मोटाई का अनुपात (Pr)^n के बराबर होता है, जहाँ n का मान क्या है?",
+          "options": {
+            "A": {
+              "en": "-1/3",
+              "hi": "-1/3"
+            },
+            "B": {
+              "en": "-2/3",
+              "hi": "-2/3"
+            },
+            "C": {
+              "en": "1",
+              "hi": "1"
+            },
+            "D": {
+              "en": "-1",
+              "hi": "-1"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Standard laminar boundary layer relation is δ_h / δ_t ≈ (Pr)^(1/3). Step 2: Inverting gives δ_t / δ_h ≈ (Pr)^(-1/3). Step 3: Comparing with (Pr)^n gives n = -1/3.",
+          "explanation_hi": "Step 1: सूत्र है δ_h / δ_t ≈ (Pr)^(1/3)। Step 2: इसे उल्टा करने पर δ_t / δ_h ≈ (Pr)^(-1/3) मिलता है। Step 3: तुलना करने पर n = -1/3 आता है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Boundary Layer Theory",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": 28,
+          "question_en": "A fin will be effective only when Biot number is:",
+          "question_hi": "एक फिन (fin) तभी प्रभावी (effective) होगी जब बायोट संख्या (Biot number) हो:",
+          "options": {
+            "A": {
+              "en": "Less than one",
+              "hi": "1 से कम"
+            },
+            "B": {
+              "en": "Equal to one",
+              "hi": "1 के बराबर"
+            },
+            "C": {
+              "en": "More than one",
+              "hi": "1 से अधिक"
+            },
+            "D": {
+              "en": "Infinite",
+              "hi": "अनंत"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Biot number Bi = (h * Lc) / k = (conduction resistance) / (convection resistance). Step 2: For a fin to transfer heat well, conduction resistance should be small relative to convection resistance, so Bi < 1.",
+          "explanation_hi": "Step 1: बायोट संख्या Bi = (h * Lc) / k = चालन प्रतिरोध / संवहन प्रतिरोध। Step 2: फिन को प्रभावी होने के लिए चालन प्रतिरोध कम होना चाहिए, इसलिए Bi < 1 होना चाहिए।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fins & Extended Surfaces",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": 29,
+          "question_en": "The effectiveness of a fin will be maximum in an environment with:",
+          "question_hi": "फिन की प्रभावशीलता (effectiveness) किस वातावरण में अधिकतम होगी?",
+          "options": {
+            "A": {
+              "en": "Free convection",
+              "hi": "फ्री कन्वेक्शन (Free convection)"
+            },
+            "B": {
+              "en": "Forced convection",
+              "hi": "फोर्स्ड कन्वेक्शन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण"
+            },
+            "D": {
+              "en": "Convection and radiation",
+              "hi": "संवहन और विकिरण"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Fin effectiveness ε_fin ∝ 1 / sqrt(h). Step 2: Lower heat transfer coefficient h gives higher fin effectiveness. Step 3: Free convection has a lower h than forced convection, so effectiveness is maximum there.",
+          "explanation_hi": "Step 1: फिन की प्रभावशीलता ε_fin ∝ 1 / √h होती है। Step 2: h जितना कम होगा, फिन उतनी ही अधिक प्रभावी होगी। Step 3: फ्री कन्वेक्शन में h का मान सबसे कम होता है।",
+          "exam_name": "RRB JE / RRB JE Bhopal Paper-I",
+          "exam_year": "2015",
+          "exam_date": "28.08.2015 / 29.08.2015",
+          "shift": "Shift-II / Shift-3",
+          "question_type": "Fins & Extended Surfaces",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": 30,
+          "question_en": "Which pair, out of the following alternatives, is correctly matched? List-I: A. Fourier's law, B. Newton's law of cooling, C. Stefan-Boltzmann law, D. Kirchhoff's law. List-II: i. Conduction, ii. Convection, iii. Radiation, iv. Radiation + Convection",
+          "question_hi": "निम्नलिखित में से कौन सी जोड़ी सही सुमेलित है? A. फूरियर का नियम, B. न्यूटन का शीतलन नियम, C. स्टीफन-बोल्ट्जमैन नियम, D. किरचॉफ का नियम | i. चालन, ii. संवहन, iii. विकिरण, iv. विकिरण + संवहन",
+          "options": {
+            "A": {
+              "en": "A-ii, B-iv, C-iii, D-i",
+              "hi": "A-ii, B-iv, C-iii, D-i"
+            },
+            "B": {
+              "en": "A-i, B-ii, C-iv, D-iii",
+              "hi": "A-i, B-ii, C-iv, D-iii"
+            },
+            "C": {
+              "en": "A-iv, B-iii, C-ii, D-i",
+              "hi": "A-iv, B-iii, C-ii, D-i"
+            },
+            "D": {
+              "en": "A-i, B-ii, C-iii, D-iv",
+              "hi": "A-i, B-ii, C-iii, D-iv"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Fourier's law governs Conduction (A-i). Step 2: Newton's law of cooling governs Convection (B-ii). Step 3: Stefan-Boltzmann law governs Radiation (C-iii). Step 4: By elimination (as given in the PDF key), D matches iv. So option (D) is correct.",
+          "explanation_hi": "Step 1: फूरियर का नियम = चालन (A-i)। Step 2: न्यूटन का शीतलन नियम = संवहन (B-ii)। Step 3: स्टीफन-बोल्ट्जमैन नियम = विकिरण (C-iii)। Step 4: इसलिए PDF के अनुसार सही मिलान विकल्प (D) है।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Matching / List-based",
+          "difficulty": "Medium",
+          "source_page": 12
+        }
+      ]
+    },
+    {
+      "set_number": 4,
+      "set_title": "Set 4 - Numericals (Conduction, Convection & Dimensionless Numbers)",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 31,
+          "question_en": "Heat is conducted through a 10 cm thick wall at rate of 30 W/m^2. When the temperature difference across wall is 10°C, what is the thermal conductivity of wall?",
+          "question_hi": "10 cm मोटी दीवार से 30 W/m^2 की दर से ऊष्मा का चालन होता है। यदि दीवार के आर-पार तापमान अंतर 10°C है, तो दीवार की थर्मल कंडक्टिविटी क्या है?",
+          "options": {
+            "A": {
+              "en": "0.03 W/mK",
+              "hi": "0.03 W/mK"
+            },
+            "B": {
+              "en": "0.3 W/mK",
+              "hi": "0.3 W/mK"
+            },
+            "C": {
+              "en": "3 W/mK",
+              "hi": "3 W/mK"
+            },
+            "D": {
+              "en": "30 W/mK",
+              "hi": "30 W/mK"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Given heat flux q = Q/A = 30 W/m^2, thickness dx = 10 cm = 0.1 m, ΔT = 10°C. Step 2: By Fourier's law, q = k * (ΔT / dx). Step 3: 30 = k * (10 / 0.1) => 30 = 100k => k = 0.3 W/mK.",
+          "explanation_hi": "Step 1: दिया है Q/A = 30 W/m^2, dx = 10 cm = 0.1 m, ΔT = 10°C। Step 2: फूरियर के नियम से Q/A = k * (ΔT / dx)। Step 3: 30 = k * (10 / 0.1) => 30 = 100k => k = 0.3 W/mK।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Numerical",
+          "difficulty": "Medium",
+          "source_page": 1
+        },
+        {
+          "id": 32,
+          "question_en": "The amount of heat transferred under steady state across a slab of cross section area 0.1 m^2 and thickness 0.02 m with material conductivity 150 W/mK and temperature difference 20°C is:",
+          "question_hi": "0.1 m^2 अनुप्रस्थ काट क्षेत्रफल और 0.02 m मोटाई वाले स्लैब (k = 150 W/mK, ΔT = 20°C) से स्टेडी स्टेट में प्रवाहित होने वाली ऊष्मा कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "2 kW",
+              "hi": "2 kW"
+            },
+            "B": {
+              "en": "6 kW",
+              "hi": "6 kW"
+            },
+            "C": {
+              "en": "3 kW",
+              "hi": "3 kW"
+            },
+            "D": {
+              "en": "15 kW",
+              "hi": "15 kW"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Given A = 0.1 m^2, dx = 0.02 m, k = 150 W/mK, ΔT = 20°C. Step 2: Q = k * A * (ΔT / dx) = 150 * 0.1 * (20 / 0.02). Step 3: Q = 15 * 1000 = 15,000 W = 15 kW.",
+          "explanation_hi": "Step 1: दिया है A = 0.1 m^2, dx = 0.02 m, k = 150 W/mK, ΔT = 20°C। Step 2: Q = k * A * (ΔT / dx) = 150 * 0.1 * (20 / 0.02)। Step 3: Q = 15,000 W = 15 kW।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Numerical",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": 33,
+          "question_en": "If Nusselt number is 390, Reynolds number is 39 and Prandtl number is 20, then Stanton number will be:",
+          "question_hi": "यदि नुसेल्ट संख्या 390, रेनॉल्ड्स संख्या 39 और प्रांटल संख्या 20 है, तो स्टैंटन संख्या (Stanton number) क्या होगी?",
+          "options": {
+            "A": {
+              "en": "780",
+              "hi": "780"
+            },
+            "B": {
+              "en": "200",
+              "hi": "200"
+            },
+            "C": {
+              "en": "2",
+              "hi": "2"
+            },
+            "D": {
+              "en": "0.5",
+              "hi": "0.5"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Stanton number St = Nu / (Re * Pr). Step 2: Substitute given values: St = 390 / (39 * 20). Step 3: 390 / 780 = 0.5.",
+          "explanation_hi": "Step 1: स्टैंटन संख्या St = Nu / (Re * Pr)। Step 2: मान रखें: St = 390 / (39 * 20)। Step 3: 390 / 780 = 0.5।",
+          "exam_name": "BMRCL JE",
+          "exam_year": "2019",
+          "exam_date": "24.02.2019",
+          "shift": "Not mentioned",
+          "question_type": "Dimensionless Numbers - Numerical",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": 34,
+          "question_en": "6.0 kJ of conduction heat transfer has to take place in 10 minutes from one end to other end of a metallic cylinder of 10 cm^2 cross sectional area, length 1 metre and thermal conductivity 100 W/mK. What is the temperature difference between the two ends?",
+          "question_hi": "10 cm^2 क्षेत्रफल, 1 m लंबाई और 100 W/mK चालकता वाले धात्विक बेलन से 10 मिनट में 6.0 kJ ऊष्मा प्रवाहित होती है। दोनों सिरों के बीच तापमान अंतर कितना होगा?",
+          "options": {
+            "A": {
+              "en": "80°C",
+              "hi": "80°C"
+            },
+            "B": {
+              "en": "100°C",
+              "hi": "100°C"
+            },
+            "C": {
+              "en": "120°C",
+              "hi": "120°C"
+            },
+            "D": {
+              "en": "160°C",
+              "hi": "160°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Q/t = 6000 J / (10 * 60 s) = 10 W. Step 2: A = 10 cm^2 = 10 * 10^-4 m^2 = 0.001 m^2, L = 1 m, k = 100 W/mK. Step 3: 10 = 100 * 0.001 * (ΔT / 1) => 10 = 0.1 * ΔT => ΔT = 100°C.",
+          "explanation_hi": "Step 1: Q/t = 6000 J / 600 s = 10 W। Step 2: A = 10 * 10^-4 m^2 = 0.001 m^2, L = 1 m, k = 100 W/mK। Step 3: 10 = 100 * 0.001 * (ΔT / 1) => ΔT = 100°C।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Numerical",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": 35,
+          "question_en": "A flat plate has thickness 6 cm, thermal conductivity 1 W/m-K, convective heat transfer coefficient on its two flat faces are 50 W/m^2-K and 20 W/m^2-K. Determine its overall heat transfer coefficient.",
+          "question_hi": "एक सपाट प्लेट की मोटाई 6 cm और थर्मल कंडक्टिविटी 1 W/m-K है। इसकी दोनों सतहों पर संवहन गुणांक 50 और 20 W/m^2-K हैं। इसका ओवरऑल हीट ट्रांसफर कोएफिशिएंट ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "6.33 W/m^2-K",
+              "hi": "6.33 W/m^2-K"
+            },
+            "B": {
+              "en": "7.69 W/m^2-K",
+              "hi": "7.69 W/m^2-K"
+            },
+            "C": {
+              "en": "20 W/m^2-K",
+              "hi": "20 W/m^2-K"
+            },
+            "D": {
+              "en": "30 W/m^2-K",
+              "hi": "30 W/m^2-K"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: 1/U = 1/h1 + L/k + 1/h2. Step 2: Substitute h1 = 50, h2 = 20, L = 0.06 m, k = 1. Step 3: 1/U = 0.02 + 0.06 + 0.05 = 0.13. Step 4: U = 1 / 0.13 = 7.69 W/m^2-K.",
+          "explanation_hi": "Step 1: 1/U = 1/h1 + L/k + 1/h2। Step 2: h1 = 50, h2 = 20, L = 0.06 m, k = 1 रखें। Step 3: 1/U = 0.02 + 0.06 + 0.05 = 0.13। Step 4: U = 1 / 0.13 = 7.69 W/m^2-K।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Overall Heat Transfer Coefficient - Numerical",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": 36,
+          "question_en": "The by-pass factor of cooling coil is 0.2. If the surface temperature is 5°C and air enters at 40°C, the exit temperature of air will be:",
+          "question_hi": "एक कूलिंग कॉइल का बाई-पास फैक्टर 0.2 है। यदि सतह का तापमान 5°C है और हवा 40°C पर प्रवेश करती है, तो हवा का निकास तापमान क्या होगा?",
+          "options": {
+            "A": {
+              "en": "5°C",
+              "hi": "5°C"
+            },
+            "B": {
+              "en": "12°C",
+              "hi": "12°C"
+            },
+            "C": {
+              "en": "20°C",
+              "hi": "20°C"
+            },
+            "D": {
+              "en": "40°C",
+              "hi": "40°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: By-pass factor BPF = (td2 - td3) / (td1 - td3), where td3 = 5°C (coil surface), td1 = 40°C (inlet). Step 2: 0.2 = (td2 - 5) / (40 - 5). Step 3: td2 - 5 = 0.2 * 35 = 7 => td2 = 12°C.",
+          "explanation_hi": "Step 1: BPF = (td2 - td3) / (td1 - td3)। Step 2: 0.2 = (td2 - 5) / (40 - 5)। Step 3: td2 - 5 = 0.2 * 35 = 7 => td2 = 12°C।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "02.09.2015",
+          "shift": "Shift-III",
+          "question_type": "Convection - Numerical",
+          "difficulty": "Medium",
+          "source_page": 14
+        },
+        {
+          "id": 37,
+          "question_en": "For flow of fluid over a heated plate, viscosity = 0.001 Pa·s, specific heat at constant pressure = 1 kJ/kg-K, thermal conductivity = 1 W/mK. If hydrodynamic boundary layer thickness is 1 mm, the thermal boundary layer thickness at the same location is:",
+          "question_hi": "एक गर्म प्लेट पर बहते तरल के लिए μ = 0.001 Pa·s, Cp = 1 kJ/kg-K, k = 1 W/mK है। यदि हाइड्रोडायनेमिक बाउंड्री लेयर की मोटाई 1 mm है, तो थर्मल बाउंड्री लेयर की मोटाई क्या होगी?",
+          "options": {
+            "A": {
+              "en": "0.001 mm",
+              "hi": "0.001 mm"
+            },
+            "B": {
+              "en": "0.01 mm",
+              "hi": "0.01 mm"
+            },
+            "C": {
+              "en": "1 mm",
+              "hi": "1 mm"
+            },
+            "D": {
+              "en": "10 mm",
+              "hi": "10 mm"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Pr = (μ * Cp) / k = (0.001 * 1000) / 1 = 1. Step 2: δ_t = δ_h * (Pr)^(-1/3) = 1 * (1)^(-1/3) = 1 mm.",
+          "explanation_hi": "Step 1: Pr = (μ * Cp) / k = (0.001 * 1000) / 1 = 1। Step 2: δ_t = δ_h * (Pr)^(-1/3) = 1 * 1 = 1 mm।",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Boundary Layer Theory - Numerical",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": 38,
+          "question_en": "A thin flat plate 2 m x 2 m is hanging freely in air. Surrounding temperature is 25°C. Solar radiation falls on one side at 500 W/m^2. What should be the convective heat transfer coefficient in W/m^2°C if plate temperature remains constant at 30°C?",
+          "question_hi": "2 m x 2 m की एक पतली प्लेट हवा में लटकी है। परिवेश का तापमान 25°C है और एक तरफ 500 W/m^2 सौर विकिरण पड़ रहा है। प्लेट का तापमान 30°C स्थिर रखने के लिए संवहन गुणांक (h) कितना होना चाहिए?",
+          "options": {
+            "A": {
+              "en": "25",
+              "hi": "25"
+            },
+            "B": {
+              "en": "50",
+              "hi": "50"
+            },
+            "C": {
+              "en": "100",
+              "hi": "100"
+            },
+            "D": {
+              "en": "250",
+              "hi": "250"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Area of one side = 2 * 2 = 4 m^2. Heat received = 500 * 4 = 2000 W. Step 2: Plate loses heat by convection from BOTH sides, so total convective area = 2 * 4 = 8 m^2. Step 3: 2000 = h * 8 * (30 - 25) => 2000 = 40h => h = 50 W/m^2°C.",
+          "explanation_hi": "Step 1: एक तरफ का क्षेत्रफल = 4 m^2। प्राप्त ऊष्मा = 500 * 4 = 2000 W। Step 2: दोनों तरफ से संवहन होगा, इसलिए कुल क्षेत्रफल = 8 m^2। Step 3: 2000 = h * 8 * (30 - 25) => h = 50 W/m^2°C।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Numerical",
+          "difficulty": "Medium",
+          "source_page": 17
+        },
+        {
+          "id": 39,
+          "question_en": "A composite wall is made of two layers of thickness δ1 and δ2 having thermal conductivities K and 2K and equal areas. Outer surfaces are at 100°C and 200°C. If the junction temperature is 150°C, what is the ratio of their thicknesses δ1 : δ2?",
+          "question_hi": "एक संयुक्त दीवार दो परतों (मोटाई δ1 और δ2, चालकता K और 2K) से बनी है। बाहरी सतहें 100°C और 200°C पर हैं। यदि जंक्शन का तापमान 150°C हो, तो मोटाइयों का अनुपात δ1 : δ2 क्या होगा?",
+          "options": {
+            "A": {
+              "en": "1:1",
+              "hi": "1:1"
+            },
+            "B": {
+              "en": "2:1",
+              "hi": "2:1"
+            },
+            "C": {
+              "en": "1:2",
+              "hi": "1:2"
+            },
+            "D": {
+              "en": "2:3",
+              "hi": "2:3"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: At steady state, heat flux through both layers is equal. Step 2: K * (150 - 100) / δ1 = 2K * (200 - 150) / δ2. Step 3: 50K / δ1 = 100K / δ2 => δ1 / δ2 = 1/2 (1:2).",
+          "explanation_hi": "Step 1: स्टेडी स्टेट में दोनों परतों से ऊष्मा प्रवाह बराबर होगा। Step 2: K * (150 - 100) / δ1 = 2K * (200 - 150) / δ2। Step 3: 50K / δ1 = 100K / δ2 => δ1 : δ2 = 1:2।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Numerical",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": 40,
+          "question_en": "If two metallic plates of equal thickness and thermal conductivities k1 and k2 are put together face to face, then the equivalent thermal conductivity of this composite plate will be:",
+          "question_hi": "यदि समान मोटाई और k1, k2 थर्मल कंडक्टिविटी वाली दो प्लेटों को आपस में सटाकर जोड़ा जाए, तो समतुल्य थर्मल कंडक्टिविटी क्या होगी?",
+          "options": {
+            "A": {
+              "en": "(k1 * k2) / (k1 + k2)",
+              "hi": "(k1 * k2) / (k1 + k2)"
+            },
+            "B": {
+              "en": "(2 * k1 * k2) / (k1 + k2)",
+              "hi": "(2 * k1 * k2) / (k1 + k2)"
+            },
+            "C": {
+              "en": "(k1^2 + k2^2)^(3/2) / (k1 * k2)",
+              "hi": "(k1^2 + k2^2)^(3/2) / (k1 * k2)"
+            },
+            "D": {
+              "en": "(k1^2 + k2^2)^(3/2) / (2 * k1 * k2)",
+              "hi": "(k1^2 + k2^2)^(3/2) / (2 * k1 * k2)"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Series thermal resistance: R_eq = R1 + R2. Step 2: 2t / (k_eq * A) = t / (k1 * A) + t / (k2 * A). Step 3: 2 / k_eq = (k1 + k2) / (k1 * k2) => k_eq = 2*k1*k2 / (k1 + k2).",
+          "explanation_hi": "Step 1: श्रेणीक्रम में R_eq = R1 + R2। Step 2: 2t / (k_eq * A) = t / (k1 * A) + t / (k2 * A)। Step 3: हल करने पर k_eq = (2 * k1 * k2) / (k1 + k2)।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Composite Wall - Derivation",
+          "difficulty": "Medium",
+          "source_page": 3
+        }
+      ]
+    },
+    {
+      "set_number": 5,
+      "set_title": "Set 5 - Advanced Radiation, Shape Factors, Shields & Transient Cooling",
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": 41,
+          "question_en": "If the temperature of a black body doubles, how many times will its emissive power increase?",
+          "question_hi": "यदि एक ब्लैक बॉडी का परम तापमान (absolute temperature) दोगुना कर दिया जाए, तो उसकी उत्सर्जन शक्ति कितने गुना बढ़ जाएगी?",
+          "options": {
+            "A": {
+              "en": "2 times",
+              "hi": "2 गुना"
+            },
+            "B": {
+              "en": "8 times",
+              "hi": "8 गुना"
+            },
+            "C": {
+              "en": "16 times",
+              "hi": "16 गुना"
+            },
+            "D": {
+              "en": "4 times",
+              "hi": "4 गुना"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By Stefan-Boltzmann law, E = σ * T^4. Step 2: If T2 = 2 * T1, then E2 / E1 = (2)^4 = 16 times.",
+          "explanation_hi": "Step 1: स्टीफन-बोल्ट्जमैन नियम से E = σ * T^4। Step 2: यदि T2 = 2 * T1, तो E2 / E1 = (2)^4 = 16 गुना।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": "2025",
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Radiation - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 18
+        },
+        {
+          "id": 42,
+          "question_en": "The temperature of a solid surface is raised from 227°C to 727°C. The emissive power of the body will change from E1 to E2 such that E2/E1 is:",
+          "question_hi": "एक ठोस सतह का तापमान 227°C से बढ़ाकर 727°C कर दिया जाता है। उत्सर्जन शक्ति का अनुपात E2/E1 क्या होगा?",
+          "options": {
+            "A": {
+              "en": "400",
+              "hi": "400"
+            },
+            "B": {
+              "en": "16",
+              "hi": "16"
+            },
+            "C": {
+              "en": "4000",
+              "hi": "4000"
+            },
+            "D": {
+              "en": "1600",
+              "hi": "1600"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Convert to Kelvin: T1 = 227 + 273 = 500 K, T2 = 727 + 273 = 1000 K. Step 2: E2 / E1 = (T2 / T1)^4 = (1000 / 500)^4 = 2^4 = 16.",
+          "explanation_hi": "Step 1: केल्विन में बदलें: T1 = 227 + 273 = 500 K, T2 = 727 + 273 = 1000 K। Step 2: E2 / E1 = (1000 / 500)^4 = 2^4 = 16।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": 43,
+          "question_en": "If the temperature of a solid surface changes from 27°C to 627°C, then its emissive power will increase in the ratio of:",
+          "question_hi": "यदि किसी ठोस सतह का तापमान 27°C से बढ़कर 627°C हो जाए, तो उसकी उत्सर्जन शक्ति किस अनुपात में बढ़ेगी?",
+          "options": {
+            "A": {
+              "en": "3",
+              "hi": "3"
+            },
+            "B": {
+              "en": "9",
+              "hi": "9"
+            },
+            "C": {
+              "en": "27",
+              "hi": "27"
+            },
+            "D": {
+              "en": "81",
+              "hi": "81"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Convert to Kelvin: T1 = 27 + 273 = 300 K, T2 = 627 + 273 = 900 K. Step 2: E2 / E1 = (900 / 300)^4 = 3^4 = 81.",
+          "explanation_hi": "Step 1: केल्विन में बदलें: T1 = 27 + 273 = 300 K, T2 = 627 + 273 = 900 K। Step 2: E2 / E1 = (900 / 300)^4 = 3^4 = 81।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "30.08.2015",
+          "shift": "Shift-III",
+          "question_type": "Radiation - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": 44,
+          "question_en": "40% of incident radiant energy on the surface of a thermally transparent body is reflected back. If the transmissivity of the body is 0.15, then the emissivity (absorptivity) of the surface is:",
+          "question_hi": "एक थर्मली ट्रांसपेरेंट वस्तु पर पड़ने वाली 40% विकिरण ऊर्जा परावर्तित हो जाती है। यदि इसकी ट्रांसमिसिविटी 0.15 हो, तो सतह की अवशोषकता/उत्सर्जकता कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "0.45",
+              "hi": "0.45"
+            },
+            "B": {
+              "en": "0.55",
+              "hi": "0.55"
+            },
+            "C": {
+              "en": "0.40",
+              "hi": "0.40"
+            },
+            "D": {
+              "en": "0.75",
+              "hi": "0.75"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Given ρ = 0.40, τ = 0.15. Step 2: We know α + ρ + τ = 1. Step 3: α = 1 - (0.40 + 0.15) = 0.45. By Kirchhoff's law at thermal equilibrium, ε = α = 0.45.",
+          "explanation_hi": "Step 1: दिया है ρ = 0.40, τ = 0.15। Step 2: सूत्र α + ρ + τ = 1। Step 3: α = 1 - 0.55 = 0.45।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Laws - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": 45,
+          "question_en": "Sun's surface at 6400 K emits radiation at a wavelength of 0.75 μm. A furnace at 327°C will emit radiation at a wavelength of nearly:",
+          "question_hi": "6400 K तापमान पर सूर्य की सतह 0.75 μm तरंगदैर्ध्य पर विकिरण उत्सर्जित करती है। 327°C तापमान वाली भट्टी लगभग किस तरंगदैर्ध्य पर विकिरण उत्सर्जित करेगी?",
+          "options": {
+            "A": {
+              "en": "12 μm",
+              "hi": "12 μm"
+            },
+            "B": {
+              "en": "8 μm",
+              "hi": "8 μm"
+            },
+            "C": {
+              "en": "0.25 μm",
+              "hi": "0.25 μm"
+            },
+            "D": {
+              "en": "0.025 μm",
+              "hi": "0.025 μm"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: By Wien's displacement law, λ1 * T1 = λ2 * T2. Step 2: T1 = 6400 K, λ1 = 0.75 μm, T2 = 327 + 273 = 600 K. Step 3: λ2 = (6400 * 0.75) / 600 = 4800 / 600 = 8 μm.",
+          "explanation_hi": "Step 1: वीन के विस्थापन नियम से λ1 * T1 = λ2 * T2। Step 2: T1 = 6400 K, λ1 = 0.75 μm, T2 = 327 + 273 = 600 K। Step 3: λ2 = 4800 / 600 = 8 μm।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Wien's Displacement Law - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": 46,
+          "question_en": "For an opaque plane surface, the radiosity, irradiation and emissive power are respectively 16, 24 and 12 W/m^2. Determine the emissivity of the surface.",
+          "question_hi": "एक अपारदर्शी सतह के लिए रेडियोसिटी, इर्रेडिएशन और उत्सर्जन शक्ति क्रमशः 16, 24 और 12 W/m^2 हैं। सतह की उत्सर्जकता (emissivity) ज्ञात करें।",
+          "options": {
+            "A": {
+              "en": "0.2",
+              "hi": "0.2"
+            },
+            "B": {
+              "en": "0.45",
+              "hi": "0.45"
+            },
+            "C": {
+              "en": "0.83",
+              "hi": "0.83"
+            },
+            "D": {
+              "en": "0.67",
+              "hi": "0.67"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Given J = 16, G = 24, E = 12 W/m^2. Step 2: For an opaque surface, J = E + ρ*G = E + (1 - ε)*G. Step 3: 16 = 12 + (1 - ε) * 24 => 4 = 24 * (1 - ε) => 1 - ε = 4/24 = 1/6 ≈ 0.167 => ε ≈ 0.833.",
+          "explanation_hi": "Step 1: दिया है J = 16, G = 24, E = 12 W/m^2। Step 2: अपारदर्शी सतह के लिए J = E + (1 - ε) * G। Step 3: 16 = 12 + (1 - ε) * 24 => ε = 1 - 4/24 ≈ 0.83।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiosity & Irradiation - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": 47,
+          "question_en": "Two long parallel plates of same emissivity 0.2 have radiation heat exchange between them. To what fraction will the radiation heat exchange get reduced by placing a radiation shield of emissivity 0.4 in the middle?",
+          "question_hi": "0.2 उत्सर्जकता वाली दो समानांतर प्लेटों के बीच 0.4 उत्सर्जकता वाली एक रेडिएशन शील्ड रखी जाती है। उनके बीच विकिरण ऊष्मा विनिमय कितने भाग रह जाएगा?",
+          "options": {
+            "A": {
+              "en": "2/11",
+              "hi": "2/11"
+            },
+            "B": {
+              "en": "1/4",
+              "hi": "1/4"
+            },
+            "C": {
+              "en": "9/13",
+              "hi": "9/13"
+            },
+            "D": {
+              "en": "3/5",
+              "hi": "3/5"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Without shield denominator = 1/ε1 + 1/ε2 - 1 = 5 + 5 - 1 = 9. Step 2: With shield denominator = 1/ε1 + 2/ε3 + 1/ε2 - 2 = 5 + 5 + 5 - 2 = 13. Step 3: Ratio q_with / q_without = 9 / 13.",
+          "explanation_hi": "Step 1: बिना शील्ड के हर (denominator) = 1/0.2 + 1/0.2 - 1 = 9। Step 2: शील्ड के साथ = 1/0.2 + 2/0.4 + 1/0.2 - 2 = 13। Step 3: अनुपात = 9/13।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation Shield - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": 48,
+          "question_en": "Determine the shape factor of a hemispherical body placed on a flat surface with respect to itself.",
+          "question_hi": "एक सपाट सतह पर रखे अर्धगोलाकार (hemispherical) पिंड का स्वयं के सापेक्ष शेप फैक्टर (shape factor) कितना होता है?",
+          "options": {
+            "A": {
+              "en": "0",
+              "hi": "0"
+            },
+            "B": {
+              "en": "0.25",
+              "hi": "0.25"
+            },
+            "C": {
+              "en": "0.5",
+              "hi": "0.5"
+            },
+            "D": {
+              "en": "1",
+              "hi": "1"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Let 1 = hemisphere (A1 = 2πr^2) and 2 = flat base (A2 = πr^2). Since flat surface doesn't see itself, F22 = 0 => F21 = 1. Step 2: By reciprocity, A1*F12 = A2*F21 => 2πr^2 * F12 = πr^2 * 1 => F12 = 0.5. Step 3: F11 + F12 = 1 => F11 = 0.5.",
+          "explanation_hi": "Step 1: सपाट सतह के लिए F22 = 0 इसलिए F21 = 1। Step 2: पारस्परिकता प्रमेय से 2πr^2 * F12 = πr^2 * 1 => F12 = 0.5। Step 3: F11 = 1 - 0.5 = 0.5।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Shape Factor - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": 49,
+          "question_en": "A small sphere of outer area 0.36 m^2 is totally enclosed by a large cubical hall. Shape factor of hall with respect to sphere is 0.008. The measure of internal side of cubical hall is:",
+          "question_hi": "0.36 m^2 बाहरी क्षेत्रफल वाला एक छोटा गोला एक बड़े घनाकार हॉल से पूरी तरह घिरा है। गोले के सापेक्ष हॉल का शेप फैक्टर 0.008 है। हॉल की आंतरिक भुजा की लंबाई क्या है?",
+          "options": {
+            "A": {
+              "en": "4 m",
+              "hi": "4 m"
+            },
+            "B": {
+              "en": "5.2 m",
+              "hi": "5.2 m"
+            },
+            "C": {
+              "en": "2.74 m",
+              "hi": "2.74 m"
+            },
+            "D": {
+              "en": "10 m",
+              "hi": "10 m"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: For the convex sphere enclosed by hall, F11 = 0 => F12 = 1. Step 2: By reciprocity theorem, A1*F12 = A2*F21 => 0.36 * 1 = (6*a^2) * 0.008. Step 3: a^2 = 0.36 / 0.048 = 7.5 => a = √7.5 ≈ 2.74 m.",
+          "explanation_hi": "Step 1: उत्तल गोले के लिए F11 = 0, इसलिए F12 = 1। Step 2: A1*F12 = A2*F21 => 0.36 = 6a^2 * 0.008। Step 3: a^2 = 7.5 => a ≈ 2.74 m।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Shape Factor - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 25
+        },
+        {
+          "id": 50,
+          "question_en": "A body cools from 90°C to 70°C in 5 minutes. The time required by body for further cooling to 50°C will be:",
+          "question_hi": "एक वस्तु 5 मिनट में 90°C से 70°C तक ठंडी होती है। उसे 70°C से 50°C तक ठंडा होने में कितना समय लगेगा?",
+          "options": {
+            "A": {
+              "en": "5 minutes",
+              "hi": "5 मिनट"
+            },
+            "B": {
+              "en": "Less than 5 minutes",
+              "hi": "5 मिनट से कम"
+            },
+            "C": {
+              "en": "More than 5 minutes",
+              "hi": "5 मिनट से अधिक"
+            },
+            "D": {
+              "en": "10 minutes",
+              "hi": "10 मिनट"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: By Newton's law of cooling, rate of cooling is proportional to the excess temperature over surroundings (T - T∞). Step 2: As the body cools from 70°C to 50°C, the temperature difference with surroundings is smaller than in 90°C to 70°C. Step 3: Therefore, cooling slows down and takes more than 5 minutes.",
+          "explanation_hi": "Step 1: न्यूटन के शीतलन नियम के अनुसार ठंडा होने की दर तापमान अंतर के समानुपाती होती है। Step 2: 70°C से 50°C के बीच औसत तापमान अंतर कम हो जाता है। Step 3: इसलिए ठंडा होने की गति धीमी हो जाती है और इसमें 5 मिनट से अधिक समय लगेगा।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Transient Conduction - Conceptual/Numerical",
+          "difficulty": "Advanced",
+          "source_page": 10
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Boundary Layer Theory",
+      "Boundary Layer Theory - Numerical",
+      "Composite Wall - Derivation",
+      "Conduction - Conceptual",
+      "Conduction - Numerical",
+      "Convection - Conceptual",
+      "Convection - Numerical",
+      "Critical Radius & Insulation",
+      "Dimensionless Numbers",
+      "Dimensionless Numbers - Numerical",
+      "Fins & Extended Surfaces",
+      "Instrumentation",
+      "Matching / List-based",
+      "Modes of Heat Transfer",
+      "Overall Heat Transfer Coefficient - Numerical",
+      "Radiation - Conceptual",
+      "Radiation - Numerical",
+      "Radiation Laws",
+      "Radiation Laws - Numerical",
+      "Radiation Shield - Numerical",
+      "Radiosity & Irradiation - Numerical",
+      "Shape Factor - Numerical",
+      "Thermal Diffusivity",
+      "Transient Conduction",
+      "Transient Conduction - Conceptual/Numerical",
+      "Units & Dimensions",
+      "Wien's Displacement Law - Numerical"
+    ]
+  }
+}

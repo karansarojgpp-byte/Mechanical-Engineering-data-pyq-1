@@ -1,0 +1,1723 @@
+{
+  "part": "Part 1 (Sets 1–5)",
+  "sets": "1-5",
+  "questions": [
+    {
+      "id": 1,
+      "set": 1,
+      "question_en": "The reversed Carnot cycle is used as a basis for which of the following?",
+      "question_hi": "Reversed Carnot cycle का उपयोग निम्नलिखित में से किसके आधार के रूप में किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Heat engines",
+          "hi": "हीट इंजन"
+        },
+        "B": {
+          "en": "Internal combustion engines",
+          "hi": "इंटरनल कम्बशन इंजन"
+        },
+        "C": {
+          "en": "Refrigerators and heat pumps",
+          "hi": "रेफ्रिजरेटर और हीट पंप"
+        },
+        "D": {
+          "en": "Steam turbines",
+          "hi": "स्टीम टर्बाइन"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Recall the purpose of a Carnot cycle (heat engine producing work from heat).\nStep 2: When reversed, work is supplied to transfer heat from a cold body to a hot body.\nStep 3: This principle is the basis for refrigerators and heat pumps.",
+      "explanation_hi": "चरण 1: Carnot cycle का काम ऊष्मा से कार्य (work) बनाना होता है।\nचरण 2: जब इसे उल्टा (reversed) चलाया जाता है, तो कार्य देकर ठंडी जगह से गर्म जगह पर ऊष्मा भेजी जाती है।\nचरण 3: यही सिद्धांत रेफ्रिजरेटर और हीट पंप का आधार है।",
+      "exam_name": "RRB JE (Re-Exam)",
+      "exam_year": "2025",
+      "exam_date": "04.06.2025",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 2,
+      "set": 1,
+      "question_en": "The Bell-Coleman cycle is also known as:",
+      "question_hi": "Bell-Coleman cycle को और किस नाम से जाना जाता है?",
+      "options": {
+        "A": {
+          "en": "Rankine cycle",
+          "hi": "Rankine cycle"
+        },
+        "B": {
+          "en": "Reversed Brayton cycle",
+          "hi": "Reversed Brayton cycle"
+        },
+        "C": {
+          "en": "Carnot cycle",
+          "hi": "Carnot cycle"
+        },
+        "D": {
+          "en": "Brayton cycle",
+          "hi": "Brayton cycle"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: The Bell-Coleman cycle is an air refrigeration cycle.\nStep 2: It consists of two isentropic and two isobaric processes running in reverse of a gas turbine cycle.\nStep 3: Therefore, it is also called the Reversed Brayton cycle or Reversed Joule cycle.",
+      "explanation_hi": "चरण 1: Bell-Coleman cycle एक एयर रेफ्रिजरेशन साइकिल है।\nचरण 2: इसमें दो isentropic और दो isobaric प्रोसेस होते हैं, जो गैस टर्बाइन साइकिल के उल्टे चलते हैं।\nचरण 3: इसलिए इसे Reversed Brayton cycle या Reversed Joule cycle भी कहते हैं।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "2:30-4:30 PM",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 3,
+      "set": 1,
+      "question_en": "The vertical and uniformly spaced lines on a psychrometric chart indicate:",
+      "question_hi": "Psychrometric chart पर सीधी खड़ी (vertical) और समान दूरी वाली रेखाएँ क्या दर्शाती हैं?",
+      "options": {
+        "A": {
+          "en": "Dew point temperature",
+          "hi": "ओस बिंदु तापमान (Dew point temperature)"
+        },
+        "B": {
+          "en": "Specific humidity",
+          "hi": "विशिष्ट आर्द्रता (Specific humidity)"
+        },
+        "C": {
+          "en": "Dry bulb temperature",
+          "hi": "शुष्क बल्ब तापमान (Dry bulb temperature)"
+        },
+        "D": {
+          "en": "Wet bulb temperature",
+          "hi": "आर्द्र बल्ब तापमान (Wet bulb temperature)"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: On a standard psychrometric chart, the horizontal axis (x-axis) represents temperature.\nStep 2: The vertical, uniformly spaced lines perpendicular to the x-axis represent constant Dry Bulb Temperature (DBT).",
+      "explanation_hi": "चरण 1: मानक psychrometric chart में नीचे की क्षैतिज रेखा (x-axis) तापमान दर्शाती है।\nचरण 2: इस पर सीधी खड़ी और बराबर दूरी वाली रेखाएँ Dry Bulb Temperature (DBT) को दिखाती हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Psychrometry",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 4,
+      "set": 1,
+      "question_en": "Which of the following is likely a characteristic of hazardous waste?",
+      "question_hi": "निम्नलिखित में से कौन सी खतरनाक कचरे (hazardous waste) की विशेषता है?",
+      "options": {
+        "A": {
+          "en": "Corrosivity",
+          "hi": "संक्षारकता (Corrosivity)"
+        },
+        "B": {
+          "en": "Ignitability",
+          "hi": "ज्वलनशीलता (Ignitability)"
+        },
+        "C": {
+          "en": "Reactivity",
+          "hi": "प्रतिक्रियाशीलता (Reactivity)"
+        },
+        "D": {
+          "en": "All of the options",
+          "hi": "सभी विकल्प"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Hazardous wastes are classified by four main properties: ignitability, corrosivity, reactivity, and toxicity.\nStep 2: Since options A, B, and C are all included, the correct choice is 'All of the options'.",
+      "explanation_hi": "चरण 1: खतरनाक कचरे की 4 मुख्य पहचान होती हैं: ज्वलनशीलता (ignitability), संक्षारकता (corrosivity), प्रतिक्रियाशीलता (reactivity) और विषाक्तता (toxicity)।\nचरण 2: विकल्प A, B और C तीनों सही हैं, इसलिए 'सभी विकल्प' उत्तर है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 5,
+      "set": 1,
+      "question_en": "What is the approximate freezing point of sulphur dioxide (SO2)?",
+      "question_hi": "सल्फर डाइऑक्साइड (SO2) का अनुमानित हिमांक (freezing point) क्या है?",
+      "options": {
+        "A": {
+          "en": "-56.6 °C",
+          "hi": "-56.6 °C"
+        },
+        "B": {
+          "en": "-75.2 °C",
+          "hi": "-75.2 °C"
+        },
+        "C": {
+          "en": "-135.8 °C",
+          "hi": "-135.8 °C"
+        },
+        "D": {
+          "en": "-87.7 °C",
+          "hi": "-87.7 °C"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Standard refrigerant property tables list the freezing point of SO2 as -75.2 °C (and boiling point as -10 °C).\nStep 2: Matching with the options, (B) is -75.2 °C.",
+      "explanation_hi": "चरण 1: रेफ्रिजरेंट की प्रॉपर्टी टेबल के अनुसार SO2 का freezing point -75.2 °C (और boiling point -10 °C) होता है।\nचरण 2: दिए गए विकल्पों में से (B) सही है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Ist Shift",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 6,
+      "set": 1,
+      "question_en": "Which of the following is an example of a non-renewable source of energy?",
+      "question_hi": "निम्नलिखित में से कौन सा गैर-नवीकरणीय (non-renewable) ऊर्जा स्रोत का उदाहरण है?",
+      "options": {
+        "A": {
+          "en": "Uranium",
+          "hi": "यूरेनियम"
+        },
+        "B": {
+          "en": "Alcohol",
+          "hi": "अल्कोहल"
+        },
+        "C": {
+          "en": "Wood",
+          "hi": "लकड़ी"
+        },
+        "D": {
+          "en": "Biogas",
+          "hi": "बायोगैस"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Non-renewable energy sources cannot be replenished quickly once depleted (e.g., coal, oil, natural gas, nuclear fuels).\nStep 2: Uranium is a nuclear fuel, whereas alcohol, wood, and biogas are biomass-based renewable sources.",
+      "explanation_hi": "चरण 1: गैर-नवीकरणीय ऊर्जा वे स्रोत हैं जो एक बार खत्म होने पर आसानी से दोबारा नहीं बनते (जैसे कोयला, तेल, यूरेनियम)।\nचरण 2: यूरेनियम न्यूक्लियर फ्यूल है, जबकि लकड़ी, अल्कोहल और बायोगैस नवीकरणीय स्रोत हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "30-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Basic",
+      "source_page": 1
+    },
+    {
+      "id": 7,
+      "set": 1,
+      "question_en": "When the dispersed phase is gas and the dispersing medium is solid, the type of colloid is:",
+      "question_hi": "जब परिक्षिप्त प्रावस्था (dispersed phase) गैस हो और परिक्षेपण माध्यम (dispersing medium) ठोस हो, तो कोलाइड का प्रकार होता है:",
+      "options": {
+        "A": {
+          "en": "Aerosol",
+          "hi": "एरोसोल (Aerosol)"
+        },
+        "B": {
+          "en": "Emulsion",
+          "hi": "इमल्शन (Emulsion)"
+        },
+        "C": {
+          "en": "Gel",
+          "hi": "जेल (Gel)"
+        },
+        "D": {
+          "en": "Foam",
+          "hi": "फोम (Foam)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Colloids are classified by the state of the dispersed phase and dispersing medium.\nStep 2: Gas dispersed in a solid medium forms a solid foam (e.g., sponge, rubber, pumice).",
+      "explanation_hi": "चरण 1: कोलाइड का वर्गीकरण dispersed phase और dispersing medium की अवस्था पर होता है।\nचरण 2: जब गैस किसी ठोस माध्यम में फैली हो, तो उसे Foam (जैसे स्पंज, रबर) कहते हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 8,
+      "set": 1,
+      "question_en": "If 1 kg mixture of steam contains 0.8 kg of dry vapour and 0.2 kg of moisture, then the dryness fraction of the steam is:",
+      "question_hi": "यदि 1 kg भाप के मिश्रण में 0.8 kg सूखी वाष्प और 0.2 kg नमी है, तो भाप का dryness fraction कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "B": {
+          "en": "0.6",
+          "hi": "0.6"
+        },
+        "C": {
+          "en": "0.2",
+          "hi": "0.2"
+        },
+        "D": {
+          "en": "0.8",
+          "hi": "0.8"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Formula for dryness fraction, x = m_s / (m_s + m_w).\nStep 2: Given m_s = 0.8 kg and m_w = 0.2 kg, so total mass = 0.8 + 0.2 = 1.0 kg.\nStep 3: x = 0.8 / 1.0 = 0.8.",
+      "explanation_hi": "चरण 1: Dryness fraction का सूत्र: x = m_s / (m_s + m_w)।\nचरण 2: यहाँ m_s = 0.8 kg और m_w = 0.2 kg, कुल भार = 1 kg।\nचरण 3: x = 0.8 / 1 = 0.8।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 9,
+      "set": 1,
+      "question_en": "Why do particles in liquid water at 0 °C have more energy as compared to particles in ice at the same temperature?",
+      "question_hi": "0 °C पर तरल पानी के कणों में उसी तापमान पर बर्फ के कणों की तुलना में अधिक ऊर्जा क्यों होती है?",
+      "options": {
+        "A": {
+          "en": "Because the particles in ice absorb heat energy during the process of conversion from ice to liquid water",
+          "hi": "क्योंकि बर्फ से पानी बनते समय बर्फ के कण ऊष्मा ऊर्जा सोखते हैं"
+        },
+        "B": {
+          "en": "Because the particles in water absorb heat energy during the process of conversion from ice to liquid water",
+          "hi": "क्योंकि बर्फ से पानी बनते समय पानी के कण ऊष्मा ऊर्जा सोखते हैं"
+        },
+        "C": {
+          "en": "Because the particles in water absorb heat energy during the process of conversion from ice to water vapour",
+          "hi": "क्योंकि बर्फ से वाष्प बनते समय पानी के कण ऊष्मा ऊर्जा सोखते हैं"
+        },
+        "D": {
+          "en": "Because the particles in water radiate heat energy during the process of conversion from ice to liquid water",
+          "hi": "क्योंकि बर्फ से पानी बनते समय पानी के कण ऊष्मा ऊर्जा बाहर निकालते हैं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Changing ice at 0 °C to liquid water at 0 °C requires breaking intermolecular bonds.\nStep 2: Ice particles absorb latent heat of fusion without changing temperature.\nStep 3: Thus, liquid water particles possess higher internal energy than ice particles at 0 °C.",
+      "explanation_hi": "चरण 1: 0 °C की बर्फ को 0 °C के पानी में बदलने के लिए अणुओं के बंधन तोड़ने पड़ते हैं।\nचरण 2: इसके लिए बर्फ के कण latent heat (गुप्त ऊष्मा) सोखते हैं।\nचरण 3: इसलिए समान तापमान पर पानी के कणों में बर्फ से ज़्यादा ऊर्जा होती है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Thermodynamics Basics",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 10,
+      "set": 1,
+      "question_en": "The relation between COP of heat pump and COP of refrigerator is represented as:",
+      "question_hi": "हीट पंप के COP और रेफ्रिजरेटर के COP के बीच सही संबंध क्या है?",
+      "options": {
+        "A": {
+          "en": "(COP)_HP = 1 - (COP)_Ref",
+          "hi": "(COP)_HP = 1 - (COP)_Ref"
+        },
+        "B": {
+          "en": "(COP)_HP = 1 + (COP)_Ref",
+          "hi": "(COP)_HP = 1 + (COP)_Ref"
+        },
+        "C": {
+          "en": "(COP)_Ref = 1 - (COP)_HP",
+          "hi": "(COP)_Ref = 1 - (COP)_HP"
+        },
+        "D": {
+          "en": "(COP)_Ref = 1 + (COP)_HP",
+          "hi": "(COP)_Ref = 1 + (COP)_HP"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: (COP)_Ref = Q_L / W and (COP)_HP = Q_H / W.\nStep 2: Since Q_H = Q_L + W, dividing both sides by W gives Q_H/W = Q_L/W + 1.\nStep 3: Therefore, (COP)_HP = 1 + (COP)_Ref.",
+      "explanation_hi": "चरण 1: (COP)_Ref = Q_L / W और (COP)_HP = Q_H / W होता है।\nचरण 2: चूँकि Q_H = Q_L + W, दोनों तरफ W से भाग देने पर Q_H/W = Q_L/W + 1 मिलता है।\nचरण 3: इसलिए (COP)_HP = 1 + (COP)_Ref।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "4:30-6:45 PM",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 11,
+      "set": 2,
+      "question_en": "A 10 tonne refrigeration system consumes 10 kW of electrical energy. Its Coefficient of Performance (COP) will be:",
+      "question_hi": "एक 10 टन का रेफ्रिजरेशन सिस्टम 10 kW बिजली खर्च करता है। इसका Coefficient of Performance (COP) कितना होगा?",
+      "options": {
+        "A": {
+          "en": "10",
+          "hi": "10"
+        },
+        "B": {
+          "en": "3.5",
+          "hi": "3.5"
+        },
+        "C": {
+          "en": "0.35",
+          "hi": "0.35"
+        },
+        "D": {
+          "en": "35",
+          "hi": "35"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: 1 TR = 3.5 kW, so Refrigeration Effect Q_c = 10 × 3.5 = 35 kW.\nStep 2: Work input W = 10 kW.\nStep 3: COP = Q_c / W = 35 / 10 = 3.5.",
+      "explanation_hi": "चरण 1: 1 TR = 3.5 kW होता है, इसलिए कुल कूलिंग इफेक्ट Q_c = 10 × 3.5 = 35 kW।\nचरण 2: खर्च की गई बिजली W = 10 kW।\nचरण 3: COP = Q_c / W = 35 / 10 = 3.5।",
+      "exam_name": "RRB Jammu SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 12,
+      "set": 2,
+      "question_en": "The refrigerant used in reversed Brayton or Bell-Coleman cycle is:",
+      "question_hi": "Reversed Brayton या Bell-Coleman cycle में कौन सा रेफ्रिजरेंट इस्तेमाल होता है?",
+      "options": {
+        "A": {
+          "en": "Air",
+          "hi": "हवा (Air)"
+        },
+        "B": {
+          "en": "Freon",
+          "hi": "फ्रीऑन (Freon)"
+        },
+        "C": {
+          "en": "Ammonia",
+          "hi": "अमोनिया (Ammonia)"
+        },
+        "D": {
+          "en": "Water",
+          "hi": "पानी (Water)"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: The Bell-Coleman cycle is a gas refrigeration cycle.\nStep 2: Its working fluid (refrigerant) is air, commonly used in aircraft cooling systems.",
+      "explanation_hi": "चरण 1: Bell-Coleman cycle एक गैस रेफ्रिजरेशन साइकिल है।\nचरण 2: इसमें रेफ्रिजरेंट के तौर पर हवा (Air) का उपयोग किया जाता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 2
+    },
+    {
+      "id": 13,
+      "set": 2,
+      "question_en": "The COP for a Carnot refrigerator is ________ that of a Carnot heat pump.",
+      "question_hi": "Carnot रेफ्रिजरेटर का COP, Carnot हीट पंप के COP से ________ होता है।",
+      "options": {
+        "A": {
+          "en": "equal to",
+          "hi": "बराबर"
+        },
+        "B": {
+          "en": "more than",
+          "hi": "अधिक"
+        },
+        "C": {
+          "en": "lesser than",
+          "hi": "कम"
+        },
+        "D": {
+          "en": "None of the other options",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: (COP)_HP = (COP)_Ref + 1.\nStep 2: Since (COP)_HP is always 1 more than (COP)_Ref, the refrigerator's COP is lesser than the heat pump's COP.",
+      "explanation_hi": "चरण 1: सूत्र के अनुसार (COP)_HP = (COP)_Ref + 1 होता है।\nचरण 2: इसलिए रेफ्रिजरेटर का COP हमेशा हीट पंप से 1 कम होता है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2018",
+      "exam_date": "17.04.2018",
+      "shift": "12:15-2:30 PM",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 3
+    },
+    {
+      "id": 14,
+      "set": 2,
+      "question_en": "Normally, which condenser is used in big refrigeration systems of air conditioning plants?",
+      "question_hi": "आमतौर पर बड़े एयर कंडीशनिंग प्लांट के रेफ्रिजरेशन सिस्टम में कौन सा कंडेंसर उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Double tube condenser",
+          "hi": "डबल ट्यूब कंडेंसर"
+        },
+        "B": {
+          "en": "Shell and tube condenser",
+          "hi": "शेल एंड ट्यूब कंडेंसर"
+        },
+        "C": {
+          "en": "Shell and coil condenser",
+          "hi": "शेल एंड कॉइल कंडेंसर"
+        },
+        "D": {
+          "en": "Evaporative condenser",
+          "hi": "इवेपोरेटिव कंडेंसर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Large commercial air conditioning plants handle high heat loads.\nStep 2: Shell and tube water-cooled condensers are standard for big refrigeration systems due to high heat transfer capacity and easy maintenance.",
+      "explanation_hi": "चरण 1: बड़े एयर कंडीशनिंग प्लांट में बहुत ज़्यादा ऊष्मा (heat) बाहर निकालनी होती है।\nचरण 2: इसलिए इनमें Shell and tube condenser का उपयोग किया जाता है।",
+      "exam_name": "RRB Bhopal SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 3
+    },
+    {
+      "id": 15,
+      "set": 2,
+      "question_en": "Find the wrong one among the following properties of an ideal refrigerant:",
+      "question_hi": "एक आदर्श रेफ्रिजरेंट (ideal refrigerant) के गुणों में से गलत विकल्प चुनें:",
+      "options": {
+        "A": {
+          "en": "Low boiling point",
+          "hi": "कम क्वथनांक (Low boiling point)"
+        },
+        "B": {
+          "en": "Low freezing point",
+          "hi": "कम हिमांक (Low freezing point)"
+        },
+        "C": {
+          "en": "Low Latent Heat",
+          "hi": "कम गुप्त ऊष्मा (Low Latent Heat)"
+        },
+        "D": {
+          "en": "Good chemical stability",
+          "hi": "अच्छी रासायनिक स्थिरता"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: An ideal refrigerant should absorb maximum heat per kg, which requires HIGH latent heat of vaporization.\nStep 2: Low latent heat is undesirable, so option (C) is wrong.",
+      "explanation_hi": "चरण 1: एक अच्छे रेफ्रिजरेंट में कम मात्रा में ज़्यादा ठंडक देने के लिए HIGH latent heat होनी चाहिए।\nचरण 2: Low latent heat गलत गुण है, इसलिए विकल्प (C) सही उत्तर है।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Basic",
+      "source_page": 3
+    },
+    {
+      "id": 16,
+      "set": 2,
+      "question_en": "What is the chemical name for 'R22' refrigerant?",
+      "question_hi": "'R22' रेफ्रिजरेंट का रासायनिक नाम क्या है?",
+      "options": {
+        "A": {
+          "en": "Mono chloro di fluoro methane",
+          "hi": "मोनो क्लोरो डाई फ्लोरो मीथेन"
+        },
+        "B": {
+          "en": "Tri chloro mono fluoro methane",
+          "hi": "ट्राई क्लोरो मोनो फ्लोरो मीथेन"
+        },
+        "C": {
+          "en": "Di chloro mono fluoro methane",
+          "hi": "डाई क्लोरो मोनो फ्लोरो मीथेन"
+        },
+        "D": {
+          "en": "Di chloro di fluoro methane",
+          "hi": "डाई क्लोरो डाई फ्लोरो मीथेन"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Using R-(m-1)(n+1)p = R-022 -> m-1=0 (m=1), n+1=2 (n=1), p=2.\nStep 2: For saturated hydrocarbon, n+p+q = 2m+2 -> 1+2+q = 4 -> q=1.\nStep 3: Formula is C1 H1 F2 Cl1 = CHClF2 (Mono chloro di fluoro methane).",
+      "explanation_hi": "चरण 1: सूत्र R-(m-1)(n+1)p = R-022 से: m=1, n=1, p=2।\nचरण 2: n+p+q = 2m+2 से q = 4 - 3 = 1।\nचरण 3: रासायनिक सूत्र CHClF2 है, जिसका नाम Mono chloro di fluoro methane है।",
+      "exam_name": "RRB Kolkata SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Basic",
+      "source_page": 3
+    },
+    {
+      "id": 17,
+      "set": 2,
+      "question_en": "Refrigeration in aeroplanes usually employs which refrigerant?",
+      "question_hi": "हवाई जहाजों के रेफ्रिजरेशन में आमतौर पर कौन सा रेफ्रिजरेंट उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "CO2",
+          "hi": "CO2"
+        },
+        "B": {
+          "en": "Freon - 11",
+          "hi": "फ्रीऑन - 11"
+        },
+        "C": {
+          "en": "Freon - 22",
+          "hi": "फ्रीऑन - 22"
+        },
+        "D": {
+          "en": "Air",
+          "hi": "हवा (Air)"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Aircraft refrigeration requires low weight per ton of refrigeration.\nStep 2: Air is used as the working fluid on the Bell-Coleman cycle.",
+      "explanation_hi": "चरण 1: हवाई जहाज के लिए कम वजन वाला सिस्टम ज़रूरी होता है।\nचरण 2: इसलिए Bell-Coleman cycle में हवा (Air) को रेफ्रिजरेंट के रूप में उपयोग करते हैं।",
+      "exam_name": "RRB Patna JE / RRB Bangalore SSE",
+      "exam_year": "2009 / 2012",
+      "exam_date": "25.10.2009 / 09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 3
+    },
+    {
+      "id": 18,
+      "set": 2,
+      "question_en": "In a refrigeration cycle, the flow of refrigerant is controlled by:",
+      "question_hi": "रेफ्रिजरेशन साइकिल में रेफ्रिजरेंट का बहाव (flow) किसके द्वारा नियंत्रित किया जाता है?",
+      "options": {
+        "A": {
+          "en": "compressor",
+          "hi": "कंप्रेसर"
+        },
+        "B": {
+          "en": "expansion valve",
+          "hi": "एक्सपेंशन वाल्व"
+        },
+        "C": {
+          "en": "condenser",
+          "hi": "कंडेंसर"
+        },
+        "D": {
+          "en": "evaporator",
+          "hi": "इवेपोरेटर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: The expansion valve (throttling device) reduces the pressure of the liquid refrigerant.\nStep 2: It also controls the mass flow rate of refrigerant entering the evaporator.",
+      "explanation_hi": "चरण 1: Expansion valve रेफ्रिजरेंट का दबाव कम करता है।\nचरण 2: यही इवेपोरेटर में जाने वाले रेफ्रिजरेंट की मात्रा (flow) को नियंत्रित करता है।",
+      "exam_name": "RRB Allahabad SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Basic",
+      "source_page": 4
+    },
+    {
+      "id": 19,
+      "set": 2,
+      "question_en": "The COP of a refrigeration cycle with lowering of condenser temperature, keeping evaporator temperature constant, will:",
+      "question_hi": "इवेपोरेटर तापमान को स्थिर रखते हुए यदि कंडेंसर तापमान कम कर दिया जाए, तो रेफ्रिजरेशन साइकिल का COP:",
+      "options": {
+        "A": {
+          "en": "increase",
+          "hi": "बढ़ेगा"
+        },
+        "B": {
+          "en": "decrease",
+          "hi": "घटेगा"
+        },
+        "C": {
+          "en": "remain unaffected",
+          "hi": "अप्रभावित रहेगा"
+        },
+        "D": {
+          "en": "unpredictable",
+          "hi": "अनिश्चित"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: (COP)_Ref = T_L / (T_H - T_L).\nStep 2: Here T_H is condenser temperature and T_L is evaporator temperature.\nStep 3: If T_H decreases while T_L is constant, the denominator (T_H - T_L) decreases, so COP increases.",
+      "explanation_hi": "चरण 1: सूत्र: (COP)_Ref = T_L / (T_H - T_L)।\nचरण 2: यहाँ T_H कंडेंसर तापमान और T_L इवेपोरेटर तापमान है।\nचरण 3: T_H कम करने पर नीचे की संख्या (T_H - T_L) छोटी हो जाती है, इसलिए COP बढ़ जाता है।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Basic",
+      "source_page": 4
+    },
+    {
+      "id": 20,
+      "set": 2,
+      "question_en": "A refrigeration system works on which law of thermodynamics?",
+      "question_hi": "रेफ्रिजरेशन सिस्टम ऊष्मागतिकी (thermodynamics) के किस नियम पर काम करता है?",
+      "options": {
+        "A": {
+          "en": "second law of thermodynamics",
+          "hi": "ऊष्मागतिकी का दूसरा नियम"
+        },
+        "B": {
+          "en": "first law of thermodynamics",
+          "hi": "ऊष्मागतिकी का पहला नियम"
+        },
+        "C": {
+          "en": "zeroth law of thermodynamics",
+          "hi": "ऊष्मागतिकी का शून्यवाँ नियम"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Heat cannot flow from a colder body to a hotter body on its own.\nStep 2: This is the Clausius statement of the second law of thermodynamics, which governs refrigerators and heat pumps.",
+      "explanation_hi": "चरण 1: बिना बाहरी कार्य के ऊष्मा ठंडी वस्तु से गर्म वस्तु की ओर नहीं बह सकती।\nचरण 2: यह ऊष्मागतिकी के दूसरे नियम का Clausius statement है, जिस पर रेफ्रिजरेटर काम करता है।",
+      "exam_name": "RRB Mumbai C&G JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Thermodynamics Basics",
+      "difficulty": "Basic",
+      "source_page": 4
+    },
+    {
+      "id": 21,
+      "set": 3,
+      "question_en": "In a vapour compression cycle, the refrigerant before entering the expansion device is a:",
+      "question_hi": "Vapour compression cycle में expansion device में प्रवेश करने से पहले रेफ्रिजरेंट किस अवस्था में होता है?",
+      "options": {
+        "A": {
+          "en": "wet vapour at low pressure",
+          "hi": "कम दबाव पर गीली वाष्प"
+        },
+        "B": {
+          "en": "wet vapour at high pressure",
+          "hi": "उच्च दबाव पर गीली वाष्प"
+        },
+        "C": {
+          "en": "high pressure saturated liquid",
+          "hi": "उच्च दबाव पर संतृप्त तरल (saturated liquid)"
+        },
+        "D": {
+          "en": "low pressure saturated liquid",
+          "hi": "कम दबाव पर संतृप्त तरल"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: In a standard VCC, the refrigerant leaves the condenser and enters the expansion device.\nStep 2: Inside the condenser, vapour is cooled at constant high pressure until it turns into a high pressure saturated liquid.",
+      "explanation_hi": "चरण 1: VCC में कंडेंसर से निकलने के बाद रेफ्रिजरेंट expansion device में जाता है।\nचरण 2: कंडेंसर में वह उच्च दबाव पर ठंडा होकर saturated liquid (संतृप्त तरल) बन जाता है।",
+      "exam_name": "RRB Mumbai C&G SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Medium",
+      "source_page": 4
+    },
+    {
+      "id": 22,
+      "set": 3,
+      "question_en": "A house requires 60 M cal/hr in winter for heating. A heat pump absorbs heat from cold air outside and requires 8 M cal/hr of work. The COP will be:",
+      "question_hi": "सर्दियों में एक घर को गर्म करने के लिए 60 M cal/hr ऊष्मा चाहिए। यदि हीट पंप 8 M cal/hr कार्य लेता है, तो उसका COP कितना होगा?",
+      "options": {
+        "A": {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        "B": {
+          "en": "6.5",
+          "hi": "6.5"
+        },
+        "C": {
+          "en": "7.5",
+          "hi": "7.5"
+        },
+        "D": {
+          "en": "15",
+          "hi": "15"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Given heating effect Q_1 = 60 M cal/hr, work input W = 8 M cal/hr.\nStep 2: (COP)_HP = Q_1 / W = 60 / 8 = 7.5.",
+      "explanation_hi": "चरण 1: दिया है: Q_1 = 60 M cal/hr और W = 8 M cal/hr।\nचरण 2: (COP)_HP = Q_1 / W = 60 / 8 = 7.5।",
+      "exam_name": "RRB Malda SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 4
+    },
+    {
+      "id": 23,
+      "set": 3,
+      "question_en": "A refrigerator based on reverse Carnot cycle works between two temperatures such that the ratio between low and high temperature is 0.8. What is the COP?",
+      "question_hi": "Reverse Carnot cycle पर काम करने वाले रेफ्रिजरेटर में कम और अधिक तापमान का अनुपात 0.8 है। उसका COP क्या है?",
+      "options": {
+        "A": {
+          "en": "2",
+          "hi": "2"
+        },
+        "B": {
+          "en": "3",
+          "hi": "3"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "5",
+          "hi": "5"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Given T_2 / T_1 = 0.8.\nStep 2: (COP)_R = T_2 / (T_1 - T_2) = (T_2 / T_1) / (1 - T_2 / T_1).\nStep 3: Substitute 0.8: COP = 0.8 / (1 - 0.8) = 0.8 / 0.2 = 4.",
+      "explanation_hi": "चरण 1: दिया है: T_2 / T_1 = 0.8।\nचरण 2: (COP)_R = (T_2 / T_1) / (1 - T_2 / T_1)।\nचरण 3: मान रखने पर: 0.8 / (1 - 0.8) = 0.8 / 0.2 = 4।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 4
+    },
+    {
+      "id": 24,
+      "set": 3,
+      "question_en": "A refrigeration plant operates on a reversed Carnot cycle. The temperature is maintained at -10 °C and heat is transferred at the rate of 10 kW to the atmosphere at 25 °C. What is the power (in kW) required to drive the plant?",
+      "question_hi": "एक रेफ्रिजरेशन प्लांट reverse Carnot cycle पर चलता है। इसका तापमान -10 °C और वातावरण का तापमान 25 °C है। यदि कूलिंग दर 10 kW है, तो प्लांट चलाने के लिए कितनी पावर (kW में) चाहिए?",
+      "options": {
+        "A": {
+          "en": "1.2",
+          "hi": "1.2"
+        },
+        "B": {
+          "en": "1.26",
+          "hi": "1.26"
+        },
+        "C": {
+          "en": "1.33",
+          "hi": "1.33"
+        },
+        "D": {
+          "en": "2",
+          "hi": "2"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Convert to Kelvin: T_2 = -10 + 273 = 263 K, T_1 = 25 + 273 = 298 K.\nStep 2: COP = T_2 / (T_1 - T_2) = 263 / (298 - 263) = 263 / 35 = 7.514.\nStep 3: Power W = Q_2 / COP = 10 / 7.514 = 1.33 kW.",
+      "explanation_hi": "चरण 1: केल्विन में बदलें: T_2 = -10 + 273 = 263 K, T_1 = 25 + 273 = 298 K।\nचरण 2: COP = 263 / (298 - 263) = 263 / 35 = 7.514।\nचरण 3: पावर W = Q_2 / COP = 10 / 7.514 = 1.33 kW।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 25,
+      "set": 3,
+      "question_en": "According to the Clausius statement:",
+      "question_hi": "Clausius statement के अनुसार:",
+      "options": {
+        "A": {
+          "en": "Heat flows from hot substance to cold substance",
+          "hi": "ऊष्मा गर्म से ठंडी वस्तु की ओर बहती है"
+        },
+        "B": {
+          "en": "Heat flows from hot substance to cold substance unaided",
+          "hi": "ऊष्मा बिना किसी मदद के गर्म से ठंडी वस्तु की ओर बहती है"
+        },
+        "C": {
+          "en": "Heat flows from cold substance to hot substance with aid of external work",
+          "hi": "ऊष्मा बाहरी कार्य की मदद से ठंडी से गर्म वस्तु की ओर बहती है"
+        },
+        "D": {
+          "en": "b & c above",
+          "hi": "ऊपर के b और c दोनों"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Clausius statement explains that heat cannot flow from a cold body to a hot body without external work.\nStep 2: Therefore, heat flows from a cold substance to a hot substance with the aid of external work (option C).",
+      "explanation_hi": "चरण 1: Clausius statement कहता है कि बिना बाहरी काम के ऊष्मा ठंडी वस्तु से गर्म वस्तु की ओर नहीं जा सकती।\nचरण 2: इसलिए बाहरी कार्य की मदद से ऊष्मा ठंडी से गर्म वस्तु में भेजी जाती है (विकल्प C)।",
+      "exam_name": "UPSSSC JE",
+      "exam_year": "2015",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Thermodynamics Basics",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 26,
+      "set": 3,
+      "question_en": "1 ton of refrigeration implies heat transfer at the rate of:",
+      "question_hi": "1 टन रेफ्रिजरेशन (1 TR) का अर्थ किस दर से ऊष्मा का स्थानांतरण है?",
+      "options": {
+        "A": {
+          "en": "210 kJ/min",
+          "hi": "210 kJ/min"
+        },
+        "B": {
+          "en": "210 kJ/sec",
+          "hi": "210 kJ/sec"
+        },
+        "C": {
+          "en": "1000 kJ/hr",
+          "hi": "1000 kJ/hr"
+        },
+        "D": {
+          "en": "2 kJ/hr",
+          "hi": "2 kJ/hr"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: 1 TR = 3.5 kW = 3.5 kJ/sec.\nStep 2: Multiply by 60 seconds to convert to per minute: 3.5 × 60 = 210 kJ/min.",
+      "explanation_hi": "चरण 1: 1 TR = 3.5 kW = 3.5 kJ/sec होता है।\nचरण 2: मिनट में बदलने के लिए 60 से गुणा करें: 3.5 × 60 = 210 kJ/min।",
+      "exam_name": "RRB Mumbai JE",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Medium",
+      "source_page": 5
+    },
+    {
+      "id": 27,
+      "set": 3,
+      "question_en": "Efficiency of a Carnot engine is 75%. If the cycle direction is reversed, the COP of the reversed Carnot cycle is:",
+      "question_hi": "एक Carnot engine की दक्षता 75% है। यदि साइकिल की दिशा उल्टी कर दी जाए, तो reversed Carnot cycle का COP कितना होगा?",
+      "options": {
+        "A": {
+          "en": "1.33",
+          "hi": "1.33"
+        },
+        "B": {
+          "en": "0.75",
+          "hi": "0.75"
+        },
+        "C": {
+          "en": "0.33",
+          "hi": "0.33"
+        },
+        "D": {
+          "en": "1.75",
+          "hi": "1.75"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: Efficiency η = 0.75 = (T_H - T_L) / T_H = 1 - T_L/T_H.\nStep 2: So T_L / T_H = 0.25.\nStep 3: (COP)_Ref = T_L / (T_H - T_L) = 0.25 / 0.75 = 1/3 ≈ 0.33.",
+      "explanation_hi": "चरण 1: दक्षता η = 0.75 = 1 - T_L/T_H, इसलिए T_L/T_H = 0.25।\nचरण 2: (COP)_Ref = T_L / (T_H - T_L) = 0.25 / 0.75 = 1/3 ≈ 0.33।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 6
+    },
+    {
+      "id": 28,
+      "set": 3,
+      "question_en": "In an aircraft refrigeration system, the pressure at the cooling turbine outlet is equal to:",
+      "question_hi": "हवाई जहाज के रेफ्रिजरेशन सिस्टम में cooling turbine के आउटलेट पर दबाव किसके बराबर होता है?",
+      "options": {
+        "A": {
+          "en": "Ambient pressure",
+          "hi": "बाहरी वातावरण का दबाव"
+        },
+        "B": {
+          "en": "Cabin pressure",
+          "hi": "केबिन का दबाव (Cabin pressure)"
+        },
+        "C": {
+          "en": "Pressure at inlet to compressor",
+          "hi": "कंप्रेसर के इनलेट का दबाव"
+        },
+        "D": {
+          "en": "None of the above",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: After expansion in the cooling turbine, the cooled air is supplied directly to the aircraft cabin.\nStep 2: Hence, the outlet pressure of the cooling turbine equals the cabin pressure.",
+      "explanation_hi": "चरण 1: Cooling turbine में expansion के बाद ठंडी हवा सीधे हवाई जहाज के केबिन में भेजी जाती है।\nचरण 2: इसलिए इसके आउटलेट का दबाव cabin pressure के बराबर होता है।",
+      "exam_name": "RRB Chandigarh SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Aircraft Refrigeration",
+      "difficulty": "Medium",
+      "source_page": 6
+    },
+    {
+      "id": 29,
+      "set": 3,
+      "question_en": "A house requires 2 × 10^5 kJ/h of heat for heating during winter. The work done to operate the heat pump is 3 × 10^4 kJ/h. The COP will be:",
+      "question_hi": "सर्दियों में एक घर को गर्म करने के लिए 2 × 10^5 kJ/h ऊष्मा चाहिए। हीट पंप चलाने में किया गया कार्य 3 × 10^4 kJ/h है। तो COP कितना होगा?",
+      "options": {
+        "A": {
+          "en": "6.66",
+          "hi": "6.66"
+        },
+        "B": {
+          "en": "6",
+          "hi": "6"
+        },
+        "C": {
+          "en": "66.66",
+          "hi": "66.66"
+        },
+        "D": {
+          "en": "0.66",
+          "hi": "0.66"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Q_R = 2 × 10^5 kJ/h, W = 3 × 10^4 kJ/h.\nStep 2: (COP)_HP = Q_R / W = (2 × 10^5) / (3 × 10^4) = 20 / 3 = 6.66.",
+      "explanation_hi": "चरण 1: Q_R = 2 × 10^5 kJ/h, W = 3 × 10^4 kJ/h।\nचरण 2: (COP)_HP = (2 × 10^5) / (3 × 10^4) = 20 / 3 = 6.66।",
+      "exam_name": "RRB Bhopal TM SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 7
+    },
+    {
+      "id": 30,
+      "set": 3,
+      "question_en": "The door of a running refrigerator inside a room was left open. Which of the following statements is correct?",
+      "question_hi": "एक कमरे के अंदर चलते हुए रेफ्रिजरेटर का दरवाज़ा खुला छोड़ दिया गया। निम्नलिखित में से कौन सा कथन सही है?",
+      "options": {
+        "A": {
+          "en": "The room will be cooled to the temperature inside the refrigerator",
+          "hi": "कमरा रेफ्रिजरेटर के अंदर के तापमान तक ठंडा हो जाएगा"
+        },
+        "B": {
+          "en": "The room will be cooled slightly",
+          "hi": "कमरा थोड़ा ठंडा हो जाएगा"
+        },
+        "C": {
+          "en": "The room will be gradually warmed up",
+          "hi": "कमरा धीरे-धीरे गर्म हो जाएगा"
+        },
+        "D": {
+          "en": "The temperature of the air in the room will remain unaffected",
+          "hi": "कमरे की हवा का तापमान नहीं बदलेगा"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A refrigerator rejects heat Q_1 = Q_2 + W, which is always greater than the heat Q_2 it absorbs.\nStep 2: Since electrical work W is added as extra heat into the same closed room, the room gradually warms up.",
+      "explanation_hi": "चरण 1: रेफ्रिजरेटर जितनी गर्मी अंदर से सोखता है (Q_2), उससे ज़्यादा गर्मी (Q_1 = Q_2 + W) पीछे से बाहर छोड़ता है।\nचरण 2: चूँकि बिजली की ऊर्जा भी गर्मी बनकर कमरे में ही जाएगी, इसलिए कमरा धीरे-धीरे गर्म हो जाएगा।",
+      "exam_name": "RRB Gorakhpur Design SSE",
+      "exam_year": "2012",
+      "exam_date": "09.09.2012",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Medium",
+      "source_page": 7
+    },
+    {
+      "id": 31,
+      "set": 4,
+      "question_en": "Efficiency of a Carnot engine is given as 80%. If the cycle direction is reversed, what will be the COP of the reversed Carnot cycle?",
+      "question_hi": "Carnot engine की दक्षता 80% है। यदि साइकिल की दिशा उल्टी कर दी जाए, तो reversed Carnot cycle का COP क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1.25",
+          "hi": "1.25"
+        },
+        "B": {
+          "en": "0.8",
+          "hi": "0.8"
+        },
+        "C": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "D": {
+          "en": "0.25",
+          "hi": "0.25"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: η = 0.8 = 1 - T_L/T_H, so T_L/T_H = 0.2.\nStep 2: (COP)_Ref = T_L / (T_H - T_L) = 0.2 / 0.8 = 0.25.",
+      "explanation_hi": "चरण 1: η = 0.8 = 1 - T_L/T_H, इसलिए T_L/T_H = 0.2।\nचरण 2: (COP)_Ref = 0.2 / 0.8 = 0.25।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 32,
+      "set": 4,
+      "question_en": "Which solution is used in an ice plant as a secondary refrigerant?",
+      "question_hi": "बर्फ बनाने वाले प्लांट (ice plant) में किस घोल (solution) का उपयोग किया जाता है?",
+      "options": {
+        "A": {
+          "en": "Brine solution",
+          "hi": "ब्राइन सॉल्यूशन (Brine solution)"
+        },
+        "B": {
+          "en": "Alcohol solution",
+          "hi": "अल्कोहल सॉल्यूशन"
+        },
+        "C": {
+          "en": "Vapour solution",
+          "hi": "वाष्प सॉल्यूशन"
+        },
+        "D": {
+          "en": "Water solution",
+          "hi": "पानी का घोल"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Pure water freezes at 0 °C, so it cannot transfer cold below 0 °C.\nStep 2: Brine solution (salt dissolved in water) has a lower freezing point and transfers cold from NH3 to ice cans.",
+      "explanation_hi": "चरण 1: सादा पानी 0 °C पर जम जाता है।\nचरण 2: इसलिए नमक-पानी के घोल (Brine solution) का इस्तेमाल किया जाता है जो बिना जमे अमोनिया से ठंडक बर्फ के साँचों तक पहुँचाता है।",
+      "exam_name": "DMRC / RRB Allahabad JE",
+      "exam_year": "2017 / 2009",
+      "exam_date": "18.02.2017 / 25.10.2009",
+      "shift": "8:30 AM",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 33,
+      "set": 4,
+      "question_en": "Two reversible refrigerators are arranged in series and their COPs are 4 and 5 respectively. The COP of the composite refrigeration system would be:",
+      "question_hi": "दो reversible रेफ्रिजरेटर सीरीज में लगे हैं और उनके COP क्रमशः 4 और 5 हैं। पूरे सिस्टम का कुल COP कितना होगा?",
+      "options": {
+        "A": {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        "B": {
+          "en": "2",
+          "hi": "2"
+        },
+        "C": {
+          "en": "3",
+          "hi": "3"
+        },
+        "D": {
+          "en": "4.5",
+          "hi": "4.5"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Formula for composite COP of two refrigerators in series: COP = (COP_1 × COP_2) / (1 + COP_1 + COP_2).\nStep 2: Substitute COP_1 = 4 and COP_2 = 5.\nStep 3: COP = (4 × 5) / (1 + 4 + 5) = 20 / 10 = 2.",
+      "explanation_hi": "चरण 1: सीरीज में लगे दो रेफ्रिजरेटर का कुल COP = (COP_1 × COP_2) / (1 + COP_1 + COP_2)।\nचरण 2: मान रखने पर: (4 × 5) / (1 + 4 + 5) = 20 / 10 = 2।",
+      "exam_name": "RRB Gorakhpur RDSO SSE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 34,
+      "set": 4,
+      "question_en": "A refrigerator working on a reversed Carnot cycle has a COP of 4. If it works as a heat pump and consumes 1 kW, the heating effect will be:",
+      "question_hi": "Reversed Carnot cycle पर चलने वाले एक रेफ्रिजरेटर का COP 4 है। यदि वह हीट पंप के रूप में 1 kW बिजली ले, तो उसका heating effect कितना होगा?",
+      "options": {
+        "A": {
+          "en": "1 kW",
+          "hi": "1 kW"
+        },
+        "B": {
+          "en": "4 kW",
+          "hi": "4 kW"
+        },
+        "C": {
+          "en": "5 kW",
+          "hi": "5 kW"
+        },
+        "D": {
+          "en": "6 kW",
+          "hi": "6 kW"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: (COP)_HP = (COP)_R + 1 = 4 + 1 = 5.\nStep 2: Heating effect = (COP)_HP × Work input = 5 × 1 kW = 5 kW.",
+      "explanation_hi": "चरण 1: (COP)_HP = (COP)_R + 1 = 4 + 1 = 5।\nचरण 2: Heating effect = (COP)_HP × Work input = 5 × 1 = 5 kW।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 8
+    },
+    {
+      "id": 35,
+      "set": 4,
+      "question_en": "The chemical formula for R-12 is:",
+      "question_hi": "R-12 का रासायनिक सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "CHClF2",
+          "hi": "CHClF2"
+        },
+        "B": {
+          "en": "CF3CFH2",
+          "hi": "CF3CFH2"
+        },
+        "C": {
+          "en": "CCl2F2",
+          "hi": "CCl2F2"
+        },
+        "D": {
+          "en": "None of these",
+          "hi": "इनमें से कोई नहीं"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: R-(m-1)(n+1)p = R-012 -> m=1, n=0, p=2.\nStep 2: q = (2m+2) - (n+p) = 4 - 2 = 2.\nStep 3: Chemical formula is CCl2F2.",
+      "explanation_hi": "चरण 1: R-(m-1)(n+1)p = R-012 से: m=1, n=0, p=2।\nचरण 2: q = (2m+2) - (n+p) = 4 - 2 = 2।\nचरण 3: सूत्र CCl2F2 है।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 9
+    },
+    {
+      "id": 36,
+      "set": 4,
+      "question_en": "In a mechanical refrigeration system, the refrigerant has the maximum temperature:",
+      "question_hi": "Mechanical refrigeration system में रेफ्रिजरेंट का सबसे अधिक तापमान कहाँ होता है?",
+      "options": {
+        "A": {
+          "en": "before expansion valve",
+          "hi": "expansion valve से पहले"
+        },
+        "B": {
+          "en": "between compressor and condenser",
+          "hi": "कंप्रेसर और कंडेंसर के बीच"
+        },
+        "C": {
+          "en": "between condenser and evaporator",
+          "hi": "कंडेंसर और इवेपोरेटर के बीच"
+        },
+        "D": {
+          "en": "between compressor and evaporator",
+          "hi": "कंप्रेसर और इवेपोरेटर के बीच"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Vapour is compressed isentropically in the compressor, raising its pressure and temperature to superheated state.\nStep 2: Thus, the maximum temperature occurs at the compressor discharge, between compressor and condenser.",
+      "explanation_hi": "चरण 1: कंप्रेसर में दबाव बढ़ने पर रेफ्रिजरेंट सबसे ज़्यादा गर्म (superheated) हो जाता है।\nचरण 2: इसलिए सबसे अधिक तापमान कंप्रेसर और कंडेंसर के बीच होता है।",
+      "exam_name": "JMRC JE",
+      "exam_year": "2017",
+      "exam_date": "10.06.2017",
+      "shift": "Not mentioned",
+      "question_type": "Conceptual / Cycle Basics",
+      "difficulty": "Medium",
+      "source_page": 9
+    },
+    {
+      "id": 37,
+      "set": 4,
+      "question_en": "A simple saturated refrigeration cycle has enthalpy after compression = 425 kJ/kg, enthalpy after throttling = 125 kJ/kg, and enthalpy before compression = 375 kJ/kg. The COP of refrigeration is:",
+      "question_hi": "एक simple saturated refrigeration cycle में compression के बाद enthalpy 425 kJ/kg, throttling के बाद 125 kJ/kg और compression से पहले 375 kJ/kg है। इसका COP कितना है?",
+      "options": {
+        "A": {
+          "en": "5",
+          "hi": "5"
+        },
+        "B": {
+          "en": "3.5",
+          "hi": "3.5"
+        },
+        "C": {
+          "en": "4",
+          "hi": "4"
+        },
+        "D": {
+          "en": "not possible to find with this data",
+          "hi": "इस डेटा से निकालना संभव नहीं"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: h_1 = 375 kJ/kg, h_2 = 425 kJ/kg, h_3 = h_4 = 125 kJ/kg.\nStep 2: Refrigerating effect = h_1 - h_4 = 375 - 125 = 250 kJ/kg.\nStep 3: Compressor work = h_2 - h_1 = 425 - 375 = 50 kJ/kg.\nStep 4: COP = 250 / 50 = 5.",
+      "explanation_hi": "चरण 1: h_1 = 375, h_2 = 425, h_4 = 125 kJ/kg।\nचरण 2: RE = h_1 - h_4 = 375 - 125 = 250 kJ/kg।\nचरण 3: Work = h_2 - h_1 = 425 - 375 = 50 kJ/kg।\nचरण 4: COP = 250 / 50 = 5।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 9
+    },
+    {
+      "id": 38,
+      "set": 4,
+      "question_en": "If the capacity of a refrigerating machine is one ton, then the rate of heat abstraction is equal to:",
+      "question_hi": "यदि एक रेफ्रिजरेशन मशीन की क्षमता 1 टन है, तो उससे ऊष्मा निकालने की दर (rate of heat abstraction) कितनी होगी?",
+      "options": {
+        "A": {
+          "en": "50 kcal/min",
+          "hi": "50 kcal/min"
+        },
+        "B": {
+          "en": "100 kcal/min",
+          "hi": "100 kcal/min"
+        },
+        "C": {
+          "en": "150 kcal/min",
+          "hi": "150 kcal/min"
+        },
+        "D": {
+          "en": "500 kcal/min",
+          "hi": "500 kcal/min"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: 1 TR = 3.5 kW = 210 kJ/min.\nStep 2: 1 kcal = 4.18 kJ, so 210 / 4.18 = 50.23 ≈ 50 kcal/min.",
+      "explanation_hi": "चरण 1: 1 TR = 3.5 kW = 210 kJ/min होता है।\nचरण 2: 1 kcal = 4.18 kJ से भाग देने पर: 210 / 4.18 ≈ 50 kcal/min।",
+      "exam_name": "RRB Bhubaneswar JE II",
+      "exam_year": "2008",
+      "exam_date": "29.11.2008",
+      "shift": "Not mentioned",
+      "question_type": "Units & Definitions",
+      "difficulty": "Medium",
+      "source_page": 10
+    },
+    {
+      "id": 39,
+      "set": 4,
+      "question_en": "In a domestic refrigerator, throttling is carried out in:",
+      "question_hi": "घरेलू रेफ्रिजरेटर में throttling की प्रक्रिया किसमें होती है?",
+      "options": {
+        "A": {
+          "en": "evaporator",
+          "hi": "इवेपोरेटर"
+        },
+        "B": {
+          "en": "capillary tube",
+          "hi": "कैपिलरी ट्यूब (capillary tube)"
+        },
+        "C": {
+          "en": "expansion valve",
+          "hi": "एक्सपेंशन वाल्व"
+        },
+        "D": {
+          "en": "condenser",
+          "hi": "कंडेंसर"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Small capacity hermetically sealed units like domestic refrigerators use a simple, maintenance-free expansion device.\nStep 2: That device is a capillary tube.",
+      "explanation_hi": "चरण 1: घरेलू फ्रिज जैसे छोटे सिस्टम में बिना किसी मूविंग पार्ट वाला expansion device लगाया जाता है।\nचरण 2: इसे कैपिलरी ट्यूब (capillary tube) कहते हैं।",
+      "exam_name": "Konkan Railway TA",
+      "exam_year": "2017",
+      "exam_date": "Not mentioned",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 10
+    },
+    {
+      "id": 40,
+      "set": 4,
+      "question_en": "The bank of tubes at the back of a domestic refrigerator are:",
+      "question_hi": "घरेलू रेफ्रिजरेटर के पीछे लगी ट्यूबों का जाल क्या होता है?",
+      "options": {
+        "A": {
+          "en": "condenser tubes",
+          "hi": "कंडेंसर ट्यूब (condenser tubes)"
+        },
+        "B": {
+          "en": "evaporator tubes",
+          "hi": "इवेपोरेटर ट्यूब"
+        },
+        "C": {
+          "en": "refrigerant cooling tubes",
+          "hi": "रेफ्रिजरेंट कूलिंग ट्यूब"
+        },
+        "D": {
+          "en": "capillary tubes",
+          "hi": "कैपिलरी ट्यूब"
+        }
+      },
+      "correct_option": "A",
+      "explanation_en": "Step 1: Heat absorbed inside the fridge must be rejected to the surrounding room.\nStep 2: The black tubes on the back act as air-cooled condenser tubes to reject this heat.",
+      "explanation_hi": "चरण 1: फ्रिज के अंदर से निकली गर्मी बाहर कमरे में छोड़नी होती है।\nचरण 2: पीछे लगी ट्यूबें कंडेंसर ट्यूब होती हैं जो यह गर्मी हवा में छोड़ती हैं।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2013",
+      "exam_date": "21.07.2013",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 11
+    },
+    {
+      "id": 41,
+      "set": 5,
+      "question_en": "The food compartment of a refrigerator is maintained at 4 °C by removing heat from it at a rate of 360 kJ/min. If the required power input to the refrigerator is 2 kW, the COP of the refrigerator is:",
+      "question_hi": "एक रेफ्रिजरेटर के अंदर 360 kJ/min की दर से गर्मी निकालकर तापमान 4 °C रखा जाता है। यदि पावर इनपुट 2 kW है, तो COP कितना होगा?",
+      "options": {
+        "A": {
+          "en": "2.0",
+          "hi": "2.0"
+        },
+        "B": {
+          "en": "1/3",
+          "hi": "1/3"
+        },
+        "C": {
+          "en": "0.5",
+          "hi": "0.5"
+        },
+        "D": {
+          "en": "3.0",
+          "hi": "3.0"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Convert RE to kW: 360 kJ/min = 360 / 60 = 6 kW.\nStep 2: Work input W = 2 kW.\nStep 3: COP = RE / W = 6 / 2 = 3.0.",
+      "explanation_hi": "चरण 1: RE को kW में बदलें: 360 / 60 = 6 kW।\nचरण 2: W = 2 kW।\nचरण 3: COP = 6 / 2 = 3.0।",
+      "exam_name": "RRB Mumbai SSE",
+      "exam_year": "2008",
+      "exam_date": "05.10.2008",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 11
+    },
+    {
+      "id": 42,
+      "set": 5,
+      "question_en": "The colour of the flame of a halide torch in case of leakage of Freon refrigerant will change to:",
+      "question_hi": "Freon रेफ्रिजरेंट लीक होने पर halide torch की लौ (flame) का रंग बदलकर कैसा हो जाता है?",
+      "options": {
+        "A": {
+          "en": "Red",
+          "hi": "लाल"
+        },
+        "B": {
+          "en": "Yellow",
+          "hi": "पीला"
+        },
+        "C": {
+          "en": "Bright Green",
+          "hi": "चमकीला हरा (Bright Green)"
+        },
+        "D": {
+          "en": "Orange",
+          "hi": "नारंगी"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: A halide torch burns with a light blue flame in clean air.\nStep 2: When Freon (halogenated refrigerant) is present, the flame turns bright green or bluish-green.",
+      "explanation_hi": "चरण 1: सामान्य हवा में halide torch की लौ हल्की नीली होती है।\nचरण 2: फ्रीऑन गैस लीक होने पर यह चमकीली हरी (bright green) हो जाती है।",
+      "exam_name": "DMRC JE",
+      "exam_year": "2017",
+      "exam_date": "22.09.2017",
+      "shift": "Not mentioned",
+      "question_type": "Leak Detection & Safety",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 43,
+      "set": 5,
+      "question_en": "Which of the following refrigerants has the lowest freezing point?",
+      "question_hi": "निम्नलिखित में से किस रेफ्रिजरेंट का हिमांक (freezing point) सबसे कम है?",
+      "options": {
+        "A": {
+          "en": "Freon-12",
+          "hi": "फ्रीऑन-12"
+        },
+        "B": {
+          "en": "NH3",
+          "hi": "NH3"
+        },
+        "C": {
+          "en": "CO2",
+          "hi": "CO2"
+        },
+        "D": {
+          "en": "Freon-22",
+          "hi": "फ्रीऑन-22"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Freezing points: Freon-12 (-155 °C), NH3 (-77 °C), CO2 (-56 °C), Freon-22 (-160 °C).\nStep 2: Freon-22 has the lowest freezing point among the options.",
+      "explanation_hi": "चरण 1: Freezing points: Freon-12 (-155 °C), NH3 (-77 °C), CO2 (-56 °C), Freon-22 (-160 °C)।\nचरण 2: सबसे कम freezing point Freon-22 का है।",
+      "exam_name": "RRB Bhubaneswar JE-II",
+      "exam_year": "2010",
+      "exam_date": "19.12.2010",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 12
+    },
+    {
+      "id": 44,
+      "set": 5,
+      "question_en": "A condenser of a refrigeration system rejects heat at a rate of 150 kW, while its compressor consumes 60 kW power. What would be the COP of the system?",
+      "question_hi": "एक रेफ्रिजरेशन सिस्टम का कंडेंसर 150 kW की दर से ऊष्मा बाहर छोड़ता है, जबकि कंप्रेसर 60 kW पावर लेता है। सिस्टम का COP क्या होगा?",
+      "options": {
+        "A": {
+          "en": "1",
+          "hi": "1"
+        },
+        "B": {
+          "en": "1.5",
+          "hi": "1.5"
+        },
+        "C": {
+          "en": "2",
+          "hi": "2"
+        },
+        "D": {
+          "en": "2.5",
+          "hi": "2.5"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Heat rejected Q_R = Q_e + W -> Q_e = 150 - 60 = 90 kW.\nStep 2: (COP)_Ref = Q_e / W = 90 / 60 = 1.5.",
+      "explanation_hi": "चरण 1: Q_R = Q_e + W से Q_e = 150 - 60 = 90 kW।\nचरण 2: (COP)_Ref = 90 / 60 = 1.5।",
+      "exam_name": "RRB Jammu JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Numerical",
+      "difficulty": "Medium",
+      "source_page": 14
+    },
+    {
+      "id": 45,
+      "set": 5,
+      "question_en": "Air refrigeration cycle is used in aeroplanes because of:",
+      "question_hi": "हवाई जहाजों में एयर रेफ्रिजरेशन साइकिल का उपयोग क्यों किया जाता है?",
+      "options": {
+        "A": {
+          "en": "high heat transfer rate of air",
+          "hi": "हवा की उच्च ऊष्मा स्थानांतरण दर"
+        },
+        "B": {
+          "en": "higher COP",
+          "hi": "अधिक COP"
+        },
+        "C": {
+          "en": "lower temperature attainable",
+          "hi": "कम तापमान प्राप्त होना"
+        },
+        "D": {
+          "en": "lower weight of machine per ton of refrigeration",
+          "hi": "प्रति टन रेफ्रिजरेशन मशीन का कम वजन"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Although air cycle has a lower COP than VCC, weight is critical in aviation.\nStep 2: It is preferred in aeroplanes because of lower weight per ton of refrigeration.",
+      "explanation_hi": "चरण 1: हालांकि एयर साइकिल का COP कम होता है, लेकिन हवाई जहाज में वजन सबसे अहम होता है।\nचरण 2: इसमें प्रति टन कूलिंग पर मशीन का वजन बहुत कम होता है।",
+      "exam_name": "RRB Kolkata Diesel JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Aircraft Refrigeration",
+      "difficulty": "Medium",
+      "source_page": 14
+    },
+    {
+      "id": 46,
+      "set": 5,
+      "question_en": "The condenser and evaporator tubes in a Freon refrigeration plant are made of:",
+      "question_hi": "Freon रेफ्रिजरेशन प्लांट में कंडेंसर और इवेपोरेटर ट्यूब किस धातु की बनी होती हैं?",
+      "options": {
+        "A": {
+          "en": "steel",
+          "hi": "स्टील"
+        },
+        "B": {
+          "en": "copper",
+          "hi": "ताँबा (copper)"
+        },
+        "C": {
+          "en": "brass",
+          "hi": "पीतल"
+        },
+        "D": {
+          "en": "aluminium",
+          "hi": "एल्यूमीनियम"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Copper has high thermal conductivity and does not react with Freon refrigerants.\nStep 2: Therefore, condenser and evaporator tubes in Freon plants are made of copper.",
+      "explanation_hi": "चरण 1: ताँबे (copper) की thermal conductivity ज़्यादा होती है और यह फ्रीऑन से रिएक्ट नहीं करता।\nचरण 2: इसलिए ये ट्यूब कॉपर की बनाई जाती हैं।",
+      "exam_name": "RRB Allahabad JE",
+      "exam_year": "2009",
+      "exam_date": "25.10.2009",
+      "shift": "Not mentioned",
+      "question_type": "Components & Equipment",
+      "difficulty": "Medium",
+      "source_page": 15
+    },
+    {
+      "id": 47,
+      "set": 5,
+      "question_en": "Which of the following does a cascade refrigeration system use?",
+      "question_hi": "Cascade refrigeration system में निम्नलिखित में से किसका उपयोग होता है?",
+      "options": {
+        "A": {
+          "en": "A single refrigerant in both cycles",
+          "hi": "दोनों साइकिल में एक ही रेफ्रिजरेंट"
+        },
+        "B": {
+          "en": "Only ammonia as a refrigerant",
+          "hi": "केवल अमोनिया रेफ्रिजरेंट"
+        },
+        "C": {
+          "en": "Only air as a working fluid",
+          "hi": "केवल हवा"
+        },
+        "D": {
+          "en": "Two or more refrigerants with different boiling points",
+          "hi": "अलग-अलग boiling points वाले दो या अधिक रेफ्रिजरेंट"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: Cascade systems are used to achieve very low temperatures.\nStep 2: They combine two or more refrigeration cycles using different refrigerants with different boiling points.",
+      "explanation_hi": "चरण 1: बहुत कम तापमान पाने के लिए cascade system का उपयोग होता है।\nचरण 2: इसमें दो या ज़्यादा साइकिल को जोड़कर अलग-अलग boiling point वाले रेफ्रिजरेंट इस्तेमाल किए जाते हैं।",
+      "exam_name": "RRB JE Stage 2",
+      "exam_year": "2025",
+      "exam_date": "22.04.2025",
+      "shift": "9:00 AM-11:00 AM",
+      "question_type": "Advanced Refrigeration Systems",
+      "difficulty": "Medium",
+      "source_page": 15
+    },
+    {
+      "id": 48,
+      "set": 5,
+      "question_en": "The chemical formula of refrigerant R-11 is:",
+      "question_hi": "रेफ्रिजरेंट R-11 का रासायनिक सूत्र क्या है?",
+      "options": {
+        "A": {
+          "en": "CClHF",
+          "hi": "CClHF"
+        },
+        "B": {
+          "en": "CClF3",
+          "hi": "CClF3"
+        },
+        "C": {
+          "en": "CHF3",
+          "hi": "CHF3"
+        },
+        "D": {
+          "en": "CCl3F",
+          "hi": "CCl3F"
+        }
+      },
+      "correct_option": "D",
+      "explanation_en": "Step 1: R-(m-1)(n+1)p = R-011 -> m=1, n=0, p=1.\nStep 2: q = (2m+2) - (n+p) = 4 - 1 = 3.\nStep 3: Formula is CCl3F.",
+      "explanation_hi": "चरण 1: R-(m-1)(n+1)p = R-011 से: m=1, n=0, p=1।\nचरण 2: q = 4 - 1 = 3।\nचरण 3: सूत्र CCl3F है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Refrigerant Properties",
+      "difficulty": "Medium",
+      "source_page": 16
+    },
+    {
+      "id": 49,
+      "set": 5,
+      "question_en": "The Montreal Protocol is related to:",
+      "question_hi": "मॉन्ट्रियल प्रोटोकॉल (Montreal Protocol) किससे संबंधित है?",
+      "options": {
+        "A": {
+          "en": "Protection of Whales",
+          "hi": "व्हेल की सुरक्षा"
+        },
+        "B": {
+          "en": "Nuclear weapons",
+          "hi": "परमाणु हथियार"
+        },
+        "C": {
+          "en": "Protection of Ozone layer",
+          "hi": "ओज़ोन परत की सुरक्षा"
+        },
+        "D": {
+          "en": "Protection of Wild Life",
+          "hi": "वन्यजीव सुरक्षा"
+        }
+      },
+      "correct_option": "C",
+      "explanation_en": "Step 1: The Montreal Protocol (1987) is an international treaty.\nStep 2: It aims to phase out ozone-depleting substances like CFCs to protect the ozone layer.",
+      "explanation_hi": "चरण 1: मॉन्ट्रियल प्रोटोकॉल (1987) एक अंतरराष्ट्रीय समझौता है।\nचरण 2: इसका उद्देश्य CFCs जैसे ओज़ोन परत को नुकसान पहुँचाने वाले पदार्थों को बंद करना है।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "29-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Environment / General Science",
+      "difficulty": "Medium",
+      "source_page": 16
+    },
+    {
+      "id": 50,
+      "set": 5,
+      "question_en": "The process of draining steam for heating the feedwater is known as:",
+      "question_hi": "फीडवाटर को गर्म करने के लिए भाप निकालने की प्रक्रिया को क्या कहते हैं?",
+      "options": {
+        "A": {
+          "en": "Cooling",
+          "hi": "कूलिंग"
+        },
+        "B": {
+          "en": "Bleeding",
+          "hi": "ब्लीडिंग (Bleeding)"
+        },
+        "C": {
+          "en": "Reheating of steam",
+          "hi": "भाप को फिर से गर्म करना"
+        },
+        "D": {
+          "en": "Governing",
+          "hi": "गवर्निंग"
+        }
+      },
+      "correct_option": "B",
+      "explanation_en": "Step 1: Extracting a small amount of live steam from a turbine to heat boiler feedwater improves cycle efficiency.\nStep 2: This process is known as bleeding.",
+      "explanation_hi": "चरण 1: बॉयलर में जाने वाले पानी को गर्म करने के लिए टर्बाइन से थोड़ी भाप निकालने से एफिशिएंसी बढ़ती है।\nचरण 2: इस प्रक्रिया को ब्लीडिंग (Bleeding) कहते हैं।",
+      "exam_name": "RRB JE",
+      "exam_year": "2019",
+      "exam_date": "31-08-2019",
+      "shift": "Not mentioned",
+      "question_type": "Thermodynamics Basics",
+      "difficulty": "Medium",
+      "source_page": 16
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Advanced Refrigeration Systems",
+      "Aircraft Refrigeration",
+      "Components & Equipment",
+      "Conceptual / Cycle Basics",
+      "Environment / General Science",
+      "Leak Detection & Safety",
+      "Numerical",
+      "Psychrometry",
+      "Refrigerant Properties",
+      "Thermodynamics Basics",
+      "Units & Definitions"
+    ]
+  }
+}

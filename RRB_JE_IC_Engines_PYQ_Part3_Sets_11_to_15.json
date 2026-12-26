@@ -1,0 +1,1696 @@
+{
+  "title": "RRB JE / SSE Internal Combustion Engines PYQ Question Bank - Part 3 (Sets 11–15)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(7).PDF",
+  "sets": [
+    {
+      "set_number": 11,
+      "difficulty": "Basic",
+      "questions": [
+        {
+          "id": "IC_S11_Q101",
+          "question_en": "Which of the following factors contribute towards detonation in an engine?",
+          "question_hi": "निम्न में से कौन से कारक इंजन में डेटोनेशन (नॉकिंग) का कारण बनते हैं?",
+          "options": {
+            "A": {
+              "en": "Engine overheating",
+              "hi": "इंजन का अधिक गर्म होना"
+            },
+            "B": {
+              "en": "High compression ratio",
+              "hi": "उच्च कम्प्रेशन अनुपात"
+            },
+            "C": {
+              "en": "Lean fuel mixture",
+              "hi": "लीन (पतला) ईंधन मिश्रण"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Detonation in an SI engine occurs when the end charge auto-ignites before the flame front reaches it. Step 2: Engine overheating, high compression ratio, and lean fuel mixtures all raise end-charge temperature or tendency to auto-ignite. Step 3: Therefore, all three factors contribute to detonation.",
+          "explanation_hi": "चरण 1: SI इंजन में डेटोनेशन तब होता है जब बचा हुआ मिश्रण स्पार्क की लौ पहुँचने से पहले ही अपने आप जल उठता है। चरण 2: इंजन का ओवरहीट होना, उच्च कम्प्रेशन अनुपात और लीन फ्यूल मिक्सचर—ये तीनों ही इस स्थिति को बढ़ावा देते हैं। चरण 3: इसलिए सभी विकल्प सही हैं।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "IC_S11_Q102",
+          "question_en": "Increasing the compression ratio beyond a certain limit results in:",
+          "question_hi": "कम्प्रेशन अनुपात को एक निश्चित सीमा से ज़्यादा बढ़ाने का क्या परिणाम होता है?",
+          "options": {
+            "A": {
+              "en": "Delay in fuel burning",
+              "hi": "ईंधन जलने में देरी"
+            },
+            "B": {
+              "en": "Engine knocking",
+              "hi": "इंजन नॉकिंग"
+            },
+            "C": {
+              "en": "Excessive heat in the engine",
+              "hi": "इंजन में अत्यधिक गर्मी"
+            },
+            "D": {
+              "en": "High fuel consumption",
+              "hi": "अधिक ईंधन खपत"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Raising the compression ratio increases the pressure and temperature at the end of compression. Step 2: Beyond a certain limit in petrol engines, the air-fuel mixture auto-ignites abruptly, causing engine knocking.",
+          "explanation_hi": "चरण 1: कम्प्रेशन अनुपात बढ़ाने से सिलेंडर के अंदर दाब और तापमान बढ़ जाता है। चरण 2: एक सीमा के बाद मिश्रण स्वतः ही तेज़ी से जलने लगता है, जिससे इंजन में नॉकिंग (खटखट की आवाज़) होती है।",
+          "exam_name": "RRB Bhopal SSE / Konkan Railway SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 3
+        },
+        {
+          "id": "IC_S11_Q103",
+          "question_en": "How is the thermal efficiency of an IC engine related to compression ratio?",
+          "question_hi": "कम्प्रेशन अनुपात बढ़ने पर IC इंजन की थर्मल दक्षता पर क्या असर पड़ता है?",
+          "options": {
+            "A": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "C": {
+              "en": "May increase or decrease",
+              "hi": "बढ़ या घट सकती है"
+            },
+            "D": {
+              "en": "Remains same",
+              "hi": "समान रहती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Thermal efficiency η = 1 - (1 / r^(γ-1)). Step 2: As compression ratio (r) increases, 1 / r^(γ-1) decreases, so thermal efficiency increases.",
+          "explanation_hi": "चरण 1: थर्मल दक्षता का सूत्र η = 1 - (1 / r^(γ-1)) है। चरण 2: कम्प्रेशन अनुपात (r) बढ़ने पर घटने वाला मान छोटा होता जाता है, इसलिए दक्षता बढ़ती है।",
+          "exam_name": "BMRCL JE / DMRC JE",
+          "exam_year": 2019,
+          "exam_date": "24 Feb. 2019",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": "IC_S11_Q104",
+          "question_en": "All the processes in an air standard cycle are assumed to be:",
+          "question_hi": "एयर स्टैंडर्ड चक्र की सभी प्रक्रियाएँ कैसी मानी जाती हैं?",
+          "options": {
+            "A": {
+              "en": "Adiabatic",
+              "hi": "रुद्घोष्म (Adiabatic)"
+            },
+            "B": {
+              "en": "Irreversible",
+              "hi": "अनुत्क्रमणीय (Irreversible)"
+            },
+            "C": {
+              "en": "Isothermal",
+              "hi": "समतापीय (Isothermal)"
+            },
+            "D": {
+              "en": "Reversible",
+              "hi": "उत्क्रमणीय (Reversible)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In an ideal air-standard cycle, working fluid is air behaving as an ideal gas. Step 2: All processes occurring within the cycle are assumed to be internally reversible.",
+          "explanation_hi": "चरण 1: आदर्श एयर स्टैंडर्ड चक्र में हवा को आदर्श गैस माना जाता है। चरण 2: इसमें होने वाली सभी प्रक्रियाएँ उत्क्रमणीय (reversible) मानी जाती हैं।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 4
+        },
+        {
+          "id": "IC_S11_Q105",
+          "question_en": "With increasing temperature of intake air, I.C. engine efficiency:",
+          "question_hi": "इनटेक हवा का तापमान बढ़ाने पर IC इंजन की दक्षता:",
+          "options": {
+            "A": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "B": {
+              "en": "Remains same",
+              "hi": "समान रहती है"
+            },
+            "C": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "D": {
+              "en": "Depends on other factors",
+              "hi": "अन्य कारकों पर निर्भर करती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Efficiency η = 1 - (T1 / T2), where T1 is the intake air temperature. Step 2: When T1 increases, the ratio T1 / T2 increases, so efficiency decreases.",
+          "explanation_hi": "चरण 1: दक्षता η = 1 - (T1 / T2), जहाँ T1 इनटेक हवा का तापमान है। चरण 2: T1 बढ़ने से T1 / T2 बढ़ता है, इसलिए इंजन की दक्षता घट जाती है।",
+          "exam_name": "RRB JE Ajmer",
+          "exam_year": 2014,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": "IC_S11_Q106",
+          "question_en": "The difference between indicated power and frictional power is indicated as:",
+          "question_hi": "इंडिकेटेड पावर और फ्रिक्शनल पावर का अंतर क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Resultant power",
+              "hi": "परिणामी पावर"
+            },
+            "B": {
+              "en": "Brake power",
+              "hi": "ब्रेक पावर"
+            },
+            "C": {
+              "en": "None of the above",
+              "hi": "इनमें से कोई नहीं"
+            },
+            "D": {
+              "en": "Rated power",
+              "hi": "रेटेड पावर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Indicated Power (IP) is the total power generated inside the cylinder. Step 2: Subtracting Frictional Power (FP) gives the useful shaft power known as Brake Power (BP = IP - FP).",
+          "explanation_hi": "चरण 1: सिलेंडर के अंदर बनने वाली कुल शक्ति को इंडिकेटेड पावर (IP) कहते हैं। चरण 2: इसमें से घर्षण हानि (FP) घटाने पर ब्रेक पावर (BP) मिलती है।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": 2017,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": "IC_S11_Q107",
+          "question_en": "Two stroke engines have:",
+          "question_hi": "टू-स्ट्रोक इंजन में क्या होते हैं?",
+          "options": {
+            "A": {
+              "en": "Valves",
+              "hi": "वाल्व"
+            },
+            "B": {
+              "en": "Ports",
+              "hi": "पोर्ट्स"
+            },
+            "C": {
+              "en": "Both (a) & (b)",
+              "hi": "(a) और (b) दोनों"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Standard two-stroke engines do not use poppet valves. Step 2: They use 3 ports—inlet port, transfer port, and exhaust port.",
+          "explanation_hi": "चरण 1: सामान्य टू-स्ट्रोक इंजन में वाल्व नहीं होते। चरण 2: इनमें 3 पोर्ट्स (इनलेट, ट्रांसफर और एग्जॉस्ट) होते हैं।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": "IC_S11_Q108",
+          "question_en": "The engine part that joins piston and connecting rod is called:",
+          "question_hi": "पिस्टन और कनेक्टिंग रॉड को जोड़ने वाले इंजन के भाग को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Piston crown",
+              "hi": "पिस्टन क्राउन"
+            },
+            "B": {
+              "en": "Piston ring",
+              "hi": "पिस्टन रिंग"
+            },
+            "C": {
+              "en": "Crank pin",
+              "hi": "क्रैंक पिन"
+            },
+            "D": {
+              "en": "Gudgeon pin",
+              "hi": "गजन पिन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: The gudgeon pin links the piston to the small end of the connecting rod. Step 2: It is made of nickel/chromium alloy steel.",
+          "explanation_hi": "चरण 1: गजन पिन पिस्टन को कनेक्टिंग रॉड के छोटे सिरे से जोड़ती है। चरण 2: यह निकल/क्रोमियम अलॉय स्टील की बनी होती है।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": 2017,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": "IC_S11_Q109",
+          "question_en": "The purpose of the flywheel in an IC engine is:",
+          "question_hi": "IC इंजन में फ्लाईव्हील का उद्देश्य क्या होता है?",
+          "options": {
+            "A": {
+              "en": "To increase the power capacity of the engine",
+              "hi": "इंजन की पावर क्षमता बढ़ाना"
+            },
+            "B": {
+              "en": "To reduce the vibration in an engine",
+              "hi": "इंजन में कंपन कम करना"
+            },
+            "C": {
+              "en": "To regulate the fuel supply",
+              "hi": "ईंधन सप्लाई को नियंत्रित करना"
+            },
+            "D": {
+              "en": "To keep the output power constant at the crankshaft",
+              "hi": "क्रैंकशाफ्ट पर आउटपुट पावर/गति को स्थिर बनाए रखना"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A flywheel stores rotational energy during the power stroke. Step 2: It releases that energy during the suction, compression, and exhaust strokes to keep output speed/power steady.",
+          "explanation_hi": "चरण 1: फ्लाईव्हील पावर स्ट्रोक के दौरान ऊर्जा को अपने अंदर जमा कर लेता है। चरण 2: बाकी तीन स्ट्रोक में वह वही ऊर्जा वापस देकर क्रैंकशाफ्ट की गति को एक जैसा बनाए रखता है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": "IC_S11_Q110",
+          "question_en": "The correct sequence of strokes in a four-stroke engine is:",
+          "question_hi": "फोर-स्ट्रोक इंजन में स्ट्रोक का सही क्रम क्या है?",
+          "options": {
+            "A": {
+              "en": "Suction, compression, exhaust and expansion",
+              "hi": "सक्शन, कम्प्रेशन, एग्जॉस्ट और एक्सपेंशन"
+            },
+            "B": {
+              "en": "Expansion, compression, suction and exhaust",
+              "hi": "एक्सपेंशन, कम्प्रेशन, सक्शन और एग्जॉस्ट"
+            },
+            "C": {
+              "en": "Suction, compression, expansion and exhaust",
+              "hi": "सक्शन, कम्प्रेशन, एक्सपेंशन और एग्जॉस्ट"
+            },
+            "D": {
+              "en": "Suction, expansion, compression and exhaust",
+              "hi": "सक्शन, एक्सपेंशन, कम्प्रेशन और एग्जॉस्ट"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: First fresh charge is drawn in (Suction). Step 2: It is compressed (Compression). Step 3: After ignition, gases expand (Expansion/Power). Step 4: Burnt gases are expelled (Exhaust).",
+          "explanation_hi": "चरण 1: पहले हवा/मिश्रण अंदर आता है (सक्शन)। चरण 2: उसे दबाया जाता है (कम्प्रेशन)। चरण 3: जलने पर गैस फैलती है (एक्सपेंशन/पावर)। चरण 4: जली गैस बाहर निकलती है (एग्जॉस्ट)।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Basic",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "set_number": 12,
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "IC_S12_Q111",
+          "question_en": "Which of the following factors does NOT contribute towards detonation in an engine?",
+          "question_hi": "निम्न में से कौन सा कारक इंजन में डेटोनेशन का कारण नहीं बनता?",
+          "options": {
+            "A": {
+              "en": "Engine overheating",
+              "hi": "इंजन का अधिक गर्म होना"
+            },
+            "B": {
+              "en": "High compression ratio",
+              "hi": "उच्च कम्प्रेशन अनुपात"
+            },
+            "C": {
+              "en": "Stoichiometric fuel mixture",
+              "hi": "स्टोइकियोमेट्रिक ईंधन मिश्रण"
+            },
+            "D": {
+              "en": "Wrong spark plug",
+              "hi": "गलत स्पार्क प्लग"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Overheating, high compression ratio, and wrong spark plug/timing all promote detonation. Step 2: A chemically correct (stoichiometric) mixture burns cleanly and does not cause detonation by itself.",
+          "explanation_hi": "चरण 1: ओवरहीटिंग, उच्च कम्प्रेशन अनुपात और गलत स्पार्क प्लग डेटोनेशन बढ़ाते हैं। चरण 2: स्टोइकियोमेट्रिक (सही अनुपात वाला) मिश्रण डेटोनेशन का कारण नहीं बनता।",
+          "exam_name": "DMRC JE",
+          "exam_year": 2018,
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "IC_S12_Q112",
+          "question_en": "Which of the following sequences is TRUE for the same compression ratio and added heat?",
+          "question_hi": "समान कम्प्रेशन अनुपात और समान ऊष्मा (heat) जोड़ने पर निम्न में से कौन सा क्रम सही है?",
+          "options": {
+            "A": {
+              "en": "η_diesel > η_otto",
+              "hi": "η_diesel > η_otto"
+            },
+            "B": {
+              "en": "η_diesel < η_otto",
+              "hi": "η_diesel < η_otto"
+            },
+            "C": {
+              "en": "η_diesel = η_otto",
+              "hi": "η_diesel = η_otto"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For the same compression ratio and heat input, Otto cycle efficiency > Dual cycle efficiency > Diesel cycle efficiency. Step 2: Therefore, η_diesel < η_otto.",
+          "explanation_hi": "चरण 1: समान कम्प्रेशन अनुपात और समान ऊष्मा देने पर ओटो चक्र की दक्षता सबसे ज़्यादा होती है। चरण 2: इसलिए η_diesel < η_otto सही है।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "IC_S12_Q113",
+          "question_en": "For the same operating maximum pressure and temperature, which cycle will have the highest efficiency?",
+          "question_hi": "समान अधिकतम दाब और अधिकतम तापमान के लिए किस चक्र की दक्षता सबसे अधिक होगी?",
+          "options": {
+            "A": {
+              "en": "Diesel cycle",
+              "hi": "डीज़ल चक्र"
+            },
+            "B": {
+              "en": "Dual cycle",
+              "hi": "डुअल चक्र"
+            },
+            "C": {
+              "en": "Otto cycle",
+              "hi": "ओटो चक्र"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For the same maximum pressure and maximum temperature limits, η_diesel > η_dual > η_otto. Step 2: Hence, Diesel cycle has the highest efficiency.",
+          "explanation_hi": "चरण 1: समान अधिकतम दाब और तापमान की स्थिति में डीज़ल चक्र की दक्षता सबसे अधिक होती है (η_diesel > η_dual > η_otto)।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": 2008,
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "IC_S12_Q114",
+          "question_en": "The accumulation of carbon in a cylinder results in increase of:",
+          "question_hi": "सिलेंडर में कार्बन जमा होने से किसमें वृद्धि होती है?",
+          "options": {
+            "A": {
+              "en": "Clearance volume",
+              "hi": "क्लीयरेंस आयतन"
+            },
+            "B": {
+              "en": "Volumetric efficiency",
+              "hi": "वॉल्यूमेट्रिक दक्षता"
+            },
+            "C": {
+              "en": "Ignition time",
+              "hi": "इग्निशन समय"
+            },
+            "D": {
+              "en": "Effective compression ratio",
+              "hi": "प्रभावी कम्प्रेशन अनुपात"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Carbon deposits occupy space in the combustion chamber, reducing clearance volume (V_c). Step 2: Since r_c = 1 + (V_s / V_c), a smaller V_c increases the effective compression ratio.",
+          "explanation_hi": "चरण 1: कार्बन जमा होने से कम्प्रेशन चेंबर की जगह (क्लीयरेंस आयतन) कम हो जाती है। चरण 2: क्लीयरेंस आयतन घटने से प्रभावी कम्प्रेशन अनुपात बढ़ जाता है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 4
+        },
+        {
+          "id": "IC_S12_Q115",
+          "question_en": "Fuel injection pressure in solid injection system is approximately in the range of:",
+          "question_hi": "सॉलिड इंजेक्शन सिस्टम में फ्यूल इंजेक्शन दाब लगभग कितना होता है?",
+          "options": {
+            "A": {
+              "en": "10.5 bar",
+              "hi": "10.5 bar"
+            },
+            "B": {
+              "en": "10.5–21 bar",
+              "hi": "10.5–21 bar"
+            },
+            "C": {
+              "en": "30–50 bar",
+              "hi": "30–50 bar"
+            },
+            "D": {
+              "en": "200–246 bar",
+              "hi": "200–246 bar"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Solid injection forces liquid fuel directly into the cylinder without compressed air. Step 2: It requires high pressure in the range of approximately 200–246 bar.",
+          "explanation_hi": "चरण 1: सॉलिड इंजेक्शन में बिना हवा की मदद के ईंधन सीधे सिलेंडर में इंजेक्ट किया जाता है। चरण 2: इसके लिए लगभग 200–246 bar के उच्च दाब की ज़रूरत होती है।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 5
+        },
+        {
+          "id": "IC_S12_Q116",
+          "question_en": "Number of working strokes per minute for a two-stroke cycle engine as compared to speed of the engine in rpm is:",
+          "question_hi": "टू-स्ट्रोक इंजन में प्रति मिनट पावर स्ट्रोक की संख्या, इंजन की rpm गति की तुलना में कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "Half",
+              "hi": "आधी"
+            },
+            "B": {
+              "en": "Double",
+              "hi": "दोगुनी"
+            },
+            "C": {
+              "en": "Same",
+              "hi": "समान"
+            },
+            "D": {
+              "en": "Four times",
+              "hi": "चार गुनी"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: A two-stroke engine gives 1 working stroke per crankshaft revolution. Step 2: So working strokes per minute n = N (same as rpm).",
+          "explanation_hi": "चरण 1: टू-स्ट्रोक इंजन में क्रैंकशाफ्ट के हर चक्कर में 1 पावर स्ट्रोक होता है। चरण 2: इसलिए प्रति मिनट पावर स्ट्रोक की संख्या rpm के समान होती है।",
+          "exam_name": "DMRC JE",
+          "exam_year": 2017,
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "IC_S12_Q117",
+          "question_en": "Which is NOT a part of magneto-ignition system?",
+          "question_hi": "निम्न में से कौन सा मैग्नेटो-इग्निशन सिस्टम का भाग नहीं है?",
+          "options": {
+            "A": {
+              "en": "Induction coil",
+              "hi": "इंडक्शन कॉइल"
+            },
+            "B": {
+              "en": "Circuit breaker",
+              "hi": "सर्किट ब्रेकर"
+            },
+            "C": {
+              "en": "Condenser",
+              "hi": "कंडेंसर"
+            },
+            "D": {
+              "en": "Battery",
+              "hi": "बैटरी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A magneto-ignition system generates its own electric current using a rotating magnet. Step 2: Unlike battery ignition, it does not use a battery.",
+          "explanation_hi": "चरण 1: मैग्नेटो इग्निशन सिस्टम खुद ही घूमते चुंबक से करंट पैदा करता है। चरण 2: इसलिए इसमें बैटरी की ज़रूरत नहीं होती।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "IC_S12_Q118",
+          "question_en": "In a four stroke engine, for how much angular displacement of crankshaft does the exhaust valve actually remain open?",
+          "question_hi": "एक फोर-स्ट्रोक इंजन में क्रैंकशाफ्ट के कितने कोणीय घूर्णन तक एग्जॉस्ट वाल्व वास्तव में खुला रहता है?",
+          "options": {
+            "A": {
+              "en": "180°",
+              "hi": "180°"
+            },
+            "B": {
+              "en": "More than 180°",
+              "hi": "180° से अधिक"
+            },
+            "C": {
+              "en": "Less than 180°",
+              "hi": "180° से कम"
+            },
+            "D": {
+              "en": "360°",
+              "hi": "360°"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: The exhaust valve opens before BDC (~50° before BDC) and closes after TDC (~0° to 10° after TDC). Step 2: Total duration is 50° + 180° + 10° ≈ 240°, which is more than 180°.",
+          "explanation_hi": "चरण 1: एग्जॉस्ट वाल्व BDC से लगभग 50° पहले खुलता है और TDC के 10° बाद बंद होता है। चरण 2: इसलिए यह कुल 180° से अधिक समय तक खुला रहता है।",
+          "exam_name": "RRB Kolkata SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 9
+        },
+        {
+          "id": "IC_S12_Q119",
+          "question_en": "Violent sound pulsations within the cylinder of an I.C. engine are caused due to:",
+          "question_hi": "IC इंजन के सिलेंडर में तेज़ आवाज़ के झटके किस कारण होते हैं?",
+          "options": {
+            "A": {
+              "en": "Heavy turbulence and vibration",
+              "hi": "अधिक टर्बुलेंस और कंपन"
+            },
+            "B": {
+              "en": "Improved scavenging",
+              "hi": "बेहतर स्कैवेंजिंग"
+            },
+            "C": {
+              "en": "Heavy supercharging",
+              "hi": "अधिक सुपरचार्जिंग"
+            },
+            "D": {
+              "en": "Detonation",
+              "hi": "डेटोनेशन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Detonation creates high-frequency pressure waves inside the cylinder. Step 2: These waves hit the cylinder walls, producing violent sound pulsations (knocking).",
+          "explanation_hi": "चरण 1: डेटोनेशन के कारण सिलेंडर के अंदर अचानक उच्च दाब की तरंगें पैदा होती हैं। चरण 2: इनसे सिलेंडर में तेज़ खटखटाने वाली आवाज़ होती है।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 10
+        },
+        {
+          "id": "IC_S12_Q120",
+          "question_en": "In an IC engine, the function of the governor is to control which of the following?",
+          "question_hi": "IC इंजन में गवर्नर (Governor) का कार्य किसे नियंत्रित करना है?",
+          "options": {
+            "A": {
+              "en": "Maximum speed",
+              "hi": "अधिकतम गति"
+            },
+            "B": {
+              "en": "Mean speed",
+              "hi": "औसत गति"
+            },
+            "C": {
+              "en": "Engine temperature",
+              "hi": "इंजन का तापमान"
+            },
+            "D": {
+              "en": "Load fluctuations",
+              "hi": "लोड के उतार-चढ़ाव"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: When load on the engine varies, speed tends to drop or rise. Step 2: The governor adjusts the fuel supply to handle load fluctuations and keep mean speed steady.",
+          "explanation_hi": "चरण 1: इंजन पर लोड बढ़ने या घटने से गति बदल सकती है। चरण 2: गवर्नर ईंधन की सप्लाई को बदलकर लोड के उतार-चढ़ाव को नियंत्रित करता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": 2008,
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "set_number": 13,
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "IC_S13_Q121",
+          "question_en": "In a four-stroke cycle, if the rated power and speed of a two-stroke and a four-stroke engine are the same, which statement is correct?",
+          "question_hi": "समान रेटेड पावर और समान गति वाले टू-स्ट्रोक और फोर-स्ट्रोक इंजन में कौन सा कथन सही है?",
+          "options": {
+            "A": {
+              "en": "Heavier flywheel is required for two-stroke engine",
+              "hi": "टू-स्ट्रोक इंजन के लिए भारी फ्लाईव्हील चाहिए"
+            },
+            "B": {
+              "en": "Heavier flywheel is required for four-stroke engine",
+              "hi": "फोर-स्ट्रोक इंजन के लिए भारी फ्लाईव्हील चाहिए"
+            },
+            "C": {
+              "en": "Mass of the flywheel should be same for both",
+              "hi": "दोनों के लिए फ्लाईव्हील का द्रव्यमान समान होना चाहिए"
+            },
+            "D": {
+              "en": "Mass of the flywheel depends upon the load",
+              "hi": "फ्लाईव्हील का द्रव्यमान लोड पर निर्भर करता है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A four-stroke engine gets only one power stroke every 2 revolutions, producing non-uniform torque. Step 2: Therefore, it requires a heavier flywheel than a two-stroke engine to smooth out speed fluctuations.",
+          "explanation_hi": "चरण 1: फोर-स्ट्रोक इंजन में 2 चक्करों में सिर्फ़ 1 पावर स्ट्रोक मिलता है, जिससे टॉर्क असमान रहता है। चरण 2: इसलिए इसे टू-स्ट्रोक की तुलना में भारी फ्लाईव्हील की ज़रूरत होती है।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 3
+        },
+        {
+          "id": "IC_S13_Q122",
+          "question_en": "Which of the following is a FALSE statement about valves?",
+          "question_hi": "वाल्व के बारे में निम्न में से कौन सा कथन गलत है?",
+          "options": {
+            "A": {
+              "en": "Exhaust valve is made of two different materials",
+              "hi": "एग्जॉस्ट वाल्व दो अलग-अलग धातुओं का बना होता है"
+            },
+            "B": {
+              "en": "Exhaust valve diameter is bigger than inlet valve diameter",
+              "hi": "एग्जॉस्ट वाल्व का व्यास इनलेट वाल्व से बड़ा होता है"
+            },
+            "C": {
+              "en": "Inlet valve diameter is bigger than exhaust valve diameter",
+              "hi": "इनलेट वाल्व का व्यास एग्जॉस्ट वाल्व से बड़ा होता है"
+            },
+            "D": {
+              "en": "Valves used in 4-stroke diesel engine are called poppet valves",
+              "hi": "4-स्ट्रोक डीज़ल इंजन में पॉपेट वाल्व उपयोग होते हैं"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Fresh charge enters under lower pressure difference than exhaust gases leave. Step 2: Thus the inlet valve is always made bigger than the exhaust valve, making statement B false.",
+          "explanation_hi": "चरण 1: ताज़ा हवा/ईंधन अंदर लाने के लिए ज़्यादा जगह चाहिए होती है। चरण 2: इसलिए इनलेट वाल्व का व्यास एग्जॉस्ट वाल्व से बड़ा होता है; कथन B गलत है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IC_S13_Q123",
+          "question_en": "How many cylinders does a rotary internal combustion engine have?",
+          "question_hi": "रोटरी इंटरनल कम्बशन इंजन में कितने सिलेंडर होते हैं?",
+          "options": {
+            "A": {
+              "en": "4",
+              "hi": "4"
+            },
+            "B": {
+              "en": "5",
+              "hi": "5"
+            },
+            "C": {
+              "en": "6",
+              "hi": "6"
+            },
+            "D": {
+              "en": "7",
+              "hi": "7"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: According to the PDF solution, a rotary internal combustion engine has 7 cylinders arranged in one plane revolving around a fixed centre.",
+          "explanation_hi": "चरण 1: PDF के अनुसार रोटरी इंटरनल कम्बशन इंजन में एक तल में 7 सिलेंडर होते हैं जो एक स्थिर केंद्र के चारों ओर घूमते हैं।",
+          "exam_name": "RRB Bhopal SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IC_S13_Q124",
+          "question_en": "Which of the following is the wrong assumption for calculation of air standard efficiency?",
+          "question_hi": "एयर स्टैंडर्ड दक्षता की गणना के लिए निम्न में से कौन सी मान्यता गलत है?",
+          "options": {
+            "A": {
+              "en": "All processes are reversible",
+              "hi": "सभी प्रक्रियाएँ उत्क्रमणीय होती हैं"
+            },
+            "B": {
+              "en": "Specific heat remains constant at all temperatures",
+              "hi": "सभी तापमानों पर विशिष्ट ऊष्मा स्थिर रहती है"
+            },
+            "C": {
+              "en": "No account of the mechanism of heat transfer is considered",
+              "hi": "ऊष्मा स्थानांतरण की विधि को नहीं माना जाता"
+            },
+            "D": {
+              "en": "Gases dissociate at higher temperatures",
+              "hi": "उच्च तापमान पर गैसें विघटित हो जाती हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Air standard cycles assume air behaves as a perfect gas with constant specific heats and no dissociation. Step 2: Therefore, 'gases dissociate at higher temperatures' is the wrong assumption.",
+          "explanation_hi": "चरण 1: एयर स्टैंडर्ड चक्र में गैसों का विघटन (dissociation) नहीं माना जाता। चरण 2: इसलिए विकल्प D गलत मान्यता है।",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": 2008,
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": "IC_S13_Q125",
+          "question_en": "The minimum number of compression rings in an automotive engine is:",
+          "question_hi": "ऑटोमोबाइल इंजन में कम्प्रेशन रिंग की न्यूनतम संख्या कितनी होती है?",
+          "options": {
+            "A": {
+              "en": "One",
+              "hi": "एक"
+            },
+            "B": {
+              "en": "Two",
+              "hi": "दो"
+            },
+            "C": {
+              "en": "Three",
+              "hi": "तीन"
+            },
+            "D": {
+              "en": "Four",
+              "hi": "चार"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: High combustion pressure could leak past a single ring into the crankcase. Step 2: Therefore, a minimum of two compression rings are used to maintain a proper gas-tight seal.",
+          "explanation_hi": "चरण 1: दहन के दौरान गैस का दबाव बहुत ज़्यादा होता है। चरण 2: गैस को लीक होने से रोकने के लिए कम से कम दो कम्प्रेशन रिंग लगाई जाती हैं।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": "IC_S13_Q126",
+          "question_en": "In a diesel cycle, the fuel is ignited by:",
+          "question_hi": "डीज़ल इंजन में ईंधन किसके द्वारा जलाया (ignite) जाता है?",
+          "options": {
+            "A": {
+              "en": "Spark plug",
+              "hi": "स्पार्क प्लग"
+            },
+            "B": {
+              "en": "Fuel injector",
+              "hi": "फ्यूल इंजेक्टर"
+            },
+            "C": {
+              "en": "Combustion chamber",
+              "hi": "कम्बशन चेंबर"
+            },
+            "D": {
+              "en": "Heat from compressed air",
+              "hi": "संपीड़ित (कम्प्रेस्ड) हवा की गर्मी से"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Only air is compressed during the compression stroke in a diesel engine. Step 2: The high temperature of this compressed air ignites the injected diesel fuel spontaneously.",
+          "explanation_hi": "चरण 1: डीज़ल इंजन में केवल हवा को दबाया जाता है। चरण 2: उस गर्म दबी हुई हवा के कारण ईंधन अपने आप जल उठता है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Basic",
+          "source_page": 14
+        },
+        {
+          "id": "IC_S13_Q127",
+          "question_en": "How is the rate of burning of fuel controlled in the compression ignition engine?",
+          "question_hi": "कम्प्रेशन इग्निशन (डीज़ल) इंजन में ईंधन जलने की दर को कैसे नियंत्रित किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Controlling the design of cylinder",
+              "hi": "सिलेंडर के डिज़ाइन से"
+            },
+            "B": {
+              "en": "Rate of injection of fuel",
+              "hi": "ईंधन के इंजेक्शन की दर से"
+            },
+            "C": {
+              "en": "Rate of air into carburetor",
+              "hi": "कार्ब्युरेटर में हवा की दर से"
+            },
+            "D": {
+              "en": "Controlling temperature of the engine",
+              "hi": "इंजन के तापमान से"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In a CI engine, combustion starts shortly after fuel injection begins. Step 2: Therefore, the rate of burning is controlled directly by the rate of fuel injection.",
+          "explanation_hi": "चरण 1: डीज़ल इंजन में हवा हमेशा पूरी भरी होती है, केवल ईंधन इंजेक्ट किया जाता है। चरण 2: इसलिए ईंधन जलने की दर को इंजेक्शन की दर से नियंत्रित करते हैं।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Medium",
+          "source_page": 15
+        },
+        {
+          "id": "IC_S13_Q128",
+          "question_en": "A petrol engine has compression ratio from:",
+          "question_hi": "एक पेट्रोल इंजन का कम्प्रेशन अनुपात किस सीमा में होता है?",
+          "options": {
+            "A": {
+              "en": "6 to 10",
+              "hi": "6 से 10"
+            },
+            "B": {
+              "en": "10 to 15",
+              "hi": "10 से 15"
+            },
+            "C": {
+              "en": "25 to 40",
+              "hi": "25 से 40"
+            },
+            "D": {
+              "en": "15 to 25",
+              "hi": "15 से 25"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Petrol engines compress an air-fuel mixture, so compression ratio is limited to avoid knocking. Step 2: Typically, it ranges from 6 to 10 (up to 12 in modern engines).",
+          "explanation_hi": "चरण 1: पेट्रोल इंजन में नॉकिंग से बचने के लिए कम्प्रेशन अनुपात कम रखा जाता है। चरण 2: यह सामान्यतः 6 से 10 के बीच होता है।",
+          "exam_name": "DMRC JE / NMRC / RRB Jammu SSE",
+          "exam_year": 2018,
+          "exam_date": "17.04.2018",
+          "shift": "12:15-2:30 PM",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Basic",
+          "source_page": 15
+        },
+        {
+          "id": "IC_S13_Q129",
+          "question_en": "The thermal efficiency of a diesel engine lies in the range of:",
+          "question_hi": "डीज़ल इंजन की थर्मल दक्षता किस सीमा में होती है?",
+          "options": {
+            "A": {
+              "en": "30%–35%",
+              "hi": "30%–35%"
+            },
+            "B": {
+              "en": "45%–50%",
+              "hi": "45%–50%"
+            },
+            "C": {
+              "en": "60%–65%",
+              "hi": "60%–65%"
+            },
+            "D": {
+              "en": "70%–75%",
+              "hi": "70%–75%"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Practical thermal efficiency accounts for heat, friction, and pumping losses. Step 2: According to the PDF, thermal efficiency of a diesel engine lies in the range of 30%–35%.",
+          "explanation_hi": "चरण 1: व्यावहारिक इंजन में ऊष्मा और घर्षण के कारण कुछ ऊर्जा नष्ट हो जाती है। चरण 2: PDF के अनुसार डीज़ल इंजन की थर्मल दक्षता 30%–35% के बीच होती है।",
+          "exam_name": "RRB Gorakhpur Design SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Medium",
+          "source_page": 18
+        },
+        {
+          "id": "IC_S13_Q130",
+          "question_en": "In a diesel cycle, heat is rejected at:",
+          "question_hi": "डीज़ल चक्र में ऊष्मा किस प्रक्रिया में बाहर निकलती है?",
+          "options": {
+            "A": {
+              "en": "Constant volume",
+              "hi": "स्थिर आयतन पर"
+            },
+            "B": {
+              "en": "Constant pressure",
+              "hi": "स्थिर दाब पर"
+            },
+            "C": {
+              "en": "First at constant volume, then at constant pressure",
+              "hi": "पहले स्थिर आयतन, फिर स्थिर दाब पर"
+            },
+            "D": {
+              "en": "First at constant pressure, then at constant volume",
+              "hi": "पहले स्थिर दाब, फिर स्थिर आयतन पर"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Heat addition in a diesel cycle is at constant pressure (2-3). Step 2: Heat rejection is at constant volume (4-1).",
+          "explanation_hi": "चरण 1: डीज़ल चक्र में ऊष्मा जुड़ती है स्थिर दाब पर। चरण 2: और ऊष्मा बाहर निकलती है स्थिर आयतन (constant volume) पर।",
+          "exam_name": "RRB Jammu SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Basic",
+          "source_page": 18
+        }
+      ]
+    },
+    {
+      "set_number": 14,
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "IC_S14_Q131",
+          "question_en": "In a two-stroke petrol engine, the inlet port is opened by the piston:",
+          "question_hi": "टू-स्ट्रोक पेट्रोल इंजन में पिस्टन द्वारा इनलेट पोर्ट कब खोला जाता है?",
+          "options": {
+            "A": {
+              "en": "30° to 40° before BDC",
+              "hi": "BDC से 30° से 40° पहले"
+            },
+            "B": {
+              "en": "40° to 55° before BDC",
+              "hi": "BDC से 40° से 55° पहले"
+            },
+            "C": {
+              "en": "30° to 40° after BDC",
+              "hi": "BDC से 30° से 40° बाद"
+            },
+            "D": {
+              "en": "45° to 55° before TDC",
+              "hi": "TDC से 45° से 55° पहले"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: According to the RRB JE (Re-Exam) 2025 answer in the PDF, the inlet port in a two-stroke petrol engine is opened by the piston 30° to 40° before BDC.",
+          "explanation_hi": "चरण 1: PDF में दिए गए RRB JE 2025 के उत्तर के अनुसार, टू-स्ट्रोक पेट्रोल इंजन में इनलेट पोर्ट BDC से 30° से 40° पहले खुलता है।",
+          "exam_name": "RRB JE (Re-Exam)",
+          "exam_year": 2025,
+          "exam_date": "04.06.2025",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Medium",
+          "source_page": 12
+        },
+        {
+          "id": "IC_S14_Q132",
+          "question_en": "In an air standard cycle, heat addition is assumed to occur:",
+          "question_hi": "एयर स्टैंडर्ड चक्र में ऊष्मा का जुड़ना किस प्रकार माना जाता है?",
+          "options": {
+            "A": {
+              "en": "From a combination of chemical reactions and external sources",
+              "hi": "रासायनिक अभिक्रियाओं और बाहरी स्रोतों के संयोजन से"
+            },
+            "B": {
+              "en": "From an external constant high-temperature source",
+              "hi": "एक बाहरी उच्च-तापमान स्रोत से"
+            },
+            "C": {
+              "en": "By direct contact with a flame",
+              "hi": "सीधे लौ के संपर्क से"
+            },
+            "D": {
+              "en": "Through internal combustion of fuel",
+              "hi": "ईंधन के आंतरिक दहन से"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In an idealized air-standard cycle, actual combustion is replaced by heat transfer from an external source. Step 2: Therefore, option B is correct.",
+          "explanation_hi": "चरण 1: आदर्श एयर स्टैंडर्ड चक्र में असली दहन की जगह एक बाहरी उच्च-तापमान स्रोत से ऊष्मा मिलना माना जाता है। चरण 2: इसलिए विकल्प B सही है।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": 2025,
+          "exam_date": "22.04.2025",
+          "shift": "9:00 AM-11:00 AM",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Medium",
+          "source_page": 13
+        },
+        {
+          "id": "IC_S14_Q133",
+          "question_en": "What is the cetane value of α-methyl naphthalene?",
+          "question_hi": "α-मेथिल नैफ्थलीन का सीटेन मान कितना होता है?",
+          "options": {
+            "A": {
+              "en": "0",
+              "hi": "0"
+            },
+            "B": {
+              "en": "100",
+              "hi": "100"
+            },
+            "C": {
+              "en": "50",
+              "hi": "50"
+            },
+            "D": {
+              "en": "75",
+              "hi": "75"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In cetane rating, n-cetane has very good ignition quality and is assigned 100. Step 2: α-methyl naphthalene knocks easily and is assigned 0.",
+          "explanation_hi": "चरण 1: सीटेन रेटिंग में n-सीटेन को 100 और α-मेथिल नैफ्थलीन को 0 मान दिया जाता है।",
+          "exam_name": "RRB Bhubaneswar JE II",
+          "exam_year": 2008,
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": "IC_S14_Q134",
+          "question_en": "The chemically correct stoichiometric air-fuel ratio by mass for petrol is:",
+          "question_hi": "पेट्रोल के लिए द्रव्यमान के अनुसार सही स्टोइकियोमेट्रिक एयर-फ्यूल अनुपात क्या है?",
+          "options": {
+            "A": {
+              "en": "18:1",
+              "hi": "18:1"
+            },
+            "B": {
+              "en": "15:1",
+              "hi": "15:1"
+            },
+            "C": {
+              "en": "14.8:1",
+              "hi": "14.8:1"
+            },
+            "D": {
+              "en": "11:1",
+              "hi": "11:1"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Stoichiometric air-fuel ratio is the exact ratio for complete combustion. Step 2: For petrol/gasoline by mass, it is 14.8:1 (approx. 14.7:1).",
+          "explanation_hi": "चरण 1: पूर्ण दहन के लिए हवा और ईंधन के सटीक अनुपात को स्टोइकियोमेट्रिक अनुपात कहते हैं। चरण 2: पेट्रोल के लिए यह 14.8:1 होता है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": "IC_S14_Q135",
+          "question_en": "For a given compression ratio in Otto cycle, which of the following gases will give the highest efficiency?",
+          "question_hi": "ओटो चक्र में दिए गए कम्प्रेशन अनुपात के लिए निम्न में से कौन सी गैस सबसे अधिक दक्षता देगी?",
+          "options": {
+            "A": {
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            },
+            "B": {
+              "en": "Nitrogen",
+              "hi": "नाइट्रोजन"
+            },
+            "C": {
+              "en": "Air",
+              "hi": "हवा"
+            },
+            "D": {
+              "en": "Argon",
+              "hi": "आर्गन"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: η_otto = 1 - (1 / r^(γ-1)). Higher specific heat ratio (γ) gives higher efficiency. Step 2: Argon is a monoatomic gas with γ = 1.67, higher than diatomic gases like O2, N2, and air (γ = 1.4).",
+          "explanation_hi": "चरण 1: γ (विशिष्ट ऊष्मा अनुपात) जितना अधिक होगा, दक्षता उतनी अधिक होगी। चरण 2: आर्गन एकपरमाणुक गैस है जिसका γ = 1.67 होता है, इसलिए यह सबसे अधिक दक्षता देगी।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": "IC_S14_Q136",
+          "question_en": "Mixture formation in a carburetor is based on the principle of:",
+          "question_hi": "कार्ब्युरेटर में मिश्रण का बनना किस सिद्धांत पर आधारित है?",
+          "options": {
+            "A": {
+              "en": "Pascal's law",
+              "hi": "पास्कल का नियम"
+            },
+            "B": {
+              "en": "Buoyancy principle",
+              "hi": "उत्प्लावन सिद्धांत"
+            },
+            "C": {
+              "en": "Venturi principle",
+              "hi": "वेंटुरी सिद्धांत"
+            },
+            "D": {
+              "en": "Pitot tube principle",
+              "hi": "पिटोट ट्यूब सिद्धांत"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Air speeds up inside the narrow venturi throat of a carburetor, creating a pressure drop (Bernoulli's theorem). Step 2: This pressure drop draws petrol from the float chamber into the air stream.",
+          "explanation_hi": "चरण 1: कार्ब्युरेटर के वेंटुरी गले में हवा तेज़ होती है तो दाब कम हो जाता है। चरण 2: इसी कम दाब के कारण पेट्रोल खिंचकर हवा में मिल जाता है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": "IC_S14_Q137",
+          "question_en": "In which type of engine are both inlet and exhaust valves fitted in the cylinder head?",
+          "question_hi": "किस प्रकार के इंजन में इनलेट और एग्जॉस्ट दोनों वाल्व सिलेंडर हेड में लगे होते हैं?",
+          "options": {
+            "A": {
+              "en": "F-head",
+              "hi": "F-हेड"
+            },
+            "B": {
+              "en": "I-head",
+              "hi": "I-हेड"
+            },
+            "C": {
+              "en": "L-head",
+              "hi": "L-हेड"
+            },
+            "D": {
+              "en": "T-head",
+              "hi": "T-हेड"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In an I-head (overhead valve) engine, both inlet and exhaust valves are mounted directly in the cylinder head.",
+          "explanation_hi": "चरण 1: I-हेड इंजन में इनलेट और एग्जॉस्ट दोनों वाल्व सिलेंडर हेड में फिट होते हैं।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": 2017,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Medium",
+          "source_page": 11
+        },
+        {
+          "id": "IC_S14_Q138",
+          "question_en": "The intake valve closes at ______ for a low-speed engine and at ______ for high-speed four-stroke petrol engines.",
+          "question_hi": "फोर-स्ट्रोक पेट्रोल इंजन में इनटेक वाल्व कम गति वाले इंजन के लिए ______ और उच्च गति वाले इंजन के लिए ______ पर बंद होता है।",
+          "options": {
+            "A": {
+              "en": "60 deg before BDC; 10 deg before BDC",
+              "hi": "BDC से 60° पहले; BDC से 10° पहले"
+            },
+            "B": {
+              "en": "60 deg after BDC; 10 deg after BDC",
+              "hi": "BDC के 60° बाद; BDC के 10° बाद"
+            },
+            "C": {
+              "en": "10 deg before BDC; 60 deg before BDC",
+              "hi": "BDC से 10° पहले; BDC से 60° पहले"
+            },
+            "D": {
+              "en": "10 deg after BDC; 60 deg after BDC",
+              "hi": "BDC के 10° बाद; BDC के 60° बाद"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: High-speed engines require the intake valve to stay open longer after BDC so the inertia of incoming charge fills the cylinder completely. Step 2: Therefore, it closes 10° after BDC (low-speed) and 60° after BDC (high-speed).",
+          "explanation_hi": "चरण 1: उच्च गति वाले इंजन में ज़्यादा मिश्रण भरने के लिए इनटेक वाल्व BDC के काफी बाद बंद होता है। चरण 2: कम गति में 10° बाद और उच्च गति में 60° बाद बंद होता है।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": 2025,
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Systems of internal combustion engine",
+          "difficulty": "Medium",
+          "source_page": 34
+        },
+        {
+          "id": "IC_S14_Q139",
+          "question_en": "In most SI engines, the intake valve opens a few degrees before TDC on the exhaust stroke to:",
+          "question_hi": "अधिकांश SI इंजनों में इनटेक वाल्व एग्जॉस्ट स्ट्रोक पर TDC से कुछ डिग्री पहले क्यों खुलता है?",
+          "options": {
+            "A": {
+              "en": "Ensure complete combustion of the fuel-air mixture",
+              "hi": "ईंधन-हवा मिश्रण का पूर्ण दहन सुनिश्चित करने के लिए"
+            },
+            "B": {
+              "en": "Ensure that the intake valve is fully open when the piston reaches TDC",
+              "hi": "TDC पर पहुँचने तक इनटेक वाल्व पूरा खुला रखने के लिए"
+            },
+            "C": {
+              "en": "Allow for better scavenging of exhaust gases",
+              "hi": "एग्जॉस्ट गैसों की बेहतर स्कैवेंजिंग के लिए"
+            },
+            "D": {
+              "en": "Increase the engine's compression ratio",
+              "hi": "कम्प्रेशन अनुपात बढ़ाने के लिए"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Opening the intake valve slightly before TDC creates valve overlap with the closing exhaust valve. Step 2: This helps sweep out residual exhaust gases (scavenging) and maximizes fresh charge intake.",
+          "explanation_hi": "चरण 1: TDC से पहले इनटेक वाल्व खुलने से वाल्व ओवरलैप होता है। चरण 2: इससे बची हुई एग्जॉस्ट गैसें अच्छी तरह बाहर निकल जाती हैं (स्कैवेंजिंग)।",
+          "exam_name": "RRB JE Stage 2",
+          "exam_year": 2025,
+          "exam_date": "22.04.2025",
+          "shift": "2:30-4:30 PM",
+          "question_type": "Systems of internal combustion engine",
+          "difficulty": "Medium",
+          "source_page": 34
+        },
+        {
+          "id": "IC_S14_Q140",
+          "question_en": "The compressor that increases the pressure of air supplied to the inlet port by drawing power from the crankshaft is:",
+          "question_hi": "क्रैंकशाफ्ट से पावर लेकर इनलेट पोर्ट को दी जाने वाली हवा का दाब बढ़ाने वाला कम्प्रेसर कौन सा है?",
+          "options": {
+            "A": {
+              "en": "Single stage turbocharger",
+              "hi": "सिंगल स्टेज टर्बोचार्जर"
+            },
+            "B": {
+              "en": "Supercharger",
+              "hi": "सुपरचार्जर"
+            },
+            "C": {
+              "en": "Multi stage turbocharger",
+              "hi": "मल्टी स्टेज टर्बोचार्जर"
+            },
+            "D": {
+              "en": "Twin charger",
+              "hi": "ट्विन चार्जर"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A turbocharger is driven by exhaust gases. Step 2: A supercharger is mechanically driven directly by the engine's crankshaft.",
+          "explanation_hi": "चरण 1: टर्बोचार्जर एग्जॉस्ट गैसों से चलता है। चरण 2: सुपरचार्जर सीधे इंजन के क्रैंकशाफ्ट से पावर लेता है।",
+          "exam_name": "DMRC JE",
+          "exam_year": 2013,
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Systems of internal combustion engine",
+          "difficulty": "Medium",
+          "source_page": 35
+        }
+      ]
+    },
+    {
+      "set_number": 15,
+      "difficulty": "Advanced",
+      "questions": [
+        {
+          "id": "IC_S15_Q141",
+          "question_en": "How many power strokes per second shall take place in a four-stroke petrol engine rotating at 3000 r.p.m.?",
+          "question_hi": "3000 r.p.m. पर घूम रहे एक फोर-स्ट्रोक पेट्रोल इंजन में प्रति सेकंड कितने पावर स्ट्रोक होंगे?",
+          "options": {
+            "A": {
+              "en": "1500",
+              "hi": "1500"
+            },
+            "B": {
+              "en": "25",
+              "hi": "25"
+            },
+            "C": {
+              "en": "50",
+              "hi": "50"
+            },
+            "D": {
+              "en": "100",
+              "hi": "100"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: For a four-stroke engine, power strokes per minute = N / 2 = 3000 / 2 = 1500. Step 2: Power strokes per second = 1500 / 60 = 25.",
+          "explanation_hi": "चरण 1: फोर-स्ट्रोक इंजन में प्रति मिनट पावर स्ट्रोक = N / 2 = 3000 / 2 = 1500। चरण 2: प्रति सेकंड पावर स्ट्रोक = 1500 / 60 = 25।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 17
+        },
+        {
+          "id": "IC_S15_Q142",
+          "question_en": "In an engine working on Otto cycle, air-fuel mixture is compressed from 400 cc to 100 cc. If γ = 1.5, calculate the thermal efficiency of the cycle.",
+          "question_hi": "ओटो चक्र पर काम करने वाले इंजन में मिश्रण 400 cc से 100 cc तक दबाया जाता है। यदि γ = 1.5 हो, तो थर्मल दक्षता कितनी होगी?",
+          "options": {
+            "A": {
+              "en": "50%",
+              "hi": "50%"
+            },
+            "B": {
+              "en": "55%",
+              "hi": "55%"
+            },
+            "C": {
+              "en": "68%",
+              "hi": "68%"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Compression ratio r_c = V1 / V2 = 400 / 100 = 4. Step 2: η_otto = 1 - (1 / r_c^(γ-1)) = 1 - (1 / 4^(1.5-1)) = 1 - (1 / √4) = 1 - 0.5 = 0.5 = 50%.",
+          "explanation_hi": "चरण 1: कम्प्रेशन अनुपात r_c = 400 / 100 = 4। चरण 2: η = 1 - (1 / 4^0.5) = 1 - 1/2 = 0.5 = 50%।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 21
+        },
+        {
+          "id": "IC_S15_Q143",
+          "question_en": "A four stroke, four cylinder SI engine has a swept volume of 450 cc and compression ratio is 8. The clearance volume of each cylinder is equal to:",
+          "question_hi": "एक फोर-स्ट्रोक, फोर-सिलेंडर SI इंजन का स्वेप्ट आयतन 450 cc और कम्प्रेशन अनुपात 8 है। प्रत्येक सिलेंडर का क्लीयरेंस आयतन कितना होगा?",
+          "options": {
+            "A": {
+              "en": "48 cc",
+              "hi": "48 cc"
+            },
+            "B": {
+              "en": "55 cc",
+              "hi": "55 cc"
+            },
+            "C": {
+              "en": "65 cc",
+              "hi": "65 cc"
+            },
+            "D": {
+              "en": "70 cc",
+              "hi": "70 cc"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: r_c = 1 + (V_s / V_c) => 8 = 1 + (450 / V_c). Step 2: 7 = 450 / V_c => V_c = 450 / 7 = 64.29 cc ≈ 65 cc.",
+          "explanation_hi": "चरण 1: r_c = 1 + (V_s / V_c) => 8 = 1 + (450 / V_c)। चरण 2: V_c = 450 / 7 = 64.29 cc (लगभग 65 cc)।",
+          "exam_name": "RRB JE",
+          "exam_year": 2015,
+          "exam_date": "27.08.2015",
+          "shift": "Shift-I",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 32
+        },
+        {
+          "id": "IC_S15_Q144",
+          "question_en": "A 1200 cc, 4-cylinder engine has:",
+          "question_hi": "एक 1200 cc, 4-सिलेंडर इंजन में क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Swept volume of each cylinder = 300 cc",
+              "hi": "प्रत्येक सिलेंडर का स्वेप्ट आयतन = 300 cc"
+            },
+            "B": {
+              "en": "Total volume of each cylinder = 300 cc",
+              "hi": "प्रत्येक सिलेंडर का कुल आयतन = 300 cc"
+            },
+            "C": {
+              "en": "Total volume of each cylinder = 1200 cc",
+              "hi": "प्रत्येक सिलेंडर का कुल आयतन = 1200 cc"
+            },
+            "D": {
+              "en": "Swept volume of each cylinder = 1200 cc",
+              "hi": "प्रत्येक सिलेंडर का स्वेप्ट आयतन = 1200 cc"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Engine displacement (1200 cc) is the total swept volume of all 4 cylinders. Step 2: Swept volume per cylinder = 1200 / 4 = 300 cc.",
+          "explanation_hi": "चरण 1: 1200 cc चारों सिलेंडरों का कुल स्वेप्ट आयतन है। चरण 2: इसलिए हर सिलेंडर का स्वेप्ट आयतन = 1200 / 4 = 300 cc।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Advanced",
+          "source_page": 11
+        },
+        {
+          "id": "IC_S15_Q145",
+          "question_en": "Stoichiometric air-fuel ratio by volume for combustion of methane in air is:",
+          "question_hi": "हवा में मीथेन (CH4) के दहन के लिए आयतन के अनुसार स्टोइकियोमेट्रिक एयर-फ्यूल अनुपात क्या है?",
+          "options": {
+            "A": {
+              "en": "15:1",
+              "hi": "15:1"
+            },
+            "B": {
+              "en": "17.16:1",
+              "hi": "17.16:1"
+            },
+            "C": {
+              "en": "9.53:1",
+              "hi": "9.53:1"
+            },
+            "D": {
+              "en": "10.58:1",
+              "hi": "10.58:1"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: CH4 + 2 O2 → CO2 + 2 H2O. 1 volume of CH4 requires 2 volumes of O2. Step 2: Since air has 21% O2 by volume, air required = 2 × (100 / 21) = 9.52 ≈ 9.53:1.",
+          "explanation_hi": "चरण 1: 1 आयतन CH4 को 2 आयतन O2 चाहिए। चरण 2: हवा में 21% O2 होती है, इसलिए हवा = 2 × (100 / 21) ≈ 9.53:1।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Construction and Working of Internal Combustion Engines",
+          "difficulty": "Advanced",
+          "source_page": 10
+        },
+        {
+          "id": "IC_S15_Q146",
+          "question_en": "The efficiency of a diesel cycle approaches Otto cycle efficiency when:",
+          "question_hi": "डीज़ल चक्र की दक्षता ओटो चक्र की दक्षता के बराबर कब हो जाती है?",
+          "options": {
+            "A": {
+              "en": "Cut-off ratio is zero",
+              "hi": "कट-ऑफ अनुपात शून्य हो"
+            },
+            "B": {
+              "en": "Cut-off ratio is increased",
+              "hi": "कट-ऑफ अनुपात बढ़े"
+            },
+            "C": {
+              "en": "Cut-off ratio is decreased",
+              "hi": "कट-ऑफ अनुपात घटे"
+            },
+            "D": {
+              "en": "Cut-off ratio is equal to unity",
+              "hi": "कट-ऑफ अनुपात 1 (unity) के बराबर हो"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In η_diesel = 1 - (1 / r^(γ-1)) × [(ρ^γ - 1) / (γ(ρ - 1))], as cut-off ratio ρ → 1, applying L'Hôpital's rule makes the bracketed term approach 1. Step 2: Thus η_diesel approaches η_otto.",
+          "explanation_hi": "चरण 1: डीज़ल दक्षता के सूत्र में जब कट-ऑफ अनुपात (ρ) 1 की ओर जाता है, तो पूरा चक्र ओटो चक्र जैसा बन जाता है। चरण 2: इसलिए सही उत्तर विकल्प D है।",
+          "exam_name": "RRB Gorakhpur RDSO SSE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 23
+        },
+        {
+          "id": "IC_S15_Q147",
+          "question_en": "The knocking tendency in C.I. engines increases with:",
+          "question_hi": "डीज़ल (CI) इंजन में नॉकिंग की प्रवृत्ति किसके साथ बढ़ती है?",
+          "options": {
+            "A": {
+              "en": "Decrease of compression ratio",
+              "hi": "कम्प्रेशन अनुपात घटने पर"
+            },
+            "B": {
+              "en": "Increase of compression ratio",
+              "hi": "कम्प्रेशन अनुपात बढ़ने पर"
+            },
+            "C": {
+              "en": "Increasing the temperature of inlet air",
+              "hi": "इनलेट हवा का तापमान बढ़ने पर"
+            },
+            "D": {
+              "en": "Increasing cooling water temperature",
+              "hi": "कूलिंग वाटर का तापमान बढ़ने पर"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Lower compression ratio in a CI engine lowers compressed air temperature, increasing ignition delay. Step 2: Fuel accumulates during the delay and explodes suddenly, increasing knocking.",
+          "explanation_hi": "चरण 1: डीज़ल इंजन में कम्प्रेशन अनुपात घटने पर हवा कम गर्म होती है और ईंधन देर से जलता है। चरण 2: जमा हुआ ईंधन अचानक फटने से नॉकिंग बढ़ जाती है।",
+          "exam_name": "BMRCL JE",
+          "exam_year": 2019,
+          "exam_date": "24 Feb. 2019",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 24
+        },
+        {
+          "id": "IC_S15_Q148",
+          "question_en": "The cetane number of petrol is around:",
+          "question_hi": "पेट्रोल का सीटेन नंबर लगभग कितना होता है?",
+          "options": {
+            "A": {
+              "en": "10",
+              "hi": "10"
+            },
+            "B": {
+              "en": "15–20",
+              "hi": "15–20"
+            },
+            "C": {
+              "en": "30–35",
+              "hi": "30–35"
+            },
+            "D": {
+              "en": "55–70",
+              "hi": "55–70"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Using the empirical relation CN = 60 - (ON / 2). Step 2: For petrol with octane number 85–90, CN = 60 - (85/2) = 17.5 and 60 - (90/2) = 15. Step 3: Thus CN is around 15–20.",
+          "explanation_hi": "चरण 1: सूत्र CN = 60 - (ON / 2) के अनुसार। चरण 2: पेट्रोल का ON = 85–90 रखने पर CN = 17.5 से 15 आता है। चरण 3: इसलिए यह 15–20 के लगभग होता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": 2010,
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 27
+        },
+        {
+          "id": "IC_S15_Q149",
+          "question_en": "Select the correct option for the increasing order of the following efficiencies of an engine: (I) Brake thermal efficiency, (II) Air standard efficiency, (III) Indicated thermal efficiency.",
+          "question_hi": "इंजन की निम्न दक्षताओं का बढ़ता क्रम चुनिए: (I) ब्रेक थर्मल दक्षता, (II) एयर स्टैंडर्ड दक्षता, (III) इंडिकेटेड थर्मल दक्षता।",
+          "options": {
+            "A": {
+              "en": "(I), (II), (III)",
+              "hi": "(I), (II), (III)"
+            },
+            "B": {
+              "en": "(I), (III), (II)",
+              "hi": "(I), (III), (II)"
+            },
+            "C": {
+              "en": "(II), (III), (I)",
+              "hi": "(II), (III), (I)"
+            },
+            "D": {
+              "en": "(III), (I), (II)",
+              "hi": "(III), (I), (II)"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Brake thermal efficiency is lowest due to both heat and friction losses. Step 2: Indicated thermal efficiency is higher (no friction loss). Step 3: Air standard efficiency is highest (ideal cycle). Order: (I) < (III) < (II).",
+          "explanation_hi": "चरण 1: ब्रेक थर्मल दक्षता सबसे कम होती है। चरण 2: इंडिकेटेड थर्मल दक्षता उससे ज़्यादा होती है। चरण 3: एयर स्टैंडर्ड दक्षता आदर्श होने के कारण सबसे ज़्यादा होती है। सही क्रम: (I), (III), (II)।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": 2009,
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Performance of Internal Combustion Engines",
+          "difficulty": "Advanced",
+          "source_page": 43
+        },
+        {
+          "id": "IC_S15_Q150",
+          "question_en": "During the combustion process in compression-ignition engines, increasing which parameter would increase the delay period?",
+          "question_hi": "डीज़ल (CI) इंजन में दहन के दौरान किस पैरामीटर को बढ़ाने से डिले पीरियड (delay period) बढ़ जाता है?",
+          "options": {
+            "A": {
+              "en": "Compression ratio",
+              "hi": "कम्प्रेशन अनुपात"
+            },
+            "B": {
+              "en": "Intake temperature",
+              "hi": "इनटेक तापमान"
+            },
+            "C": {
+              "en": "Intake pressure",
+              "hi": "इनटेक दाब"
+            },
+            "D": {
+              "en": "Injection advance angle",
+              "hi": "इंजेक्शन एडवांस एंगल"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Increasing the injection advance angle means fuel is injected earlier when cylinder pressure and temperature are still relatively low. Step 2: This increases the ignition delay period.",
+          "explanation_hi": "चरण 1: इंजेक्शन एडवांस एंगल बढ़ाने से ईंधन तब इंजेक्ट होता है जब सिलेंडर का दाब और तापमान कम होते हैं। चरण 2: इससे डिले पीरियड बढ़ जाता है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": 2012,
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Comparison of diesel engine and petrol engine",
+          "difficulty": "Advanced",
+          "source_page": 28
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Comparison of diesel engine and petrol engine",
+      "Construction and Working of Internal Combustion Engines",
+      "Performance of Internal Combustion Engines",
+      "Systems of internal combustion engine"
+    ]
+  }
+}

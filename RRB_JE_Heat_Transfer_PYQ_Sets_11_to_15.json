@@ -1,0 +1,1715 @@
+{
+  "title": "RRB JE/SSE Heat Transfer PYQ Bank (Part 3 - Sets 11-15)",
+  "source_pdf": "RRB_JE_SSE_Mechanical_&_Allied_Engineering_ChapterWise_Solved_Papers(5).PDF",
+  "sets": [
+    {
+      "set_number": 11,
+      "set_title": "Set 11 - Remaining Conduction & Material Properties",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 101,
+          "question_en": "Thermal conductivity of non-metallic amorphous solids with decrease in temperature:",
+          "question_hi": "तापमान घटने पर अधात्विक अक्रिस्टलीय (non-metallic amorphous) ठोसों की थर्मल कंडक्टिविटी:",
+          "options": {
+            "A": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "C": {
+              "en": "Remains constant",
+              "hi": "स्थिर रहती है"
+            },
+            "D": {
+              "en": "May increase or decrease depending on temperature",
+              "hi": "तापमान के अनुसार बढ़ या घट सकती है"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Unlike metals, heat conduction in non-metallic amorphous solids occurs via lattice vibrations. Step 2: As temperature decreases, thermal conductivity decreases.",
+          "explanation_hi": "Step 1: धातुओं के विपरीत अधात्विक अक्रिस्टलीय ठोसों में ऊष्मा चालन लैटिस कंपन से होता है। Step 2: तापमान घटने पर इनकी थर्मल कंडक्टिविटी घटती है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Conductivity",
+          "difficulty": "Basic",
+          "source_page": 5
+        },
+        {
+          "id": 102,
+          "question_en": "The amount of heat flow through a body by conduction is:",
+          "question_hi": "चालन द्वारा किसी वस्तु से प्रवाहित ऊष्मा की मात्रा:",
+          "options": {
+            "A": {
+              "en": "Directly proportional to the surface area of the body",
+              "hi": "वस्तु के सतह क्षेत्रफल के समानुपाती होती है"
+            },
+            "B": {
+              "en": "Directly proportional to the temperature difference on the two faces of the body",
+              "hi": "दोनों सतहों के तापमान अंतर के समानुपाती होती है"
+            },
+            "C": {
+              "en": "Dependent upon the material of the body",
+              "hi": "वस्तु के पदार्थ पर निर्भर करती है"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: By Fourier's law, Q = k * A * (T1 - T2) / x. Step 2: Q is directly proportional to area A, temperature difference (T1 - T2), and material conductivity k. Hence all options are correct.",
+          "explanation_hi": "Step 1: फूरियर के नियम से Q = k * A * (T1 - T2) / x। Step 2: यह क्षेत्रफल A, तापमान अंतर (T1 - T2) और पदार्थ (k) तीनों पर निर्भर करती है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 103,
+          "question_en": "Which of the following is expected to have highest thermal conductivity?",
+          "question_hi": "निम्नलिखित में से किसकी थर्मल कंडक्टिविटी सबसे अधिक होने की उम्मीद है?",
+          "options": {
+            "A": {
+              "en": "Steam",
+              "hi": "भाप"
+            },
+            "B": {
+              "en": "Solid ice",
+              "hi": "ठोस बर्फ (Solid ice)"
+            },
+            "C": {
+              "en": "Melting ice",
+              "hi": "पिघलती बर्फ"
+            },
+            "D": {
+              "en": "Water",
+              "hi": "पानी"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Solids have a systematic atomic arrangement with strong intermolecular forces. Step 2: Therefore, solid ice has higher thermal conductivity than melting ice, water, or steam.",
+          "explanation_hi": "Step 1: ठोस बर्फ में परमाणुओं की व्यवस्थित संरचना होती है। Step 2: इसलिए ठोस बर्फ की थर्मल कंडक्टिविटी पिघलती बर्फ, पानी और भाप से अधिक होती है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Conductivity",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 104,
+          "question_en": "Which of the following is a case of steady state heat transfer?",
+          "question_hi": "निम्नलिखित में से कौन सा स्टेडी स्टेट हीट ट्रांसफर का उदाहरण है?",
+          "options": {
+            "A": {
+              "en": "I.C. engine",
+              "hi": "आई.सी. इंजन"
+            },
+            "B": {
+              "en": "Air preheaters",
+              "hi": "एयर प्रीहीटर"
+            },
+            "C": {
+              "en": "Heating of building in winter",
+              "hi": "सर्दियों में इमारत का गर्म होना"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: In steady state, temperature at each point remains constant with time. Step 2: In IC engines, air preheaters, and building heating, temperatures vary with time (unsteady state). Hence None of these.",
+          "explanation_hi": "Step 1: स्टेडी स्टेट में किसी भी बिंदु पर तापमान समय के साथ नहीं बदलता। Step 2: दिए गए तीनों उदाहरणों में तापमान समय के साथ बदलता है, इसलिए सही उत्तर 'इनमें से कोई नहीं' है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 6
+        },
+        {
+          "id": 105,
+          "question_en": "With increase in temperature, thermal conductivity of air:",
+          "question_hi": "तापमान बढ़ने पर हवा की थर्मल कंडक्टिविटी:",
+          "options": {
+            "A": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "C": {
+              "en": "Remains the same",
+              "hi": "समान रहती है"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For gases, k is proportional to sqrt(T / M). Step 2: Increasing temperature increases molecular collisions and energy transfer, so thermal conductivity of air increases.",
+          "explanation_hi": "Step 1: गैसों के लिए k ∝ √(T / M)। Step 2: तापमान बढ़ने से अणुओं की गति और टक्कर बढ़ती है, इसलिए हवा की थर्मल कंडक्टिविटी बढ़ती है।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Conductivity",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 106,
+          "question_en": "Highest thermal conductivity is of:",
+          "question_hi": "निम्नलिखित में से किसकी थर्मल कंडक्टिविटी सबसे अधिक होती है?",
+          "options": {
+            "A": {
+              "en": "Solid ice",
+              "hi": "ठोस बर्फ"
+            },
+            "B": {
+              "en": "Melting ice",
+              "hi": "पिघलती बर्फ"
+            },
+            "C": {
+              "en": "Water",
+              "hi": "पानी"
+            },
+            "D": {
+              "en": "Steam",
+              "hi": "भाप"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Solid ice has a regular lattice structure that conducts heat more efficiently than liquid water or steam.",
+          "explanation_hi": "Step 1: ठोस बर्फ की नियमित क्रिस्टल संरचना के कारण इसकी चालकता पानी और भाप से अधिक होती है।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Conductivity",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 107,
+          "question_en": "In the heat flow equation Q = kA(t1 - t2)/x, the term (t1 - t2)/x is known as:",
+          "question_hi": "ऊष्मा प्रवाह समीकरण Q = kA(t1 - t2)/x में पद (t1 - t2)/x को क्या कहा जाता है?",
+          "options": {
+            "A": {
+              "en": "Thermal conductivity",
+              "hi": "थर्मल कंडक्टिविटी"
+            },
+            "B": {
+              "en": "Thermal coefficient",
+              "hi": "थर्मल गुणांक"
+            },
+            "C": {
+              "en": "Thermal resistance",
+              "hi": "थर्मल रेजिस्टेंस"
+            },
+            "D": {
+              "en": "Temperature gradient",
+              "hi": "तापमान प्रवणता (Temperature gradient)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Temperature change per unit thickness (t1 - t2)/x is defined as the temperature gradient.",
+          "explanation_hi": "Step 1: प्रति इकाई मोटाई में तापमान परिवर्तन (t1 - t2)/x को तापमान प्रवणता (temperature gradient) कहते हैं।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 108,
+          "question_en": "With rise in temperature, thermal conductivity of solid materials (metals):",
+          "question_hi": "तापमान बढ़ने पर ठोस धातु पदार्थों की थर्मल कंडक्टिविटी:",
+          "options": {
+            "A": {
+              "en": "Decreases",
+              "hi": "घटती है"
+            },
+            "B": {
+              "en": "Increases",
+              "hi": "बढ़ती है"
+            },
+            "C": {
+              "en": "Remains constant",
+              "hi": "स्थिर रहती है"
+            },
+            "D": {
+              "en": "Cannot be predicted",
+              "hi": "पूर्वानुमान नहीं लगाया जा सकता"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For solid metals, thermal conductivity decreases with rising temperature because lattice vibrations scatter free electrons more strongly.",
+          "explanation_hi": "Step 1: ठोस धातुओं में तापमान बढ़ने पर लैटिस कंपन मुक्त इलेक्ट्रॉनों की गति में बाधा डालते हैं, इसलिए चालकता घटती है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Conductivity",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 109,
+          "question_en": "Which one of the following is electrically most conductive?",
+          "question_hi": "निम्नलिखित में से कौन सी धातु विद्युत की सबसे अच्छी सुचालक है?",
+          "options": {
+            "A": {
+              "en": "Copper",
+              "hi": "ताँबा"
+            },
+            "B": {
+              "en": "Silver",
+              "hi": "चाँदी (Silver)"
+            },
+            "C": {
+              "en": "Aluminium",
+              "hi": "एल्यूमीनियम"
+            },
+            "D": {
+              "en": "Gold",
+              "hi": "सोना"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Electrical conductivity order: Silver > Copper > Gold > Aluminium. Hence Silver is the most conductive.",
+          "explanation_hi": "Step 1: चालकता का क्रम: चाँदी > ताँबा > सोना > एल्यूमीनियम। इसलिए चाँदी सबसे अच्छी सुचालक है।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Material Properties",
+          "difficulty": "Basic",
+          "source_page": 11
+        },
+        {
+          "id": 110,
+          "question_en": "Which of the following phenomenon is responsible for the heat transfer through the walls of a steel radiator?",
+          "question_hi": "स्टील रेडिएटर की दीवारों से होकर ऊष्मा स्थानांतरण के लिए कौन सी प्रक्रिया जिम्मेदार है?",
+          "options": {
+            "A": {
+              "en": "Conduction only",
+              "hi": "केवल चालन (Conduction only)"
+            },
+            "B": {
+              "en": "Convection only",
+              "hi": "केवल संवहन"
+            },
+            "C": {
+              "en": "Radiation only",
+              "hi": "केवल विकिरण"
+            },
+            "D": {
+              "en": "Conduction and convection",
+              "hi": "चालन और संवहन"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Through the solid steel wall itself, heat transfers exclusively by conduction.",
+          "explanation_hi": "Step 1: स्टील की ठोस दीवार के अंदर से ऊष्मा केवल चालन (conduction) द्वारा गुज़रती है।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "set_number": 12,
+      "set_title": "Set 12 - Radiation Concepts & Thermal Diffusivity",
+      "difficulty_level": "Basic",
+      "questions": [
+        {
+          "id": 111,
+          "question_en": "As the value of thermal diffusivity of a material increases, the propagation of heat into the medium:",
+          "question_hi": "पदार्थ की थर्मल डिफ्यूज़िविटी बढ़ने पर माध्यम में ऊष्मा का प्रसार:",
+          "options": {
+            "A": {
+              "en": "Increases",
+              "hi": "बढ़ता है"
+            },
+            "B": {
+              "en": "Decreases",
+              "hi": "घटता है"
+            },
+            "C": {
+              "en": "Remains same",
+              "hi": "समान रहता है"
+            },
+            "D": {
+              "en": "May increase or decrease",
+              "hi": "बढ़ या घट सकता है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Higher thermal diffusivity means faster diffusion/propagation of heat through the material.",
+          "explanation_hi": "Step 1: थर्मल डिफ्यूज़िविटी अधिक होने का मतलब है ऊष्मा का माध्यम में तेज़ी से फैलना।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Basic",
+          "source_page": 12
+        },
+        {
+          "id": 112,
+          "question_en": "Thermal diffusivity of a substance is inversely proportional to:",
+          "question_hi": "किसी पदार्थ की थर्मल डिफ्यूज़िविटी किसके व्युत्क्रमानुपाती होती है?",
+          "options": {
+            "A": {
+              "en": "Specific heat",
+              "hi": "विशिष्ट ऊष्मा"
+            },
+            "B": {
+              "en": "Density of substance",
+              "hi": "पदार्थ का घनत्व"
+            },
+            "C": {
+              "en": "Both A and B",
+              "hi": "A और B दोनों"
+            },
+            "D": {
+              "en": "None",
+              "hi": "कोई नहीं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: α = k / (ρ * Cp). Step 2: Therefore, α is inversely proportional to both density (ρ) and specific heat (Cp).",
+          "explanation_hi": "Step 1: α = k / (ρ * Cp)। Step 2: इसलिए यह घनत्व और विशिष्ट ऊष्मा दोनों के व्युत्क्रमानुपाती होती है।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Basic",
+          "source_page": 12
+        },
+        {
+          "id": 113,
+          "question_en": "The highest thermal diffusivity among the following is of:",
+          "question_hi": "निम्नलिखित में से किसकी थर्मल डिफ्यूज़िविटी सबसे अधिक होती है?",
+          "options": {
+            "A": {
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            "B": {
+              "en": "Wood",
+              "hi": "लकड़ी"
+            },
+            "C": {
+              "en": "Concrete",
+              "hi": "कंक्रीट"
+            },
+            "D": {
+              "en": "Lead",
+              "hi": "सीसा (Lead)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: As given in the PDF answer key, Lead is marked as having the highest thermal diffusivity among the given choices.",
+          "explanation_hi": "Step 1: PDF की उत्तर कुंजी के अनुसार दिए गए विकल्पों में सीसा (Lead) को सही उत्तर माना गया है।",
+          "exam_name": "RRB Chandigarh SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 114,
+          "question_en": "Minimum thermal diffusivity is of:",
+          "question_hi": "निम्नलिखित में से किसकी थर्मल डिफ्यूज़िविटी न्यूनतम होती है?",
+          "options": {
+            "A": {
+              "en": "Aluminium",
+              "hi": "एल्यूमीनियम"
+            },
+            "B": {
+              "en": "Rubber",
+              "hi": "रबर (Rubber)"
+            },
+            "C": {
+              "en": "Iron",
+              "hi": "लोहा"
+            },
+            "D": {
+              "en": "Lead",
+              "hi": "सीसा"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Rubber is an insulator with very low thermal conductivity (~0.089–0.13 mm^2/s diffusivity), much lower than metals like Aluminium, Iron, and Lead.",
+          "explanation_hi": "Step 1: रबर एक कुचालक है जिसकी थर्मल डिफ्यूज़िविटी धातुओं की तुलना में बहुत कम (~0.089–0.13 mm^2/s) होती है।",
+          "exam_name": "RRB Mumbai C&G SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermal Diffusivity",
+          "difficulty": "Basic",
+          "source_page": 9
+        },
+        {
+          "id": 115,
+          "question_en": "Heat is transferred by conduction, convection and radiation in:",
+          "question_hi": "चालन, संवहन और विकिरण तीनों द्वारा ऊष्मा का स्थानांतरण किसमें होता है?",
+          "options": {
+            "A": {
+              "en": "Boiler furnaces",
+              "hi": "बॉयलर भट्टियों में"
+            },
+            "B": {
+              "en": "Melting of ice",
+              "hi": "बर्फ के पिघलने में"
+            },
+            "C": {
+              "en": "Condensation of steam in condenser",
+              "hi": "कंडेंसर में भाप के संघनन में"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In boiler furnaces, radiation heats the furnace walls, conduction transfers heat through tube metal, and convection transfers heat to water and flue gases.",
+          "explanation_hi": "Step 1: बॉयलर भट्टी में विकिरण, चालन और संवहन तीनों विधियाँ एक साथ काम करती हैं।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Basic",
+          "source_page": 7
+        },
+        {
+          "id": 116,
+          "question_en": "The total emissive power is defined as the total amount of radiation emitted by a black body per unit area and per unit:",
+          "question_hi": "कुल उत्सर्जन शक्ति (total emissive power) को प्रति इकाई क्षेत्रफल और प्रति इकाई किसके रूप में परिभाषित किया जाता है?",
+          "options": {
+            "A": {
+              "en": "Temperature",
+              "hi": "तापमान"
+            },
+            "B": {
+              "en": "Thickness",
+              "hi": "मोटाई"
+            },
+            "C": {
+              "en": "Area",
+              "hi": "क्षेत्रफल"
+            },
+            "D": {
+              "en": "Time",
+              "hi": "समय (Time)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Total emissive power E is the radiation energy emitted per unit surface area per unit time (W/m^2 = J/(s·m^2)).",
+          "explanation_hi": "Step 1: यह प्रति इकाई क्षेत्रफल और प्रति इकाई समय में उत्सर्जित कुल विकिरण ऊर्जा है (W/m^2)।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 117,
+          "question_en": "The rate of heat transfer across any plane normal to the x-direction is proportional to the wall area and the temperature gradient in the x-direction. This statement is referred to as:",
+          "question_hi": "x-दिशा के लंबवत किसी तल से ऊष्मा स्थानांतरण की दर क्षेत्रफल और तापमान प्रवणता के समानुपाती होती है। यह किस नियम का कथन है?",
+          "options": {
+            "A": {
+              "en": "Second law of thermodynamics",
+              "hi": "ऊष्मागतिकी का द्वितीय नियम"
+            },
+            "B": {
+              "en": "Kelvin's law",
+              "hi": "केल्विन का नियम"
+            },
+            "C": {
+              "en": "Third law of thermodynamics",
+              "hi": "ऊष्मागतिकी का तृतीय नियम"
+            },
+            "D": {
+              "en": "Fourier's law",
+              "hi": "फूरियर का नियम (Fourier's law)"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Q ∝ A * (dT/dx) is the direct statement of Fourier's law of heat conduction.",
+          "explanation_hi": "Step 1: Q ∝ A * (dT/dx) फूरियर के ऊष्मा चालन नियम का सीधा कथन है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 8
+        },
+        {
+          "id": 118,
+          "question_en": "Heat convection in gases is due to:",
+          "question_hi": "गैसों में ऊष्मा संवहन (convection) किस कारण होता है?",
+          "options": {
+            "A": {
+              "en": "The elastic impacts of molecules",
+              "hi": "अणुओं की प्रत्यास्थ टक्कर"
+            },
+            "B": {
+              "en": "The motion of electrons",
+              "hi": "इलेक्ट्रॉनों की गति"
+            },
+            "C": {
+              "en": "The mixing motion of different parts of a fluid",
+              "hi": "तरल के विभिन्न भागों की मिश्रण गति"
+            },
+            "D": {
+              "en": "The electromagnetic waves",
+              "hi": "विद्युत चुम्बकीय तरंगें"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Convection in gases occurs due to the bulk mixing motion of warmer and cooler regions of the fluid.",
+          "explanation_hi": "Step 1: गैसों में संवहन गर्म और ठंडे हिस्सों के आपस में मिलने (mixing motion) से होता है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 19
+        },
+        {
+          "id": 119,
+          "question_en": "When absorptivity (α) = 1, reflectivity (ρ) = 0 and transmissivity (τ) = 0, then the body is said to be a:",
+          "question_hi": "जब अवशोषकता (α) = 1, परावर्तकता (ρ) = 0 और पारगम्यता (τ) = 0 हो, तो वस्तु कहलाती है:",
+          "options": {
+            "A": {
+              "en": "Black body",
+              "hi": "ब्लैक बॉडी (Black body)"
+            },
+            "B": {
+              "en": "Grey body",
+              "hi": "ग्रे बॉडी"
+            },
+            "C": {
+              "en": "Opaque body",
+              "hi": "अपारदर्शी वस्तु"
+            },
+            "D": {
+              "en": "White body",
+              "hi": "व्हाइट बॉडी"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: A body that absorbs all incident radiation (α = 1, ρ = 0, τ = 0) is a black body.",
+          "explanation_hi": "Step 1: जो वस्तु सभी विकिरण अवशोषित कर लेती है (α = 1), वह ब्लैक बॉडी कहलाती है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 20
+        },
+        {
+          "id": 120,
+          "question_en": "The process of heat transfer from a hot body to a cold body in a straight line, without affecting the intervening medium, is known as:",
+          "question_hi": "बिना बीच के माध्यम को प्रभावित किए गर्म वस्तु से ठंडी वस्तु तक सीधी रेखा में ऊष्मा स्थानांतरण क्या कहलाता है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Radiation travels as electromagnetic waves in straight lines without heating the intervening transparent medium.",
+          "explanation_hi": "Step 1: विकिरण बिना माध्यम को गर्म किए सीधी रेखा में विद्युत चुम्बकीय तरंगों के रूप में आगे बढ़ता है।",
+          "exam_name": "RRB Allahabad JE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Basic",
+          "source_page": 21
+        }
+      ]
+    },
+    {
+      "set_number": 13,
+      "set_title": "Set 13 - Radiation Properties, Boiling & Applied Heat Transfer",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 121,
+          "question_en": "Heat is transferred from an insulated pipe to the surrounding still air by:",
+          "question_hi": "एक इंसुलेटेड पाइप से आसपास की स्थिर हवा में ऊष्मा किस विधि से स्थानांतरित होती है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: As given in the PDF key, heat transfer from the insulated pipe to surrounding still air is attributed to radiation.",
+          "explanation_hi": "Step 1: PDF की उत्तर कुंजी के अनुसार स्थिर हवा में इंसुलेटेड पाइप से ऊष्मा स्थानांतरण का मुख्य माध्यम विकिरण (radiation) दिया गया है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": 122,
+          "question_en": "Heat transfer by radiation mainly depends upon:",
+          "question_hi": "विकिरण द्वारा ऊष्मा स्थानांतरण मुख्य रूप से किस पर निर्भर करता है?",
+          "options": {
+            "A": {
+              "en": "Nature of the body",
+              "hi": "वस्तु की प्रकृति पर"
+            },
+            "B": {
+              "en": "Its temperature",
+              "hi": "उसके तापमान पर"
+            },
+            "C": {
+              "en": "Kind and extent of its surface",
+              "hi": "उसकी सतह के प्रकार और क्षेत्रफल पर"
+            },
+            "D": {
+              "en": "All of these",
+              "hi": "ये सभी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Q = ε * σ * A * T^4 depends on surface emissivity (nature/kind), surface area A (extent), and temperature T.",
+          "explanation_hi": "Step 1: Q = εσAT^4 वस्तु की प्रकृति, सतह क्षेत्रफल और तापमान तीनों पर निर्भर करता है।",
+          "exam_name": "RRB Bangalore SSE",
+          "exam_year": "2012",
+          "exam_date": "09.09.2012",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": 123,
+          "question_en": "Heat is transferred from an electric bulb by:",
+          "question_hi": "एक इलेक्ट्रिक बल्ब से ऊष्मा का स्थानांतरण किस विधि द्वारा होता है?",
+          "options": {
+            "A": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "B": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The glowing filament emits heat and light in the form of electromagnetic waves (radiation).",
+          "explanation_hi": "Step 1: बल्ब का चमकता फिलामेंट विद्युत चुम्बकीय तरंगों (विकिरण) के रूप में ऊष्मा उत्सर्जित करता है।",
+          "exam_name": "RRB Bhubaneswar JE-II",
+          "exam_year": "2008",
+          "exam_date": "29.11.2008",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": 124,
+          "question_en": "The ratio of the energy absorbed by the body to total energy falling on it is called:",
+          "question_hi": "वस्तु द्वारा अवशोषित ऊर्जा और उस पर पड़ने वाली कुल ऊर्जा के अनुपात को क्या कहते हैं?",
+          "options": {
+            "A": {
+              "en": "Absorptive power",
+              "hi": "अवशोषक क्षमता (Absorptive power)"
+            },
+            "B": {
+              "en": "Emissive power",
+              "hi": "उत्सर्जन क्षमता"
+            },
+            "C": {
+              "en": "Emissivity",
+              "hi": "उत्सर्जकता"
+            },
+            "D": {
+              "en": "None of these",
+              "hi": "इनमें से कोई नहीं"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Absorptivity (absorptive power) α = (Energy absorbed) / (Total incident energy).",
+          "explanation_hi": "Step 1: अवशोषकता = अवशोषित ऊर्जा / कुल आपतित ऊर्जा।",
+          "exam_name": "RRB Jammu JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": 125,
+          "question_en": "If the ratio of emission of a body to that of a black body at a given temperature is constant for all wavelengths, the body is called:",
+          "question_hi": "यदि किसी तापमान पर किसी वस्तु और ब्लैक बॉडी के उत्सर्जन का अनुपात सभी तरंगदैर्ध्य के लिए स्थिर हो, तो वस्तु कहलाती है:",
+          "options": {
+            "A": {
+              "en": "Black body",
+              "hi": "ब्लैक बॉडी"
+            },
+            "B": {
+              "en": "Grey body",
+              "hi": "ग्रे बॉडी (Grey body)"
+            },
+            "C": {
+              "en": "White body",
+              "hi": "व्हाइट बॉडी"
+            },
+            "D": {
+              "en": "Opaque body",
+              "hi": "अपारदर्शी वस्तु"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A body whose emissivity ε is constant across all wavelengths is called a grey body.",
+          "explanation_hi": "Step 1: जिस वस्तु की उत्सर्जकता सभी तरंगदैर्ध्य के लिए समान रहे, उसे ग्रे बॉडी कहते हैं।",
+          "exam_name": "RRB Allahabad SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 21
+        },
+        {
+          "id": 126,
+          "question_en": "The opaque body is that which:",
+          "question_hi": "अपारदर्शी वस्तु (opaque body) वह होती है जो:",
+          "options": {
+            "A": {
+              "en": "Absorbs all radiations",
+              "hi": "सभी विकिरण अवशोषित करती है"
+            },
+            "B": {
+              "en": "Reflects all radiations",
+              "hi": "सभी विकिरण परावर्तित करती है"
+            },
+            "C": {
+              "en": "Transmits all radiation",
+              "hi": "सभी विकिरण पारित करती है"
+            },
+            "D": {
+              "en": "Partly reflects and partly absorbs the radiation",
+              "hi": "आंशिक रूप से परावर्तित और आंशिक रूप से अवशोषित करती है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: For an opaque body, τ = 0, so α + ρ = 1. It reflects part of the radiation and absorbs the rest.",
+          "explanation_hi": "Step 1: अपारदर्शी वस्तु के लिए τ = 0 होता है, इसलिए यह विकिरण का कुछ भाग परावर्तित और कुछ अवशोषित करती है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": 127,
+          "question_en": "For quick warmth during a cold winter season, a person prefers to sit near a fire. Which mode of heat transfer provides him the maximum heat?",
+          "question_hi": "सर्दियों में आग के पास बैठने पर व्यक्ति को सबसे अधिक और तुरंत गर्मी किस विधि से मिलती है?",
+          "options": {
+            "A": {
+              "en": "Conduction from the fire",
+              "hi": "आग से चालन"
+            },
+            "B": {
+              "en": "Convection near the fire",
+              "hi": "आग के पास संवहन"
+            },
+            "C": {
+              "en": "Combined conduction and convection",
+              "hi": "चालन और संवहन दोनों"
+            },
+            "D": {
+              "en": "Direct unimpeded radiation will provide quick warmth",
+              "hi": "सीधा विकिरण (Radiation) तुरंत गर्मी देता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Hot air rises by convection away from a person sitting beside a fire. Step 2: Direct thermal radiation reaches the person instantaneously without needing airflow.",
+          "explanation_hi": "Step 1: गर्म हवा संवहन से ऊपर उठ जाती है। Step 2: किनारे बैठे व्यक्ति को सबसे तेज़ गर्मी सीधे विकिरण (radiation) से मिलती है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 22
+        },
+        {
+          "id": 128,
+          "question_en": "A satellite floats in deep space with very high velocity. It will continuously lose heat by:",
+          "question_hi": "गहरे अंतरिक्ष में घूम रहा एक उपग्रह लगातार किस विधि से ऊष्मा खोता रहेगा?",
+          "options": {
+            "A": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "B": {
+              "en": "Conduction and convection",
+              "hi": "चालन और संवहन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "Radiation and convection",
+              "hi": "विकिरण और संवहन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Deep space is a near-perfect vacuum, so conduction and convection cannot occur. Step 2: Heat loss takes place solely by radiation.",
+          "explanation_hi": "Step 1: अंतरिक्ष में निर्वात (vacuum) होता है, इसलिए चालन और संवहन संभव नहीं है। Step 2: ऊष्मा केवल विकिरण (radiation) से ही बाहर निकलती है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "29.08.2015",
+          "shift": "Shift-2",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 24
+        },
+        {
+          "id": 129,
+          "question_en": "Which one of the following modes of heat transfer takes place predominantly from boiler furnace to water wall?",
+          "question_hi": "बॉयलर भट्टी से वॉटर वॉल (water wall) में मुख्य रूप से किस विधि द्वारा ऊष्मा स्थानांतरित होती है?",
+          "options": {
+            "A": {
+              "en": "Convection",
+              "hi": "संवहन"
+            },
+            "B": {
+              "en": "Conduction",
+              "hi": "चालन"
+            },
+            "C": {
+              "en": "Radiation",
+              "hi": "विकिरण (Radiation)"
+            },
+            "D": {
+              "en": "Conduction and convection",
+              "hi": "चालन और संवहन"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: Because furnace flame temperatures are very high and radiation scales with T^4, heat transfers to the water wall predominantly by radiation.",
+          "explanation_hi": "Step 1: भट्टी का तापमान बहुत अधिक होता है और विकिरण T^4 के समानुपाती होता है, इसलिए मुख्य ऊष्मा विकिरण से जाती है।",
+          "exam_name": "RRB JE",
+          "exam_year": "2015",
+          "exam_date": "28.08.2015",
+          "shift": "Shift-3",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 24
+        },
+        {
+          "id": 130,
+          "question_en": "Ice is very close to a:",
+          "question_hi": "बर्फ (Ice) विकिरण गुणों में किसके बहुत करीब होती है?",
+          "options": {
+            "A": {
+              "en": "Gray body",
+              "hi": "ग्रे बॉडी"
+            },
+            "B": {
+              "en": "Black body",
+              "hi": "ब्लैक बॉडी (Black body)"
+            },
+            "C": {
+              "en": "White body",
+              "hi": "व्हाइट बॉडी"
+            },
+            "D": {
+              "en": "Specular body",
+              "hi": "स्पेक्युलर बॉडी"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In the thermal infrared region, ice has absorptivity/emissivity around 0.92–0.97, very close to a black body (1.0).",
+          "explanation_hi": "Step 1: बर्फ की अवशोषकता लगभग 0.92–0.97 होती है, जो ब्लैक बॉडी (1.0) के बहुत करीब है।",
+          "exam_name": "RRB JE / RRB JE Chandigarh",
+          "exam_year": "2015 / 2014",
+          "exam_date": "29.08.2015",
+          "shift": "Shift-II",
+          "question_type": "Radiation - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 24
+        }
+      ]
+    },
+    {
+      "set_number": 14,
+      "set_title": "Set 14 - Radiators, Pyrometers, Solar Devices & Boiling",
+      "difficulty_level": "Medium",
+      "questions": [
+        {
+          "id": 131,
+          "question_en": "Fins surround each tube in which type of radiator?",
+          "question_hi": "किस प्रकार के रेडिएटर में प्रत्येक ट्यूब के चारों ओर फिन (fins) होते हैं?",
+          "options": {
+            "A": {
+              "en": "Gilled",
+              "hi": "गिल्ड (Gilled)"
+            },
+            "B": {
+              "en": "Honeycomb",
+              "hi": "हनीकॉम्ब"
+            },
+            "C": {
+              "en": "None of the above",
+              "hi": "उपरोक्त में से कोई नहीं"
+            },
+            "D": {
+              "en": "Tubular",
+              "hi": "ट्यूबलर"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: In a gilled-tube radiator, individual fins surround each water tube to increase heat dissipation area.",
+          "explanation_hi": "Step 1: गिल्ड टाइप रेडिएटर में हर ट्यूब के चारों ओर फिन लगे होते हैं।",
+          "exam_name": "RRB JE Bhopal",
+          "exam_year": "2014",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Fins & Extended Surfaces",
+          "difficulty": "Medium",
+          "source_page": 19
+        },
+        {
+          "id": 132,
+          "question_en": "Provision of fins on a given heat transfer surface will be more effective if there are:",
+          "question_hi": "किसी दी गई सतह पर फिन लगाना अधिक प्रभावी होगा यदि:",
+          "options": {
+            "A": {
+              "en": "Fewer number of thin fins",
+              "hi": "कम संख्या में पतले फिन हों"
+            },
+            "B": {
+              "en": "Fewer number of thick fins",
+              "hi": "कम संख्या में मोटे फिन हों"
+            },
+            "C": {
+              "en": "Large number of thick fins",
+              "hi": "अधिक संख्या में मोटे फिन हों"
+            },
+            "D": {
+              "en": "Large number of thin fins",
+              "hi": "अधिक संख्या में पतले फिन हों"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: More thin fins provide greater total surface area for the same volume of metal, maximizing Q = hAΔT. (Note: PDF notes commission marked C, while technically D is correct.)",
+          "explanation_hi": "Step 1: अधिक संख्या में पतले फिन कम धातु में ज़्यादा सतह क्षेत्रफल देते हैं। (PDF नोट: आयोग ने विकल्प C दिया था, पर तकनीकी रूप से D सही है।)",
+          "exam_name": "DMRC JE",
+          "exam_year": "2018",
+          "exam_date": "20.04.2018",
+          "shift": "Not mentioned",
+          "question_type": "Fins & Extended Surfaces",
+          "difficulty": "Medium",
+          "source_page": 6
+        },
+        {
+          "id": 133,
+          "question_en": "In spite of large heat transfer coefficients in boiling liquids, fins are used advantageously when the entire surface is exposed to:",
+          "question_hi": "उबलते द्रवों में अधिक h मान के बावजूद, फिन का उपयोग तब फायदेमंद होता है जब सतह पूरी तरह किस स्थिति में हो?",
+          "options": {
+            "A": {
+              "en": "Nucleate boiling",
+              "hi": "न्यूक्लिएट बॉइलिंग"
+            },
+            "B": {
+              "en": "Film boiling",
+              "hi": "फिल्म बॉइलिंग (Film boiling)"
+            },
+            "C": {
+              "en": "Transition boiling",
+              "hi": "ट्रांज़िशन बॉइलिंग"
+            },
+            "D": {
+              "en": "All modes of boiling",
+              "hi": "सभी मोड"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: In film boiling, a vapor layer blankets the surface and drastically lowers h. Step 2: Therefore, fins are advantageous in film boiling.",
+          "explanation_hi": "Step 1: फिल्म बॉइलिंग में भाप की परत बन जाती है जिससे h बहुत घट जाता है। Step 2: इसलिए इस स्थिति में फिन उपयोगी होते हैं।",
+          "exam_name": "Konkan Railway TA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Convection & Phase Change",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": 134,
+          "question_en": "The parameter(s) responsible for loss of heat from a hot pipe surface in a room without fans would include:",
+          "question_hi": "बिना पंखे वाले कमरे में गर्म पाइप की सतह से ऊष्मा हानि के लिए जिम्मेदार कारक कौन से हैं?",
+          "options": {
+            "A": {
+              "en": "Temperature of the surface and air in the room",
+              "hi": "सतह और कमरे की हवा का तापमान"
+            },
+            "B": {
+              "en": "Emissivity of the surface",
+              "hi": "सतह की उत्सर्जकता"
+            },
+            "C": {
+              "en": "Length and diameter of the pipe",
+              "hi": "पाइप की लंबाई और व्यास"
+            },
+            "D": {
+              "en": "All options are correct",
+              "hi": "सभी विकल्प सही हैं"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Both natural convection and radiation occur from a hot pipe in still air. Step 2: Together they depend on temperatures, emissivity, and pipe geometry (length and diameter).",
+          "explanation_hi": "Step 1: गर्म पाइप से संवहन और विकिरण दोनों होते हैं, जो तापमान, उत्सर्जकता और पाइप के आकार (लंबाई-व्यास) सभी पर निर्भर करते हैं।",
+          "exam_name": "Konkan Railway SSE",
+          "exam_year": "2015",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Modes of Heat Transfer",
+          "difficulty": "Medium",
+          "source_page": 7
+        },
+        {
+          "id": 135,
+          "question_en": "In optical pyrometers, an absorption filter is used:",
+          "question_hi": "ऑप्टिकल पायरोमीटर में अवशोषण फ़िल्टर (absorption filter) का उपयोग क्यों किया जाता है?",
+          "options": {
+            "A": {
+              "en": "To get monochromatic light",
+              "hi": "एकवर्णी प्रकाश के लिए"
+            },
+            "B": {
+              "en": "To eliminate stray rays of light",
+              "hi": "अवांछित किरणों को रोकने के लिए"
+            },
+            "C": {
+              "en": "To minimise reflection from the lens",
+              "hi": "लेंस से परावर्तन कम करने के लिए"
+            },
+            "D": {
+              "en": "To enable filament operation at reduced intensity for longer life",
+              "hi": "कम तीव्रता पर फिलामेंट चलाकर उसकी आयु बढ़ाने के लिए"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: An absorption filter reduces the incoming radiation intensity so the internal filament can operate at lower temperature and last longer.",
+          "explanation_hi": "Step 1: यह फ़िल्टर आने वाली तीव्रता को कम करता है ताकि फिलामेंट सुरक्षित रहे और लंबा चले।",
+          "exam_name": "RRB Malda SSE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Instrumentation",
+          "difficulty": "Medium",
+          "source_page": 8
+        },
+        {
+          "id": 136,
+          "question_en": "A solar thermal collector:",
+          "question_hi": "एक सोलर थर्मल कलेक्टर का कार्य क्या होता है?",
+          "options": {
+            "A": {
+              "en": "Collects solar energy and reflects it back",
+              "hi": "सौर ऊर्जा इकट्ठा कर परावर्तित करता है"
+            },
+            "B": {
+              "en": "Absorbs solar radiation and dissipates it to ambient",
+              "hi": "ऊर्जा अवशोषित कर वातावरण में छोड़ता है"
+            },
+            "C": {
+              "en": "Collects and converts solar energy into electrical energy",
+              "hi": "सौर ऊर्जा को विद्युत ऊर्जा में बदलता है"
+            },
+            "D": {
+              "en": "Collects and converts solar energy into thermal energy and delivers it to the next stage",
+              "hi": "सौर ऊर्जा को ऊष्मा ऊर्जा में बदलकर अगले चरण में पहुँचाता है"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: A solar thermal collector absorbs sunlight and converts it into usable thermal energy (heat).",
+          "explanation_hi": "Step 1: यह सूर्य की ऊर्जा को अवशोषित कर ऊष्मा ऊर्जा में बदलता है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2013",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Solar Radiation",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": 137,
+          "question_en": "A solar cell is basically:",
+          "question_hi": "एक सोलर सेल (solar cell) मूल रूप से क्या होता है?",
+          "options": {
+            "A": {
+              "en": "A voltage source controlled by flux of radiation",
+              "hi": "विकिरण फ्लक्स से नियंत्रित वोल्टेज स्रोत"
+            },
+            "B": {
+              "en": "A current source controlled by flux of radiation",
+              "hi": "विकिरण फ्लक्स से नियंत्रित करंट स्रोत"
+            },
+            "C": {
+              "en": "An uncontrolled current source",
+              "hi": "अनियंत्रित करंट स्रोत"
+            },
+            "D": {
+              "en": "An uncontrolled voltage source",
+              "hi": "अनियंत्रित वोल्टेज स्रोत"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: A photovoltaic solar cell produces current proportional to incident solar radiation flux, so it acts as a radiation-controlled current source.",
+          "explanation_hi": "Step 1: सोलर सेल में उत्पन्न धारा पड़ने वाले विकिरण फ्लक्स पर निर्भर करती है, इसलिए यह एक नियंत्रित करंट स्रोत है।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Solar Radiation",
+          "difficulty": "Medium",
+          "source_page": 20
+        },
+        {
+          "id": 138,
+          "question_en": "On a summer day, a scooter rider feels more comfortable while on the move than while at a stop light because:",
+          "question_hi": "गर्मियों में स्कूटर चालक को रुकने की तुलना में चलते समय अधिक आराम क्यों महसूस होता है?",
+          "options": {
+            "A": {
+              "en": "An object in motion captures less solar radiation",
+              "hi": "चलती वस्तु कम सौर विकिरण सोखती है"
+            },
+            "B": {
+              "en": "Air is transparent to radiation",
+              "hi": "हवा विकिरण के लिए पारदर्शी है"
+            },
+            "C": {
+              "en": "More heat is lost by convection and radiation while in motion",
+              "hi": "चलते समय संवहन और विकिरण से अधिक ऊष्मा निकलती है"
+            },
+            "D": {
+              "en": "Air has a low specific heat",
+              "hi": "हवा की विशिष्ट ऊष्मा कम है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: While moving, relative air velocity increases, enhancing forced convection heat loss from the body.",
+          "explanation_hi": "Step 1: चलते समय हवा की गति बढ़ने से शरीर से संवहन द्वारा ऊष्मा तेज़ी से बाहर निकलती है।",
+          "exam_name": "JMRC JE",
+          "exam_year": "2017",
+          "exam_date": "10.06.2017",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": 139,
+          "question_en": "Film coefficient is the ratio of:",
+          "question_hi": "फिल्म कोएफिशिएंट (h) किसका अनुपात होता है?",
+          "options": {
+            "A": {
+              "en": "Thickness of film of fluid to thermal conductivity",
+              "hi": "फिल्म की मोटाई और थर्मल कंडक्टिविटी का"
+            },
+            "B": {
+              "en": "Thickness of film of fluid to temperature drop",
+              "hi": "फिल्म की मोटाई और तापमान अंतर का"
+            },
+            "C": {
+              "en": "Thermal conductivity to temperature drop",
+              "hi": "थर्मल कंडक्टिविटी और तापमान अंतर का"
+            },
+            "D": {
+              "en": "Thermal conductivity to equivalent thickness of film of fluid",
+              "hi": "थर्मल कंडक्टिविटी और तरल फिल्म की समतुल्य मोटाई का"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Equating convection and conduction through a stagnant film: h * A * ΔT = k * A * ΔT / dx => h = k / dx.",
+          "explanation_hi": "Step 1: h * A * ΔT = k * A * ΔT / dx से h = k / dx प्राप्त होता है।",
+          "exam_name": "DMRC JE",
+          "exam_year": "2017",
+          "exam_date": "22.09.2017",
+          "shift": "Not mentioned",
+          "question_type": "Convection - Conceptual",
+          "difficulty": "Medium",
+          "source_page": 16
+        },
+        {
+          "id": 140,
+          "question_en": "In a flat plate convection heat transfer, local convection heat transfer coefficient at the leading edge is:",
+          "question_hi": "सपाट प्लेट पर संवहन ऊष्मा स्थानांतरण में लीडिंग एज (leading edge) पर लोकल हीट ट्रांसफर कोएफिशिएंट (hx) होता है:",
+          "options": {
+            "A": {
+              "en": "Greater than the average heat transfer coefficient",
+              "hi": "औसत मान से अधिक"
+            },
+            "B": {
+              "en": "Equal to the average heat transfer coefficient",
+              "hi": "औसत मान के बराबर"
+            },
+            "C": {
+              "en": "Zero",
+              "hi": "शून्य"
+            },
+            "D": {
+              "en": "Smaller than the average heat transfer coefficient",
+              "hi": "औसत मान से कम"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: For a flat plate, hx ∝ x^(-1/2). Step 2: At the leading edge (x -> 0), boundary layer is thinnest, so hx is maximum and greater than the average h.",
+          "explanation_hi": "Step 1: hx ∝ x^(-1/2)। Step 2: शुरुआत (x -> 0) में बाउंड्री लेयर सबसे पतली होती है, इसलिए hx औसत मान से अधिक होता है।",
+          "exam_name": "RRB Patna JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Boundary Layer Theory",
+          "difficulty": "Medium",
+          "source_page": 15
+        }
+      ]
+    },
+    {
+      "set_number": 15,
+      "set_title": "Set 15 - Advanced Curves, Wire Insulation, Miscellaneous & Radiation",
+      "difficulty_level": "Advanced",
+      "questions": [
+        {
+          "id": 141,
+          "question_en": "In a steady-state temperature-vs-thickness curve across a plane wall, curve A (curved upward/concave down with β > 0) is applicable when thermal conductivity of the material:",
+          "question_hi": "एक समतल दीवार की तापमान-बनाम-मोटाई ग्राफ में वक्र A (β > 0) तब लागू होता है जब पदार्थ की थर्मल कंडक्टिविटी:",
+          "options": {
+            "A": {
+              "en": "Increases with increase in temperature",
+              "hi": "तापमान बढ़ने के साथ बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases with increase in temperature",
+              "hi": "तापमान बढ़ने के साथ घटती है"
+            },
+            "C": {
+              "en": "Is very large",
+              "hi": "बहुत अधिक होती है"
+            },
+            "D": {
+              "en": "Is constant at all temperatures",
+              "hi": "सभी तापमानों पर स्थिर रहती है"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: With variable conductivity k(T) = k0(1 + βT), β > 0 means k increases as T increases.",
+          "explanation_hi": "Step 1: k(T) = k0(1 + βT) में β > 0 होने पर तापमान बढ़ने के साथ k बढ़ता है।",
+          "exam_name": "RRB Mumbai JE",
+          "exam_year": "2010",
+          "exam_date": "19.12.2010",
+          "shift": "Not mentioned",
+          "question_type": "Variable Thermal Conductivity",
+          "difficulty": "Advanced",
+          "source_page": 6
+        },
+        {
+          "id": 142,
+          "question_en": "In the steady-state temperature-vs-thickness graph across a plane wall, curve C (nearly horizontal line) is applicable when thermal conductivity of the material:",
+          "question_hi": "समतल दीवार के तापमान-मोटाई ग्राफ में लगभग क्षैतिज वक्र C तब लागू होता है जब थर्मल कंडक्टिविटी:",
+          "options": {
+            "A": {
+              "en": "Increases with increase in temperature",
+              "hi": "तापमान बढ़ने के साथ बढ़ती है"
+            },
+            "B": {
+              "en": "Decreases with increase in temperature",
+              "hi": "तापमान बढ़ने के साथ घटती है"
+            },
+            "C": {
+              "en": "Is very large",
+              "hi": "बहुत अधिक होती है"
+            },
+            "D": {
+              "en": "Is constant at all temperatures",
+              "hi": "सभी तापमानों पर स्थिर रहती है"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: From Fourier's law, dT/dx = -q / k. Step 2: If k is very large, temperature gradient dT/dx is very small, giving an almost flat line.",
+          "explanation_hi": "Step 1: dT/dx = -q / k। Step 2: यदि k बहुत अधिक हो तो तापमान अंतर लगभग शून्य (क्षैतिज रेखा) हो जाता है।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Variable Thermal Conductivity",
+          "difficulty": "Advanced",
+          "source_page": 7
+        },
+        {
+          "id": 143,
+          "question_en": "A copper wire of radius 0.65 mm is insulated with a sheathing of thickness 1.25 mm having k = 0.7 W/mK and outside h = 10 W/m^2K. If insulation thickness is raised by 15 mm, what happens to the electrical current-carrying capacity of the wire?",
+          "question_hi": "0.65 mm त्रिज्या के ताँबे के तार पर 1.25 mm मोटाई का इंसुलेशन (k = 0.7 W/mK, h = 10 W/m^2K) है। यदि इंसुलेशन 15 mm और बढ़ाया जाए, तो तार की करंट ले जाने की क्षमता पर क्या असर होगा?",
+          "options": {
+            "A": {
+              "en": "It will increase",
+              "hi": "बढ़ जाएगी"
+            },
+            "B": {
+              "en": "It will decrease",
+              "hi": "घट जाएगी"
+            },
+            "C": {
+              "en": "It will remain same",
+              "hi": "समान रहेगी"
+            },
+            "D": {
+              "en": "Depends on electrical conductivity",
+              "hi": "विद्युत चालकता पर निर्भर करेगी"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Critical radius r_cr = k / h = 0.7 / 10 = 0.07 m = 70 mm. Step 2: New outer radius = 0.65 + 1.25 + 15 = 16.9 mm, which is still less than 70 mm. Step 3: Up to r_cr, adding insulation increases heat dissipation, allowing higher current-carrying capacity.",
+          "explanation_hi": "Step 1: क्रिटिकल रेडियस r_cr = 0.7 / 10 = 70 mm। Step 2: नई बाहरी त्रिज्या = 16.9 mm < 70 mm। Step 3: क्रिटिकल रेडियस तक इंसुलेशन बढ़ाने से ऊष्मा अधिक बाहर निकलती है, इसलिए करंट क्षमता बढ़ेगी।",
+          "exam_name": "Konkan Railway STA",
+          "exam_year": "2017",
+          "exam_date": "Not mentioned",
+          "shift": "Not mentioned",
+          "question_type": "Critical Radius & Insulation - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": 144,
+          "question_en": "For which of the given conditions can heat transfer from the insulated tip be considered a case of a fin of finite length (where m is slope parameter and L is length)?",
+          "question_hi": "दिए गए विकल्पों में से किस स्थिति में इंसुलेटेड टिप वाली फिन से ऊष्मा स्थानांतरण सबसे अधिक (tanh(mL) अधिकतम) होगा?",
+          "options": {
+            "A": {
+              "en": "m = 0.75, L = 3",
+              "hi": "m = 0.75, L = 3"
+            },
+            "B": {
+              "en": "m = 1, L = 3",
+              "hi": "m = 1, L = 3"
+            },
+            "C": {
+              "en": "m = 3, L = 0.72",
+              "hi": "m = 3, L = 0.72"
+            },
+            "D": {
+              "en": "m = 2, L = 1.2",
+              "hi": "m = 2, L = 1.2"
+            }
+          },
+          "correct_option": "B",
+          "explanation_en": "Step 1: Compute m*L for each option: A) 2.25, B) 3.0, C) 2.16, D) 2.4. Step 2: Since tanh(mL) increases with mL, option B (mL = 3.0, tanh(3) ≈ 0.995) gives the highest value.",
+          "explanation_hi": "Step 1: m*L निकालें: A) 2.25, B) 3.0, C) 2.16, D) 2.4। Step 2: B में mL = 3.0 सबसे अधिक है (tanh(3) ≈ 0.995)।",
+          "exam_name": "RRB Mumbai C&G JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Fins & Extended Surfaces - Numerical",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": 145,
+          "question_en": "A large cylindrical vessel was sealed in summer. What is likely to happen to it in winter?",
+          "question_hi": "गर्मियों में सील किया गया एक बड़ा बेलनाकार बर्तन सर्दियों में कैसा व्यवहार कर सकता है?",
+          "options": {
+            "A": {
+              "en": "Nothing",
+              "hi": "कुछ नहीं होगा"
+            },
+            "B": {
+              "en": "Explode",
+              "hi": "फट जाएगा"
+            },
+            "C": {
+              "en": "Buckle & collapse",
+              "hi": "पिचक कर ढह जाएगा (Buckle & collapse)"
+            },
+            "D": {
+              "en": "Become lighter",
+              "hi": "हल्का हो जाएगा"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: As temperature drops in winter, the trapped air inside cools and its pressure falls below atmospheric pressure. Step 2: Higher external atmospheric pressure can cause the vessel to buckle and collapse.",
+          "explanation_hi": "Step 1: सर्दियों में अंदर की हवा ठंडी होने से दबाव घट जाता है। Step 2: बाहरी वायुमंडलीय दबाव अधिक होने से बर्तन अंदर की ओर पिचक सकता है।",
+          "exam_name": "RRB Kolkata Diesel JE",
+          "exam_year": "2009",
+          "exam_date": "25.10.2009",
+          "shift": "Not mentioned",
+          "question_type": "Thermodynamics Application",
+          "difficulty": "Advanced",
+          "source_page": 13
+        },
+        {
+          "id": 146,
+          "question_en": "Maximum spectral emissive power at temperature (T) is proportional to:",
+          "question_hi": "तापमान T पर अधिकतम स्पेक्ट्रल उत्सर्जन शक्ति किसके समानुपाती होती है?",
+          "options": {
+            "A": {
+              "en": "T^4",
+              "hi": "T^4"
+            },
+            "B": {
+              "en": "T^5",
+              "hi": "T^5"
+            },
+            "C": {
+              "en": "T^(5/2)",
+              "hi": "T^(5/2)"
+            },
+            "D": {
+              "en": "T^3",
+              "hi": "T^3"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: Standard physics gives (E_λ)max ∝ T^5, while the provided PDF answer key marks option A (T^4). Option A is retained here per the source PDF key.",
+          "explanation_hi": "Step 1: मानक भौतिकी में (E_λ)max ∝ T^5 होता है, जबकि दिए गए PDF की उत्तर कुंजी में विकल्प A (T^4) दिया गया है।",
+          "exam_name": "RRB SSE",
+          "exam_year": "2015",
+          "exam_date": "01.09.2015",
+          "shift": "Shift-III",
+          "question_type": "Radiation Laws",
+          "difficulty": "Advanced",
+          "source_page": 25
+        },
+        {
+          "id": 147,
+          "question_en": "In a plane wall conduction graph for two solid bodies A and B touching each other (OX and XY), state True (T) or False (F): 1. Temperature gradient is more, 2. Heat flow is determined by Fourier's law, 3. Area under the curve represents heat dissipation rate.",
+          "question_hi": "एक दूसरे को छू रहे दो ठोस पिंडों A और B के ग्राफ के लिए सत्य (T) या असत्य (F) चुनें: 1. तापमान प्रवणता अधिक है, 2. ऊष्मा प्रवाह फूरियर के नियम से तय होता है, 3. वक्र के नीचे का क्षेत्रफल ऊष्मा हानि दर दर्शाता है।",
+          "options": {
+            "A": {
+              "en": "T, T, T",
+              "hi": "T, T, T"
+            },
+            "B": {
+              "en": "T, T, F",
+              "hi": "T, T, F"
+            },
+            "C": {
+              "en": "T, F, T",
+              "hi": "T, F, T"
+            },
+            "D": {
+              "en": "F, F, T",
+              "hi": "F, F, T"
+            }
+          },
+          "correct_option": "A",
+          "explanation_en": "Step 1: As per the PDF answer key, all three statements are treated as True (T, T, T).",
+          "explanation_hi": "Step 1: PDF की उत्तर कुंजी के अनुसार तीनों कथन सत्य (T, T, T) माने गए हैं।",
+          "exam_name": "RRB SSE Secunderabad (Green paper)",
+          "exam_year": "2014",
+          "exam_date": "21.12.2014",
+          "shift": "Not mentioned",
+          "question_type": "Conduction - Conceptual",
+          "difficulty": "Advanced",
+          "source_page": 12
+        },
+        {
+          "id": 148,
+          "question_en": "The ultrasonic waves passing through a place of change of tissue density are reflected back and converted to electric signals to produce images. This technique is called:",
+          "question_hi": "ऊतक घनत्व में बदलाव वाले स्थान से परावर्तित अल्ट्रासोनिक तरंगों से चित्र बनाने की तकनीक क्या कहलाती है?",
+          "options": {
+            "A": {
+              "en": "Mammography",
+              "hi": "मैमोग्राफी"
+            },
+            "B": {
+              "en": "Computed tomography",
+              "hi": "सीटी स्कैन"
+            },
+            "C": {
+              "en": "Magnetic resonance",
+              "hi": "एमआरआई"
+            },
+            "D": {
+              "en": "Ultrasonography",
+              "hi": "अल्ट्रासोनोग्राफी"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: Using reflected ultrasonic waves to image internal tissues is called ultrasonography.",
+          "explanation_hi": "Step 1: परावर्तित अल्ट्रासोनिक तरंगों से इमेजिंग की तकनीक को अल्ट्रासोनोग्राफी कहते हैं।",
+          "exam_name": "RRB JE",
+          "exam_year": "2019",
+          "exam_date": "30.08.2019",
+          "shift": "Not mentioned",
+          "question_type": "Miscellaneous (PDF Included)",
+          "difficulty": "Advanced",
+          "source_page": 19
+        },
+        {
+          "id": 149,
+          "question_en": "Terrestrial radiation has a wavelength in the range of:",
+          "question_hi": "स्थलीय/सौर सतह विकिरण (terrestrial radiation) की तरंगदैर्ध्य सीमा क्या होती है?",
+          "options": {
+            "A": {
+              "en": "0.2 μm to 4 μm",
+              "hi": "0.2 μm से 4 μm"
+            },
+            "B": {
+              "en": "0.2 μm to 0.5 μm",
+              "hi": "0.2 μm से 0.5 μm"
+            },
+            "C": {
+              "en": "0.380 μm to 0.760 μm",
+              "hi": "0.380 μm से 0.760 μm"
+            },
+            "D": {
+              "en": "0.29 μm to 2.3 μm",
+              "hi": "0.29 μm से 2.3 μm"
+            }
+          },
+          "correct_option": "D",
+          "explanation_en": "Step 1: As stated in the PDF, terrestrial solar radiation reaching Earth's surface falls in the range 0.29 μm to 2.3–2.5 μm.",
+          "explanation_hi": "Step 1: PDF के अनुसार पृथ्वी की सतह पर पहुँचने वाले विकिरण की तरंगदैर्ध्य सीमा 0.29 μm से 2.3 μm है।",
+          "exam_name": "RRB Mumbai SSE",
+          "exam_year": "2008",
+          "exam_date": "05.10.2008",
+          "shift": "Not mentioned",
+          "question_type": "Solar Radiation",
+          "difficulty": "Advanced",
+          "source_page": 20
+        },
+        {
+          "id": 150,
+          "question_en": "Stefan-Boltzmann law is applicable to:",
+          "question_hi": "स्टीफन-बोल्ट्जमैन नियम किस पर लागू होता है?",
+          "options": {
+            "A": {
+              "en": "Gray body",
+              "hi": "ग्रे बॉडी"
+            },
+            "B": {
+              "en": "White body",
+              "hi": "व्हाइट बॉडी"
+            },
+            "C": {
+              "en": "Black body",
+              "hi": "ब्लैक बॉडी (Black body)"
+            },
+            "D": {
+              "en": "Blue body",
+              "hi": "ब्लू बॉडी"
+            }
+          },
+          "correct_option": "C",
+          "explanation_en": "Step 1: The basic Stefan-Boltzmann law Eb = σT^4 applies directly to an ideal black body.",
+          "explanation_hi": "Step 1: स्टीफन-बोल्ट्जमैन नियम (Eb = σT^4) आदर्श रूप से ब्लैक बॉडी पर लागू होता है।",
+          "exam_name": "RRB JE Bhopal Paper-II",
+          "exam_year": "2015",
+          "exam_date": "26.08.2015",
+          "shift": "Shift-II",
+          "question_type": "Radiation Laws",
+          "difficulty": "Advanced",
+          "source_page": 24
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "total_sets": 5,
+    "total_questions": 50,
+    "types_covered": [
+      "Boundary Layer Theory",
+      "Conduction - Conceptual",
+      "Convection & Phase Change",
+      "Convection - Conceptual",
+      "Critical Radius & Insulation - Numerical",
+      "Fins & Extended Surfaces",
+      "Fins & Extended Surfaces - Numerical",
+      "Instrumentation",
+      "Material Properties",
+      "Miscellaneous (PDF Included)",
+      "Modes of Heat Transfer",
+      "Radiation - Conceptual",
+      "Radiation Laws",
+      "Solar Radiation",
+      "Thermal Conductivity",
+      "Thermal Diffusivity",
+      "Thermodynamics Application",
+      "Variable Thermal Conductivity"
+    ]
+  }
+}
